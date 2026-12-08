@@ -10,8 +10,11 @@ if (!GEMINI_API_KEY) {
 const FEEDS = [
   { url: 'https://www3.nhk.or.jp/rss/news/cat0.xml', defaultCategory: '社會' },
   { url: 'https://www3.nhk.or.jp/rss/news/cat1.xml', defaultCategory: '社會' },
+  { url: 'https://www3.nhk.or.jp/rss/news/cat2.xml', defaultCategory: '生活' },
   { url: 'https://www3.nhk.or.jp/rss/news/cat3.xml', defaultCategory: '科技' },
-  { url: 'https://www3.nhk.or.jp/rss/news/cat5.xml', defaultCategory: '經濟' }
+  { url: 'https://www3.nhk.or.jp/rss/news/cat5.xml', defaultCategory: '經濟' },
+  { url: 'https://www3.nhk.or.jp/rss/news/cat6.xml', defaultCategory: '國際' },
+  { url: 'https://www3.nhk.or.jp/rss/news/cat7.xml', defaultCategory: '體育' }
 ];
 
 function decodeXmlEntities(str = '') {
@@ -64,7 +67,7 @@ async function fetchLatestRssItems() {
       return true;
     })
     .sort((a, b) => new Date(b.pubDate || 0) - new Date(a.pubDate || 0))
-    .slice(0, 6);
+    .slice(0, 12);
 }
 
 async function generateLessonFromNews(item) {
@@ -85,7 +88,7 @@ async function generateLessonFromNews(item) {
 3. 提供流暢的台灣繁體中文對照翻譯 (titleZh, summaryZh, paragraphs[].zh)。
 4. 挑選 5-6 個重點單字 (vocab: word, reading, pos, meaning) 與 3 個重點文法 (grammar: pattern, connection, meaning, explanation, example)。
 5. 設計 3 題 JLPT 風格的日文閱讀理解單選題 (quiz: question, options[4個], correctIndex[0-3], explanation[繁體中文解析])。
-6. category 請從以下擇一："社會"、"科技"、"文化"、"經濟"、"生活"。
+6. category 請從以下擇一："社會"、"科技"、"文化"、"經濟"、"生活"、"國際"、"體育"、"娛樂"。
 7. levelLabel 格式範例："JLPT N3・中級"。
 
 請回傳符合以下結構的單一 JSON 物件：
@@ -178,7 +181,7 @@ async function main() {
 
   const merged = [...newLessons, ...existingArticles]
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
-    .slice(0, 18);
+    .slice(0, 40);
 
   const output = {
     updatedAt: new Date().toISOString(),
