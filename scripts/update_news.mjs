@@ -8,13 +8,12 @@ if (!GEMINI_API_KEY) {
 }
 
 const FEEDS = [
-  { url: 'https://www3.nhk.or.jp/rss/news/cat0.xml', defaultCategory: '社會' },
-  { url: 'https://www3.nhk.or.jp/rss/news/cat1.xml', defaultCategory: '社會' },
-  { url: 'https://www3.nhk.or.jp/rss/news/cat2.xml', defaultCategory: '生活' },
-  { url: 'https://www3.nhk.or.jp/rss/news/cat3.xml', defaultCategory: '科技' },
-  { url: 'https://www3.nhk.or.jp/rss/news/cat5.xml', defaultCategory: '經濟' },
-  { url: 'https://www3.nhk.or.jp/rss/news/cat6.xml', defaultCategory: '國際' },
-  { url: 'https://www3.nhk.or.jp/rss/news/cat7.xml', defaultCategory: '體育' }
+  { url: 'https://news.google.com/rss/headlines/section/topic/NATION?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '社會' },
+  { url: 'https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '科技' },
+  { url: 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '經濟' },
+  { url: 'https://news.google.com/rss/headlines/section/topic/WORLD?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '國際' },
+  { url: 'https://news.google.com/rss/headlines/section/topic/SPORTS?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '體育' },
+  { url: 'https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '娛樂' }
 ];
 
 function decodeXmlEntities(str = '') {
@@ -38,8 +37,11 @@ function parseRssItems(xml, defaultCategory) {
     const link = decodeXmlEntities((block.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '');
     const pubDate = decodeXmlEntities((block.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || '');
     const description = decodeXmlEntities((block.match(/<description>([\s\S]*?)<\/description>/) || [])[1] || '');
-    if (title && link) {
-      items.push({ title, link, pubDate, description, defaultCategory });
+    const cleanDesc = description.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    const pubMs = new Date(pubDate || 0).getTime();
+    const isFresh = !isNaN(pubMs) && (Date.now() - pubMs) <= 7 * 24 * 60 * 60 * 1000;
+    if (title && link && isFresh) {
+      items.push({ title, link, pubDate, description: cleanDesc, defaultCategory });
     }
   }
   return items;
@@ -58,7 +60,6 @@ async function fetchLatestRssItems() {
       console.warn(`Failed to fetch ${feed.url}:`, err.message);
     }
   }
-  // Deduplicate by link and sort newest-first
   const seen = new Set();
   return all
     .filter(item => {
@@ -75,7 +76,7 @@ async function generateLessonFromNews(item) {
     ? new Date(item.pubDate).toISOString().slice(0, 10)
     : new Date().toISOString().slice(0, 10);
 
-  const prompt = `你是一位專業的日語教師，請根據以下最新的 NHK 日本新聞標題與摘要，改寫成適合日語學習者的分級新聞研習教材，並以嚴格的 JSON 格式輸出。
+  const prompt = `你是一位專業的日語教師，請根據以下最新的日本新聞標題與摘要，改寫成適合日語學習者的分級新聞研習教材，並以嚴格的 JSON 格式輸出。
 
 新聞標題：${item.title}
 新聞摘要：${item.description || item.title}
@@ -115,7 +116,7 @@ async function generateLessonFromNews(item) {
   ]
 }`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`;
   const resp = await fetch(endpoint, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -160,7 +161,7 @@ async function main() {
   const existingUrls = new Set(existingArticles.map(a => a.sourceUrl).filter(Boolean));
 
   const rssItems = await fetchLatestRssItems();
-  console.log(`Fetched ${rssItems.length} latest NHK RSS items.`);
+  console.log(`Fetched ${rssItems.length} latest RSS items.`);
 
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   const newLessons = [];
