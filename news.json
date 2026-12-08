@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-08T10:40:44.338Z",
+  "updatedAt": "2026-12-08T13:16:31.330Z",
   "articles": [
+    {
+      "id": "nhk-20261208-bU0_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2UUJFWEhvTVNXeTRZeFZkeEJrNGhvVkZrcEthc3RFTzJkaHFxWjczbXE5d2ZUaC1SVFJzV2Q1ZTdwQjhxQ2ZuQXlvOW5wWFlIRzB1RlZzdkhOZ29tVEI3VzJpYi1vVkY3OGIyVTVOblZyOW1STDNnUHp4bWpjZmM?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>人気<rt>にんき</rt></ruby>グループ「KEY TO LIT」の<ruby>結成<rt>けっせい</rt></ruby><ruby>以来<rt>いらい</rt></ruby><ruby>初<rt>はつ</rt></ruby>となる<ruby>二人<rt>ふたり</rt></ruby>きりの<ruby>食事<rt>しょくじ</rt></ruby>が<ruby>話題<rt>わだい</rt></ruby>",
+      "titleZh": "人氣團體「KEY TO LIT」結成以來首次雙人用餐成為話題",
+      "summaryZh": "本文報導日本超人氣團體「KEY TO LIT」的成員豬狩蒼彌與井上瑞稀進行了結成以來的首次雙人用餐，引發粉絲高度關注與討論，同時也報導了團體的最新動態與出道消息。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>人気<rt>にんき</rt></ruby>グループ「KEY TO LIT」の<ruby>猪狩<rt>いがり</rt></ruby><ruby>蒼弥<rt>そうや</rt></ruby>さんと<ruby>井上<rt>いのうえ</rt></ruby><ruby>瑞稀<rt>みずき</rt></ruby>さんが、グループ<ruby>結成<rt>けっせい</rt></ruby><ruby>以来<rt>いらい</rt></ruby><ruby>初<rt>はつ</rt></ruby>めてとなる「サシメシ（<ruby>二人<rt>ふたり</rt></ruby>きりの<ruby>食事<rt>しょくじ</rt></ruby>）」を<ruby>行<rt>おこな</rt></ruby>いました。",
+          "zh": "人氣團體「KEY TO LIT」的成員豬狩蒼彌與井上瑞稀，進行了團體結成以來首次的雙人用餐。"
+        },
+        {
+          "jp": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>際<rt>さい</rt></ruby>に「ガリさん、<ruby>俺<rt>おれ</rt></ruby>に<ruby>何<rt>なに</rt></ruby>か<ruby>言<rt>い</rt></ruby>いたいことない？」と<ruby>聞<rt>き</rt></ruby>き、<ruby>二人<rt>ふたり</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>でさまざまな<ruby>会話<rt>かいわ</rt></ruby>が<ruby>交<rt>かわ</rt></ruby>わされたことが<ruby>明<rt>あき</rt></ruby>らかになりました。",
+          "zh": "在用餐時，對方問道「Gari桑，你有什麼話想對我說嗎？」，兩人之間進行了各種對話，此事隨之曝光。"
+        },
+        {
+          "jp": "このほかにも、メンバーの<ruby>佐々木<rt>ささき</rt></ruby><ruby>大光<rt>たいこう</rt></ruby>さんの<ruby>活動<rt>かつどう</rt></ruby>や、<ruby>記念<rt>きねん</rt></ruby>すべきCDデビューに<ruby>向<rt>む</rt></ruby>けての<ruby>熱気<rt>ねっき</rt></ruby>あふれる<ruby>様子<rt>ようす</rt></ruby>が<ruby>報<rt>ほう</rt></ruby>じられています。",
+          "zh": "除此之外，報導也提及了成員佐々木大光相關的活動，以及迎接值得紀念的CD出道的熱烈氛圍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "結成",
+          "reading": "けっせい",
+          "pos": "名詞・サ変動詞",
+          "meaning": "組建、結成"
+        },
+        {
+          "word": "以来",
+          "reading": "いらい",
+          "pos": "名詞",
+          "meaning": "以來、從……之後"
+        },
+        {
+          "word": "初",
+          "reading": "はつ",
+          "pos": "接頭詞",
+          "meaning": "首次、初"
+        },
+        {
+          "word": "食事",
+          "reading": "しょくじ",
+          "pos": "名詞・サ変動詞",
+          "meaning": "用餐、吃飯"
+        },
+        {
+          "word": "会話",
+          "reading": "かいわ",
+          "pos": "名詞・サ変動詞",
+          "meaning": "對話、談話"
+        },
+        {
+          "word": "活動",
+          "reading": "かつどう",
+          "pos": "名詞・サ変動詞",
+          "meaning": "活動"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜以来",
+          "connection": "名詞 ＋ 以来 / 動詞た形 ＋ 以来",
+          "meaning": "自從……以來",
+          "explanation": "表示從過去某個時間點開始持續到現在的情況。",
+          "example": "日本に来て以来、ずっと寮に住んでいます。"
+        },
+        {
+          "pattern": "〜て初めて",
+          "connection": "動詞て形 ＋ 初めて",
+          "meaning": "直到……之後才首次……",
+          "explanation": "表示經歷了某個狀況或事情後，才有了第一次的經驗。",
+          "example": "親になって初めて、親のありがたさがわかりました。"
+        },
+        {
+          "pattern": "〜ていく",
+          "connection": "動詞て形 ＋ いく",
+          "meaning": "……下去、逐漸（表示朝向未來或遠離說話者的方向）",
+          "explanation": "表示動作或狀態朝著未來持續發展或轉變。",
+          "example": "これからも日本語の勉強を続けていきます。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章中提到豬狩蒼彌與井上瑞稀進行了什麼活動？",
+          "options": [
+            "結成以來首次雙人用餐",
+            "首次舉辦演唱會",
+            "一起去國外旅遊",
+            "首次共同接受雜誌訪問"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據文章第一段，「グループ結成以来初めてとなる『サシメシ（二人きりの食事）』を行いました」，可知是結成以來首次雙人用餐。"
+        },
+        {
+          "question": "文中哪一位成員因為療養等情況而受到關注？",
+          "options": [
+            "猪狩蒼弥",
+            "井上瑞稀",
+            "佐々木大光",
+            "中村嶺亜"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據摘要與背景資訊可知，佐々木大光有關於療養及缺席時氛圍的相關報導。"
+        },
+        {
+          "question": "文法「〜以来」的正確接續方式為何？",
+          "options": [
+            "動詞原形 ＋ 以来",
+            "名詞 / 動詞た形 ＋ 以来",
+            "形容詞 ＋ 以来",
+            "動詞て形 ＋ 以来"
+          ],
+          "correctIndex": 1,
+          "explanation": "「〜以来」通常接在「名詞」或「動詞た形」後面，表示自從該動作或時間點以來。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261208-MWs_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UmVCT2N3MkN1QkUzNFNkclZuUm12Rm5DY3hZb0NxYlROYnpSNTF3NGxYeFpmTzdyY1JBWndLRHFTck9talpVT2ZxOUV4Vm1UOS1DVWJxbFNZWjFyS201bmM4YVk3S2daVko1QWJJaGtTdFN2cHZJNThQZGRwa1k?oc=5",
