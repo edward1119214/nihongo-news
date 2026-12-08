@@ -162,20 +162,31 @@ async function main() {
   const rssItems = await fetchLatestRssItems();
   console.log(`Fetched ${rssItems.length} latest NHK RSS items.`);
 
+  const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   const newLessons = [];
   for (const item of rssItems) {
     if (existingUrls.has(item.link)) {
       console.log(`Skipping already processed: ${item.title}`);
       continue;
     }
-    try {
-      console.log(`Generating lesson for: ${item.title}`);
-      const lesson = await generateLessonFromNews(item);
-      if (!existingIds.has(lesson.id)) {
-        newLessons.push(lesson);
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        console.log(`Generating lesson (attempt ${attempt}) for: ${item.title}`);
+        const lesson = await generateLessonFromNews(item);
+        if (!existingIds.has(lesson.id)) {
+          newLessons.push(lesson);
+        }
+        await sleep(4500);
+        break;
+      } catch (err) {
+        console.error(`Error generating lesson for "${item.title}":`, err.message);
+        if (attempt === 1 && err.message.includes('429')) {
+          console.log('Rate limited, waiting 15s before retry...');
+          await sleep(15000);
+        } else {
+          break;
+        }
       }
-    } catch (err) {
-      console.error(`Error generating lesson for "${item.title}":`, err.message);
     }
   }
 

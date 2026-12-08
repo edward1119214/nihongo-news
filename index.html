@@ -118,42 +118,6 @@
 
     <!-- LIST VIEW -->
     <section id="listView" class="space-y-6">
-      <!-- Live NHK News Ticker / Auto-Refresh Panel -->
-      <div class="bg-gradient-to-r from-pink-50 via-white to-rose-50 dark:from-slate-900 dark:via-slate-900 dark:to-pink-950/40 rounded-2xl border border-pink-200/80 dark:border-pink-900/40 shadow-sm p-4 sm:p-5 space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-2.5">
-            <span class="relative flex h-2.5 w-2.5">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
-            </span>
-            <div>
-              <h2 class="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-100">NHK 即時新聞快訊（自動同步最新頭條）</h2>
-              <p id="liveSyncStatus" class="text-xs text-slate-500 dark:text-slate-400">準備連線取得 NHK 最新新聞...</p>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-2">
-            <select id="liveFeedCategory" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-white dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/30">
-              <option value="cat0">主要頭條</option>
-              <option value="cat1">社會</option>
-              <option value="cat3">科學・文化</option>
-              <option value="cat5">經濟</option>
-              <option value="cat6">國際</option>
-              <option value="cat7">體育</option>
-            </select>
-            <button id="refreshLiveBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-pink-500 hover:bg-pink-600 text-white text-xs font-semibold shadow-xs transition-colors">
-              <i id="refreshLiveIcon" data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
-              <span>更新最新新聞</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Live Headlines Strip -->
-        <div id="liveNewsStrip" class="grid grid-cols-1 md:grid-cols-3 gap-2.5 pt-1">
-          <!-- Rendered by JS -->
-        </div>
-      </div>
-
       <!-- Intro & Filter Panel -->
       <div class="bg-white dark:bg-slate-900 rounded-2xl border border-pink-200/70 dark:border-pink-900/40 shadow-sm p-4 sm:p-6 space-y-5 transition-colors">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -189,7 +153,10 @@
 
       <!-- Results Count & Quick Reset -->
       <div class="flex items-center justify-between text-sm text-slate-600 dark:text-slate-400 px-1">
-        <span>顯示 <strong id="visibleArticleCount" class="text-slate-900 dark:text-slate-100">0</strong> 篇精選研習新聞（依最新日期排序）</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <span>顯示 <strong id="visibleArticleCount" class="text-slate-900 dark:text-slate-100">0</strong> 篇精選研習新聞（依最新日期排序）</span>
+          <span id="dailySyncBadge" class="hidden text-xs px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800"></span>
+        </div>
         <button id="resetFiltersBtn" type="button" class="text-xs text-pink-600 dark:text-pink-400 hover:text-indigo-800 font-medium hidden items-center gap-1">
           <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
           重設篩選條件
@@ -241,9 +208,15 @@
             <span id="readerCategoryBadge" class="px-2.5 py-1 rounded-full text-xs font-medium bg-stone-200/70 dark:bg-slate-700 text-slate-700 dark:text-slate-200"></span>
             <span id="readerDate" class="text-xs text-slate-500 dark:text-slate-400 ml-1"></span>
           </div>
-          <div class="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
-            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
-            <span id="readerReadTime"></span>
+          <div class="flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+            <span class="flex items-center gap-1">
+              <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+              <span id="readerReadTime"></span>
+            </span>
+            <a id="readerSourceLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-pink-200 dark:border-pink-800 text-pink-600 dark:text-pink-300 font-semibold hover:bg-pink-50 dark:hover:bg-pink-950/50 transition-colors">
+              <span>閱讀原文</span>
+              <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
           </div>
         </div>
 
@@ -376,6 +349,7 @@
     let ARTICLES = [
       {
         id: 'art-20261208-weather',
+        sourceUrl: 'https://www3.nhk.or.jp/news/',
         level: 'N5',
         levelLabel: 'JLPT N5・入門',
         category: '生活',
@@ -467,6 +441,7 @@
       },
       {
         id: 'art-20261208-nec',
+        sourceUrl: 'https://cloud.watch.impress.co.jp/docs/news/2162651.html',
         level: 'N3',
         levelLabel: 'JLPT N3・中級',
         category: '科技',
@@ -557,6 +532,7 @@
       },
       {
         id: 'art-20261207-hitachi',
+        sourceUrl: 'https://www.hitachi.com/ja-jp/press/articles/2026/12/1207a/',
         level: 'N2',
         levelLabel: 'JLPT N2・中高級',
         category: '經濟',
@@ -648,6 +624,7 @@
       },
       {
         id: 'art-20261204-shodo',
+        sourceUrl: 'https://reseed.resemom.jp/article/2026/12/07/14710.html',
         level: 'N4',
         levelLabel: 'JLPT N4・初級進階',
         category: '文化',
@@ -739,6 +716,7 @@
       },
       {
         id: 'art-20261204-sports',
+        sourceUrl: 'https://reseed.resemom.jp/article/2026/12/07/14710.html',
         level: 'N3',
         levelLabel: 'JLPT N3・中級',
         category: '社會',
@@ -830,6 +808,7 @@
       },
       {
         id: 'art-20261202-diet',
+        sourceUrl: 'https://www.policynews.jp/schedule/2026/0012.html',
         level: 'N1',
         levelLabel: 'JLPT N1・高級',
         category: '經濟',
@@ -922,6 +901,7 @@
 ,
       {
         id: 'art-20261208-penguin',
+        sourceUrl: 'https://www.tokyo-zoo.net/inokashira/news/14399/index.html',
         level: 'N5',
         levelLabel: 'JLPT N5・入門',
         category: '生活',
@@ -1012,6 +992,7 @@
       },
       {
         id: 'art-20261208-drama',
+        sourceUrl: 'https://natalie.mu/eiga/news/701206',
         level: 'N4',
         levelLabel: 'JLPT N4・初級進階',
         category: '文化',
@@ -1103,6 +1084,7 @@
       },
       {
         id: 'art-20261207-kumamoto-bus',
+        sourceUrl: 'https://www.ryoko-net.co.jp/',
         level: 'N3',
         levelLabel: 'JLPT N3・中級',
         category: '社會',
@@ -1193,6 +1175,7 @@
       },
       {
         id: 'art-20261207-ricoh-ai',
+        sourceUrl: 'https://jp.ricoh.com/release/2026/1207_1',
         level: 'N2',
         levelLabel: 'JLPT N2・中高級',
         category: '科技',
@@ -1283,6 +1266,7 @@
       },
       {
         id: 'art-20261207-jetro-india',
+        sourceUrl: 'https://www.jetro.go.jp/biznews/2026/12/b136016decd23c42.html',
         level: 'N2',
         levelLabel: 'JLPT N2・中高級',
         category: '經濟',
@@ -1373,6 +1357,7 @@
       },
       {
         id: 'art-20261208-space',
+        sourceUrl: 'https://prtimes.jp/main/html/rd/p/000004776.000032407.html',
         level: 'N1',
         levelLabel: 'JLPT N1・高級',
         category: '科技',
@@ -1464,6 +1449,7 @@
 ,
       {
         id: 'art-20261208-utacon',
+        sourceUrl: 'https://news.google.com/home?hl=ja&gl=JP&ceid=JP%3Aja',
         level: 'N5',
         levelLabel: 'JLPT N5・入門',
         category: '娛樂',
@@ -1554,6 +1540,7 @@
       },
       {
         id: 'art-20261207-marathon',
+        sourceUrl: 'https://news.toremaga.com/digest/2026-12-07/',
         level: 'N4',
         levelLabel: 'JLPT N4・初級進階',
         category: '體育',
@@ -1644,6 +1631,7 @@
       },
       {
         id: 'art-20261206-g20',
+        sourceUrl: 'https://ksi-corp.jp/pickup/2026/schedule12.html',
         level: 'N2',
         levelLabel: 'JLPT N2・中高級',
         category: '國際',
@@ -1789,9 +1777,7 @@
       quizResults: persisted.quizResults || {},
       maskVocabMeaning: false,
       maskGrammarMeaning: false,
-      isSpeaking: false,
-      liveItems: [],
-      liveFetching: false
+      isSpeaking: false
     };
 
     // =========================================================================
@@ -1908,142 +1894,7 @@
     }
 
     // =========================================================================
-    // 5. LIVE NHK RSS NEWS FETCHER (via CORS-enabled rss2json)
-    // =========================================================================
-    function parseRssXml(xmlText) {
-      const doc = new DOMParser().parseFromString(xmlText, 'text/xml');
-      const nodes = Array.from(doc.querySelectorAll('item'));
-      return nodes.map(node => ({
-        title: node.querySelector('title')?.textContent?.trim() || '',
-        link: node.querySelector('link')?.textContent?.trim() || 'https://www3.nhk.or.jp/news/',
-        pubDate: node.querySelector('pubDate')?.textContent?.trim() || '',
-        description: node.querySelector('description')?.textContent?.trim() || ''
-      })).filter(i => i.title);
-    }
-
-    function formatLiveDate(pubDateStr) {
-      if (!pubDateStr) return '最新';
-      const d = new Date(pubDateStr);
-      if (isNaN(d.getTime())) return pubDateStr.slice(5, 16);
-      return d.toLocaleString('zh-TW', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
-    }
-
-    async function fetchLiveNhkNews() {
-      const cat = document.getElementById('liveFeedCategory').value || 'cat0';
-      const statusEl = document.getElementById('liveSyncStatus');
-      const iconEl = document.getElementById('refreshLiveIcon');
-      const stripEl = document.getElementById('liveNewsStrip');
-
-      state.liveFetching = true;
-      iconEl.classList.add('animate-spin');
-      statusEl.textContent = '正在連線 NHK 即時新聞 RSS（略過舊快取）...';
-
-      const freshRssUrl = `https://www3.nhk.or.jp/rss/news/${cat}.xml?_=${Date.now()}`;
-      let items = [];
-
-      try {
-        // 1) Try direct XML via allorigins with cache-buster so we don't get stale rss2json cache
-        const proxyResp = await fetch(`https://api.allorigins.win/get?url=${encodeURIComponent(freshRssUrl)}`);
-        if (proxyResp.ok) {
-          const proxyJson = await proxyResp.json();
-          if (proxyJson && proxyJson.contents) {
-            items = parseRssXml(proxyJson.contents);
-          }
-        }
-        // 2) Fallback to cache-busted rss2json if XML proxy returned empty
-        if (items.length === 0) {
-          const r2jResp = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(`https://www3.nhk.or.jp/rss/news/${cat}.xml`)}`);
-          if (r2jResp.ok) {
-            const r2jData = await r2jResp.json();
-            if (r2jData.status === 'ok' && Array.isArray(r2jData.items)) {
-              items = r2jData.items;
-            }
-          }
-        }
-
-        if (items.length === 0) throw new Error('No live items');
-
-        // Sort strictly newest-first by pubDate and reject stale cached feeds (> 3 days old)
-        items.sort((a, b) => new Date(b.pubDate || 0) - new Date(a.pubDate || 0));
-        const newestMs = new Date(items[0]?.pubDate || 0).getTime();
-        const maxAgeMs = 3 * 24 * 60 * 60 * 1000;
-        if (!newestMs || (Date.now() - newestMs) > maxAgeMs) {
-          throw new Error('Stale RSS cache');
-        }
-        state.liveItems = items.slice(0, 3);
-        const nowStr = new Date().toLocaleTimeString('zh-TW', { hour: '2-digit', minute: '2-digit' });
-        statusEl.textContent = `已即時同步 NHK 最新新聞（最後更新：${nowStr}）`;
-        renderLiveNewsStrip();
-      } catch (err) {
-        // Fallback to verified 2026-12-08 Japan headlines when external RSS proxies are blocked in preview
-        const fallbackMap = {
-          cat0: [
-            { title: '前線は8日にかけ停滞 午後から激しい雨のところも 厳重警戒を', link: 'https://www3.nhk.or.jp/news/', pubDate: '2026-12-08T09:00:00+09:00', description: '今日は日本の多くの場所で天気が悪くなります。' },
-            { title: 'NEC、AIや宇宙など5つの技術領域に開発を集中へ', link: 'https://cloud.watch.impress.co.jp/docs/news/2162651.html', pubDate: '2026-12-08T06:15:00+09:00', description: '2030年中期経営計画を支える技術戦略を発表しました。' },
-            { title: '「書道」ユネスコ無形文化遺産登録が正式決定 普及へ取り組み', link: 'https://reseed.resemom.jp/article/2026/12/07/14710.html', pubDate: '2026-12-07T16:00:00+09:00', description: '文部科学大臣が記者会見で報告しました。' }
-          ],
-          cat1: [
-            { title: '井の頭自然文化園 新たなフンボルトペンギンを8日から公開', link: 'https://www.tokyo-zoo.net/inokashira/news/14399/index.html', pubDate: '2026-12-08T09:30:00+09:00', description: '新江ノ島水族館から来園した2羽のペンギンです。' },
-            { title: '熊本県・九州産交バスなど 自動運転バス実現へ連携協定', link: 'https://www.ryoko-net.co.jp/', pubDate: '2026-12-07T15:00:00+09:00', description: '2027年度の社会実装を目指します。' },
-            { title: '第4期スポーツ基本計画を決定 2027年度から5年間の方針', link: 'https://reseed.resemom.jp/article/2026/12/07/14710.html', pubDate: '2026-12-07T11:00:00+09:00', description: '国民の健康増進と地域貢献が柱です。' }
-          ],
-          cat3: [
-            { title: 'NHKドラマ10「有罪、とAIは告げた」12月8日夜放送スタート', link: 'https://natalie.mu/eiga/news/701206', pubDate: '2026-12-08T07:00:00+09:00', description: 'AIをテーマにした前後編の特集ドラマです。' },
-            { title: '内閣府・総務省など6省庁「宇宙政策の最新動向2026」開催', link: 'https://prtimes.jp/main/html/rd/p/000004776.000032407.html', pubDate: '2026-12-08T08:00:00+09:00', description: '宇宙を国家インフラとして整備する方針を議論します。' },
-            { title: '「書道」ユネスコ無形文化遺産に登録決定 伝統文化を次世代へ', link: 'https://reseed.resemom.jp/article/2026/12/07/14710.html', pubDate: '2026-12-07T14:00:00+09:00', description: '筆と墨を用いる伝統技術が評価されました。' }
-          ],
-          cat5: [
-            { title: '日立産機、「2026年度省エネ大賞」で経済産業大臣賞を受賞', link: 'https://www.hitachi.com/ja-jp/press/articles/2026/12/1207a/', pubDate: '2026-12-07T13:00:00+09:00', description: '産業界で省エネ技術への注目が高まっています。' },
-            { title: 'リコー、AI変革推進のFLUXと資本業務提携契約を締結', link: 'https://jp.ricoh.com/release/2026/1207_1', pubDate: '2026-12-07T10:00:00+09:00', description: '職場の業務効率化と創造力発揮を目指します。' },
-            { title: 'ジェトロ、インドのテックサミットで日本進出支援セッション実施', link: 'https://www.jetro.go.jp/biznews/2026/12/b136016decd23c42.html', pubDate: '2026-12-07T09:00:00+09:00', description: '130人以上が集まり盛況となりました。' }
-          ]
-        };
-        state.liveItems = fallbackMap[cat] || fallbackMap.cat0;
-        statusEl.textContent = '外部 RSS 連線受限（預覽環境限制），已自動切換顯示 2026/12/08 最新整理快訊';
-        renderLiveNewsStrip();
-      } finally {
-        state.liveFetching = false;
-        iconEl.classList.remove('animate-spin');
-      }
-    }
-
-    function renderLiveNewsStrip() {
-      const stripEl = document.getElementById('liveNewsStrip');
-      stripEl.innerHTML = state.liveItems.map((item, idx) => {
-        const pubDate = formatLiveDate(item.pubDate);
-        return `
-          <div class="bg-white/90 dark:bg-slate-800/80 rounded-xl p-3 border border-indigo-100 dark:border-slate-700 flex flex-col justify-between gap-2 shadow-2xs">
-            <div class="space-y-1">
-              <div class="flex items-center justify-between text-[11px] text-slate-400 dark:text-slate-400">
-                <span class="font-semibold text-emerald-600 dark:text-emerald-400">NHK 即時</span>
-                <span>${pubDate}</span>
-              </div>
-              <p class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 line-clamp-2 font-['Noto_Sans_JP'] leading-snug">${item.title}</p>
-            </div>
-            <div class="flex items-center justify-between pt-1.5 border-t border-stone-100 dark:border-slate-700/70">
-              <button type="button" data-live-idx="${idx}" class="live-tts-btn inline-flex items-center gap-1 text-[11px] font-medium text-pink-600 dark:text-pink-400 hover:underline">
-                <i data-lucide="volume-2" class="w-3 h-3"></i>
-                朗讀標題
-              </button>
-              <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 text-[11px] font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-300">
-                原文 <i data-lucide="external-link" class="w-3 h-3"></i>
-              </a>
-            </div>
-          </div>
-        `;
-      }).join('');
-
-      stripEl.querySelectorAll('.live-tts-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const item = state.liveItems[Number(btn.dataset.liveIdx)];
-          if (item) speakText(`${item.title}。${item.description || ''}`);
-        });
-      });
-      lucide.createIcons();
-    }
-
-    // =========================================================================
-    // 6. RENDER FILTERS & ARTICLE LIST
+    // 5. RENDER FILTERS & ARTICLE LIST
     // =========================================================================
     function renderFilters() {
       const allActive = state.selectedLevels.size === 0;
@@ -2207,6 +2058,15 @@
       document.getElementById('readerCategoryBadge').textContent = `類別：${art.category}`;
       document.getElementById('readerDate').textContent = art.date;
       document.getElementById('readerReadTime').textContent = art.readTime;
+      const srcLink = document.getElementById('readerSourceLink');
+      if (art.sourceUrl) {
+        srcLink.href = art.sourceUrl;
+        srcLink.classList.remove('hidden');
+        srcLink.classList.add('inline-flex');
+      } else {
+        srcLink.classList.add('hidden');
+        srcLink.classList.remove('inline-flex');
+      }
 
       document.getElementById('readerTitleJp').innerHTML = art.titleJp;
       document.getElementById('readerTitleZh').textContent = art.titleZh;
@@ -2640,8 +2500,6 @@
       showToast(state.darkMode ? '已切換為深色閱讀模式' : '已切換為淺色閱讀模式');
     });
 
-    document.getElementById('refreshLiveBtn').addEventListener('click', fetchLiveNhkNews);
-    document.getElementById('liveFeedCategory').addEventListener('change', fetchLiveNhkNews);
 
     searchInput.addEventListener('input', (e) => {
       state.searchQuery = e.target.value;
@@ -2762,10 +2620,13 @@
           renderArticleList();
           updateStats();
           if (data.updatedAt) {
-            const statusEl = document.getElementById('liveSyncStatus');
+            const badge = document.getElementById('dailySyncBadge');
             const dt = new Date(data.updatedAt);
             const dtStr = isNaN(dt.getTime()) ? data.updatedAt : dt.toLocaleString('zh-TW', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
-            if (statusEl) statusEl.textContent = `已載入每日自動更新教材（更新時間：${dtStr}）`;
+            if (badge) {
+              badge.textContent = `已同步自動更新（${dtStr}）`;
+              badge.classList.remove('hidden');
+            }
           }
         }
       } catch (e) {
@@ -2779,7 +2640,6 @@
     renderArticleList();
     updateStats();
     loadDailyNewsJson();
-    fetchLiveNhkNews();
     lucide.createIcons();
   </script>
 </body>
