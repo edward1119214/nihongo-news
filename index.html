@@ -1,0 +1,2515 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日語新聞研習社 | JLPT 分級最新新聞學習</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-paper: #FAF8F5;
+      --ink-main: #1E293B;
+    }
+    html.dark {
+      --bg-paper: #0B1120;
+      --ink-main: #F1F5F9;
+    }
+    body {
+      font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-paper);
+      color: var(--ink-main);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .jp-text {
+      font-family: 'Noto Sans JP', 'Noto Sans TC', sans-serif;
+      line-height: 2.25;
+      letter-spacing: 0.02em;
+    }
+    ruby {
+      ruby-align: center;
+    }
+    rt {
+      font-size: 0.54em;
+      color: #64748B;
+      font-weight: 500;
+      user-select: none;
+    }
+    html.dark rt {
+      color: #94A3B8;
+    }
+    .hide-furigana rt {
+      visibility: hidden;
+      opacity: 0;
+    }
+    .font-size-sm .jp-text { font-size: 0.98rem; line-height: 2.1; }
+    .font-size-md .jp-text { font-size: 1.125rem; line-height: 2.3; }
+    .font-size-lg .jp-text { font-size: 1.3rem; line-height: 2.45; }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
+    html.dark ::-webkit-scrollbar-thumb { background: #334155; }
+    ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-indigo-100 selection:text-indigo-900 dark:selection:bg-indigo-900 dark:selection:text-indigo-100">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-stone-200/80 dark:border-slate-800 transition-colors">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <button id="brandBtn" type="button" class="flex items-center gap-2.5 text-left group focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-indigo-700 text-white flex items-center justify-center font-bold text-lg shadow-sm group-hover:bg-indigo-800 transition-colors">
+          新
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100 leading-tight">日語新聞研習社</h1>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block">2026 最新新聞・JLPT 分級・閱讀測驗</p>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <!-- Progress Pill -->
+        <div class="hidden lg:flex items-center gap-3 px-3 py-1.5 rounded-full bg-stone-100 dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300">
+          <span class="flex items-center gap-1">
+            <i data-lucide="book-open-check" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i>
+            已讀 <strong id="statReadCount" class="text-slate-900 dark:text-white">0</strong>/<span id="statTotalCount">6</span> 篇
+          </span>
+          <span class="text-stone-300 dark:text-slate-600">|</span>
+          <span class="flex items-center gap-1">
+            <i data-lucide="award" class="w-3.5 h-3.5 text-amber-600 dark:text-amber-400"></i>
+            測驗答對率 <strong id="statAccuracy" class="text-slate-900 dark:text-white">-</strong>
+          </span>
+        </div>
+
+        <!-- Dark Mode Toggle -->
+        <button id="themeToggleBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-medium transition-colors border border-stone-200 dark:border-slate-700" title="切換深色／淺色模式">
+          <i id="themeIconMoon" data-lucide="moon" class="w-4 h-4"></i>
+          <i id="themeIconSun" data-lucide="sun" class="w-4 h-4 hidden text-amber-400"></i>
+          <span id="themeLabel" class="hidden sm:inline">深色模式</span>
+        </button>
+
+        <!-- Saved Vocab Button -->
+        <button id="openVocabModalBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/60 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 text-xs sm:text-sm font-medium transition-colors border border-indigo-200/70 dark:border-indigo-800">
+          <i data-lucide="bookmark" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">我的單字本</span>
+          <span id="savedVocabBadge" class="ml-0.5 px-1.5 py-0.5 text-[11px] rounded-full bg-indigo-600 text-white font-semibold">0</span>
+        </button>
+
+        <!-- Saved Grammar Button -->
+        <button id="openGrammarModalBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 text-amber-700 dark:text-amber-300 text-xs sm:text-sm font-medium transition-colors border border-amber-200/70 dark:border-amber-800">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">我的文法本</span>
+          <span id="savedGrammarBadge" class="ml-0.5 px-1.5 py-0.5 text-[11px] rounded-full bg-amber-600 text-white font-semibold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- LIST VIEW -->
+    <section id="listView" class="space-y-6">
+      <!-- Live NHK News Ticker / Auto-Refresh Panel -->
+      <div class="bg-gradient-to-r from-indigo-50 via-white to-sky-50 dark:from-slate-900 dark:via-slate-900 dark:to-indigo-950/50 rounded-2xl border border-indigo-200/70 dark:border-slate-800 shadow-sm p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+            </span>
+            <div>
+              <h2 class="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-100">NHK 即時新聞快訊（自動同步最新頭條）</h2>
+              <p id="liveSyncStatus" class="text-xs text-slate-500 dark:text-slate-400">準備連線取得 NHK 最新新聞...</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <select id="liveFeedCategory" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-white dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/30">
+              <option value="cat0">主要頭條</option>
+              <option value="cat1">社會</option>
+              <option value="cat3">科學・文化</option>
+              <option value="cat5">經濟</option>
+            </select>
+            <button id="refreshLiveBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-xs transition-colors">
+              <i id="refreshLiveIcon" data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+              <span>更新最新新聞</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Headlines Strip -->
+        <div id="liveNewsStrip" class="grid grid-cols-1 md:grid-cols-3 gap-2.5 pt-1">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Intro & Filter Panel -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-stone-200/90 dark:border-slate-800 shadow-sm p-4 sm:p-6 space-y-5 transition-colors">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-slate-100">JLPT 分級精選新聞（2026年12月最新）</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">可複選 JLPT 難度與新聞類別，每篇皆附假名標註、中文對照與 3 題閱讀測驗。</p>
+          </div>
+          <!-- Search input -->
+          <div class="relative w-full sm:w-64">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input id="searchInput" type="text" placeholder="搜尋新聞標題或關鍵字..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/70 dark:bg-slate-800 text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:bg-white dark:focus:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-500 transition-all" />
+          </div>
+        </div>
+
+        <div class="space-y-3.5 pt-2 border-t border-stone-100 dark:border-slate-800">
+          <!-- JLPT Level Filter -->
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider w-16 shrink-0">難度等級</span>
+            <div id="levelFilters" class="flex flex-wrap gap-1.5">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <!-- Category Filter -->
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider w-16 shrink-0">新聞類別</span>
+            <div id="categoryFilters" class="flex flex-wrap gap-1.5">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Count & Quick Reset -->
+      <div class="flex items-center justify-between text-sm text-slate-600 dark:text-slate-400 px-1">
+        <span>顯示 <strong id="visibleArticleCount" class="text-slate-900 dark:text-slate-100">0</strong> 篇精選研習新聞（依最新日期排序）</span>
+        <button id="resetFiltersBtn" type="button" class="text-xs text-indigo-600 dark:text-indigo-400 hover:text-indigo-800 font-medium hidden items-center gap-1">
+          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+          重設篩選條件
+        </button>
+      </div>
+
+      <!-- Article Cards Grid -->
+      <div id="articleGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-800 p-12 text-center space-y-3">
+        <div class="w-12 h-12 rounded-full bg-stone-100 dark:bg-slate-800 text-slate-400 flex items-center justify-center mx-auto">
+          <i data-lucide="newspaper" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-base font-semibold text-slate-800 dark:text-slate-200">找不到符合條件的新聞</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400">試著放寬 JLPT 難度或切換其他新聞類別看看。</p>
+        <button id="emptyResetBtn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700 transition-colors">
+          顯示全部新聞
+        </button>
+      </div>
+    </section>
+
+    <!-- READER VIEW -->
+    <section id="readerView" class="hidden space-y-6">
+      <!-- Top Back & Controls Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <button id="backToListBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-stone-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-medium border border-stone-200 dark:border-slate-700 shadow-sm transition-colors">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          返回新聞列表
+        </button>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Mark Read Toggle -->
+          <button id="toggleReadBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-medium border transition-colors">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+            <span id="toggleReadText">標記為已讀</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Article Card -->
+      <article class="bg-white dark:bg-slate-900 rounded-2xl border border-stone-200/90 dark:border-slate-800 shadow-sm overflow-hidden transition-colors">
+        <!-- Prominent Top JLPT Difficulty Banner -->
+        <div id="readerTopBanner" class="px-5 sm:px-8 py-3.5 border-b border-stone-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 bg-stone-50/60 dark:bg-slate-800/50">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="readerLevelBadge" class="px-3 py-1 rounded-full text-xs font-bold border"></span>
+            <span id="readerCategoryBadge" class="px-2.5 py-1 rounded-full text-xs font-medium bg-stone-200/70 dark:bg-slate-700 text-slate-700 dark:text-slate-200"></span>
+            <span id="readerDate" class="text-xs text-slate-500 dark:text-slate-400 ml-1"></span>
+          </div>
+          <div class="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+            <span id="readerReadTime"></span>
+          </div>
+        </div>
+
+        <!-- Reading Aid Toolbar -->
+        <div class="px-5 sm:px-8 py-3 bg-white dark:bg-slate-900 border-b border-stone-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <!-- Furigana Toggle -->
+            <button id="toggleFuriganaBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors">
+              <i data-lucide="languages" class="w-3.5 h-3.5"></i>
+              <span>漢字假名：</span>
+              <strong id="furiganaStateText">顯示</strong>
+            </button>
+
+            <!-- Translation Toggle -->
+            <button id="toggleTranslationBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors">
+              <i data-lucide="align-left" class="w-3.5 h-3.5"></i>
+              <span>中文對照：</span>
+              <strong id="translationStateText">顯示</strong>
+            </button>
+
+            <!-- Audio TTS Button -->
+            <button id="ttsBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border border-stone-200 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 hover:bg-stone-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+              <i id="ttsIcon" data-lucide="volume-2" class="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400"></i>
+              <span id="ttsText">朗讀全文</span>
+            </button>
+          </div>
+
+          <!-- Font Size Controls -->
+          <div class="flex items-center gap-1 bg-stone-100 dark:bg-slate-800 p-1 rounded-lg">
+            <button type="button" data-fontsize="sm" class="font-size-btn px-2 py-0.5 rounded text-xs font-medium">小</button>
+            <button type="button" data-fontsize="md" class="font-size-btn px-2 py-0.5 rounded text-xs font-medium">中</button>
+            <button type="button" data-fontsize="lg" class="font-size-btn px-2 py-0.5 rounded text-xs font-medium">大</button>
+          </div>
+        </div>
+
+        <!-- Article Title & Body -->
+        <div id="readerBodyContainer" class="p-5 sm:p-8 space-y-6 font-size-md">
+          <div class="space-y-2 pb-4 border-b border-stone-100 dark:border-slate-800">
+            <h2 id="readerTitleJp" class="jp-text text-xl sm:text-2xl font-bold text-slate-900 dark:text-slate-100 leading-relaxed"></h2>
+            <p id="readerTitleZh" class="text-sm sm:text-base text-slate-500 dark:text-slate-400 font-medium"></p>
+          </div>
+
+          <div id="readerParagraphs" class="space-y-6">
+            <!-- Paragraphs rendered by JS -->
+          </div>
+        </div>
+      </article>
+
+      <!-- Learning Modules: Tabs (Vocab / Grammar / Quiz) -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-stone-200/90 dark:border-slate-800 shadow-sm overflow-hidden transition-colors">
+        <div class="flex border-b border-stone-200 dark:border-slate-800 bg-stone-50/70 dark:bg-slate-800/60 overflow-x-auto">
+          <button type="button" data-tab="vocab" class="study-tab flex-1 min-w-[120px] px-4 py-3.5 text-sm font-semibold flex items-center justify-center gap-2 border-b-2 transition-colors">
+            <i data-lucide="book-a" class="w-4 h-4"></i>
+            <span>重點單字</span>
+            <span id="tabVocabCount" class="px-1.5 py-0.5 text-[11px] rounded-full bg-stone-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">0</span>
+          </button>
+          <button type="button" data-tab="grammar" class="study-tab flex-1 min-w-[120px] px-4 py-3.5 text-sm font-semibold flex items-center justify-center gap-2 border-b-2 transition-colors">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span>重點文法</span>
+            <span id="tabGrammarCount" class="px-1.5 py-0.5 text-[11px] rounded-full bg-stone-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">0</span>
+          </button>
+          <button type="button" data-tab="quiz" class="study-tab flex-1 min-w-[140px] px-4 py-3.5 text-sm font-semibold flex items-center justify-center gap-2 border-b-2 transition-colors">
+            <i data-lucide="help-circle" class="w-4 h-4"></i>
+            <span>閱讀理解測驗</span>
+            <span class="px-1.5 py-0.5 text-[11px] rounded-full bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-200">3 題</span>
+          </button>
+        </div>
+
+        <!-- Tab Panels -->
+        <div class="p-5 sm:p-7">
+          <div id="panelVocab" class="study-panel space-y-4"></div>
+          <div id="panelGrammar" class="study-panel hidden space-y-4"></div>
+          <div id="panelQuiz" class="study-panel hidden space-y-6"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Saved Vocabulary Modal -->
+  <div id="vocabModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-stone-200 dark:border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="bookmark" class="w-5 h-5 text-indigo-600 dark:text-indigo-400"></i>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">我的單字複習本</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="toggleFlashcardMaskBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-stone-100 dark:bg-slate-800 hover:bg-stone-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+            隱藏中文測試
+          </button>
+          <button id="closeVocabModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-800 transition-colors">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+      <div id="savedVocabList" class="p-5 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Saved Grammar Modal -->
+  <div id="grammarModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-stone-200 dark:border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="sparkles" class="w-5 h-5 text-amber-600 dark:text-amber-400"></i>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">我的文法複習本</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="toggleGrammarMaskBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-stone-100 dark:bg-slate-800 hover:bg-stone-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+            隱藏中文測試
+          </button>
+          <button id="closeGrammarModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-800 transition-colors">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+      <div id="savedGrammarList" class="p-5 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-indigo-600 text-white text-sm font-medium shadow-lg transition-all">
+    <span id="toastMsg"></span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. LATEST CURATED JLPT NEWS DATASET (2026年12月最新日本新聞)
+    // =========================================================================
+    let ARTICLES = [
+      {
+        id: 'art-20261208-weather',
+        level: 'N5',
+        levelLabel: 'JLPT N5・入門',
+        category: '生活',
+        date: '2026-12-08',
+        readTime: '約 2 分鐘',
+        titleJp: '<ruby>今日<rt>きょう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>から<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください',
+        titleZh: '今天下午起請留意強降雨天氣',
+        summaryZh: '受滯留鋒面影響，日本部分地區今天下午起將出現劇烈降雨，氣象人員提醒外出民眾攜帶雨具並注意安全。',
+        paragraphs: [
+          {
+            jp: '<ruby>今日<rt>きょう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>天気<rt>てんき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなります。<ruby>午後<rt>ごご</rt></ruby>から<ruby>激<rt>はげ</rt></ruby>しい<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>もあります。',
+            zh: '今天日本許多地區的天氣將會變差。從下午開始，部分地區也會下起大雨。'
+          },
+          {
+            jp: '<ruby>１２月<rt>じゅうにがつ</rt></ruby>なので、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ると<ruby>気温<rt>きおん</rt></ruby>がもっと<ruby>低<rt>ひく</rt></ruby>くなります。<ruby>外<rt>そと</rt></ruby>へ<ruby>出<rt>で</rt></ruby>かける<ruby>時<rt>とき</rt></ruby>は、<ruby>傘<rt>かさ</rt></ruby>と<ruby>暖<rt>あたた</rt></ruby>かいコートを<ruby>持<rt>も</rt></ruby>ってください。',
+            zh: '因為現在是十二月，一下雨氣溫就會變得更低。外出時請記得帶傘和保暖的外套。'
+          },
+          {
+            jp: '<ruby>夜<rt>よる</rt></ruby>は<ruby>道<rt>みち</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くて<ruby>危<rt>あぶ</rt></ruby>ないですから、<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>るようにしましょう。',
+            zh: '晚上因為道路昏暗危險，請大家盡量早點回家吧。'
+          }
+        ],
+        vocab: [
+          { word: '場所', reading: 'ばしょ', pos: '名詞', meaning: '場所、地點' },
+          { word: '激しい', reading: 'はげしい', pos: 'い形容詞', meaning: '劇烈的、強烈的' },
+          { word: '気温', reading: 'きおん', pos: '名詞', meaning: '氣溫' },
+          { word: '低い', reading: 'ひくい', pos: 'い形容詞', meaning: '低的' },
+          { word: '出かける', reading: 'でかける', pos: '動詞 (II)', meaning: '出門、外出' },
+          { word: '危ない', reading: 'あぶない', pos: 'い形容詞', meaning: '危險的' }
+        ],
+        grammar: [
+          {
+            pattern: '〜と（條件/自然結果）',
+            connection: '動詞辭書形 ＋ と',
+            meaning: '一……就……',
+            explanation: '表示只要發生前項條件，後項自然而然就會隨之發生。',
+            example: '雨が降ると気温がもっと低くなります。'
+          },
+          {
+            pattern: '〜ですから',
+            connection: 'い形容詞/名詞/な形容詞 ＋ ですから',
+            meaning: '因為……所以……（禮貌體）',
+            explanation: '用來說明理由，語氣客氣且清楚。',
+            example: '道が暗くて危ないですから、早く家へ帰りましょう。'
+          },
+          {
+            pattern: '〜ようにしましょう',
+            connection: '動詞辭書形 ＋ ようにしましょう',
+            meaning: '盡量……吧',
+            explanation: '溫和地勸導或提醒大家養成某個好習慣或注意安全。',
+            example: '早く家へ帰るようにしましょう。'
+          }
+        ],
+        quiz: [
+          {
+            question: '今日の午後から、天気はどうなりますか。',
+            options: [
+              'とても暖かくていい天気になります。',
+              '激しい雨が降る所があります。',
+              '一日中雪が降ります。',
+              '風が強くて空が晴れます。'
+            ],
+            correctIndex: 1,
+            explanation: '第一段明確提到「午後から激しい雨が降る所もあります」。'
+          },
+          {
+            question: '外へ出かける時、何を持って行ったほうがいいですか。',
+            options: [
+              '帽子とサングラス',
+              '冷たい飲み物',
+              '傘と暖かいコート',
+              'カメラとお弁当'
+            ],
+            correctIndex: 2,
+            explanation: '第二段提醒「外へ出かける時は、傘と暖かいコートを持ってください」。'
+          },
+          {
+            question: 'どうして夜は早く家へ帰ったほうがいいですか。',
+            options: [
+              'テレビのニュースを見たいからです。',
+              '道が暗くて危ないからです。',
+              '電車がすぐ止まるからです。',
+              '家で友達が待っているからです。'
+            ],
+            correctIndex: 1,
+            explanation: '第三段指出「夜は道が暗くて危ないですから」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261208-nec',
+        level: 'N3',
+        levelLabel: 'JLPT N3・中級',
+        category: '科技',
+        date: '2026-12-08',
+        readTime: '約 3 分鐘',
+        titleJp: 'ＮＥＣがＡＩや<ruby>宇宙<rt>うちゅう</rt></ruby>など５つの<ruby>技術<rt>ぎじゅつ</rt></ruby><ruby>分野<rt>ぶんや</rt></ruby>に<ruby>集中<rt>しゅうちゅう</rt></ruby>へ',
+        titleZh: 'NEC 宣布將研發資源集中於 AI 與太空等五大技術領域',
+        summaryZh: '日本電氣（NEC）於 12 月 7 日發表 2030 年技術戰略，宣布整合研發與產品團隊，全力聚焦 AI、軟體、自律系統、資安與太空五大領域。',
+        paragraphs: [
+          {
+            jp: '<ruby>日本<rt>にほん</rt></ruby>の<ruby>大手<rt>おおて</rt></ruby>ＩＴ<ruby>企業<rt>きぎょう</rt></ruby>であるＮＥＣは１２<ruby>月<rt>がつ</rt></ruby>７<ruby>日<rt>にち</rt></ruby>、２０３０<ruby>年<rt>ねん</rt></ruby>に<ruby>向<rt>む</rt></ruby>けた<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby><ruby>戦略<rt>せんりゃく</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。<ruby>今後<rt>こんご</rt></ruby>はＡＩ、ソフトウェア、セキュリティ、<ruby>宇宙<rt>うちゅう</rt></ruby>など５つの<ruby>分野<rt>ぶんや</rt></ruby>に<ruby>開発<rt>かいはつ</rt></ruby>を<ruby>集中<rt>しゅうちゅう</rt></ruby>させる<ruby>方針<rt>ほうしん</rt></ruby>です。',
+            zh: '日本大型 IT 企業 NEC 於 12 月 7 日發表了面向 2030 年的新技術戰略，今後方針是將開發資源集中於 AI、軟體、資安與太空等五大領域。'
+          },
+          {
+            jp: 'これまで<ruby>別々<rt>べつべつ</rt></ruby>だった<ruby>研究<rt>けんきゅう</rt></ruby><ruby>部門<rt>ぶもん</rt></ruby>と<ruby>製品<rt>せいひん</rt></ruby><ruby>開発<rt>かいはつ</rt></ruby><ruby>部門<rt>ぶもん</rt></ruby>を<ruby>一<rt>ひと</rt></ruby>つにまとめ、およそ４０００<ruby>人<rt>にん</rt></ruby>のエンジニアを<ruby>神奈川<rt>かながわ</rt></ruby><ruby>県<rt>けん</rt></ruby>の<ruby>施設<rt>しせつ</rt></ruby>に<ruby>集<rt>あつ</rt></ruby>めました。これにより、<ruby>新<rt>あたら</rt></ruby>しい<ruby>製品<rt>せいひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るまでの<ruby>時間<rt>じかん</rt></ruby>を<ruby>約<rt>やく</rt></ruby>３<ruby>分<rt>ぶん</rt></ruby>の１に<ruby>短<rt>みじか</rt></ruby>くできたといいます。',
+            zh: '該公司將過去分開的研究部門與產品開發部門整合為一，把約 4000 名工程師集中至神奈川縣的設施。據表示，藉此將開發新產品所需的時間縮短到了約三分之一。'
+          },
+          {
+            jp: 'ＮＥＣの<ruby>副社長<rt>ふくしゃちょう</rt></ruby>は「ＡＩと<ruby>安全<rt>あんぜん</rt></ruby><ruby>保障<rt>ほしょう</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>じて、<ruby>世界<rt>せかい</rt></ruby>に<ruby>革新<rt>かくしん</rt></ruby>と<ruby>安心<rt>あんしん</rt></ruby>を<ruby>届<rt>とど</rt></ruby>けたい」と<ruby>話<rt>はな</rt></ruby>しています。',
+            zh: 'NEC 副社長表示：「希望能透過 AI 與安全保障技術，為世界帶來創新與安心。」'
+          }
+        ],
+        vocab: [
+          { word: '戦略', reading: 'せんりゃく', pos: '名詞', meaning: '戰略、策略' },
+          { word: '分野', reading: 'ぶんや', pos: '名詞', meaning: '領域、範疇' },
+          { word: '方針', reading: 'ほうしん', pos: '名詞', meaning: '方針、政策方向' },
+          { word: '別々', reading: 'べつべつ', pos: 'な形容詞', meaning: '各自的、分開的' },
+          { word: '革新', reading: 'かくしん', pos: '名詞', meaning: '革新、創新' }
+        ],
+        grammar: [
+          {
+            pattern: '〜に向けた（にむけた）',
+            connection: '名詞 ＋ に向けた ＋ 名詞',
+            meaning: '面向……的、針對……的',
+            explanation: '表示以未來的某個時間點或目標作為方向。',
+            example: '２０３０年に向けた新しい技術戦略を発表しました。'
+          },
+          {
+            pattern: 'これにより',
+            connection: '置於句首',
+            meaning: '藉此、因為這樣',
+            explanation: '承接前文所採取的措施，說明其帶來的具體成果。',
+            example: 'これにより、新しい製品を作るまでの時間を約３分の１に短くできた。'
+          },
+          {
+            pattern: '〜を通じて（をつうじて）',
+            connection: '名詞 ＋ を通じて',
+            meaning: '透過……、藉由……',
+            explanation: '表示以某個媒介、技術或管道來達成目標。',
+            example: 'AIと安全保障の技術を通じて、世界に革新と安心を届けたい。'
+          }
+        ],
+        quiz: [
+          {
+            question: 'ＮＥＣは今後、どの分野に開発を集中させる予定ですか。',
+            options: [
+              '農業と食品の分野だけ',
+              'AIやセキュリティ、宇宙など５つの分野',
+              '自動車と観光の分野',
+              'テレビや映画の制作分野'
+            ],
+            correctIndex: 1,
+            explanation: '第一段指出「AI、ソフトウェア、セキュリティ、宇宙など５つの分野に開発を集中させる方針です」。'
+          },
+          {
+            question: '研究部門と製品開発部門をまとめた結果、どのような効果がありましたか。',
+            options: [
+              'エンジニアの数が半分に減った。',
+              '新しい製品を作るまでの時間が約３分の１に短くなった。',
+              '会社の工場がすべて海外に移った。',
+              '製品の値段が３倍になった。'
+            ],
+            correctIndex: 1,
+            explanation: '第二段提到「新しい製品を作るまでの時間を約３分の１に短くできた」。'
+          },
+          {
+            question: 'ＮＥＣの副社長が話している目標は何ですか。',
+            options: [
+              '研究部門を完全に廃止すること',
+              '世界に革新と安心を届けること',
+              'エンジニアの勤務時間を増やすこと',
+              'すべての製品を無料にすること'
+            ],
+            correctIndex: 1,
+            explanation: '第三段副社長表示「世界に革新と安心を届けたい」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261207-hitachi',
+        level: 'N2',
+        levelLabel: 'JLPT N2・中高級',
+        category: '經濟',
+        date: '2026-12-07',
+        readTime: '約 4 分鐘',
+        titleJp: '<ruby>日立産機<rt>ひたちさんき</rt></ruby>が「<ruby>省<rt>しょう</rt></ruby>エネ<ruby>大賞<rt>たいしょう</rt></ruby>」で<ruby>最高位<rt>さいこうい</rt></ruby>の<ruby>経済産業大臣賞<rt>けいざいさんぎょうだいじんしょう</rt></ruby>を<ruby>受賞<rt>じゅしょう</rt></ruby>',
+        titleZh: '日立產機榮獲「省能大獎」最高榮譽經濟產業大臣賞',
+        summaryZh: '日立產機系統於 12 月 7 日宣布在「2026 年度省能大獎」中奪得最高榮譽，同時日本多家企業也加速推動產業節能與永續發展。',
+        paragraphs: [
+          {
+            jp: '<ruby>株式会社<rt>かぶしきがいしゃ</rt></ruby><ruby>日立産機<rt>ひたちさんき</rt></ruby>システムは１２<ruby>月<rt>がつ</rt></ruby>７<ruby>日<rt>にち</rt></ruby>、「２０２６<ruby>年度<rt>ねんど</rt></ruby><ruby>省<rt>しょう</rt></ruby>エネ<ruby>大賞<rt>たいしょう</rt></ruby>」において<ruby>最高位<rt>さいこうい</rt></ruby>となる<ruby>経済産業大臣賞<rt>けいざいさんぎょうだいじんしょう</rt></ruby>を<ruby>受賞<rt>じゅしょう</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。',
+            zh: '株式會社日立產機系統於 12 月 7 日宣布，在「2026 年度省能大獎」中榮獲最高榮譽的經濟產業大臣賞。'
+          },
+          {
+            jp: 'エネルギー<ruby>価格<rt>かかく</rt></ruby>の<ruby>高騰<rt>こうとう</rt></ruby>や<ruby>地球<rt>ちきゅう</rt></ruby><ruby>温暖化<rt>おんだんか</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>を<ruby>背景<rt>はいけい</rt></ruby>に、<ruby>産業界<rt>さんぎょうかい</rt></ruby>では<ruby>消費<rt>しょうひ</rt></ruby><ruby>電力<rt>でんりょく</rt></ruby>を<ruby>抑<rt>おさ</rt></ruby>えつつ<ruby>生産性<rt>せいさんせい</rt></ruby>を<ruby>高<rt>たか</rt></ruby>める<ruby>技術<rt>ぎじゅつ</rt></ruby>がこれまで<ruby>以上<rt>いじょう</rt></ruby>に<ruby>重視<rt>じゅうし</rt></ruby>されています。',
+            zh: '在能源價格飆漲與全球暖化對策的背景下，產業界比以往更加重視能在抑制耗電量的同時提升生產力的技術。'
+          },
+          {
+            jp: '<ruby>今回<rt>こんかい</rt></ruby>の<ruby>受賞<rt>じゅしょう</rt></ruby>を<ruby>契機<rt>けいき</rt></ruby>に、<ruby>持続可能<rt>じぞくかのう</rt></ruby>な社会の<ruby>実現<rt>じつげん</rt></ruby>に<ruby>向<rt>む</rt></ruby>けた<ruby>環境<rt>かんきょう</rt></ruby><ruby>技術<rt>ぎじゅつ</rt></ruby>の<ruby>導入<rt>どうにゅう</rt></ruby>がさらに<ruby>加速<rt>かそく</rt></ruby>することが<ruby>期待<rt>きたい</rt></ruby>されています。',
+            zh: '各界期待以此次獲獎為契機，能進一步加速邁向永續社會的環境技術導入。'
+          }
+        ],
+        vocab: [
+          { word: '省エネ', reading: 'しょうエネ', pos: '名詞', meaning: '節能、省能源' },
+          { word: '受賞する', reading: 'じゅしょうする', pos: '動詞 (III)', meaning: '獲獎、得獎' },
+          { word: '高騰', reading: 'こうとう', pos: '名詞/動詞', meaning: '暴漲、急劇上漲' },
+          { word: '抑える', reading: 'おさえる', pos: '動詞 (II)', meaning: '抑制、控制' },
+          { word: '契機', reading: 'けいき', pos: '名詞', meaning: '契機、轉機' },
+          { word: '持続可能', reading: 'じぞくかのう', pos: 'な形容詞', meaning: '永續的、可持續的' }
+        ],
+        grammar: [
+          {
+            pattern: '〜において',
+            connection: '名詞 ＋ において',
+            meaning: '在……（場合/領域/活動中）',
+            explanation: 'N2 常見書面語，相當於「で」，用於正式場合、活動或領域。',
+            example: '「2026年度省エネ大賞」において経済産業大臣賞を受賞した。'
+          },
+          {
+            pattern: '〜を背景に（をはいけいに）',
+            connection: '名詞 ＋ を背景に',
+            meaning: '以……為背景',
+            explanation: '說明某個社會趨勢或現象背後的成因。',
+            example: 'エネルギー価格の高騰を背景に、省エネ技術が重視されている。'
+          },
+          {
+            pattern: '〜を契機に（をけいきに）',
+            connection: '名詞 ＋ を契機に',
+            meaning: '以……為契機',
+            explanation: '表示以某件事為開端，引發後續的變化或加速發展。',
+            example: '今回の受賞を契機に、環境技術の導入が加速することが期待されている。'
+          }
+        ],
+        quiz: [
+          {
+            question: '日立産機システムが受賞したのはどの賞ですか。',
+            options: [
+              'ノーベル物理学賞',
+              '省エネ大賞の経済産業大臣賞',
+              'グッドデザイン賞',
+              '文部科学大臣賞'
+            ],
+            correctIndex: 1,
+            explanation: '第一段明確提到「『2026年度省エネ大賞』において最高位となる経済産業大臣賞を受賞した」。'
+          },
+          {
+            question: '産業界で消費電力を抑える技術が重視されている背景は何ですか。',
+            options: [
+              '工場の数が急激に減ったから。',
+              'エネルギー価格の高騰や地球温暖化対策があるから。',
+              '電気代が無料になったから。',
+              'すべての機械を止める決まりになったから。'
+            ],
+            correctIndex: 1,
+            explanation: '第二段說明「エネルギー価格の高騰や地球温暖化対策を背景に」。'
+          },
+          {
+            question: '今回の受賞によって、今後どのようなことが期待されていますか。',
+            options: [
+              '環境技術の導入がさらに加速すること',
+              '省エネ大賞が廃止されること',
+              '電気の使用量を増やすこと',
+              '海外の工場をすべて閉じること'
+            ],
+            correctIndex: 0,
+            explanation: '最後一段指出「環境技術の導入がさらに加速することが期待されています」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261204-shodo',
+        level: 'N4',
+        levelLabel: 'JLPT N4・初級進階',
+        category: '文化',
+        date: '2026-12-04',
+        readTime: '約 3 分鐘',
+        titleJp: '<ruby>日本<rt>にほん</rt></ruby>の「<ruby>書道<rt>しょどう</rt></ruby>」がユネスコ<ruby>無形<rt>むけい</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>に<ruby>決<rt>き</rt></ruby>まりました',
+        titleZh: '日本「書道」正式獲選為聯合國教科文組織無形文化遺產',
+        summaryZh: '日本文部科學大臣於 12 月 4 日宣布，日本傳統文化「書道」正式登錄為聯合國教科文組織（UNESCO）無形文化遺產，政府將持續推廣。',
+        paragraphs: [
+          {
+            jp: '１２<ruby>月<rt>がつ</rt></ruby>４<ruby>日<rt>にち</rt></ruby>、<ruby>文部科学大臣<rt>もんぶかがくだいじん</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>の「<ruby>書道<rt>しょどう</rt></ruby>」がユネスコの<ruby>無形文化遺産<rt>むけいぶんかいさん</rt></ruby>に<ruby>登録<rt>とうろく</rt></ruby>されることが<ruby>正式<rt>せいしき</rt></ruby>に<ruby>決<rt>き</rt></ruby>まったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。',
+            zh: '12 月 4 日，文部科學大臣宣布，日本的「書道」已正式決定登錄為聯合國教科文組織的無形文化遺產。'
+          },
+          {
+            jp: '<ruby>書道<rt>しょどう</rt></ruby>は、<ruby>筆<rt>ふで</rt></ruby>と<ruby>墨<rt>すみ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>美<rt>うつく</rt></ruby>しい<ruby>文字<rt>もじ</rt></ruby>を<ruby>書<rt>か</rt></ruby>く<ruby>日本<rt>にほん</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>伝統文化<rt>でんとうぶんか</rt></ruby>です。<ruby>小学校<rt>しょうがっこう</rt></ruby>や<ruby>中学校<rt>ちゅうがっこう</rt></ruby>の<ruby>授業<rt>じゅぎょう</rt></ruby>でも<ruby>多<rt>おお</rt></ruby>くの<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>習<rt>なら</rt></ruby>っています。',
+            zh: '書道是使用毛筆與墨水書寫美麗文字的日本重要傳統文化。在小學與國中的課堂上，也有許多孩子正在學習。'
+          },
+          {
+            jp: '<ruby>大臣<rt>だいじん</rt></ruby>は、「これまで<ruby>書道<rt>しょどう</rt></ruby>に<ruby>触<rt>ふ</rt></ruby>れたことがない<ruby>人<rt>ひと</rt></ruby>にも<ruby>関心<rt>かんしん</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってもらえるように、<ruby>広<rt>ひろ</rt></ruby>めていきたい」と<ruby>話<rt>はな</rt></ruby>しています。',
+            zh: '大臣表示：「為了讓至今未曾接觸過書道的人也能產生興趣，我們希望能進一步推廣。」'
+          }
+        ],
+        vocab: [
+          { word: '書道', reading: 'しょどう', pos: '名詞', meaning: '書法、書道' },
+          { word: '登録', reading: 'とうろく', pos: '名詞/動詞', meaning: '登錄、註冊' },
+          { word: '筆', reading: 'ふで', pos: '名詞', meaning: '毛筆' },
+          { word: '墨', reading: 'すみ', pos: '名詞', meaning: '墨、墨水' },
+          { word: '触れる', reading: 'ふれる', pos: '動詞 (II)', meaning: '接觸、體驗' },
+          { word: '関心を持つ', reading: 'かんしんをもつ', pos: '慣用語', meaning: '產生興趣、關心' }
+        ],
+        grammar: [
+          {
+            pattern: '〜ことが決まった',
+            connection: '動詞辭書形 / た形 ＋ ことが決まった',
+            meaning: '已決定……',
+            explanation: '表示某項計畫、申請或人事安排已經獲得正式確定。',
+            example: '「書道」がユネスコの無形文化遺産に登録されることが正式に決まりました。'
+          },
+          {
+            pattern: '〜たことがない',
+            connection: '動詞た形 ＋ ことがない',
+            meaning: '從未……過',
+            explanation: 'N4 核心句型，表示過去從來沒有過某種經驗。',
+            example: 'これまで書道に触れたことがない人にも関心を持ってもらいたい。'
+          },
+          {
+            pattern: '〜てもらえるように',
+            connection: '動詞て形 ＋ もらえるように',
+            meaning: '為了能讓對方……',
+            explanation: '「もらう」的可能形加上「ように」，表示「為了能獲得某人做出……的結果」。',
+            example: '関心を持ってもらえるように、広めていきたい。'
+          }
+        ],
+        quiz: [
+          {
+            question: '１２月４日に文部科学大臣が発表したニュースは何ですか。',
+            options: [
+              '日本の書道がユネスコ無形文化遺産に登録されることが決まった。',
+              '学校の書道の授業がなくなることが決まった。',
+              '新しい文字を作ることが決まった。',
+              '外国の博物館へ筆を送ることが決まった。'
+            ],
+            correctIndex: 0,
+            explanation: '第一段指出「日本の『書道』がユネスコの無形文化遺産に登録されることが正式に決まった」。'
+          },
+          {
+            question: '書道では、何を使って文字を書きますか。',
+            options: [
+              'ペンとノート',
+              '鉛筆と消しゴム',
+              '筆と墨',
+              'パソコンとキーボード'
+            ],
+            correctIndex: 2,
+            explanation: '第二段提到「筆と墨を使って美しい文字を書く日本の大切な伝統文化です」。'
+          },
+          {
+            question: '大臣はこれからどうしたいと話していますか。',
+            options: [
+              '書道の試験を難しくしたい。',
+              '書道に触れたことがない人にも関心を持ってもらえるように広めたい。',
+              '子どもだけに書道を教えたい。',
+              '墨の色を全部変えたい。'
+            ],
+            correctIndex: 1,
+            explanation: '第三段引用大臣的話：「これまで書道に触れたことがない人にも関心を持ってもらえるように、広めていきたい」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261204-sports',
+        level: 'N3',
+        levelLabel: 'JLPT N3・中級',
+        category: '社會',
+        date: '2026-12-04',
+        readTime: '約 3 分鐘',
+        titleJp: '２０２７<ruby>年度<rt>ねんど</rt></ruby>からの<ruby>新<rt>あたら</rt></ruby>しい「スポーツ<ruby>基本<rt>きほん</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>」が<ruby>決定<rt>けってい</rt></ruby>',
+        titleZh: '2027 年度起實施的新「運動基本計畫」正式拍板',
+        summaryZh: '日本政府決定自 2027 年度起推動為期五年的第 4 期運動基本計畫，期望透過運動促進國民健康並帶動地方活力。',
+        paragraphs: [
+          {
+            jp: '<ruby>政府<rt>せいふ</rt></ruby>は１２<ruby>月<rt>がつ</rt></ruby>４<ruby>日<rt>にち</rt></ruby>、２０２７<ruby>年度<rt>ねんど</rt></ruby>から５<ruby>年間<rt>ねんかん</rt></ruby>のスポーツ<ruby>政策<rt>せいさく</rt></ruby>の<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>す「第４<ruby>期<rt>き</rt></ruby>スポーツ<ruby>基本<rt>きほん</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>」を<ruby>決定<rt>けってい</rt></ruby>しました。',
+            zh: '日本政府於 12 月 4 日拍板了揭示 2027 年度起五年間運動政策方針的「第 4 期運動基本計畫」。'
+          },
+          {
+            jp: 'この<ruby>計画<rt>けいかく</rt></ruby>では、<ruby>国民<rt>こくみん</rt></ruby>が<ruby>身近<rt>みぢか</rt></ruby>な場所で<ruby>気軽<rt>きがる</rt></ruby>にスポーツを<ruby>楽<rt>たの</rt></ruby>しめる<ruby>環境<rt>かんきょう</rt></ruby>づくりや、スポーツを<ruby>通<rt>とお</rt></ruby>じた<ruby>健康<rt>けんこう</rt></ruby><ruby>増進<rt>ぞうしん</rt></ruby>と<ruby>地域<rt>ちいき</rt></ruby>の<ruby>活性化<rt>かっせいか</rt></ruby>が<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>目標<rt>もくひょう</rt></ruby>として<ruby>掲<rt>かか</rt></ruby>げられています。',
+            zh: '該計畫中，將打造讓國民能在身邊場所輕鬆享受運動的環境，以及透過運動促進健康與活化地方，列為重要的目標。'
+          },
+          {
+            jp: '<ruby>実現<rt>じつげん</rt></ruby>のためには、<ruby>国<rt>くに</rt></ruby>だけでなく<ruby>自治体<rt>じちたい</rt></ruby>や<ruby>民間<rt>みんかん</rt></ruby><ruby>企業<rt>きぎょう</rt></ruby>などが<ruby>幅広<rt>はばひろ</rt></ruby>く<ruby>連携<rt>れんけい</rt></ruby>していくことが<ruby>欠<rt>か</rt></ruby>かせないとされています。',
+            zh: '為了實現計畫，不僅是中央政府，地方政府與民間企業等各界廣泛的合作被認為是不可或缺的。'
+          }
+        ],
+        vocab: [
+          { word: '政策', reading: 'せいさく', pos: '名詞', meaning: '政策' },
+          { word: '身近', reading: 'みぢか', pos: 'な形容詞', meaning: '身邊的、切身的' },
+          { word: '気軽', reading: 'きがる', pos: 'な形容詞', meaning: '輕鬆地、無拘無束地' },
+          { word: '掲げる', reading: 'かかげる', pos: '動詞 (II)', meaning: '揭櫫、提出（目標）' },
+          { word: '連携', reading: 'れんけい', pos: '名詞/動詞', meaning: '合作、連動' },
+          { word: '欠かせない', reading: 'かかせない', pos: 'い形容詞', meaning: '不可或缺的' }
+        ],
+        grammar: [
+          {
+            pattern: '〜だけでなく',
+            connection: '名詞/動詞/形容詞 ＋ だけでなく',
+            meaning: '不僅……而且……',
+            explanation: '表示不限於前項，還包含後項的範圍。',
+            example: '国だけでなく自治体や民間企業などが幅広く連携していく。'
+          },
+          {
+            pattern: '〜として掲げられている',
+            connection: '名詞 ＋ として掲げられている',
+            meaning: '被列為……、被提出作為……',
+            explanation: '常用於政策或計畫報導，說明被設定的目標或方針。',
+            example: '健康増進と地域の活性化が重要な目標として掲げられています。'
+          },
+          {
+            pattern: '〜とされている',
+            connection: '普通形 ＋ とされている',
+            meaning: '被認為……、一般認為……',
+            explanation: '客觀陳述官方文件或專家的判斷與見解。',
+            example: '幅広く連携していくことが欠かせないとされています。'
+          }
+        ],
+        quiz: [
+          {
+            question: '新しい「スポーツ基本計画」はいつから、何年間の計画ですか。',
+            options: [
+              '２０２６年度から３年間',
+              '２０２７年度から５年間',
+              '２０３０年度から１０年間',
+              '２０２７年度から１年間'
+            ],
+            correctIndex: 1,
+            explanation: '第一段指出「２０２７年度から５年間のスポーツ政策の方針を示す」。'
+          },
+          {
+            question: 'この計画で掲げられている目標として正しいものはどれですか。',
+            options: [
+              'プロの選手だけを特別に支援すること',
+              '学校の体育の時間を半分に減らすこと',
+              '身近な場所でスポーツを楽しめる環境づくりや健康増進',
+              'すべての市民に毎日マラソンを走らせること'
+            ],
+            correctIndex: 2,
+            explanation: '第二段提到「身近な場所で気軽にスポーツを楽しめる環境づくりや、健康増進と地域の活性化」。'
+          },
+          {
+            question: '計画を実現するために欠かせないことは何ですか。',
+            options: [
+              '国だけで計画を進めること',
+              '自治体や民間企業などの幅広い連携',
+              '新しい法律をすべて廃止すること',
+              '外国の企業にすべて任せること'
+            ],
+            correctIndex: 1,
+            explanation: '第三段說明「国だけでなく自治体や民間企業などが幅広く連携していくことが欠かせない」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261202-diet',
+        level: 'N1',
+        levelLabel: 'JLPT N1・高級',
+        category: '經濟',
+        date: '2026-12-02',
+        readTime: '約 5 分鐘',
+        titleJp: '<ruby>臨時国会<rt>りんじこっかい</rt></ruby>の<ruby>会期末<rt>かいきまつ</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>え、<ruby>減税<rt>げんぜい</rt></ruby><ruby>法案<rt>ほうあん</rt></ruby>や<ruby>来年度<rt>らいねんど</rt></ruby><ruby>予算案<rt>よさんあん</rt></ruby>の<ruby>議論<rt>ぎろん</rt></ruby>が<ruby>焦点<rt>しょうてん</rt></ruby>に',
+        titleZh: '臨時國會會期將屆，減稅法案與下年度預算案成焦點',
+        summaryZh: '日本臨時國會將於 12 月 12 日迎來會期末，食料品消費稅減稅法案與總額逾 143 兆日圓的令和 9 年度預算案財源確保成為朝野攻防核心。',
+        paragraphs: [
+          {
+            jp: '１０<ruby>月<rt>がつ</rt></ruby>に<ruby>開会<rt>かいかい</rt></ruby>した<ruby>臨時国会<rt>りんじこっかい</rt></ruby>は１２<ruby>月<rt>がつ</rt></ruby>１２<ruby>日<rt>にち</rt></ruby>に<ruby>会期末<rt>かいきまつ</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えるが、<ruby>衆議院<rt>しゅうぎいん</rt></ruby>を<ruby>通過<rt>つうか</rt></ruby>した<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby><ruby>減税<rt>げんぜい</rt></ruby><ruby>関連<rt>かんれん</rt></ruby><ruby>法案<rt>ほうあん</rt></ruby>をめぐり、<ruby>参議院<rt>さんぎいん</rt></ruby>での<ruby>審議<rt>しんぎ</rt></ruby>の<ruby>行方<rt>ゆくえ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きな<ruby>焦点<rt>しょうてん</rt></ruby>となっている。',
+            zh: '於 10 月開議的日本臨時國會將於 12 月 12 日迎來會期末，圍繞已通過眾議院的食品消費稅減稅相關法案，參議院的審議走向成為重大焦點。'
+          },
+          {
+            jp: 'さらに<ruby>政府<rt>せいふ</rt></ruby>は１２<ruby>月下旬<rt>げじゅん</rt></ruby>にも２０２７<ruby>年度<rt>ねんど</rt></ruby><ruby>予算案<rt>よさんあん</rt></ruby>を<ruby>閣議<rt>かくぎ</rt></ruby><ruby>決定<rt>けってい</rt></ruby>する<ruby>見通<rt>みとお</rt></ruby>しであり、<ruby>各省庁<rt>かくしょうちょう</rt></ruby>からの<ruby>概算<rt>がいさん</rt></ruby><ruby>要求<rt>ようきゅう</rt></ruby>は<ruby>過去<rt>かこ</rt></ruby><ruby>最大<rt>さいだい</rt></ruby>の１４３<ruby>兆円<rt>ちょうえん</rt></ruby><ruby>規模<rt>きぼ</rt></ruby>に<ruby>達<rt>たっ</rt></ruby>した。',
+            zh: '此外，政府預計最快於 12 月下旬在內閣會議敲定 2027 年度預算案，而來自各省廳的概算要求總額已達史上最大的 143 兆日圓規模。'
+          },
+          {
+            jp: '<ruby>金利<rt>きんり</rt></ruby><ruby>上昇<rt>じょうしょう</rt></ruby>に伴い<ruby>国債費<rt>こくさいひ</rt></ruby>が<ruby>膨<rt>ふく</rt></ruby>らむ<ruby>中<rt>なか</rt></ruby>、<ruby>減税<rt>げんぜい</rt></ruby>と<ruby>歳出<rt>さいしゅつ</rt></ruby><ruby>拡大<rt>かくだい</rt></ruby>の<ruby>双方<rt>そうほう</rt></ruby>を<ruby>賄<rt>まかな</rt></ruby>う<ruby>財源<rt>ざいげん</rt></ruby>をいかにして<ruby>確保<rt>かくほ</rt></ruby>するか、<ruby>与野党<rt>よやとう</rt></ruby>の<ruby>議論<rt>ぎろん</rt></ruby>は<ruby>緊迫<rt>きんぱく</rt></ruby>さを<ruby>増<rt>ま</rt></ruby>している。',
+            zh: '在利率上升導致國債費膨脹的情況下，如何確保足以支應減稅與擴大支出的財源，朝野政黨的討論正日益緊繃。'
+          }
+        ],
+        vocab: [
+          { word: '会期末', reading: 'かいきまつ', pos: '名詞', meaning: '會期末、會期結束' },
+          { word: '審議', reading: 'しんぎ', pos: '名詞/動詞', meaning: '審議、討論審查' },
+          { word: '見通し', reading: 'みとおし', pos: '名詞', meaning: '展望、預計、前景' },
+          { word: '膨らむ', reading: 'ふくらむ', pos: '動詞 (I)', meaning: '膨脹、擴大' },
+          { word: '賄う', reading: 'まかなう', pos: '動詞 (I)', meaning: '支應、籌措（費用）' },
+          { word: '財源', reading: 'ざいげん', pos: '名詞', meaning: '財源、資金來源' }
+        ],
+        grammar: [
+          {
+            pattern: '〜をめぐり（をめぐって）',
+            connection: '名詞 ＋ をめぐり',
+            meaning: '圍繞著……（展開討論/對立）',
+            explanation: 'N1/N2 新聞高頻句型，表示各方針對某個爭議或核心議題進行討論。',
+            example: '食料品の消費税減税関連法案をめぐり、参議院での審議が焦点となっている。'
+          },
+          {
+            pattern: '〜に伴い（にともない）',
+            connection: '名詞 ＋ に伴い',
+            meaning: '伴隨著……、隨著……',
+            explanation: '表示當某項經濟或社會變化發生時，另一項結果隨之出現。',
+            example: '金利上昇に伴い国債費が膨らむ中……。'
+          },
+          {
+            pattern: 'いかにして〜か',
+            connection: 'いかにして ＋ 動詞/句子 ＋ か',
+            meaning: '如何……、要怎樣才能……',
+            explanation: 'N1 較為正式的書面疑問表現，相當於「どうやって〜か」。',
+            example: '財源をいかにして確保するか、議論は緊迫さを増している。'
+          }
+        ],
+        quiz: [
+          {
+            question: '現在、参議院での審議の行方が焦点となっている法案は何ですか。',
+            options: [
+              '食料品の消費税減税関連法案',
+              '小学校の教科書無料化法案',
+              '自動運転の全面禁止法案',
+              '観光税を廃止する法案'
+            ],
+            correctIndex: 0,
+            explanation: '第一段明確提到「衆議院を通過した食料品の消費税減税関連法案をめぐり、参議院での審議の行方が大きな焦点となっている」。'
+          },
+          {
+            question: '２０２７年度予算案における各省庁の概算要求はどのくらいの規模ですか。',
+            options: [
+              '約１０兆円規模',
+              '過去最大の１４３兆円規模',
+              '前年の半分以下の規模',
+              '５０兆円ちょうど'
+            ],
+            correctIndex: 1,
+            explanation: '第二段指出「各省庁からの概算要求は過去最大の１４３兆円規模に達した」。'
+          },
+          {
+            question: '最終段落で指摘されている政府と与野党の難しい課題は何ですか。',
+            options: [
+              '臨時国会の開会日を早めること',
+              '金利上昇で国債費が膨らむ中、減税と歳出拡大の財源を確保すること',
+              '概算要求の金額をさらに増やすこと',
+              '消費税を２倍に引き上げること'
+            ],
+            correctIndex: 1,
+            explanation: '第三段說明「金利上昇に伴い国債費が膨らむ中、減税と歳出拡大の双方を賄う財源をいかにして確保するか」。'
+          }
+        ]
+      }
+,
+      {
+        id: 'art-20261208-penguin',
+        level: 'N5',
+        levelLabel: 'JLPT N5・入門',
+        category: '生活',
+        date: '2026-12-08',
+        readTime: '約 2 分鐘',
+        titleJp: '<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しいペンギンが<ruby>見<rt>み</rt></ruby>られます',
+        titleZh: '東京的動物園今天起可以看到新來的企鵝',
+        summaryZh: '位於東京的井之頭自然文化園宣布，從 12 月 8 日起公開兩隻從新江之島水族館來到園區的漢波德企鵝。',
+        paragraphs: [
+          {
+            jp: '<ruby>東京<rt>とうきょう</rt></ruby>にある<ruby>井<rt>い</rt></ruby>の<ruby>頭<rt>かしら</rt></ruby><ruby>自然<rt>しぜん</rt></ruby><ruby>文化園<rt>ぶんかえん</rt></ruby>では、１２<ruby>月<rt>がつ</rt></ruby>８<ruby>日<rt>にち</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しいペンギンの<ruby>公開<rt>こうかい</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。',
+            zh: '位於東京的井之頭自然文化園，從 12 月 8 日起開始公開展示新來的企鵝。'
+          },
+          {
+            jp: 'この２<ruby>羽<rt>わ</rt></ruby>のペンギンは、<ruby>神奈川<rt>かながわ</rt></ruby><ruby>県<rt>けん</rt></ruby>の<ruby>水族館<rt>すいぞくかん</rt></ruby>から<ruby>来<rt>き</rt></ruby>ました。<ruby>名前<rt>なまえ</rt></ruby>は「ホワイト」と「ナイス」です。',
+            zh: '這兩隻企鵝來自神奈川縣的水族館。牠們的名字分別是「White」和「Nice」。'
+          },
+          {
+            jp: '<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、「ほかのペンギンと<ruby>仲良<rt>なかよ</rt></ruby>くできるように、ゆっくり<ruby>見守<rt>みまも</rt></ruby>ってください」と<ruby>話<rt>はな</rt></ruby>しています。',
+            zh: '動物園的工作人員表示：「為了讓牠們能和其他企鵝好好相處，請大家溫柔地守護牠們。」'
+          }
+        ],
+        vocab: [
+          { word: '動物園', reading: 'どうぶつえん', pos: '名詞', meaning: '動物園' },
+          { word: '公開', reading: 'こうかい', pos: '名詞/動詞', meaning: '公開、開放參觀' },
+          { word: '水族館', reading: 'すいぞくかん', pos: '名詞', meaning: '水族館' },
+          { word: '仲良くする', reading: 'なかよくする', pos: '慣用語', meaning: '友好相處' },
+          { word: '見守る', reading: 'みまもる', pos: '動詞 (I)', meaning: '守護、靜靜觀察' }
+        ],
+        grammar: [
+          {
+            pattern: '〜にある',
+            connection: '場所名詞 ＋ にある ＋ 名詞',
+            meaning: '位於……的……',
+            explanation: '用來說明某個建築、公園或設施位於哪個城市或地區。',
+            example: '東京にある井の頭自然文化園で公開が始まりました。'
+          },
+          {
+            pattern: '〜から来ました',
+            connection: '場所名詞 ＋ から来ました',
+            meaning: '從……來的',
+            explanation: '表示人或動物的出發地或原本所屬的地方。',
+            example: 'この２羽のペンギンは、神奈川県の水族館から来ました。'
+          },
+          {
+            pattern: '〜ように（目的）',
+            connection: '動詞可能形/辭書形 ＋ ように',
+            meaning: '為了能夠……',
+            explanation: '表示為了達成某個希望的狀態而採取後項的行動。',
+            example: 'ほかのペンギンと仲良くできるように、ゆっくり見守ってください。'
+          }
+        ],
+        quiz: [
+          {
+            question: '新しいペンギンはいつから見られますか。',
+            options: [
+              '１２月１日から',
+              '１２月８日から',
+              '１月１日から',
+              '来年の春から'
+            ],
+            correctIndex: 1,
+            explanation: '第一段明確提到「１２月８日から新しいペンギンの公開が始まりました」。'
+          },
+          {
+            question: '２羽のペンギンはどこから来ましたか。',
+            options: [
+              '北海道の海',
+              '神奈川県の水族館',
+              '沖縄の公園',
+              '外国の動物園'
+            ],
+            correctIndex: 1,
+            explanation: '第二段指出「神奈川県の水族館から来ました」。'
+          },
+          {
+            question: '動物園の人は、来た人たちに何をお願いしていますか。',
+            options: [
+              'ペンギンに食べ物をあげること',
+              '大きな声で呼ぶこと',
+              'ゆっくり見守ること',
+              '写真を撮らないこと'
+            ],
+            correctIndex: 2,
+            explanation: '第三段提到「ゆっくり見守ってください」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261208-drama',
+        level: 'N4',
+        levelLabel: 'JLPT N4・初級進階',
+        category: '文化',
+        date: '2026-12-08',
+        readTime: '約 3 分鐘',
+        titleJp: 'ＡＩをテーマにした<ruby>新<rt>あたら</rt></ruby>しいドラマが<ruby>今夜<rt>こんや</rt></ruby><ruby>始<rt>はじ</rt></ruby>まります',
+        titleZh: '以 AI 為主題的新日劇將於今晚開播',
+        summaryZh: 'NHK 綜合台將於 12 月 8 日晚間推出全新冬季特別劇《有罪，AI 如此宣告》，探討人工智慧進入司法與日常生活的影響。',
+        paragraphs: [
+          {
+            jp: '１２<ruby>月<rt>がつ</rt></ruby>８<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>１０<ruby>時<rt>じ</rt></ruby>から、ＮＨＫで「<ruby>有罪<rt>ゆうざい</rt></ruby>、とＡＩは<ruby>告<rt>つ</rt></ruby>げた」という<ruby>新<rt>あたら</rt></ruby>しいドラマの<ruby>放送<rt>ほうそう</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。',
+            zh: '從 12 月 8 日晚上 10 點起，NHK 將開始播出名為《有罪，AI 如此宣告》的新日劇。'
+          },
+          {
+            jp: 'このドラマは、<ruby>人工知能<rt>じんこうちのう</rt></ruby>（ＡＩ）が<ruby>裁判<rt>さいばん</rt></ruby>や<ruby>仕事<rt>しごと</rt></ruby>に<ruby>使<rt>つか</rt></ruby>われるようになった<ruby>社会<rt>しゃかい</rt></ruby>を<ruby>描<rt>えが</rt></ruby>いています。ＡＩの<ruby>判断<rt>はんだん</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>正<rt>ただ</rt></ruby>しいのか、主人公が<ruby>考<rt>かんが</rt></ruby>える<ruby>物語<rt>ものがたり</rt></ruby>です。',
+            zh: '這部日劇描繪了人工智慧（AI）開始被應用於審判與工作的社會。故事講述主角思考 AI 的判斷是否真的正確。'
+          },
+          {
+            jp: '<ruby>前後編<rt>ぜんこうへん</rt></ruby>の２<ruby>回<rt>かい</rt></ruby>で<ruby>放送<rt>ほうそう</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>で、<ruby>現代<rt>げんだい</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>について<ruby>考<rt>かんが</rt></ruby>えるよいきっかけになりそうです。',
+            zh: '本劇預計分為前後篇共兩集播出，似乎會成為思考現代社會議題的好契機。'
+          }
+        ],
+        vocab: [
+          { word: '放送', reading: 'ほうそう', pos: '名詞/動詞', meaning: '播放、廣播' },
+          { word: '有罪', reading: 'ゆうざい', pos: '名詞', meaning: '有罪' },
+          { word: '裁判', reading: 'さいばん', pos: '名詞/動詞', meaning: '審判、裁判' },
+          { word: '描く', reading: 'えがく', pos: '動詞 (I)', meaning: '描繪、刻劃' },
+          { word: '判断', reading: 'はんだん', pos: '名詞/動詞', meaning: '判斷' },
+          { word: 'きっかけ', reading: 'きっかけ', pos: '名詞', meaning: '契機、機會' }
+        ],
+        grammar: [
+          {
+            pattern: '〜という',
+            connection: '名詞/句子 ＋ という ＋ 名詞',
+            meaning: '叫做……的……',
+            explanation: '用來介紹作品名稱、專有名詞或第一次出現的事物。',
+            example: '「有罪、とAIは告げた」という新しいドラマが始まります。'
+          },
+          {
+            pattern: '〜ようになる',
+            connection: '動詞辭書形/可能形 ＋ ようになる',
+            meaning: '變得……（狀態或習慣的改變）',
+            explanation: '表示以前沒有這樣，現在演變成這樣的能力或社會狀況。',
+            example: 'AIが裁判や仕事に使われるようになった社会を描いています。'
+          },
+          {
+            pattern: '〜そうです（樣態/推測）',
+            connection: '動詞ます形（去ます）＋ そうです',
+            meaning: '看起來好像……、似乎會……',
+            explanation: '根據目前掌握的情報或狀況，推測未來的發展。',
+            example: '現代の問題について考えるよいきっかけになりそうです。'
+          }
+        ],
+        quiz: [
+          {
+            question: '新しいドラマはいつ放送が始まりますか。',
+            options: [
+              '１２月８日の朝８時',
+              '１２月８日の夜１０時',
+              '１２月１５日の昼１２時',
+              '毎週日曜日の夜９時'
+            ],
+            correctIndex: 1,
+            explanation: '第一段清楚寫道「１２月８日の夜１０時から、NHKで……放送が始まります」。'
+          },
+          {
+            question: 'このドラマの主なテーマは何ですか。',
+            options: [
+              '昔の日本の歴史と戦争',
+              '美味しい料理の作り方',
+              'AIが裁判や仕事に使われる社会での判断の正しさ',
+              '高校生のスポーツ大会'
+            ],
+            correctIndex: 2,
+            explanation: '第二段提到劇中描繪 AI 用於審判與工作，主角思考 AI 的判斷是否真的正確。'
+          },
+          {
+            question: 'このドラマは全部で何回放送されますか。',
+            options: [
+              '１回だけ',
+              '前後編の２回',
+              '１０回',
+              '３カ月間ずっと'
+            ],
+            correctIndex: 1,
+            explanation: '第三段說明「前後編の２回で放送される予定で」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261207-kumamoto-bus',
+        level: 'N3',
+        levelLabel: 'JLPT N3・中級',
+        category: '社會',
+        date: '2026-12-07',
+        readTime: '約 3 分鐘',
+        titleJp: '<ruby>熊本県<rt>くまもとけん</rt></ruby>で<ruby>自動運転<rt>じどううんてん</rt></ruby>バスの<ruby>実現<rt>じつげん</rt></ruby>に<ruby>向<rt>む</rt></ruby>けた<ruby>協力<rt>きょうりょく</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります',
+        titleZh: '熊本縣啟動自動駕駛巴士實現計畫的合作協定',
+        summaryZh: '熊本縣政府、九州產交巴士與 NTT DoCoMo Business 於 12 月 7 日簽署合作協定，目標於 2027 年度讓自動駕駛巴士正式上路。',
+        paragraphs: [
+          {
+            jp: '<ruby>熊本県<rt>くまもとけん</rt></ruby>と<ruby>地元<rt>じもと</rt></ruby>のバス<ruby>会社<rt>かいしゃ</rt></ruby>、それに通信<ruby>企業<rt>きぎょう</rt></ruby>は１２<ruby>月<rt>がつ</rt></ruby>７<ruby>日<rt>にち</rt></ruby>、<ruby>自動運転<rt>じどううんてん</rt></ruby>バスの<ruby>実現<rt>じつげん</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>して<ruby>連携<rt>れんけい</rt></ruby><ruby>協定<rt>きょうてい</rt></ruby>を<ruby>結<rt>むす</rt></ruby>びました。',
+            zh: '熊本縣政府與當地巴士公司以及電信企業於 12 月 7 日簽署了以實現自動駕駛巴士為目標的合作協定。'
+          },
+          {
+            jp: '<ruby>地方<rt>ちほう</rt></ruby>ではバスの<ruby>運転手<rt>うんてんしゅ</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなっており、<ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>移動<rt>いどう</rt></ruby>をどう<ruby>守<rt>まも</rt></ruby>るかが<ruby>大<rt>おお</rt></ruby>きな<ruby>課題<rt>かだい</rt></ruby>となっています。そのため、<ruby>２０２７年度<rt>にせんにじゅうしちねんど</rt></ruby>の<ruby>本格的<rt>ほんかくてき</rt></ruby>な<ruby>導入<rt>どうにゅう</rt></ruby>を<ruby>目標<rt>もくひょう</rt></ruby>に、<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>運行<rt>うんこう</rt></ruby>システムを<ruby>作<rt>つく</rt></ruby>る<ruby>計画<rt>けいかく</rt></ruby>です。',
+            zh: '地方正面臨巴士司機不足的困境，如何守護居民的移動權成為重大課題。因此，各方計畫以 2027 年度正式導入為目標，建構安全的運行系統。'
+          },
+          {
+            jp: '<ruby>今後<rt>こんご</rt></ruby>は<ruby>実際<rt>じっさい</rt></ruby>の<ruby>道路<rt>どうろ</rt></ruby>でテストを<ruby>重<rt>かさ</rt></ruby>ねながら、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>が<ruby>安心<rt>あんしん</rt></ruby>して<ruby>乗<rt>の</rt></ruby>れるサービスを<ruby>目指<rt>めざ</rt></ruby>します。',
+            zh: '今後將一邊在實際道路上反覆測試，一邊致力打造讓當地民眾能安心搭乘的服務。'
+          }
+        ],
+        vocab: [
+          { word: '地元', reading: 'じもと', pos: '名詞', meaning: '當地、本地' },
+          { word: '協定を結ぶ', reading: 'きょうていをむすぶ', pos: '慣用語', meaning: '簽署協定' },
+          { word: '足りなくなる', reading: 'たりなくなる', pos: '動詞 (I)', meaning: '變得不足、不夠' },
+          { word: '運行', reading: 'うんこう', pos: '名詞/動詞', meaning: '行駛、營運（交通工具）' },
+          { word: '重ねる', reading: 'かさねる', pos: '動詞 (II)', meaning: '反覆進行、累積' }
+        ],
+        grammar: [
+          {
+            pattern: '〜に向けて / 〜に向けた',
+            connection: '名詞 ＋ に向けた ＋ 名詞',
+            meaning: '朝著……、為了實現……',
+            explanation: '表示以未來的某個目標作為努力方向。',
+            example: '自動運転バスの実現に向けた協力が始まります。'
+          },
+          {
+            pattern: '〜ており（〜ていて）',
+            connection: '動詞て形 ＋ おり',
+            meaning: '正處於……狀態（書面連接）',
+            explanation: '「〜ていて」的書面表現，用來連接前後句子。',
+            example: '地方ではバスの運転手が足りなくなっており、課題となっています。'
+          },
+          {
+            pattern: '〜ながら',
+            connection: '動詞ます形（去ます）＋ ながら',
+            meaning: '一邊……一邊……',
+            explanation: '表示同時進行兩個動作或持續測試的同時推進目標。',
+            example: '実際の道路でテストを重ねながら、安心できるサービスを目指します。'
+          }
+        ],
+        quiz: [
+          {
+            question: '熊本県などが協定を結んだ目的は何ですか。',
+            options: [
+              '新しい空港を建設するため',
+              '自動運転バスの実現を目指すため',
+              'バスの運賃を値上げするため',
+              '観光客向けの電車を増やすため'
+            ],
+            correctIndex: 1,
+            explanation: '第一段指出「自動運転バスの実現を目指して連携協定を結びました」。'
+          },
+          {
+            question: '地方で大きな課題となっていることは何ですか。',
+            options: [
+              'バスの運転手が足りなくなっていること',
+              'バスに乗る人が多すぎること',
+              'ガソリンの量が余っていること',
+              '道路が広すぎること'
+            ],
+            correctIndex: 0,
+            explanation: '第二段明確寫道「地方ではバスの運転手が足りなくなっており、住民の移動をどう守るかが大きな課題となっています」。'
+          },
+          {
+            question: '自動運転バスの本格的な導入は、いつを目標にしていますか。',
+            options: [
+              '２０２６年の夏',
+              '２０２７年度',
+              '２０３０年度',
+              '来月からすぐ'
+            ],
+            correctIndex: 1,
+            explanation: '第二段提到「２０２７年度の本格的な導入を目標に」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261207-ricoh-ai',
+        level: 'N2',
+        levelLabel: 'JLPT N2・中高級',
+        category: '科技',
+        date: '2026-12-07',
+        readTime: '約 4 分鐘',
+        titleJp: 'リコーがＡＩ<ruby>企業<rt>きぎょう</rt></ruby>と<ruby>提携<rt>ていけい</rt></ruby>し、<ruby>職場<rt>しょくば</rt></ruby>の<ruby>業務<rt>ぎょうむ</rt></ruby><ruby>変革<rt>へんかく</rt></ruby>を<ruby>強化<rt>きょうか</rt></ruby>',
+        titleZh: '理光與 AI 企業結盟，強化職場業務數位轉型',
+        summaryZh: '日本辦公設備大廠理光（Ricoh）於 12 月 7 日宣布與推動 AI 轉型的企業 FLUX 簽署資本業務合作契約，加速企業流程自動化。',
+        paragraphs: [
+          {
+            jp: '<ruby>事務機器<rt>じむきき</rt></ruby><ruby>大手<rt>おおて</rt></ruby>のリコーは１２<ruby>月<rt>がつ</rt></ruby>７<ruby>日<rt>にち</rt></ruby>、ＡＩを活用した<ruby>業務<rt>ぎょうむ</rt></ruby><ruby>改革<rt>かいかく</rt></ruby>を<ruby>手掛<rt>てが</rt></ruby>ける「ＦＬＵＸ」と<ruby>資本<rt>しほん</rt></ruby><ruby>業務<rt>ぎょうむ</rt></ruby><ruby>提携<rt>ていけい</rt></ruby>を<ruby>結<rt>むす</rt></ruby>んだと<ruby>発表<rt>はっぴょう</rt></ruby>しました。',
+            zh: '辦公設備大廠理光於 12 月 7 日宣布，與從事 AI 業務改革的企業「FLUX」簽署了資本業務合作契約。'
+          },
+          {
+            jp: 'リコーは<ruby>世界<rt>せかい</rt></ruby><ruby>約<rt>やく</rt></ruby>２００の<ruby>国<rt>くに</rt></ruby>・<ruby>地域<rt>ちいき</rt></ruby>でサービスを<ruby>展開<rt>てんかい</rt></ruby>しており、これまで<ruby>培<rt>つちか</rt></ruby>ってきた<ruby>技術<rt>ぎじゅつ</rt></ruby>に<ruby>先端<rt>せんたん</rt></ruby>ＡＩを<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わせることで、<ruby>顧客<rt>こきゃく</rt></ruby><ruby>企業<rt>きぎょう</rt></ruby>の<ruby>働<rt>はたら</rt></ruby>き<ruby>方<rt>かた</rt></ruby>をより<ruby>効率的<rt>こうりつてき</rt></ruby>にする<ruby>狙<rt>ねら</rt></ruby>いがあります。',
+            zh: '理光在全球約 200 個國家與地區推展服務，其目的在於將過去累積的技術與尖端 AI 相結合，讓客戶企業的工作方式更有效率。'
+          },
+          {
+            jp: '<ruby>同社<rt>どうしゃ</rt></ruby>は「ＡＩによる<ruby>効率化<rt>こうりつか</rt></ruby>を通じて、<ruby>人<rt>ひと</rt></ruby>ならではの<ruby>創造力<rt>そうぞうりょく</rt></ruby>が<ruby>発揮<rt>はっき</rt></ruby>できる<ruby>社会<rt>しゃかい</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>す」と<ruby>強調<rt>きょうちょう</rt></ruby>しています。',
+            zh: '該公司強調：「希望能透過 AI 帶來的效率化，打造出讓人類獨有的創造力得以發揮的社會。」'
+          }
+        ],
+        vocab: [
+          { word: '提携', reading: 'ていけい', pos: '名詞/動詞', meaning: '合作、結盟' },
+          { word: '手掛ける', reading: 'てがける', pos: '動詞 (II)', meaning: '經手、從事' },
+          { word: '培う', reading: 'つちかう', pos: '動詞 (I)', meaning: '培養、累積（經驗/技術）' },
+          { word: '効率的', reading: 'こうりつてき', pos: 'な形容詞', meaning: '有效率的' },
+          { word: '発揮する', reading: 'はっきする', pos: '動詞 (III)', meaning: '發揮' }
+        ],
+        grammar: [
+          {
+            pattern: '〜を活用する（をかつようする）',
+            connection: '名詞 ＋ を活用した ＋ 名詞',
+            meaning: '充分運用……的……',
+            explanation: '常見於商務與科技新聞，表示有效利用某項技術或資源。',
+            example: 'AIを活用した業務改革を手掛ける企業と提携した。'
+          },
+          {
+            pattern: '〜ことで',
+            connection: '動詞辭書形 ＋ ことで',
+            meaning: '藉由……、透過……',
+            explanation: '表示手段或方法，說明透過前項動作來達成後項目的。',
+            example: '先端AIを組み合わせることで、働き方をより効率的にする。'
+          },
+          {
+            pattern: '〜ならではの',
+            connection: '名詞 ＋ ならではの',
+            meaning: '只有……才有的、……獨有的',
+            explanation: 'N2 重要表現，強調某個對象獨特且無可取代的特質。',
+            example: '人ならではの創造力が発揮できる社会を目指す。'
+          }
+        ],
+        quiz: [
+          {
+            question: 'リコーはなぜ「FLUX」と提携しましたか。',
+            options: [
+              '新しい印刷機だけを販売するため',
+              '培ってきた技術に先端AIを組み合わせ、顧客の働き方を効率化するため',
+              '従業員の数を減らすため',
+              '海外の支社をすべて閉鎖するため'
+            ],
+            correctIndex: 1,
+            explanation: '第二段說明「これまで培ってきた技術に先端AIを組み合わせることで、顧客企業の働き方をより効率的にする狙いがあります」。'
+          },
+          {
+            question: 'リコーがサービスを展開しているのはどのくらいの範囲ですか。',
+            options: [
+              '日本国内のみ',
+              'アジアの１０カ国のみ',
+              '世界約２００の国・地域',
+              'ヨーロッパの主要都市のみ'
+            ],
+            correctIndex: 2,
+            explanation: '第二段明確指出「世界約２００の国・地域でサービスを展開しており」。'
+          },
+          {
+            question: 'リコーが強調している「AIによる効率化」の先にある目標は何ですか。',
+            options: [
+              '人ならではの創造力が発揮できる社会を目指すこと',
+              'すべての仕事をAIだけに任せること',
+              '紙の書類を２倍に増やすこと',
+              '新しい学校を建てること'
+            ],
+            correctIndex: 0,
+            explanation: '第三段強調「人ならではの創造力が発揮できる社会を目指す」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261207-jetro-india',
+        level: 'N2',
+        levelLabel: 'JLPT N2・中高級',
+        category: '經濟',
+        date: '2026-12-07',
+        readTime: '約 4 分鐘',
+        titleJp: 'インドのテックイベントで、<ruby>日本<rt>にほん</rt></ruby>への<ruby>企業<rt>きぎょう</rt></ruby><ruby>進出<rt>しんしゅつ</rt></ruby>を<ruby>支援<rt>しえん</rt></ruby>する<ruby>説明会<rt>せつめいかい</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれました',
+        titleZh: 'JETRO 於印度科技峰會舉辦支援企業赴日發展說明會',
+        summaryZh: '日本貿易振興機構（JETRO）於 12 月 7 日發表，在印度「班加羅爾科技峰會 2026」舉辦日本投資支援會，吸引逾 130 人入場爆滿。',
+        paragraphs: [
+          {
+            jp: '<ruby>日本貿易振興機構<rt>にほんぼうえきしんこうきこう</rt></ruby>（ジェトロ）は１２<ruby>月<rt>がつ</rt></ruby>７<ruby>日<rt>にち</rt></ruby>、インドのベンガルールで<ruby>開<rt>ひら</rt></ruby>かれた<ruby>大型<rt>おおがた</rt></ruby>テックイベントにおいて、<ruby>日本<rt>にほん</rt></ruby><ruby>進出<rt>しんしゅつ</rt></ruby>を<ruby>支援<rt>しえん</rt></ruby>するセッションを<ruby>実施<rt>じっし</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。',
+            zh: '日本貿易振興機構（JETRO）於 12 月 7 日宣布，在印度班加羅爾舉行的大型科技活動中，舉辦了支援企業進軍日本市場的專題說明會。'
+          },
+          {
+            jp: '<ruby>会場<rt>かいじょう</rt></ruby>には<ruby>渋谷区<rt>しぶやく</rt></ruby>や<ruby>沖縄県<rt>おきなわけん</rt></ruby>の<ruby>担当者<rt>たんとうしゃ</rt></ruby>も<ruby>登壇<rt>とうだん</rt></ruby>し、<ruby>起業<rt>きぎょう</rt></ruby>や<ruby>生活<rt>せいかつ</rt></ruby>のサポート<ruby>体制<rt>たいせい</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>しました。<ruby>予想<rt>よそう</rt></ruby>を<ruby>上回<rt>うわまわ</rt></ruby>る１３０<ruby>人<rt>にん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まり、<ruby>入場<rt>にゅうじょう</rt></ruby><ruby>規制<rt>きせい</rt></ruby>がかかるほどの<ruby>盛況<rt>せいきょう</rt></ruby>となりました。',
+            zh: '會場中也邀請了東京都澀谷區與沖繩縣的負責人上台，介紹創業與生活的支援體制。現場湧入超乎預期的 130 多人，盛況空前到一度實施入場管制。'
+          },
+          {
+            jp: '７５カ<ruby>国<rt>こく</rt></ruby>・<ruby>地域<rt>ちいき</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>する<ruby>国際的<rt>こくさいてき</rt></ruby>な<ruby>場<rt>ば</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>とインドの<ruby>技術<rt>ぎじゅつ</rt></ruby><ruby>連携<rt>れんけい</rt></ruby>への<ruby>関心<rt>かんしん</rt></ruby>の<ruby>高<rt>たか</rt></ruby>さが<ruby>示<rt>しめ</rt></ruby>されました。',
+            zh: '在這場有超過 75 個國家與地區參與的國際盛會上，展現出外界對日本與印度技術合作的高度關注。'
+          }
+        ],
+        vocab: [
+          { word: '進出', reading: 'しんしゅつ', pos: '名詞/動詞', meaning: '進軍、拓展（市場）' },
+          { word: '登壇する', reading: 'とうだんする', pos: '動詞 (III)', meaning: '上台演講' },
+          { word: '体制', reading: 'たいせい', pos: '名詞', meaning: '體制、支援架構' },
+          { word: '入場規制', reading: 'にゅうじょうきせい', pos: '名詞', meaning: '入場管制、限制人數' },
+          { word: '盛況', reading: 'せいきょう', pos: '名詞', meaning: '盛況、熱鬧非凡' }
+        ],
+        grammar: [
+          {
+            pattern: '〜において',
+            connection: '名詞 ＋ において',
+            meaning: '在……（活動/場合）中',
+            explanation: '正式書面語，表示動作或活動發生的場合。',
+            example: 'インドで開かれた大型テックイベントにおいて、セッションを実施した。'
+          },
+          {
+            pattern: '〜ほどの',
+            connection: '動詞辭書形 ＋ ほどの ＋ 名詞',
+            meaning: '達到……程度的……',
+            explanation: '用來具體形容程度之高，常帶有驚訝或強調的語氣。',
+            example: '入場規制がかかるほどの盛況となりました。'
+          },
+          {
+            pattern: '〜が示された',
+            connection: '名詞 ＋ が示された',
+            meaning: '展現出了……、顯示了……',
+            explanation: '被動句型，客觀總結活動或數據所反映出的趨勢。',
+            example: '技術連携への関心の高さが示されました。'
+          }
+        ],
+        quiz: [
+          {
+            question: 'ジェトロがインドで実施したセッションの内容は何ですか。',
+            options: [
+              '日本の伝統料理の作り方',
+              'インド企業向けに日本への進出支援策を紹介すること',
+              'インドの観光地を案内すること',
+              '日本語の試験を実施すること'
+            ],
+            correctIndex: 1,
+            explanation: '第一、二段說明介紹了日本進軍支援策與創業生活支援體制。'
+          },
+          {
+            question: '会場の様子はどうでしたか。',
+            options: [
+              '参加者が少なくて中止になった。',
+              '１３０人以上が集まり、入場規制がかかるほどの盛況だった。',
+              '渋谷区の担当者だけが参加した。',
+              'オンラインだけで行われた。'
+            ],
+            correctIndex: 1,
+            explanation: '第二段提到「１３０人以上が集まり、入場規制がかかるほどの盛況となりました」。'
+          },
+          {
+            question: '今回のイベントを通じて示されたことは何ですか。',
+            options: [
+              '日本とインドの技術連携への関心の高さ',
+              'インド企業が日本に興味がないこと',
+              '参加国が１０カ国以下に減ったこと',
+              '沖縄県でイベントが開かれたこと'
+            ],
+            correctIndex: 0,
+            explanation: '第三段指出「日本とインドの技術連携への関心の高さが示されました」。'
+          }
+        ]
+      },
+      {
+        id: 'art-20261208-space',
+        level: 'N1',
+        levelLabel: 'JLPT N1・高級',
+        category: '科技',
+        date: '2026-12-08',
+        readTime: '約 5 分鐘',
+        titleJp: '<ruby>宇宙<rt>うちゅう</rt></ruby>を「<ruby>国家<rt>こっか</rt></ruby>インフラ」と<ruby>位置<rt>いち</rt></ruby>づけ、６<ruby>省庁<rt>しょうちょう</rt></ruby>が<ruby>最新<rt>さいしん</rt></ruby><ruby>動向<rt>どうこう</rt></ruby>を<ruby>議論<rt>ぎろん</rt></ruby>',
+        titleZh: '日本六省廳聯合探討 2026 太空政策最新動向，定位太空為國家基礎設施',
+        summaryZh: '內閣府、總務省、防衛省等六大省廳於 12 月 8 日共同舉辦太空政策研討會，強調在國際競爭激化下加速建構太空通訊與國防基礎設施。',
+        paragraphs: [
+          {
+            jp: '１２<ruby>月<rt>がつ</rt></ruby>８<ruby>日<rt>にち</rt></ruby>、<ruby>内閣府<rt>ないかくふ</rt></ruby>や<ruby>総務省<rt>そうむしょう</rt></ruby>、<ruby>防衛省<rt>ぼうえいしょう</rt></ruby>など６つの<ruby>省庁<rt>しょうちょう</rt></ruby>の<ruby>担当者<rt>たんとうしゃ</rt></ruby>が<ruby>登壇<rt>とうだん</rt></ruby>し、「<ruby>宇宙<rt>うちゅう</rt></ruby><ruby>政策<rt>せいさく</rt></ruby>の<ruby>最新<rt>さいしん</rt></ruby><ruby>動向<rt>どうこう</rt></ruby>２０２６」と<ruby>題<rt>だい</rt></ruby>したセミナーが<ruby>開催<rt>かいさい</rt></ruby>された。',
+            zh: '12 月 8 日，來自內閣府、總務省、防衛省等六個省廳的負責人共同登台，舉辦了名為「2026 太空政策最新動向」的研討會。'
+          },
+          {
+            jp: '<ruby>衛星<rt>えいせい</rt></ruby><ruby>通信<rt>つうしん</rt></ruby>の<ruby>飛躍的<rt>ひやくてき</rt></ruby>な<ruby>進展<rt>しんてん</rt></ruby>により、<ruby>宇宙<rt>うちゅう</rt></ruby>はもはや<ruby>既存<rt>きぞん</rt></ruby>インフラのバックアップにとどまらず、<ruby>日常<rt>にちじょう</rt></ruby>の<ruby>暮<rt>く</rt></ruby>らしや<ruby>産業<rt>さんぎょう</rt></ruby>、<ruby>安全<rt>あんぜん</rt></ruby><ruby>保障<rt>ほしょう</rt></ruby>から<ruby>切<rt>き</rt></ruby>り<ruby>離<rt>はな</rt></ruby>せない<ruby>存在<rt>そんざい</rt></ruby>となりつつある。',
+            zh: '隨著衛星通訊的飛躍性進展，太空已不再僅止於現有基礎設施的備援，而正逐漸成為與日常生活、產業及安全保障密不可分的存在。'
+          },
+          {
+            jp: '<ruby>国家間<rt>こっかかん</rt></ruby>の<ruby>競争<rt>きょうそう</rt></ruby>やビジネスが<ruby>急拡大<rt>きゅうかくだい</rt></ruby>する<ruby>中<rt>なか</rt></ruby>、<ruby>政府<rt>せいふ</rt></ruby>は<ruby>宇宙<rt>うちゅう</rt></ruby>を「<ruby>国家<rt>こっか</rt></ruby>インフラ」と<ruby>再定義<rt>さいていぎ</rt></ruby>し、<ruby>官民<rt>かんみん</rt></ruby>が<ruby>一体<rt>いったい</rt></ruby>となって<ruby>早急<rt>さっきゅう</rt></ruby>かつ<ruby>強力<rt>きょうりょく</rt></ruby>に<ruby>整備<rt>せいび</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めていく<ruby>方針<rt>ほうしん</rt></ruby>だ。',
+            zh: '在國家間競爭與商業應用急遽擴大的背景下，日本政府將太空重新定義為「國家基礎設施」，方針是由官民一體、迅速且強力地推動建置。'
+          }
+        ],
+        vocab: [
+          { word: '位置づける', reading: 'いちづける', pos: '動詞 (II)', meaning: '定位、賦予地位' },
+          { word: '飛躍的', reading: 'ひやくてき', pos: 'な形容詞', meaning: '飛躍性的、突飛猛進的' },
+          { word: '既存', reading: 'きぞん', pos: '名詞', meaning: '既有的、現存的' },
+          { word: '切り離せない', reading: 'きりはなせない', pos: 'い形容詞', meaning: '密不可分的、無法切割的' },
+          { word: '早急', reading: 'さっきゅう', pos: 'な形容詞/名詞', meaning: '火速、刻不容緩' }
+        ],
+        grammar: [
+          {
+            pattern: '〜と題した（とだいした）',
+            connection: '名稱 ＋ と題した ＋ 名詞',
+            meaning: '題為……的……、名為……的……',
+            explanation: 'N1 書面用語，用來介紹演講、書籍、展覽或研討會的標題。',
+            example: '「宇宙政策の最新動向2026」と題したセミナーが開催された。'
+          },
+          {
+            pattern: '〜にとどまらず',
+            connection: '名詞 ＋ にとどまらず',
+            meaning: '不僅限於……、不只停留在……',
+            explanation: 'N1 核心文法，表示範圍已經超越前項，進一步擴展到更大的領域。',
+            example: '既存インフラのバックアップにとどまらず、欠かせない存在となりつつある。'
+          },
+          {
+            pattern: '〜つつある',
+            connection: '動詞ます形（去ます）＋ つつある',
+            meaning: '正在逐漸……',
+            explanation: '較為正式的書面語，用來描述某種趨勢或變化正在持續發生中。',
+            example: '産業や安全保障から切り離せない存在となりつつある。'
+          }
+        ],
+        quiz: [
+          {
+            question: '１２月８日のセミナーでは、どの分野の最新動向が議論されましたか。',
+            options: [
+              '日本の農業政策',
+              '日本の宇宙政策',
+              '小学校の英語教育',
+              '観光地のホテル建設'
+            ],
+            correctIndex: 1,
+            explanation: '第一段指出舉辦了「『宇宙政策の最新動向2026』と題したセミナー」。'
+          },
+          {
+            question: '衛星通信の進展により、宇宙の役割はどのように変化しつつありますか。',
+            options: [
+              '既存インフラのバックアップだけに使われるようになった。',
+              '暮らしや産業、安全保障から切り離せない存在となりつつある。',
+              '民間の利用が完全に禁止された。',
+              '研究予算がゼロに削減された。'
+            ],
+            correctIndex: 1,
+            explanation: '第二段提到「既存インフラのバックアップにとどまらず、日常の暮らしや産業、安全保障から切り離せない存在となりつつある」。'
+          },
+          {
+            question: '政府は宇宙を何として再定義し、どのように整備を進める方針ですか。',
+            options: [
+              '「観光資源」と再定義し、海外企業に売却する。',
+              '「国家インフラ」と再定義し、官民一体で早急に整備を進める。',
+              '「娯楽施設」と再定義し、１０年後に計画を始める。',
+              '「地方の課題」と再定義し、各県に任せる。'
+            ],
+            correctIndex: 1,
+            explanation: '第三段明確寫道「宇宙を『国家インフラ』と再定義し、官民が一体となって早急かつ強力に整備を進めていく方針だ」。'
+          }
+        ]
+      }
+    ];
+
+    const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
+    const CATEGORIES = ['全部', '社會', '科技', '文化', '經濟', '生活'];
+
+    const LEVEL_BADGE_STYLES = {
+      N5: 'bg-emerald-100 text-emerald-800 border-emerald-200 dark:bg-emerald-950/70 dark:text-emerald-300 dark:border-emerald-800',
+      N4: 'bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-950/70 dark:text-sky-300 dark:border-sky-800',
+      N3: 'bg-amber-100 text-amber-800 border-amber-200 dark:bg-amber-950/70 dark:text-amber-300 dark:border-amber-800',
+      N2: 'bg-orange-100 text-orange-800 border-orange-200 dark:bg-orange-950/70 dark:text-orange-300 dark:border-orange-800',
+      N1: 'bg-rose-100 text-rose-800 border-rose-200 dark:bg-rose-950/70 dark:text-rose-300 dark:border-rose-800'
+    };
+
+    // =========================================================================
+    // 2. APPLICATION STATE (with safe localStorage persistence)
+    // =========================================================================
+    const STORAGE_KEY = 'nihongo_news_lab_v2';
+
+    function loadPersistedState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) { /* ignore sandbox storage restrictions */ }
+      return {};
+    }
+
+    function savePersistedState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          readIds: Array.from(state.readIds),
+          savedVocab: state.savedVocab,
+          savedGrammar: state.savedGrammar,
+          quizResults: state.quizResults,
+          darkMode: state.darkMode,
+          showTranslation: state.showTranslation
+        }));
+      } catch (e) { /* ignore */ }
+    }
+
+    const persisted = loadPersistedState();
+
+    const state = {
+      selectedLevels: new Set(),
+      selectedCategory: '全部',
+      searchQuery: '',
+      currentArticleId: null,
+      showFurigana: true,
+      showTranslation: typeof persisted.showTranslation === 'boolean' ? persisted.showTranslation : false,
+      fontSize: 'md',
+      activeTab: 'vocab',
+      darkMode: Boolean(persisted.darkMode),
+      readIds: new Set(persisted.readIds || []),
+      savedVocab: persisted.savedVocab || [],
+      savedGrammar: persisted.savedGrammar || [],
+      quizResults: persisted.quizResults || {},
+      maskVocabMeaning: false,
+      maskGrammarMeaning: false,
+      isSpeaking: false,
+      liveItems: [],
+      liveFetching: false
+    };
+
+    // =========================================================================
+    // 3. DOM REFERENCES
+    // =========================================================================
+    const listView = document.getElementById('listView');
+    const readerView = document.getElementById('readerView');
+    const levelFiltersEl = document.getElementById('levelFilters');
+    const categoryFiltersEl = document.getElementById('categoryFilters');
+    const searchInput = document.getElementById('searchInput');
+    const articleGrid = document.getElementById('articleGrid');
+    const emptyState = document.getElementById('emptyState');
+    const visibleArticleCount = document.getElementById('visibleArticleCount');
+    const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+
+    // =========================================================================
+    // 4. DARK MODE & HELPERS
+    // =========================================================================
+    function applyTheme() {
+      const root = document.documentElement;
+      const moon = document.getElementById('themeIconMoon');
+      const sun = document.getElementById('themeIconSun');
+      const label = document.getElementById('themeLabel');
+
+      if (state.darkMode) {
+        root.classList.add('dark');
+        moon.classList.add('hidden');
+        sun.classList.remove('hidden');
+        label.textContent = '淺色模式';
+      } else {
+        root.classList.remove('dark');
+        moon.classList.remove('hidden');
+        sun.classList.add('hidden');
+        label.textContent = '深色模式';
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2500);
+    }
+
+    function stripHtml(html) {
+      const tmp = document.createElement('div');
+      tmp.innerHTML = html;
+      tmp.querySelectorAll('rt').forEach(rt => rt.remove());
+      return tmp.textContent || tmp.innerText || '';
+    }
+
+    function stopSpeech() {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      state.isSpeaking = false;
+      updateTtsButton();
+    }
+
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) {
+        showToast('此瀏覽器不支援語音朗讀功能');
+        return;
+      }
+      stopSpeech();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'ja-JP';
+      utter.rate = 0.9;
+      utter.onend = () => { state.isSpeaking = false; updateTtsButton(); };
+      utter.onerror = () => { state.isSpeaking = false; updateTtsButton(); };
+      state.isSpeaking = true;
+      updateTtsButton();
+      window.speechSynthesis.speak(utter);
+    }
+
+    function updateTtsButton() {
+      const btn = document.getElementById('ttsBtn');
+      const text = document.getElementById('ttsText');
+      if (!btn || !text) return;
+      if (state.isSpeaking) {
+        text.textContent = '停止朗讀';
+        btn.classList.add('bg-indigo-50', 'border-indigo-300', 'text-indigo-700', 'dark:bg-indigo-950', 'dark:border-indigo-700', 'dark:text-indigo-300');
+      } else {
+        text.textContent = '朗讀全文';
+        btn.classList.remove('bg-indigo-50', 'border-indigo-300', 'text-indigo-700', 'dark:bg-indigo-950', 'dark:border-indigo-700', 'dark:text-indigo-300');
+      }
+    }
+
+    function updateStats() {
+      document.getElementById('statReadCount').textContent = state.readIds.size;
+      document.getElementById('statTotalCount').textContent = ARTICLES.length;
+      document.getElementById('savedVocabBadge').textContent = state.savedVocab.length;
+      document.getElementById('savedGrammarBadge').textContent = state.savedGrammar.length;
+
+      let totalQ = 0;
+      let totalCorrect = 0;
+      Object.entries(state.quizResults).forEach(([artId, res]) => {
+        if (!res.submitted) return;
+        const art = ARTICLES.find(a => a.id === artId);
+        if (!art) return;
+        art.quiz.forEach((q, idx) => {
+          totalQ++;
+          if (res.answers[idx] === q.correctIndex) totalCorrect++;
+        });
+      });
+
+      document.getElementById('statAccuracy').textContent =
+        totalQ > 0 ? `${Math.round((totalCorrect / totalQ) * 100)}%` : '-';
+    }
+
+    // =========================================================================
+    // 5. LIVE NHK RSS NEWS FETCHER (via CORS-enabled rss2json)
+    // =========================================================================
+    function parseRssXml(xmlText) {
+      const doc = new DOMParser().parseFromString(xmlText, 'text/xml');
+      const nodes = Array.from(doc.querySelectorAll('item'));
+      return nodes.map(node => ({
+        title: node.querySelector('title')?.textContent?.trim() || '',
+        link: node.querySelector('link')?.textContent?.trim() || 'https://www3.nhk.or.jp/news/',
+        pubDate: node.querySelector('pubDate')?.textContent?.trim() || '',
+        description: node.querySelector('description')?.textContent?.trim() || ''
+      })).filter(i => i.title);
+    }
+
+    function formatLiveDate(pubDateStr) {
+      if (!pubDateStr) return '最新';
+      const d = new Date(pubDateStr);
+      if (isNaN(d.getTime())) return pubDateStr.slice(5, 16);
+      return d.toLocaleString('zh-TW', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
+    }
+
+    async function fetchLiveNhkNews() {
+      const cat = document.getElementById('liveFeedCategory').value || 'cat0';
+      const statusEl = document.getElementById('liveSyncStatus');
+      const iconEl = document.getElementById('refreshLiveIcon');
+      const stripEl = document.getElementById('liveNewsStrip');
+
+      state.liveFetching = true;
+      iconEl.classList.add('animate-spin');
+      statusEl.textContent = '正在連線 NHK 即時新聞 RSS（略過舊快取）...';
+
+      const freshRssUrl = `https://www3.nhk.or.jp/rss/news/${cat}.xml?_=${Date.now()}`;
+      let items = [];
+
+      try {
+        // 1) Try direct XML via allorigins with cache-buster so we don't get stale rss2json cache
+        const proxyResp = await fetch(`https://api.allorigins.win/get?url=${encodeURIComponent(freshRssUrl)}`);
+        if (proxyResp.ok) {
+          const proxyJson = await proxyResp.json();
+          if (proxyJson && proxyJson.contents) {
+            items = parseRssXml(proxyJson.contents);
+          }
+        }
+        // 2) Fallback to cache-busted rss2json if XML proxy returned empty
+        if (items.length === 0) {
+          const r2jResp = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(`https://www3.nhk.or.jp/rss/news/${cat}.xml`)}`);
+          if (r2jResp.ok) {
+            const r2jData = await r2jResp.json();
+            if (r2jData.status === 'ok' && Array.isArray(r2jData.items)) {
+              items = r2jData.items;
+            }
+          }
+        }
+
+        if (items.length === 0) throw new Error('No live items');
+
+        // Sort strictly newest-first by pubDate and reject stale cached feeds (> 3 days old)
+        items.sort((a, b) => new Date(b.pubDate || 0) - new Date(a.pubDate || 0));
+        const newestMs = new Date(items[0]?.pubDate || 0).getTime();
+        const maxAgeMs = 3 * 24 * 60 * 60 * 1000;
+        if (!newestMs || (Date.now() - newestMs) > maxAgeMs) {
+          throw new Error('Stale RSS cache');
+        }
+        state.liveItems = items.slice(0, 3);
+        const nowStr = new Date().toLocaleTimeString('zh-TW', { hour: '2-digit', minute: '2-digit' });
+        statusEl.textContent = `已即時同步 NHK 最新新聞（最後更新：${nowStr}）`;
+        renderLiveNewsStrip();
+      } catch (err) {
+        // Fallback to verified 2026-12-08 Japan headlines when external RSS proxies are blocked in preview
+        const fallbackMap = {
+          cat0: [
+            { title: '前線は8日にかけ停滞 午後から激しい雨のところも 厳重警戒を', link: 'https://www3.nhk.or.jp/news/', pubDate: '2026-12-08T09:00:00+09:00', description: '今日は日本の多くの場所で天気が悪くなります。' },
+            { title: 'NEC、AIや宇宙など5つの技術領域に開発を集中へ', link: 'https://cloud.watch.impress.co.jp/docs/news/2162651.html', pubDate: '2026-12-08T06:15:00+09:00', description: '2030年中期経営計画を支える技術戦略を発表しました。' },
+            { title: '「書道」ユネスコ無形文化遺産登録が正式決定 普及へ取り組み', link: 'https://reseed.resemom.jp/article/2026/12/07/14710.html', pubDate: '2026-12-07T16:00:00+09:00', description: '文部科学大臣が記者会見で報告しました。' }
+          ],
+          cat1: [
+            { title: '井の頭自然文化園 新たなフンボルトペンギンを8日から公開', link: 'https://www.tokyo-zoo.net/inokashira/news/14399/index.html', pubDate: '2026-12-08T09:30:00+09:00', description: '新江ノ島水族館から来園した2羽のペンギンです。' },
+            { title: '熊本県・九州産交バスなど 自動運転バス実現へ連携協定', link: 'https://www.ryoko-net.co.jp/', pubDate: '2026-12-07T15:00:00+09:00', description: '2027年度の社会実装を目指します。' },
+            { title: '第4期スポーツ基本計画を決定 2027年度から5年間の方針', link: 'https://reseed.resemom.jp/article/2026/12/07/14710.html', pubDate: '2026-12-07T11:00:00+09:00', description: '国民の健康増進と地域貢献が柱です。' }
+          ],
+          cat3: [
+            { title: 'NHKドラマ10「有罪、とAIは告げた」12月8日夜放送スタート', link: 'https://natalie.mu/eiga/news/701206', pubDate: '2026-12-08T07:00:00+09:00', description: 'AIをテーマにした前後編の特集ドラマです。' },
+            { title: '内閣府・総務省など6省庁「宇宙政策の最新動向2026」開催', link: 'https://prtimes.jp/main/html/rd/p/000004776.000032407.html', pubDate: '2026-12-08T08:00:00+09:00', description: '宇宙を国家インフラとして整備する方針を議論します。' },
+            { title: '「書道」ユネスコ無形文化遺産に登録決定 伝統文化を次世代へ', link: 'https://reseed.resemom.jp/article/2026/12/07/14710.html', pubDate: '2026-12-07T14:00:00+09:00', description: '筆と墨を用いる伝統技術が評価されました。' }
+          ],
+          cat5: [
+            { title: '日立産機、「2026年度省エネ大賞」で経済産業大臣賞を受賞', link: 'https://www.hitachi.com/ja-jp/press/articles/2026/12/1207a/', pubDate: '2026-12-07T13:00:00+09:00', description: '産業界で省エネ技術への注目が高まっています。' },
+            { title: 'リコー、AI変革推進のFLUXと資本業務提携契約を締結', link: 'https://jp.ricoh.com/release/2026/1207_1', pubDate: '2026-12-07T10:00:00+09:00', description: '職場の業務効率化と創造力発揮を目指します。' },
+            { title: 'ジェトロ、インドのテックサミットで日本進出支援セッション実施', link: 'https://www.jetro.go.jp/biznews/2026/12/b136016decd23c42.html', pubDate: '2026-12-07T09:00:00+09:00', description: '130人以上が集まり盛況となりました。' }
+          ]
+        };
+        state.liveItems = fallbackMap[cat] || fallbackMap.cat0;
+        statusEl.textContent = '外部 RSS 連線受限（預覽環境限制），已自動切換顯示 2026/12/08 最新整理快訊';
+        renderLiveNewsStrip();
+      } finally {
+        state.liveFetching = false;
+        iconEl.classList.remove('animate-spin');
+      }
+    }
+
+    function renderLiveNewsStrip() {
+      const stripEl = document.getElementById('liveNewsStrip');
+      stripEl.innerHTML = state.liveItems.map((item, idx) => {
+        const pubDate = formatLiveDate(item.pubDate);
+        return `
+          <div class="bg-white/90 dark:bg-slate-800/80 rounded-xl p-3 border border-indigo-100 dark:border-slate-700 flex flex-col justify-between gap-2 shadow-2xs">
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-[11px] text-slate-400 dark:text-slate-400">
+                <span class="font-semibold text-emerald-600 dark:text-emerald-400">NHK 即時</span>
+                <span>${pubDate}</span>
+              </div>
+              <p class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 line-clamp-2 font-['Noto_Sans_JP'] leading-snug">${item.title}</p>
+            </div>
+            <div class="flex items-center justify-between pt-1.5 border-t border-stone-100 dark:border-slate-700/70">
+              <button type="button" data-live-idx="${idx}" class="live-tts-btn inline-flex items-center gap-1 text-[11px] font-medium text-indigo-600 dark:text-indigo-400 hover:underline">
+                <i data-lucide="volume-2" class="w-3 h-3"></i>
+                朗讀標題
+              </button>
+              <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 text-[11px] font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-300">
+                原文 <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      stripEl.querySelectorAll('.live-tts-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = state.liveItems[Number(btn.dataset.liveIdx)];
+          if (item) speakText(`${item.title}。${item.description || ''}`);
+        });
+      });
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 6. RENDER FILTERS & ARTICLE LIST
+    // =========================================================================
+    function renderFilters() {
+      const allActive = state.selectedLevels.size === 0;
+      let levelHtml = `
+        <button type="button" data-level="ALL" class="px-3 py-1.5 rounded-full text-xs font-semibold border transition-all ${
+          allActive
+            ? 'bg-slate-900 dark:bg-indigo-600 text-white border-slate-900 dark:border-indigo-500 shadow-xs'
+            : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-700'
+        }">全部難度</button>
+      `;
+      LEVELS.forEach(lvl => {
+        const active = state.selectedLevels.has(lvl);
+        levelHtml += `
+          <button type="button" data-level="${lvl}" class="px-3 py-1.5 rounded-full text-xs font-semibold border transition-all ${
+            active
+              ? LEVEL_BADGE_STYLES[lvl] + ' ring-2 ring-offset-1 ring-slate-400/50 dark:ring-offset-slate-900'
+              : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-700'
+          }">${lvl}</button>
+        `;
+      });
+      levelFiltersEl.innerHTML = levelHtml;
+
+      levelFiltersEl.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const lvl = btn.dataset.level;
+          if (lvl === 'ALL') {
+            state.selectedLevels.clear();
+          } else {
+            if (state.selectedLevels.has(lvl)) {
+              state.selectedLevels.delete(lvl);
+            } else {
+              state.selectedLevels.add(lvl);
+            }
+          }
+          renderFilters();
+          renderArticleList();
+        });
+      });
+
+      categoryFiltersEl.innerHTML = CATEGORIES.map(cat => {
+        const active = state.selectedCategory === cat;
+        return `
+          <button type="button" data-cat="${cat}" class="px-3 py-1.5 rounded-full text-xs font-medium border transition-all ${
+            active
+              ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
+              : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-700'
+          }">${cat}</button>
+        `;
+      }).join('');
+
+      categoryFiltersEl.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedCategory = btn.dataset.cat;
+          renderFilters();
+          renderArticleList();
+        });
+      });
+    }
+
+    function getFilteredArticles() {
+      const q = state.searchQuery.trim().toLowerCase();
+      return ARTICLES
+        .filter(art => {
+          const matchLevel = state.selectedLevels.size === 0 || state.selectedLevels.has(art.level);
+          const matchCat = state.selectedCategory === '全部' || art.category === state.selectedCategory;
+          const matchQuery = !q ||
+            stripHtml(art.titleJp).toLowerCase().includes(q) ||
+            art.titleZh.toLowerCase().includes(q) ||
+            art.summaryZh.toLowerCase().includes(q) ||
+            art.vocab.some(v => v.word.toLowerCase().includes(q) || v.meaning.toLowerCase().includes(q));
+          return matchLevel && matchCat && matchQuery;
+        })
+        .sort((a, b) => b.date.localeCompare(a.date));
+    }
+
+    function renderArticleList() {
+      const filtered = getFilteredArticles();
+      visibleArticleCount.textContent = filtered.length;
+
+      const hasActiveFilter = state.selectedLevels.size > 0 || state.selectedCategory !== '全部' || state.searchQuery.trim() !== '';
+      resetFiltersBtn.classList.toggle('hidden', !hasActiveFilter);
+      resetFiltersBtn.classList.toggle('inline-flex', hasActiveFilter);
+
+      if (filtered.length === 0) {
+        articleGrid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        lucide.createIcons();
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      articleGrid.innerHTML = filtered.map(art => {
+        const isRead = state.readIds.has(art.id);
+        const quizRes = state.quizResults[art.id];
+        let quizBadge = '';
+        if (quizRes && quizRes.submitted) {
+          const score = art.quiz.filter((q, i) => quizRes.answers[i] === q.correctIndex).length;
+          quizBadge = `<span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">測驗 ${score}/3</span>`;
+        }
+
+        return `
+          <article data-id="${art.id}" class="article-card group cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-stone-200/90 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-600 shadow-sm hover:shadow-md transition-all p-5 flex flex-col justify-between gap-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${LEVEL_BADGE_STYLES[art.level]}">${art.level}</span>
+                  <span class="px-2 py-0.5 rounded-full text-xs font-medium bg-stone-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${art.category}</span>
+                </div>
+                ${isRead ? '<span class="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>已讀</span>' : ''}
+              </div>
+
+              <div class="space-y-1.5">
+                <h3 class="jp-text text-base font-bold text-slate-900 dark:text-slate-100 group-hover:text-indigo-700 dark:group-hover:text-indigo-400 transition-colors leading-relaxed">
+                  ${art.titleJp}
+                </h3>
+                <p class="text-sm font-medium text-slate-700 dark:text-slate-300">${art.titleZh}</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">${art.summaryZh}</p>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+              <div class="flex items-center gap-2">
+                <span>${art.date}</span>
+                <span>•</span>
+                <span>${art.vocab.length} 單字</span>
+              </div>
+              <div class="flex items-center gap-2">
+                ${quizBadge}
+                <span class="inline-flex items-center gap-0.5 font-semibold text-indigo-600 dark:text-indigo-400 group-hover:translate-x-0.5 transition-transform">
+                  開始閱讀 <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      articleGrid.querySelectorAll('.article-card').forEach(card => {
+        card.addEventListener('click', () => openArticle(card.dataset.id));
+      });
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 7. READER VIEW & LEARNING MODULES
+    // =========================================================================
+    function openArticle(articleId) {
+      stopSpeech();
+      state.currentArticleId = articleId;
+      const art = ARTICLES.find(a => a.id === articleId);
+      if (!art) return;
+
+      listView.classList.add('hidden');
+      readerView.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      const lvlBadge = document.getElementById('readerLevelBadge');
+      lvlBadge.textContent = art.levelLabel;
+      lvlBadge.className = `px-3 py-1 rounded-full text-xs font-bold border ${LEVEL_BADGE_STYLES[art.level]}`;
+      document.getElementById('readerCategoryBadge').textContent = `類別：${art.category}`;
+      document.getElementById('readerDate').textContent = art.date;
+      document.getElementById('readerReadTime').textContent = art.readTime;
+
+      document.getElementById('readerTitleJp').innerHTML = art.titleJp;
+      document.getElementById('readerTitleZh').textContent = art.titleZh;
+
+      renderReaderParagraphs(art);
+      updateReaderControlsUI();
+
+      document.getElementById('tabVocabCount').textContent = art.vocab.length;
+      document.getElementById('tabGrammarCount').textContent = art.grammar.length;
+      renderVocabPanel(art);
+      renderGrammarPanel(art);
+      renderQuizPanel(art);
+      switchTab(state.activeTab);
+
+      lucide.createIcons();
+    }
+
+    function renderReaderParagraphs(art) {
+      const container = document.getElementById('readerParagraphs');
+      container.innerHTML = art.paragraphs.map((p, idx) => `
+        <div class="space-y-2 pb-4 ${idx < art.paragraphs.length - 1 ? 'border-b border-stone-100 dark:border-slate-800' : ''}">
+          <p class="jp-text text-slate-900 dark:text-slate-100">${p.jp}</p>
+          <p class="zh-translation text-sm sm:text-base text-slate-600 dark:text-slate-300 bg-stone-50/90 dark:bg-slate-800/70 border-l-2 border-indigo-400 pl-3 py-1.5 rounded-r-lg leading-relaxed ${
+            state.showTranslation ? '' : 'hidden'
+          }">${p.zh}</p>
+        </div>
+      `).join('');
+    }
+
+    function updateReaderControlsUI() {
+      const art = ARTICLES.find(a => a.id === state.currentArticleId);
+      if (!art) return;
+
+      const isRead = state.readIds.has(art.id);
+      const readBtn = document.getElementById('toggleReadBtn');
+      const readText = document.getElementById('toggleReadText');
+      if (isRead) {
+        readBtn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-medium border bg-emerald-50 dark:bg-emerald-950/60 border-emerald-300 dark:border-emerald-700 text-emerald-700 dark:text-emerald-300 transition-colors';
+        readText.textContent = '已完成閱讀';
+      } else {
+        readBtn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-medium border bg-white dark:bg-slate-900 hover:bg-stone-100 dark:hover:bg-slate-800 border-stone-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 transition-colors';
+        readText.textContent = '標記為已讀';
+      }
+
+      const bodyContainer = document.getElementById('readerBodyContainer');
+      bodyContainer.classList.toggle('hide-furigana', !state.showFurigana);
+      const fBtn = document.getElementById('toggleFuriganaBtn');
+      document.getElementById('furiganaStateText').textContent = state.showFurigana ? '顯示' : '隱藏';
+      fBtn.className = `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+        state.showFurigana
+          ? 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-200 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300'
+          : 'bg-white dark:bg-slate-800 border-stone-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+      }`;
+
+      document.querySelectorAll('.zh-translation').forEach(el => {
+        el.classList.toggle('hidden', !state.showTranslation);
+      });
+      const tBtn = document.getElementById('toggleTranslationBtn');
+      document.getElementById('translationStateText').textContent = state.showTranslation ? '顯示' : '隱藏';
+      tBtn.className = `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+        state.showTranslation
+          ? 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-200 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300'
+          : 'bg-white dark:bg-slate-800 border-stone-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+      }`;
+
+      bodyContainer.classList.remove('font-size-sm', 'font-size-md', 'font-size-lg');
+      bodyContainer.classList.add(`font-size-${state.fontSize}`);
+      document.querySelectorAll('.font-size-btn').forEach(btn => {
+        const active = btn.dataset.fontsize === state.fontSize;
+        btn.className = `font-size-btn px-2 py-0.5 rounded text-xs font-medium transition-colors ${
+          active
+            ? 'bg-white dark:bg-slate-700 text-indigo-700 dark:text-indigo-300 shadow-xs'
+            : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
+        }`;
+      });
+    }
+
+    function renderVocabPanel(art) {
+      const panel = document.getElementById('panelVocab');
+      panel.innerHTML = `
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          ${art.vocab.map(v => {
+            const isSaved = state.savedVocab.some(sv => sv.word === v.word);
+            return `
+              <div class="p-4 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/50 dark:bg-slate-800/50 flex items-start justify-between gap-3">
+                <div class="space-y-1">
+                  <div class="flex flex-wrap items-baseline gap-2">
+                    <span class="text-base font-bold text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${v.word}</span>
+                    <span class="text-xs text-indigo-700 dark:text-indigo-400 font-medium">(${v.reading})</span>
+                    <span class="text-[11px] px-1.5 py-0.5 rounded bg-stone-200/80 dark:bg-slate-700 text-slate-600 dark:text-slate-300">${v.pos}</span>
+                  </div>
+                  <p class="text-sm text-slate-700 dark:text-slate-300 font-medium">${v.meaning}</p>
+                </div>
+                <button type="button" data-word="${v.word}" class="save-vocab-btn shrink-0 p-2 rounded-lg border transition-colors ${
+                  isSaved
+                    ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-700 text-amber-600 dark:text-amber-400'
+                    : 'bg-white dark:bg-slate-800 border-stone-200 dark:border-slate-700 text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400'
+                }" title="${isSaved ? '從單字本移除' : '加入我的單字本'}">
+                  <i data-lucide="bookmark" class="w-4 h-4 ${isSaved ? 'fill-amber-500' : ''}"></i>
+                </button>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+
+      panel.querySelectorAll('.save-vocab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const word = btn.dataset.word;
+          const item = art.vocab.find(v => v.word === word);
+          if (!item) return;
+          const idx = state.savedVocab.findIndex(sv => sv.word === word);
+          if (idx >= 0) {
+            state.savedVocab.splice(idx, 1);
+            showToast(`已從單字本移除「${word}」`);
+          } else {
+            state.savedVocab.push({ ...item, articleLevel: art.level });
+            showToast(`已將「${word}」加入單字本`);
+          }
+          savePersistedState();
+          updateStats();
+          renderVocabPanel(art);
+          lucide.createIcons();
+        });
+      });
+    }
+
+    function renderGrammarPanel(art) {
+      const panel = document.getElementById('panelGrammar');
+      panel.innerHTML = art.grammar.map(g => {
+        const isSaved = state.savedGrammar.some(sg => sg.pattern === g.pattern);
+        return `
+          <div class="p-4 sm:p-5 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/40 dark:bg-slate-800/40 space-y-2.5">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <h4 class="text-base font-bold text-indigo-800 dark:text-indigo-300 font-['Noto_Sans_JP']">${g.pattern}</h4>
+                <span class="text-xs px-2.5 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 font-medium border border-indigo-100 dark:border-indigo-800">${g.meaning}</span>
+              </div>
+              <button type="button" data-pattern="${g.pattern}" class="save-grammar-btn shrink-0 p-2 rounded-lg border transition-colors ${
+                isSaved
+                  ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-700 text-amber-600 dark:text-amber-400'
+                  : 'bg-white dark:bg-slate-800 border-stone-200 dark:border-slate-700 text-slate-400 hover:text-amber-600 dark:hover:text-amber-400'
+              }" title="${isSaved ? '從文法本移除' : '加入我的文法本'}">
+                <i data-lucide="bookmark" class="w-4 h-4 ${isSaved ? 'fill-amber-500' : ''}"></i>
+              </button>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400"><strong class="text-slate-700 dark:text-slate-200">接續方式：</strong>${g.connection}</p>
+            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${g.explanation}</p>
+            <div class="pt-2 border-t border-stone-200/70 dark:border-slate-700">
+              <p class="text-xs text-slate-500 dark:text-slate-400 mb-0.5">文中例句：</p>
+              <p class="text-sm font-medium text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${g.example}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      panel.querySelectorAll('.save-grammar-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pattern = btn.dataset.pattern;
+          const item = art.grammar.find(g => g.pattern === pattern);
+          if (!item) return;
+          const idx = state.savedGrammar.findIndex(sg => sg.pattern === pattern);
+          if (idx >= 0) {
+            state.savedGrammar.splice(idx, 1);
+            showToast(`已從文法本移除「${pattern}」`);
+          } else {
+            state.savedGrammar.push({ ...item, articleLevel: art.level });
+            showToast(`已將「${pattern}」加入文法本`);
+          }
+          savePersistedState();
+          updateStats();
+          renderGrammarPanel(art);
+          lucide.createIcons();
+        });
+      });
+    }
+
+    function renderQuizPanel(art) {
+      const panel = document.getElementById('panelQuiz');
+      if (!state.quizResults[art.id]) {
+        state.quizResults[art.id] = { answers: [null, null, null], submitted: false };
+      }
+      const res = state.quizResults[art.id];
+      const optionLabels = ['A', 'B', 'C', 'D'];
+
+      let scoreBanner = '';
+      if (res.submitted) {
+        const score = art.quiz.filter((q, i) => res.answers[i] === q.correctIndex).length;
+        scoreBanner = `
+          <div class="p-4 rounded-xl border flex flex-wrap items-center justify-between gap-3 ${
+            score === 3
+              ? 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200'
+              : 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-200 dark:border-indigo-800 text-indigo-900 dark:text-indigo-200'
+          }">
+            <div class="flex items-center gap-2.5">
+              <i data-lucide="${score === 3 ? 'trophy' : 'check-circle'}" class="w-5 h-5"></i>
+              <span class="text-sm sm:text-base font-bold">測驗結果：答對 ${score} / 3 題</span>
+            </div>
+            <button id="retryQuizBtn" type="button" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-stone-50 dark:hover:bg-slate-700 transition-colors">
+              重新作答
+            </button>
+          </div>
+        `;
+      }
+
+      panel.innerHTML = `
+        ${scoreBanner}
+        <div class="space-y-6">
+          ${art.quiz.map((q, qIdx) => {
+            const selected = res.answers[qIdx];
+            return `
+              <div class="p-4 sm:p-5 rounded-xl border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800/40 space-y-3.5">
+                <p class="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP'] leading-relaxed">
+                  <span class="inline-block mr-1.5 px-2 py-0.5 rounded bg-slate-900 dark:bg-indigo-600 text-white text-xs">Q${qIdx + 1}</span>
+                  ${q.question}
+                </p>
+                <div class="space-y-2">
+                  ${q.options.map((opt, oIdx) => {
+                    let btnClass = 'border-stone-200 dark:border-slate-700 bg-stone-50/50 dark:bg-slate-800/70 hover:bg-stone-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200';
+                    if (!res.submitted && selected === oIdx) {
+                      btnClass = 'border-indigo-600 dark:border-indigo-400 bg-indigo-50 dark:bg-indigo-950/70 text-indigo-900 dark:text-indigo-200 ring-1 ring-indigo-600 dark:ring-indigo-400';
+                    } else if (res.submitted) {
+                      if (oIdx === q.correctIndex) {
+                        btnClass = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-900 dark:text-emerald-200 font-medium';
+                      } else if (selected === oIdx && oIdx !== q.correctIndex) {
+                        btnClass = 'border-rose-400 bg-rose-50 dark:bg-rose-950/60 text-rose-900 dark:text-rose-200';
+                      } else {
+                        btnClass = 'border-stone-200 dark:border-slate-800 bg-white dark:bg-slate-900/40 text-slate-400 dark:text-slate-500';
+                      }
+                    }
+                    return `
+                      <button type="button" data-q="${qIdx}" data-o="${oIdx}" ${res.submitted ? 'disabled' : ''} class="quiz-opt-btn w-full text-left px-4 py-2.5 rounded-xl border text-sm transition-all flex items-start gap-2.5 font-['Noto_Sans_JP'] ${btnClass}">
+                        <span class="font-bold shrink-0">${optionLabels[oIdx]}.</span>
+                        <span>${opt}</span>
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+                ${res.submitted ? `
+                  <div class="p-3 rounded-lg bg-stone-50 dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                    <strong class="text-slate-900 dark:text-slate-100">解析：</strong>${q.explanation}
+                  </div>
+                ` : ''}
+              </div>
+            `;
+          }).join('')}
+        </div>
+
+        ${!res.submitted ? `
+          <div class="flex justify-end">
+            <button id="submitQuizBtn" type="button" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition-colors">
+              送出答案並查看解析
+            </button>
+          </div>
+        ` : ''}
+      `;
+
+      panel.querySelectorAll('.quiz-opt-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (res.submitted) return;
+          const qIdx = Number(btn.dataset.q);
+          const oIdx = Number(btn.dataset.o);
+          res.answers[qIdx] = oIdx;
+          renderQuizPanel(art);
+          lucide.createIcons();
+        });
+      });
+
+      const submitBtn = document.getElementById('submitQuizBtn');
+      if (submitBtn) {
+        submitBtn.addEventListener('click', () => {
+          if (res.answers.some(a => a === null)) {
+            showToast('請先完成全部 3 題再送出喔！');
+            return;
+          }
+          res.submitted = true;
+          state.readIds.add(art.id);
+          savePersistedState();
+          updateStats();
+          updateReaderControlsUI();
+          renderQuizPanel(art);
+          lucide.createIcons();
+        });
+      }
+
+      const retryBtn = document.getElementById('retryQuizBtn');
+      if (retryBtn) {
+        retryBtn.addEventListener('click', () => {
+          state.quizResults[art.id] = { answers: [null, null, null], submitted: false };
+          savePersistedState();
+          updateStats();
+          renderQuizPanel(art);
+          lucide.createIcons();
+        });
+      }
+    }
+
+    function switchTab(tabName) {
+      state.activeTab = tabName;
+      document.querySelectorAll('.study-tab').forEach(btn => {
+        const active = btn.dataset.tab === tabName;
+        btn.className = `study-tab flex-1 min-w-[120px] px-4 py-3.5 text-sm font-semibold flex items-center justify-center gap-2 border-b-2 transition-colors ${
+          active
+            ? 'border-indigo-600 dark:border-indigo-400 text-indigo-700 dark:text-indigo-300 bg-white dark:bg-slate-900'
+            : 'border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+        }`;
+      });
+      document.getElementById('panelVocab').classList.toggle('hidden', tabName !== 'vocab');
+      document.getElementById('panelGrammar').classList.toggle('hidden', tabName !== 'grammar');
+      document.getElementById('panelQuiz').classList.toggle('hidden', tabName !== 'quiz');
+    }
+
+    // =========================================================================
+    // 8. SAVED VOCAB MODAL
+    // =========================================================================
+    function renderSavedVocabModal() {
+      const container = document.getElementById('savedVocabList');
+      if (state.savedVocab.length === 0) {
+        container.innerHTML = `
+          <div class="py-12 text-center space-y-2">
+            <i data-lucide="bookmark" class="w-8 h-8 text-slate-300 dark:text-slate-600 mx-auto"></i>
+            <p class="text-sm font-medium text-slate-700 dark:text-slate-300">單字本目前是空的</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">閱讀新聞時，點擊單字卡片右上角的書籤圖示即可收藏複習。</p>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      container.innerHTML = state.savedVocab.map(v => `
+        <div class="p-3.5 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/50 dark:bg-slate-800/50 flex items-center justify-between gap-3">
+          <div class="space-y-0.5">
+            <div class="flex flex-wrap items-baseline gap-2">
+              <span class="px-1.5 py-0.5 rounded text-[10px] font-bold border ${LEVEL_BADGE_STYLES[v.articleLevel] || 'bg-stone-100'}">${v.articleLevel}</span>
+              <span class="text-base font-bold text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${v.word}</span>
+              <span class="text-xs text-indigo-700 dark:text-indigo-400">${v.reading}</span>
+            </div>
+            <p class="text-sm text-slate-700 dark:text-slate-300 transition-all ${state.maskVocabMeaning ? 'blur-xs select-none' : ''}">${v.meaning}</p>
+          </div>
+          <button type="button" data-word="${v.word}" class="remove-saved-vocab p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/60 transition-colors" title="移除">
+            <i data-lucide="trash-2" class="w-4 h-4"></i>
+          </button>
+        </div>
+      `).join('');
+
+      container.querySelectorAll('.remove-saved-vocab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.savedVocab = state.savedVocab.filter(sv => sv.word !== btn.dataset.word);
+          savePersistedState();
+          updateStats();
+          renderSavedVocabModal();
+          if (state.currentArticleId) {
+            const art = ARTICLES.find(a => a.id === state.currentArticleId);
+            if (art) renderVocabPanel(art);
+          }
+          lucide.createIcons();
+        });
+      });
+      lucide.createIcons();
+    }
+
+    function renderSavedGrammarModal() {
+      const container = document.getElementById('savedGrammarList');
+      if (state.savedGrammar.length === 0) {
+        container.innerHTML = `
+          <div class="py-12 text-center space-y-2">
+            <i data-lucide="sparkles" class="w-8 h-8 text-slate-300 dark:text-slate-600 mx-auto"></i>
+            <p class="text-sm font-medium text-slate-700 dark:text-slate-300">文法本目前是空的</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">閱讀新聞時，在「重點文法」分頁點擊右上角書籤即可收藏複習。</p>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      container.innerHTML = state.savedGrammar.map(g => `
+        <div class="p-4 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/50 dark:bg-slate-800/50 space-y-2">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 rounded text-[10px] font-bold border ${LEVEL_BADGE_STYLES[g.articleLevel] || 'bg-stone-100'}">${g.articleLevel}</span>
+              <span class="text-base font-bold text-indigo-800 dark:text-indigo-300 font-['Noto_Sans_JP']">${g.pattern}</span>
+            </div>
+            <button type="button" data-pattern="${g.pattern}" class="remove-saved-grammar p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/60 transition-colors" title="移除">
+              <i data-lucide="trash-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="space-y-1 transition-all ${state.maskGrammarMeaning ? 'blur-xs select-none' : ''}">
+            <p class="text-xs font-semibold text-amber-700 dark:text-amber-300">${g.meaning}</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">接續：${g.connection}</p>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300">${g.explanation}</p>
+            <p class="text-xs text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP'] pt-1 border-t border-stone-200/60 dark:border-slate-700/60">例：${g.example}</p>
+          </div>
+        </div>
+      `).join('');
+
+      container.querySelectorAll('.remove-saved-grammar').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.savedGrammar = state.savedGrammar.filter(sg => sg.pattern !== btn.dataset.pattern);
+          savePersistedState();
+          updateStats();
+          renderSavedGrammarModal();
+          if (state.currentArticleId) {
+            const art = ARTICLES.find(a => a.id === state.currentArticleId);
+            if (art) renderGrammarPanel(art);
+          }
+          lucide.createIcons();
+        });
+      });
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 9. EVENT LISTENERS & INIT
+    // =========================================================================
+    function backToList() {
+      stopSpeech();
+      state.currentArticleId = null;
+      readerView.classList.add('hidden');
+      listView.classList.remove('hidden');
+      renderArticleList();
+      updateStats();
+    }
+
+    document.getElementById('brandBtn').addEventListener('click', backToList);
+    document.getElementById('backToListBtn').addEventListener('click', backToList);
+
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      state.darkMode = !state.darkMode;
+      applyTheme();
+      savePersistedState();
+      showToast(state.darkMode ? '已切換為深色閱讀模式' : '已切換為淺色閱讀模式');
+    });
+
+    document.getElementById('refreshLiveBtn').addEventListener('click', fetchLiveNhkNews);
+    document.getElementById('liveFeedCategory').addEventListener('change', fetchLiveNhkNews);
+
+    searchInput.addEventListener('input', (e) => {
+      state.searchQuery = e.target.value;
+      renderArticleList();
+    });
+
+    function resetAllFilters() {
+      state.selectedLevels.clear();
+      state.selectedCategory = '全部';
+      state.searchQuery = '';
+      searchInput.value = '';
+      renderFilters();
+      renderArticleList();
+    }
+    resetFiltersBtn.addEventListener('click', resetAllFilters);
+    document.getElementById('emptyResetBtn').addEventListener('click', resetAllFilters);
+
+    document.getElementById('toggleReadBtn').addEventListener('click', () => {
+      const id = state.currentArticleId;
+      if (!id) return;
+      if (state.readIds.has(id)) {
+        state.readIds.delete(id);
+      } else {
+        state.readIds.add(id);
+      }
+      savePersistedState();
+      updateStats();
+      updateReaderControlsUI();
+    });
+
+    document.getElementById('toggleFuriganaBtn').addEventListener('click', () => {
+      state.showFurigana = !state.showFurigana;
+      updateReaderControlsUI();
+    });
+
+    document.getElementById('toggleTranslationBtn').addEventListener('click', () => {
+      state.showTranslation = !state.showTranslation;
+      savePersistedState();
+      updateReaderControlsUI();
+    });
+
+    document.querySelectorAll('.font-size-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.fontSize = btn.dataset.fontsize;
+        updateReaderControlsUI();
+      });
+    });
+
+    document.querySelectorAll('.study-tab').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    document.getElementById('ttsBtn').addEventListener('click', () => {
+      if (state.isSpeaking) {
+        stopSpeech();
+        return;
+      }
+      const art = ARTICLES.find(a => a.id === state.currentArticleId);
+      if (!art) return;
+      const fullText = [stripHtml(art.titleJp), ...art.paragraphs.map(p => stripHtml(p.jp))].join('。');
+      speakText(fullText);
+    });
+
+    const vocabModal = document.getElementById('vocabModal');
+    document.getElementById('openVocabModalBtn').addEventListener('click', () => {
+      vocabModal.classList.remove('hidden');
+      vocabModal.classList.add('flex');
+      renderSavedVocabModal();
+    });
+    document.getElementById('closeVocabModalBtn').addEventListener('click', () => {
+      vocabModal.classList.add('hidden');
+      vocabModal.classList.remove('flex');
+    });
+    vocabModal.addEventListener('click', (e) => {
+      if (e.target === vocabModal) {
+        vocabModal.classList.add('hidden');
+        vocabModal.classList.remove('flex');
+      }
+    });
+    document.getElementById('toggleFlashcardMaskBtn').addEventListener('click', (e) => {
+      state.maskVocabMeaning = !state.maskVocabMeaning;
+      e.target.textContent = state.maskVocabMeaning ? '顯示中文意思' : '隱藏中文測試';
+      renderSavedVocabModal();
+    });
+
+    const grammarModal = document.getElementById('grammarModal');
+    document.getElementById('openGrammarModalBtn').addEventListener('click', () => {
+      grammarModal.classList.remove('hidden');
+      grammarModal.classList.add('flex');
+      renderSavedGrammarModal();
+    });
+    document.getElementById('closeGrammarModalBtn').addEventListener('click', () => {
+      grammarModal.classList.add('hidden');
+      grammarModal.classList.remove('flex');
+    });
+    grammarModal.addEventListener('click', (e) => {
+      if (e.target === grammarModal) {
+        grammarModal.classList.add('hidden');
+        grammarModal.classList.remove('flex');
+      }
+    });
+    document.getElementById('toggleGrammarMaskBtn').addEventListener('click', (e) => {
+      state.maskGrammarMeaning = !state.maskGrammarMeaning;
+      e.target.textContent = state.maskGrammarMeaning ? '顯示中文意思' : '隱藏中文測試';
+      renderSavedGrammarModal();
+    });
+
+    async function loadDailyNewsJson() {
+      try {
+        const resp = await fetch(`./news.json?t=${Date.now()}`);
+        if (!resp.ok) return;
+        const data = await resp.json();
+        if (data && Array.isArray(data.articles) && data.articles.length > 0) {
+          // Merge daily auto-generated articles with fallback defaults (dedup by id)
+          const existingIds = new Set(data.articles.map(a => a.id));
+          const merged = [...data.articles, ...ARTICLES.filter(a => !existingIds.has(a.id))];
+          ARTICLES = merged;
+          renderArticleList();
+          updateStats();
+          if (data.updatedAt) {
+            const statusEl = document.getElementById('liveSyncStatus');
+            const dt = new Date(data.updatedAt);
+            const dtStr = isNaN(dt.getTime()) ? data.updatedAt : dt.toLocaleString('zh-TW', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
+            if (statusEl) statusEl.textContent = `已載入每日自動更新教材（更新時間：${dtStr}）`;
+          }
+        }
+      } catch (e) {
+        // Ignore when running standalone without news.json
+      }
+    }
+
+    // Initial boot
+    applyTheme();
+    renderFilters();
+    renderArticleList();
+    updateStats();
+    loadDailyNewsJson();
+    fetchLiveNhkNews();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
