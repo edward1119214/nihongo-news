@@ -1,4 +1,121 @@
 {
-  "updatedAt": "2026-12-08T10:31:59.813Z",
-  "articles": []
+  "updatedAt": "2026-12-08T10:40:44.338Z",
+  "articles": [
+    {
+      "id": "nhk-20261208-MWs_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UmVCT2N3MkN1QkUzNFNkclZuUm12Rm5DY3hZb0NxYlROYnpSNTF3NGxYeFpmTzdyY1JBWndLRHFTck9talpVT2ZxOUV4Vm1UOS1DVWJxbFNZWjFyS201bmM4YVk3S2daVko1QWJJaGtTdFN2cHZJNThQZGRwa1k?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "國際",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>宇宙<rt>うちゅう</rt></ruby><ruby>兵器<rt>へいき</rt></ruby><ruby>実験<rt>じっけん</rt></ruby>をめぐり、<ruby>米<rt>べい</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>の<ruby>主張<rt>しゅちょう</rt></ruby>が<ruby>対立<rt>たいりつ</rt></ruby>",
+      "titleZh": "圍繞中國宇宙武器實驗，美中主張對立",
+      "summaryZh": "美國軍方指出中國進行了宇宙武器與衛星攔截飛彈實驗，引發關注。然而，中國官媒《環球時報》反擊稱這是美國為了增加國防預算而進行的誇大宣傳，顯示美中俄在宇宙空間的軍事競爭日益白熱化。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>米国<rt>べいこく</rt></ruby>の<ruby>軍<rt>ぐん</rt></ruby><ruby>司令官<rt>しれいかん</rt></ruby>は、<ruby>中国<rt>ちゅうごく</rt></ruby>が<ruby>宇宙<rt>うちゅう</rt></ruby><ruby>空間<rt>くうかん</rt></ruby>での<ruby>人工衛星<rt>じんこうえいせい</rt></ruby>を<ruby>攻撃<rt>こうげき</rt></ruby>できる<ruby>新<rt>しん</rt></ruby><ruby>兵器<rt>へいき</rt></ruby>や、ミサイル<ruby>迎撃<rt>げいげき</rt></ruby><ruby>実験<rt>じっけん</rt></ruby>に<ruby>成功<rt>せいこう</rt></ruby>したと<ruby>確認<rt>かくにん</rt></ruby>した。",
+          "zh": "美國軍方司令官確認，中國成功進行了可在宇宙空間攻擊人造衛星的新武器及飛彈攔截實驗。"
+        },
+        {
+          "jp": "これに<ruby>対<rt>たい</rt></ruby>し、<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>国営<rt>こくえい</rt></ruby>メディアである『<ruby>環球時報<rt>かんきゅうじほう</rt></ruby>』は、この<ruby>報道<rt>ほうどう</rt></ruby>を「<ruby>国防費<rt>こくぼうひ</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすためのアメリカによる<ruby>誇大<rt>こだい</rt></ruby><ruby>宣伝<rt>せんでん</rt></ruby>だ」と<ruby>厳<rt>きび</rt></ruby>しく<ruby>批判<rt>ひはん</rt></ruby>した。",
+          "zh": "對此，中國國營媒體《環球時報》嚴厲批評此報導是「美國為了增加國防預算而進行的誇大宣傳」。"
+        },
+        {
+          "jp": "<ruby>専門家<rt>せんもんか</rt></ruby>は、<ruby>宇宙<rt>うちゅう</rt></ruby>が<ruby>新<rt>あら</rt></ruby>たな「<ruby>戦闘<rt>せんとう</rt></ruby><ruby>領域<rt>りょういき</rt></ruby>」になりつつあり、<ruby>米<rt>べい</rt></ruby><ruby>中<rt>ちゅう</rt></ruby><ruby>露<rt>ろ</rt></ruby>の<ruby>軍事<rt>ぐんじ</rt></ruby><ruby>競争<rt>きょうそう</rt></ruby>がますます<ruby>加速<rt>かそく</rt></ruby>していると<ruby>指摘<rt>してき</rt></ruby>している。",
+          "zh": "專家指出，宇宙正在成為新的「戰鬥領域」，美中俄三國的軍事競爭正日益加速。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "迎撃",
+          "reading": "げいげき",
+          "pos": "名詞・サ変動詞",
+          "meaning": "迎擊、攔截"
+        },
+        {
+          "word": "誇大宣伝",
+          "reading": "こだいせんでん",
+          "pos": "名詞",
+          "meaning": "誇大宣傳"
+        },
+        {
+          "word": "国防費",
+          "reading": "こくぼうひ",
+          "pos": "名詞",
+          "meaning": "國防費"
+        },
+        {
+          "word": "対立",
+          "reading": "たいりつ",
+          "pos": "名詞・サ変動詞",
+          "meaning": "對立"
+        },
+        {
+          "word": "加速",
+          "reading": "かそく",
+          "pos": "名詞・サ変動詞",
+          "meaning": "加速"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜をめぐり / 〜をめぐって",
+          "connection": "名詞 + をめぐり",
+          "meaning": "圍繞著……、針對……（某問題）",
+          "explanation": "表示以某個問題或事件為中心，展開議論或產生對立、爭論。",
+          "example": "その事件（じけん）をめぐり、様々な意見（いけん）が出ている。"
+        },
+        {
+          "pattern": "〜つつある",
+          "connection": "動詞連用形（ます形） + つつある",
+          "meaning": "正在……、逐漸……",
+          "explanation": "表示某種狀態或變化正在持續進行中，多用於書面語或新聞報導。",
+          "example": "地球温暖化（ちきゅうおんだんか）の問題は深刻化（しんこくか）しつつある。"
+        },
+        {
+          "pattern": "〜に対して",
+          "connection": "名詞 + に対して",
+          "meaning": "對於……、相對於……",
+          "explanation": "表示針對某個對象或情況做出反應、對立或對比。",
+          "example": "彼の意見（いけん）に対して、全員が反対（はんたい）した。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "環球時報如何評價美國關於中國宇宙武器實驗的報導？",
+          "options": [
+            "認為是完全真實且必須防範的威脅",
+            "認為是美國為了增加國防預算而進行的誇大宣傳",
+            "認為是聯合國發布的官方調查報告",
+            "認為是俄羅斯策劃的假新聞"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文第二段所述，中國的《環球時報》將該報導批評為「國防費を増やすためのアメリカによる誇大宣伝だ」（美國為了增加國防預算而進行的誇大宣傳）。"
+        },
+        {
+          "question": "文中所提到的「戦闘領域」正逐漸擴大到哪一個空間？",
+          "options": [
+            "深海領域",
+            "網路空間",
+            "宇宙空間",
+            "極地地區"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文第一段與第三段，討論的主題皆環繞著「宇宙空間」（うちゅうくうかん）的軍事實驗與競爭。"
+        },
+        {
+          "question": "文法「〜つつある」的正確解釋為何？",
+          "options": [
+            "過去曾經發生的習慣",
+            "表示命令與禁止",
+            "表示狀態正在持續變化中",
+            "表示強烈的個人願望"
+          ],
+          "correctIndex": 2,
+          "explanation": "「〜つつある」表示某種變化或動作「正在進行中、逐漸成形」，常譯為「正在……」。"
+        }
+      ]
+    }
+  ]
 }
