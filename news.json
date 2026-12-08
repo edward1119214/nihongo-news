@@ -1,6 +1,366 @@
 {
-  "updatedAt": "2026-12-08T13:16:31.330Z",
+  "updatedAt": "2026-12-08T18:59:46.866Z",
   "articles": [
+    {
+      "id": "nhk-20261208-M00_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wVjZGb21sV3U2dURmRU1URjhpQzR2Y2VBdG1SUkdMbG02R09pX3hMS2RiZFVFc0w5U2ZINTZYX1JucmItMHltMHlsb3pGVDVkNXpURVNVRU85ZHk3dzZONEFXLUFuOU1HTnNMOEdvUnNQNGNDbG9SNDUtY0M2c3M?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "經濟",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>新<rt>新</rt></ruby>しい<ruby>夜行<rt>やこう</rt></ruby><ruby>特急<rt>とっきゅう</rt></ruby><ruby>列車<rt>れっしゃ</rt></ruby>「ルナ・アズール」が<ruby>運行<rt>うんこう</rt></ruby><ruby>開始<rt>かいし</rt></ruby>",
+      "titleZh": "全新夜行特急列車「Luna Azur」將開始營運",
+      "summaryZh": "JR東日本宣佈將於2027年4月推出全新夜行特急列車「Luna Azur」（ルナ・アズール），行駛於東京品川與青森之間。全車皆為獨立包廂，票價從3萬1000日圓起。",
+      "paragraphs": [
+        {
+          "jp": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>品川<rt>しながわ</rt></ruby><ruby>駅<rt>えき</rt></ruby>と<ruby>青森<rt>あおもり</rt></ruby><ruby>駅<rt>えき</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ<ruby>新<rt>あたら</rt></ruby>しい<ruby>夜行<rt>やこう</rt></ruby><ruby>特急<rt>とっきゅう</rt></ruby><ruby>列車<rt>れっしゃ</rt></ruby>「ルナ・アズール」を、2027<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>から<ruby>運行<rt>うんこう</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+          "zh": "JR東日本發表，將從2027年4月16日起營運連結品川站與青森站的全新夜行特急列車「Luna Azur」。"
+        },
+        {
+          "jp": "この<ruby>列車<rt>れっしゃ</rt></ruby>は<ruby>全席<rt>ぜんせき</rt></ruby><ruby>個室<rt>こしつ</rt></ruby>となっており、プライベートな<ruby>空間<rt>くうかん</rt></ruby>で<ruby>快適<rt>かいてき</rt></ruby>な<ruby>旅<rt>たび</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむことができます。<ruby>料金<rt>りょうきん</rt></ruby>は3<ruby>万<rt>まん</rt></ruby>1000<ruby>円<rt>えん</rt></ruby>からです。",
+          "zh": "這列火車全席皆為獨立包廂，乘客可以在私密空間中享受舒適的旅行。票價從3萬1000日圓起。"
+        },
+        {
+          "jp": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>減少<rt>げんしょう</rt></ruby>していた<ruby>夜行<rt>やこう</rt></ruby><ruby>列車<rt>れっしゃ</rt></ruby>ですが、<ruby>新<rt>あたら</rt></ruby>しいスタイルでの<ruby>復活<rt>ふっかつ</rt></ruby>として、<>多<rt>おお</rt></ruby>くの<ruby>旅行<rt>りょこう</rt></ruby><ruby>客<rt>きゃく</rt></ruby>から<ruby>期待<rt>きたい</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+          "zh": "近年來逐漸減少的夜行列車，這次以全新風格復活，受到了許多旅客的期待。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "夜行列車",
+          "reading": "やこうれっしゃ",
+          "pos": "名詞",
+          "meaning": "夜車、夜行火車"
+        },
+        {
+          "word": "運行開始",
+          "reading": "うんこうかいし",
+          "pos": "名詞/動詞",
+          "meaning": "開始營運、開通"
+        },
+        {
+          "word": "全席個室",
+          "reading": "ぜんせきこしつ",
+          "pos": "名詞",
+          "meaning": "全席包廂、座位全部都是獨立房間"
+        },
+        {
+          "word": "快適",
+          "reading": "かいてき",
+          "pos": "形容動詞",
+          "meaning": "舒適、愉快"
+        },
+        {
+          "word": "発表",
+          "reading": "はっぴょう",
+          "pos": "名詞/動詞",
+          "meaning": "發表、公佈"
+        },
+        {
+          "word": "復活",
+          "reading": "ふっかつ",
+          "pos": "名詞/動詞",
+          "meaning": "復活、重新登場"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜から（理由・起点）",
+          "connection": "名詞 / 動詞普通形 ＋ から",
+          "meaning": "從…… / 因為……",
+          "explanation": "在此用於表示價格的起算點（從3萬1000日圓起）。",
+          "example": "料金は3万1000円からです。"
+        },
+        {
+          "pattern": "〜てから / して（て形連接）",
+          "connection": "動詞て形 ＋ ...",
+          "meaning": "……之後 / 而且（表示動作的連續）",
+          "explanation": "用於連接兩個以上的動作或狀態。",
+          "example": "列車に乗ってから、ゆっくり休むことができます。"
+        },
+        {
+          "pattern": "〜ことができる",
+          "connection": "動詞原形 ＋ ことができる",
+          "meaning": "能夠……、可以……",
+          "explanation": "用來表達能力或許可，表示某事是可能的。",
+          "example": "快適な旅を楽しむことができます。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「ルナ・アズール」はどこからどこまで運行しますか？",
+          "options": [
+            "東京駅から大阪駅まで",
+            "品川駅から青森駅まで",
+            "新宿駅から札幌駅まで",
+            "上野駅から仙台駅まで"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段，該列車是連結「品川駅」與「青森駅」的夜行特急列車。"
+        },
+        {
+          "question": "這班列車的座位有什麼特點？",
+          "options": [
+            "全席都是自由座",
+            "全部都是臥鋪且是大通鋪",
+            "全席都是獨立包廂",
+            "只有頭等艙是個室"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第二段內容「この列車は全席個室となっており」，可知全車皆為獨立包廂。"
+        },
+        {
+          "question": "這班列車預計從何時開始營運？",
+          "options": [
+            "2026年4月",
+            "2026年12月",
+            "2027年4月",
+            "2028年4月"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章中提到「2027年4月16日から運行する」，因此是2027年4月。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261208-mRnP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHZaVmExMkZudDJBQk9yd3hpdVJJa1FqZU1LeGlzWlUxQVpHUzFEa1BoZkF1Wk5ISFRNaS1ad3RJclB6S3F6eUlFQ3hTYlNWWW0zMTZXMHpSVkVLS1Y4YVhVRVN0d0hjUXJndzV0dGZBR3hGSE9ESnVWb0tZSmZoQnBoOGNubk16eDlNdg?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "國際",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>極右<rt>きょくう</rt></ruby>「<ruby>AfD<rt>エーエフディー</rt></ruby>」の<ruby>議員<rt>ぎいん</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてドイツ<ruby>東部<rt>とうぶ</rt></ruby>の<ruby>州首相<rt>しゅうしゅしょう</rt></ruby>に<ruby>選出<rt>せんしゅつ</rt></ruby>",
+      "titleZh": "極右翼「AfD」議員首次當選德國東部邦總理",
+      "summaryZh": "德國東部邦議會首次選出極右翼政黨「另類選擇黨」（AfD）的成員擔任邦總理。這是二戰後德國首次出現極右翼政權，引發外界對移民政策與社會差別意識升高的擔憂，也對現任梅爾茨總理造成打擊。",
+      "paragraphs": [
+        {
+          "jp": "ドイツの<ruby>東部<rt>とうぶ</rt></ruby>の<ruby>州議会<rt>しゅうぎかい</rt></ruby>で<ruby>投票<rt>とうひょう</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われ、<ruby>極右<rt>きょくう</rt></ruby>政党である「AfD」の<ruby>議員<rt>ぎいん</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めて<ruby>州首相<rt>しゅうしゅしょう</rt></ruby>に<ruby>選出<rt>せんしゅつ</rt></ruby>されました。",
+          "zh": "德國東部邦議會舉行投票，極右翼政黨「AfD」的議員首次當選為邦總理。"
+        },
+        {
+          "jp": "これは<ruby>戦後<rt>せんご</rt></ruby>のドイツにおいて、<ruby>初<rt>はじ</rt></ruby>めての「<ruby>極右<rt>きょくう</rt></ruby>の<ruby>州政権<rt>しゅうせいけん</rt></ruby>」の<ruby>誕生<rt>たんじょう</rt></ruby>となります。2<ruby>度目<rt>どめ</rt></ruby>の<ruby>投票<rt>とうひょう</rt></ruby>で<ruby>過半数<rt>かはんすう</rt></ruby>を<ruby>獲得<rt>かくとく</rt></ruby>しての<ruby>選出<rt>せんしゅつ</rt></ruby>でした。",
+          "zh": "這是戰後德國首次誕生「極右翼邦政權」。該議員是在第二輪投票中獲得過半數選票而當選的。"
+        },
+        {
+          "jp": "この<ruby>結果<rt>けっか</rt></ruby>はメルツ<ruby>首相<rt>しゅしょう</rt></ruby>にとって<ruby>大<rt>おお</rt></ruby>きな<ruby>打撃<rt>だげき</rt></ruby>となります。また、<ruby>移民<rt>いみん</rt></ruby>からは「この<ruby>地<rt>ち</rt></ruby>を<ruby>離<rt>はな</rt></ruby>れる」といった<ruby>不安<rt>ふあん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>も<ruby>聞<rt>き</rt></ruby>かれ、<ruby>差別<rt>さべつ</rt></ruby>の<ruby>高<rt>たか</rt></ruby>まりを<ruby>警戒<rt>けいかい</rt></ruby>する<ruby>動<rt>うご</rt></ruby>きが<ruby>強<rt>つよ</rt></ruby>まっています。",
+          "zh": "這項結果對梅爾茨總理來說是一大打擊。此外，移民中也傳出「要離開這片土地」等不安的聲音，警惕歧視意識升高的動向正在增強。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "極右",
+          "reading": "きょくう",
+          "pos": "名詞",
+          "meaning": "極右翼"
+        },
+        {
+          "word": "州首相",
+          "reading": "しゅうしゅしょう",
+          "pos": "名詞",
+          "meaning": "邦總理 / 州長"
+        },
+        {
+          "word": "選出",
+          "reading": "せんしゅつ",
+          "pos": "名詞・動詞",
+          "meaning": "選出"
+        },
+        {
+          "word": "打撃",
+          "reading": "だげき",
+          "pos": "名詞",
+          "meaning": "打擊、重創"
+        },
+        {
+          "word": "過半数",
+          "reading": "かはんすう",
+          "pos": "名詞",
+          "meaning": "過半數"
+        },
+        {
+          "word": "警戒",
+          "reading": "けいかい",
+          "pos": "名詞・動詞",
+          "meaning": "警戒、防範"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜において",
+          "connection": "名詞 ＋ において",
+          "meaning": "在…中、於…（表示時間或空間的範圍）",
+          "explanation": "用於正式場合或書面語，表示某個事件、情況發生或存在的場所、領域或時代。",
+          "example": "戦後(せんご)のドイツにおいて、初めての極右政権が誕生した。"
+        },
+        {
+          "pattern": "〜として / 初めての〜",
+          "connection": "名詞 ＋ として",
+          "meaning": "作為… / 首次的…",
+          "explanation": "表示身分、資格，或修飾前所未有的狀態。",
+          "example": "ドイツ東部の州議会で、初めての極右州首相が選出された。"
+        },
+        {
+          "pattern": "〜といった",
+          "connection": "名詞 ＋ といった ＋ 名詞",
+          "meaning": "像是…的（舉例說明）",
+          "explanation": "用於列舉具體的事例，帶有「例如…之類的」的意思。",
+          "example": "移民からは「この地を離れる」といった不安の声が聞かれる。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "這次德國東部發生了什麼歷史性的政治事件？",
+          "options": [
+            "梅爾茨總理宣布辭職",
+            "首次選出極右翼政黨的邦總理",
+            "德國決定完全禁止移民入境",
+            "東部各州投票決定獨立"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章內容，德國東部邦議會首次選出極右翼政黨「AfD」的議員擔任邦總理，這是戰後德國首次誕生極右翼邦政權。"
+        },
+        {
+          "question": "該名極右翼議員是在何時當選的？",
+          "options": [
+            "第一次投票時全票通過",
+            "沒有經過投票直接指派",
+            "在第二輪投票中獲得過半數當選",
+            "在國會大選中獲勝"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章內明確指出：「2度目の投票で過半数を獲得しての選出でした。」（是在第二輪投票中獲得過半數選票而當選的。）"
+        },
+        {
+          "question": "這起事件帶來了什麼樣的社會反應？",
+          "options": [
+            "經濟大幅成長，大家非常高興",
+            "移民感到不安並擔憂差別意識升高",
+            "所有民眾都支持這個新政權",
+            "沒有人關注這場選舉"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章最後提到，移民產生了「想離開這塊土地」的不安感，且社會上對於差別意識升高的警戒也正在增強。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261208-SGM_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CNllNMjFVZjZZZ3p0N05ULWpteTd5WTBuenQtRDZjQ3NEQ0htNGhtUDZPaXVVU2tZNFItY2FnUG41c2lVaFZvTVdBa0d5N0VjbkpETzFRd05rM2pIRVhpT1RpNzVYdEZLTl9nSWt2M3RnOTY5N3dGc2UzX3RfZHc?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "科技",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "USBメモリを「<ruby>手編</ruby><rt>てあ</rt></ruby>み」した<ruby>猛者</ruby><rt>もさ</rt></ruby>、<ruby>現</ruby><rt>あらわ</rt></ruby>る。<ruby>容量</ruby><rt>ようりょう</rt></ruby>はまさかの32バイト",
+      "titleZh": "用「手織」製作USB隨身碟的高手出現，容量竟然只有32位元組",
+      "summaryZh": "日本出現了一位神人，竟然用毛線「手織」出一個可以使用的USB隨身碟。雖然外觀非常特別，但它的記憶體容量卻少得驚人，只有32位元組。",
+      "paragraphs": [
+        {
+          "jp": "インターネット<ruby>上</ruby><rt>じょう</rt></ruby>で、<ruby>毛糸</ruby><rt>けいと</rt></ruby>を使ってUSBメモリを「<ruby>手編</ruby><rt>てあ</rt></ruby>み」したという<ruby>人</ruby><rt>ひと</rt></ruby>の<ruby>話</ruby><rt>はなし</rt></ruby>が<ruby>話題</ruby><rt>わだい</rt></ruby>になっています。<ruby>本当</ruby><rt>ほんとう</rt></ruby>に<ruby>動</ruby><rt>うご</rt></ruby>くのかと、多くの人が<ruby>驚</ruby><rt>おどろ</rt></ruby>きました。",
+          "zh": "網路上流傳著一個話題，有人用毛線「手織」了一個USB隨身碟。大家都很驚訝它居然真的能運作。"
+        },
+        {
+          "jp": "この<ruby>手作</ruby><rt>てづく</rt></ruby>りのUSBメモリは、<ruby>見</ruby><rt>み</rt></ruby>た<ruby>目</ruby><rt>め</rt></ruby>はただの<ruby>小</ruby><rt>ちい</rt></ruby>さなニットの<ruby>飾</ruby><rt>かざ</rt></ruby>りのようですが、パソコンに<ruby>接続</ruby><rt>せつぞく</rt></ruby>して<ruby>使</ruby><rt>つか</rt></ruby>うことができます。",
+          "zh": "這個手作的USB隨身碟外表看起來就像一個小針織裝飾品，但其實它可以連接電腦使用。"
+        },
+        {
+          "jp": "しかし、その<ruby>容量</ruby><rt>ようりょう</rt></ruby>は<ruby>現在</ruby><rt>げんざい</rt></ruby>の<ruby>標準</ruby><rt>ひょうじゅん</rt></ruby>からすると<ruby>非常</ruby><rt>ひじょう</rt></ruby>に<ruby>少</ruby><rt>すく</rt></ruby>なく、わずか32バイトしかありません。ファイルひとつ<ruby>保存</ruby><rt>ほぞん</rt></ruby>するのも<ruby>難</ruby><rt>むずか</rt></ruby>しい<ruby>容量</ruby><rt>ようりょう</rt></ruby>です。",
+          "zh": "然而，以現在的標準來看，它的容量非常少，只有32位元組。這個容量連保存一個檔案都很困難。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "猛者",
+          "reading": "もさ",
+          "pos": "名詞",
+          "meaning": "高手、勇士、狠角色"
+        },
+        {
+          "word": "容量",
+          "reading": "ようりょう",
+          "pos": "名詞",
+          "meaning": "容量（記憶體等）"
+        },
+        {
+          "word": "毛糸",
+          "reading": "けいと",
+          "pos": "名詞",
+          "meaning": "毛線"
+        },
+        {
+          "word": "接続",
+          "reading": "せつぞく",
+          "pos": "名詞・動詞",
+          "meaning": "連接、連結"
+        },
+        {
+          "word": "保存",
+          "reading": "ほぞん",
+          "pos": "名詞・動詞",
+          "meaning": "保存、儲存"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "～を使って",
+          "connection": "名詞 + を使って",
+          "meaning": "使用～、藉由～",
+          "explanation": "表示進行某個動作時所使用的工具或材料。",
+          "example": "毛糸を使ってセーターを編みます。"
+        },
+        {
+          "pattern": "～からすると",
+          "connection": "名詞 + からすると",
+          "meaning": "從～來看、根據～來看",
+          "explanation": "根據某個立場或標準來進行判斷。",
+          "example": "現在の基準からすると、この容量は小さすぎます。"
+        },
+        {
+          "pattern": "～という",
+          "connection": "普通形 + という",
+          "explanation": "用於傳達聽到的傳聞或內容。",
+          "meaning": "聽說～、～這件事",
+          "example": "彼が会社を辞めるという話を聞きました。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "この手作りのUSBメモリの最大の特徴は何ですか？",
+          "options": [
+            "容量が非常に大きいこと",
+            "毛糸で手編みで作られていること",
+            "パソコンに接続できないこと",
+            "市販の最新製品であること"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章中提到，這是用毛線「手編み」（手織）製作的USB隨身碟，這也是它引起話題的最大特色。"
+        },
+        {
+          "question": "このUSBメモリの容量はどれくらいですか？",
+          "options": [
+            "32ギガバイト",
+            "32メガバイト",
+            "32バイト",
+            "32キロバイト"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章最後明確指出，容量是「まさかの32バイト」（竟然只有32位元組）。"
+        },
+        {
+          "question": "文章の内容について正しいものはどれですか？",
+          "options": [
+            "パソコンに接続して使うことができる。",
+            "たくさんのファイルを保存できる。",
+            "現在はもう使われていない技術である。",
+            "プロの工場で大量生産された。"
+          ],
+          "correctIndex": 0,
+          "explanation": "第二段提到「パソコンに接続して使うことができます」（可以連接電腦使用），因此選項1正確。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261208-bU0_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2UUJFWEhvTVNXeTRZeFZkeEJrNGhvVkZrcEthc3RFTzJkaHFxWjczbXE5d2ZUaC1SVFJzV2Q1ZTdwQjhxQ2ZuQXlvOW5wWFlIRzB1RlZzdkhOZ29tVEI3VzJpYi1vVkY3OGIyVTVOblZyOW1STDNnUHp4bWpjZmM?oc=5",
