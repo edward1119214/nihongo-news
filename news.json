@@ -1,6 +1,726 @@
 {
-  "updatedAt": "2026-12-08T18:59:46.866Z",
+  "updatedAt": "2026-12-09T01:18:16.394Z",
   "articles": [
+    {
+      "id": "nhk-20261208-MGs_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sV1dvNlJzYXJrdVJ4c0R6anBBUGN1ZXh6TjVTckVCblM3ZUNwSm14ZmVWeHpXaXBHcGRDNTRlcXFsVWpheEp3R1NoUDNXcFpvNlVRQTZJQ1NOa3QwV3g1MzJ3Z2xONWhVWEd0ako0X3gwTGhJTm5RQm8tRWNTd0k?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>金庫<rt>きんこ</rt></ruby>の<ruby>鈴木<rt>すずき</rt></ruby>さん、<ruby>強豪<rt>きょうごう</rt></ruby>パリSG<ruby>戦<rt>せん</rt></ruby>で<ruby>大活躍<rt>だいかつやく</rt></ruby>！<ruby>惜<rt>お</rt></ruby>しくも<ruby>失点<rt>しってん</rt></ruby>しドロー",
+      "titleZh": "日本門將鈴木彩艷在對陣強敵巴黎聖日耳曼時表現出色！可惜失球而戰成平局",
+      "summaryZh": "效力於阿斯頓維拉的日本代表門將鈴木彩艷，在歐洲冠軍聯賽中對戰強敵巴黎聖日耳曼。雖然在比賽即將結束前失守，錯失了完封對手的機會，但整場比賽表現搶眼，最終雙方以 1 比 1 言和。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>欧州<rt>おうしゅう</rt></ruby>チャンピオンズリーグの<ruby>試合<rt>しあい</rt></ruby>で、アストン・ビラの<ruby>日本代表<rt>にほんだいひょう</rt></ruby>GK<ruby>鈴木<rt>すずき</rt></ruby><ruby>彩<rt>さや</rt></ruby>艶がパリSGと<ruby>対戦<rt>たいせん</rt></ruby>しました。",
+          "zh": "在歐洲冠軍聯賽的比賽中，阿斯頓維拉的日本代表門將鈴木彩艷與巴黎聖日耳曼進行了對決。"
+        },
+        {
+          "jp": "<ruby>鈴木<rt>すずき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>好<rt>こう</rt></ruby>セーブを<ruby>連発<rt>れんぱつ</rt></ruby>し、<ruby>完封<rt>かんふう</rt></ruby>（<ruby>無失点<rt>むしってん</rt></ruby>）まであとすこしのところまで<ruby>迫<rt>せま</rt></ruby>りました。",
+          "zh": "鈴木選手連續撲救成功，距離完封（無失分）僅差一步之遙。"
+        },
+        {
+          "jp": "しかし、<ruby>最後<rt>さいご</rt></ruby>に<ruby>唯一<rt>ゆいいつ</rt></ruby>のシュートを<ruby>決<rt>き</rt></ruby>められてしまい、<ruby>試合<rt>しあい</rt></ruby>は１対１のドローに<ruby>終<rt>お</rt></ruby>わりました。",
+          "zh": "然而，在最後關頭被對手攻入了全場唯一的一次射門，比賽最終以 1 比 1 平手收場。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "失点",
+          "reading": "しってん",
+          "pos": "名詞 / 動詞",
+          "meaning": "失分、丟球"
+        },
+        {
+          "word": "完封",
+          "reading": "かんふう",
+          "pos": "名詞 / 動詞",
+          "meaning": "完封（讓對手得0分）"
+        },
+        {
+          "word": "対戦",
+          "reading": "たいせん",
+          "pos": "名詞 / 動詞",
+          "meaning": "對戰、比賽"
+        },
+        {
+          "word": "好セーブ",
+          "reading": "こうせーぶ",
+          "pos": "名詞",
+          "meaning": "精彩撲救"
+        },
+        {
+          "word": "唯一",
+          "reading": "ゆいいつ",
+          "pos": "名詞 / 形容動詞",
+          "meaning": "唯一"
+        },
+        {
+          "word": "引分ける",
+          "reading": "ひきわけずる",
+          "pos": "動詞",
+          "meaning": "打平、平局（新聞常用「ドロー」）"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜まで",
+          "connection": "名詞 + まで / 動詞辭書形 + の + まで",
+          "meaning": "直到……、甚至……",
+          "explanation": "表示達到某個極限或程度。",
+          "example": "完封まであとすこしのところまで迫りました。"
+        },
+        {
+          "pattern": "〜てしまう",
+          "connection": "動詞て形 + しまう",
+          "meaning": "不小心……、完全……",
+          "explanation": "表示動作的完成，或帶有遺憾、惋惜的語氣。",
+          "example": "唯一のシュートを決められてしまいました。"
+        },
+        {
+          "pattern": "〜として",
+          "connection": "名詞 + として",
+          "meaning": "作為……、以……身分",
+          "explanation": "表示立場、資格或身分。",
+          "example": "日本代表GKとして試合に出場しました。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "鈴木彩艷在這場比賽中的表現如何？",
+          "options": [
+            "整場比賽都沒有上場",
+            "完封了對手，獲得勝利",
+            "表現出色，但可惜在最後失球戰平",
+            "失了很多分，球隊大敗"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章內容，鈴木彩艷本場比賽表現極佳，距離完封僅一步之遙，但最終因失掉唯一的一球而以 1 比 1 平局收場。"
+        },
+        {
+          "question": "文章中「完封」的意思是什麼？",
+          "options": [
+            "進很多球",
+            "讓對手得零分（無失分）",
+            "比賽延期",
+            "球隊獲得冠軍"
+          ],
+          "correctIndex": 1,
+          "explanation": "在體育用語中，「完封」是指讓對手在整場比賽中無法取得任何分數（無失點）。"
+        },
+        {
+          "question": "這場比賽最後的結果是什麼？",
+          "options": [
+            "1對1平手（ドロー）",
+            "巴黎聖日耳曼獲勝",
+            "阿斯頓維拉大勝",
+            "比賽因雨取消"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章最後提到「試合は１対１のドローに終わりました」，即比賽以 1 比 1 平手結束。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261208-akE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NDNpRHBJZDJudWMxZjlvMkd4TE1kb0RwR0FLYTl4ZUE1b042ZFVtX1RKMno4b0hYbTZGNnZzQXQ4dm1NWnU2UTI3RDJYMFZscnA4ODZyOXJaWUdLMWV2STI5Wl9WbkZsRWhwWTNGeDNkY0JmUzlMRzNuaGU0QjA?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "經濟",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "アメリカ<ruby>司法省<rt>しほうしょう</rt></ruby>、エヌビディアの<ruby>半導体<rt>はんどうたい</rt></ruby><ruby>密輸<rt>みつゆ</rt></ruby>で<ruby>中国<rt>ちゅうごく</rt></ruby><ruby>国籍<rt>こくせき</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>を<ruby>起訴<rt>きそ</rt></ruby>",
+      "titleZh": "美國司法部以走私輝達半導體為由 起訴中國籍男子",
+      "summaryZh": "美國司法部近日起訴了一名涉嫌違法走私輝達（NVIDIA）高效能半導體至中國的中國籍男子。調查顯示，相關企業的多名幹部可能與中國情報機構或工作人員有關聯，引發美國政府高度關注與調查。",
+      "paragraphs": [
+        {
+          "jp": "アメリカの<ruby>司法省<rt>しほうしょう</rt></ruby>は、アメリカの<ruby>企業<rt>きぎょう</rt></ruby>であるエヌビディアの<ruby>高度<rt>こうど</rt></ruby>な<ruby>半導体<rt>はんどうたい</rt></ruby>を<ruby>不正<rt>ふせい</rt></ruby>に<ruby>密輸<rt>みつゆ</rt></ruby>したとして、<ruby>中国<rt>ちゅうごく</rt></ruby><ruby>国籍<rt>こくせき</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>を<ruby>起訴<rt>きそ</rt></ruby>しました。この<ruby>事件<rt>じけん</rt></ruby>は、<ruby>国家<rt>こっか</rt></ruby>の<ruby>安全保障<rt>あんぜんほしょう</rt></ruby>にかかわる<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>問題<rt>もんだい</rt></ruby>として<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
+          "zh": "美國司法部以非法走私美國企業輝達的高階半導體為由，起訴了一名中國籍男子。此事件作為關乎國家安全的重大問題，正受到高度關注。"
+        },
+        {
+          "jp": "また、<ruby>関係<rt>かんけい</rt></ruby>する<ruby>企業<rt>きぎょう</rt></ruby>「メガスピード」の<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>幹部<rt>かんぶ</rt></ruby>が、<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>当局<rt>とうきょく</rt></ruby>や<ruby>情報<rt>じょうほう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>と<ruby>接触<rt>せっしょく</rt></ruby>していた<ruby>疑<rt>うたが</rt></ruby>いがあることも<ruby>報<rt>ほう</rt></ruby>じられています。",
+          "zh": "此外，報導也指出，相關企業「Mega Speed」的多名幹部涉嫌與中國當局或情報機構進行接觸。"
+        },
+        {
+          "jp": "これらの<ruby>幹部<rt>かんぶ</rt></ruby>が<ruby>工作員<rt>こうさくいん</rt></ruby>であった<ruby>可能性<rt>かのうせい</rt></ruby>も<ruby>浮上<rt>ふじょう</rt></ruby>しており、アメリカ<ruby>政府<rt>せいふ</rt></ruby>は<ruby>引<rt>ひ</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>き<ruby>厳<rt>き厳</rt></ruby>しく<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
+          "zh": "這些幹部具有工作人員（特工）可能性的說法也浮出檯面，美國政府正持續展開嚴格調查。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "司法省",
+          "reading": "しほうしょう",
+          "pos": "名詞",
+          "meaning": "司法部"
+        },
+        {
+          "word": "密輸",
+          "reading": "みつゆ",
+          "pos": "名詞・動詞",
+          "meaning": "走私"
+        },
+        {
+          "word": "起訴",
+          "reading": "きそ",
+          "pos": "名詞・動詞",
+          "meaning": "起訴"
+        },
+        {
+          "word": "幹部",
+          "reading": "かんぶ",
+          "pos": "名詞",
+          "meaning": "幹部、高層"
+        },
+        {
+          "word": "接触",
+          "reading": "せっしょく",
+          "pos": "名詞・動詞",
+          "meaning": "接觸"
+        },
+        {
+          "word": "安全保障",
+          "reading": "あんぜんほしょう",
+          "pos": "名詞",
+          "meaning": "安全保障"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "～として",
+          "connection": "名詞 ＋ として",
+          "meaning": "作為……、以……身分",
+          "explanation": "表示資格、身分或立場。",
+          "example": "この事件は国家の安全保障にかかわる重要な問題として注目されている。"
+        },
+        {
+          "pattern": "～にかかわる",
+          "connection": "名詞 ＋ にかかわる",
+          "meaning": "關係到、牽涉到",
+          "explanation": "表示對某事物有重大影響或有密切關係。",
+          "example": "これは会社の信用にかかわる重大なミスだ。"
+        },
+        {
+          "pattern": "～ぬき / ぬきで",
+          "connection": "名詞 ＋ ぬきで",
+          "meaning": "省去……、不包含……",
+          "explanation": "表示把原本應有的事物去除或省去不談。",
+          "example": "冗談ぬきで、この問題は真剣に考えなければならない。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "アメリカ司法省が中国籍の男を起訴した理由は何ですか？",
+          "options": [
+            "会社の機密情報を盗んだから",
+            "エヌビディアの半導体を密輸したから",
+            "アメリカで不法滞在していたから",
+            "情報機関の工作員だったから"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段開頭「エヌビディアの高度な半導体を不正に密輸したとして、中国国籍の男を起訴しました」，可知原因是走私輝達的半導體。"
+        },
+        {
+          "question": "文章中提到「メガスピード」の複数幹部について、どのような疑いがありますか？",
+          "options": [
+            "アメリカから不当に資金を借りていた",
+            "会社の利益を隠蔽していた",
+            "中国の当局や情報機関と接触していた",
+            "半導体の価格を操作していた"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第二段「複数の幹部が、中国の当局や情報機関と接触していた疑いがある」，可知他們涉嫌與中國當局或情報機構接觸。"
+        },
+        {
+          "question": "本文的主題最適合歸類在哪一個領域？",
+          "options": [
+            "體育",
+            "文化",
+            "經濟",
+            "娛樂"
+          ],
+          "correctIndex": 2,
+          "explanation": "新聞內容涉及半導體企業、跨國貿易與美國司法調查，最適合歸類於「經濟」或科技經貿相關領域。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261208-VVE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoWGFwUlN3aGdLTDhMbmdIZm90djJrbDJreTRScUlaOTB4QXVxVkR1VGZzWjZHejI0eXk2aDdaYXdDU2I2VGcwM1dubF9lLWIzWkU0TjMzQ2tFcHRiakpiUEFEcHo1UQ?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>福岡県議会<rt>ふくおかけんぎかい</rt></ruby>の<ruby>海外<rt>かいがい</rt></ruby><ruby>視察<rt>しさつ</rt></ruby>で<ruby>不正<rt>ふせい</rt></ruby><ruby>支出<rt>ししゅつ</rt></ruby>、<ruby>契約<rt>けいやく</rt></ruby>の<ruby>日付<rt>ひづけ</rt></ruby>を<ruby>偽<rt>いつわ</rt></ruby>る<ruby>手法<rt>しゅほう</rt></ruby>が<ruby>常態化<rt>じょうたいか</rt></ruby>",
+      "titleZh": "福岡縣議會海外視察爆發違法支出，偽造合約日期的手法已成常態",
+      "summaryZh": "本文報導福岡縣議會議員在進行海外視察時，被揭發存在不正當的經費支出。不僅在視察結束後才與旅行業者追加契約金額，還習慣將契約簽署日期偽裝成視察前的日期，引發社會高度關注與批判。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>福岡県議会<rt>ふくおかけんぎかい</rt></ruby>の<ruby>海外<rt>かいがい</rt></ruby><ruby>視察<rt>しさつ</rt></ruby>をめぐり、<ruby>多額<rt>たがく</rt></ruby>の<ruby>不正<rt>ふせい</rt></ruby><ruby>支出<rt>ししゅつ</rt></ruby>があったことが<ruby>分<rt>わ</rt></ruby>かりました。<ruby>視察<rt>しさつ</rt></ruby>のあとで<ruby>旅行<rt>りょこう</rt></ruby><ruby>業者<rt>ぎょうしゃ</rt></ruby>と<ruby>金額<rt>きんがく</rt></ruby>を<ruby>増額<rt>ぞうがく</rt></ruby>する<ruby>契約<rt>けいやく</rt></ruby>を<ruby>結<rt>むす</rt></ruby>んでいました。",
+          "zh": "關於福岡縣議會的海外視察，被發現有巨額的不正當支出。他們在視察結束後，才與旅行業者簽署追加金額的合約。"
+        },
+        {
+          "jp": "さらに、<ruby>契約書<rt>けいやくしょ</rt></ruby>の<ruby>締結<rt>ていけつ</rt></ruby><ruby>日<rt>び</rt></ruby>を<ruby>実際<rt>じっさい</rt></ruby>の<ruby>視察<rt>しさつ</rt></ruby><ruby>前<rt>まえ</rt></ruby>であるかのように<ruby>偽<rt>いつわ</rt></ruby>るやり<ruby>方<rt>かた</rt></ruby>が、<ruby>常態化<rt>じょうたいか</rt></ruby>していたことも<ruby>判明<rt>はんめい</rt></ruby>しました。",
+          "zh": "此外，還查出把合約簽署日期偽裝成實際視察前的手法，已經成為常態。"
+        },
+        {
+          "jp": "この<ruby>問題<rt>もんだい</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、<ruby>税金<rt>ぜいきん</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>や<ruby>議員<rt>ぎいん</rt></ruby>の<ruby>倫理<rt>りんり</rt></ruby>が<ruby>厳<rt>きび</rt></ruby>しく<ruby>問<rt>と</rt></ruby>われており、<ruby>今後<rt>こんご</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>や<ruby>説明<rt>せつめい</rt></ruby>が<ruby>求<rt>もと</rt></ruby>められています。",
+          "zh": "針對這個問題，稅金的使用方式以及議員的倫理道德正受到嚴格質疑，各界要求未來必須進行徹底調查與說明。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "不正支出",
+          "reading": "ふせいししゅつ",
+          "pos": "名詞",
+          "meaning": "不正當支出、違法支出"
+        },
+        {
+          "word": "視察",
+          "reading": "しさつ",
+          "pos": "名詞・動詞",
+          "meaning": "視察、考察"
+        },
+        {
+          "word": "増額",
+          "reading": "ぞうがく",
+          "pos": "名詞・動詞",
+          "meaning": "增加金額"
+        },
+        {
+          "word": "偽る",
+          "reading": "いつわる",
+          "pos": "動詞",
+          "meaning": "欺騙、偽造、冒充"
+        },
+        {
+          "word": "常態化",
+          "reading": "じょうたいか",
+          "pos": "名詞・動詞",
+          "meaning": "常態化"
+        },
+        {
+          "word": "税金",
+          "reading": "ぜいきん",
+          "pos": "名詞",
+          "meaning": "稅金"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜をめぐり / 〜をめぐって",
+          "connection": "名詞 + をめぐり / をめぐって",
+          "meaning": "圍繞著……、針對……",
+          "explanation": "表示以某個問題或事件為中心，周圍展開議論、對立或發生相關情況。",
+          "example": "その法律の改正をめぐって、国会で激しい議論が行われた。"
+        },
+        {
+          "pattern": "〜たあとで",
+          "connection": "動詞「た形」 + あとで",
+          "meaning": "在……之後",
+          "explanation": "表示某個動作或事情完成之後，接著進行下一個動作。",
+          "example": "仕事が終わったあとで、映画を見に行きます。"
+        },
+        {
+          "pattern": "〜ように / 〜ような",
+          "connection": "動詞/名詞 + の + ように",
+          "meaning": "像……一樣、如同……",
+          "explanation": "用於比喻，或表示如同某種情況發生。",
+          "example": "彼はまるで何も知らなかったかのように振る舞った。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "福岡県議会の海外視察において、どのような問題が発覚しましたか。",
+          "options": [
+            "視察の中止を隠していた",
+            "不正な支出や契約日を偽る行為があった",
+            "旅行業者が勝手にキャンセルした",
+            "議員全員が海外移住を計画していた"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第一段與第二段指出，福岡縣議會爆發了海外視察的違法支出，且有事後追加契約並偽造簽署日期的常態化問題。"
+        },
+        {
+          "question": "文中の「偽る」の意味として正しいものはどれですか。",
+          "options": [
+            "誠實以對",
+            "公開發表",
+            "欺騙、偽造",
+            "正確計算"
+          ],
+          "correctIndex": 2,
+          "explanation": "「偽る（いつわる）」在此處是指隱瞞真相、欺騙或偽造日期。"
+        },
+        {
+          "question": "この記事の主題として最も適切なものはどれですか。",
+          "options": [
+            "旅行業者の新しいツアー企画について",
+            "福岡県の観光地を紹介する記事",
+            "議員の海外視察における不正支出問題",
+            "税金を減らすための新しい法律について"
+          ],
+          "correctIndex": 2,
+          "explanation": "本文主要報導福岡縣議會海外視察所涉及的不正當經費支出與偽造合約問題。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261208-WE0_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdndjT0lDWTFwWjVPcWRQS2lZWkpvc09WcWVFOG11SWIwbXpzX3lhY0RxX1NhU1o3STk1dVRvV05mVjR0a2Jlby1CdHRjSXN5YzFhUEJUSnowdHI3YTZCcmx6b0dIUTkwTkplOGRSdzV2UzUzV0JiZVNQMnd5MXM?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "國際",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "ドイツの<ruby>州<rt>しゅう</rt></ruby>で<ruby>極右<rt>きょくう</rt></ruby><ruby>政権<rt>せいけん</rt></ruby><ruby>誕生<rt>たんじょう</rt></ruby>、<ruby>第二次世界大戦後<rt>だいにじせかいたいせんご</rt></ruby><ruby>初<rt>はつ</rt></ruby>",
+      "titleZh": "德國各州誕生極右翼政權 二戰後歷史首次",
+      "summaryZh": "德國某州份誕生了自第二次世界大戰以來第一個極右翼政權。由於主要政黨未能整合成功，導致反移民的極右翼政黨成員被選為州長。此事件在當地引發了抗議活動，街頭出現示威，宣誓儀式甚至一度中斷，政壇與社會各界感到強烈震撼。",
+      "paragraphs": [
+        {
+          "jp": "ドイツの<ruby>州<rt>しゅう</rt></ruby>で<ruby>第二次世界大戦後<rt>だいにじせかいたいせんご</rt></ruby>はじめての<ruby>極右<rt>きょくう</rt></ruby><ruby>政権<rt>せいけん</rt></ruby>が<ruby>誕生<rt>たんじょう</rt></ruby>しました。これは<ruby>旧東独<rt>きゅうとうどく</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>での<ruby>出来事<rt>できごと</rt></ruby>です。",
+          "zh": "德國某州誕生了自第二次世界大戰以來的第一個極右翼政權。這是舊東德地區發生的事情。"
+        },
+        {
+          "jp": "主要<ruby>政党<rt>せいとう</rt></ruby>が<ruby>候補者<rt>こうほしゃ</rt></ruby>を<ruby>一本化<rt>いっぽんか</rt></ruby>することができず、<ruby>反移民<rt>はんいみん</rt></ruby>を<ruby>掲<rt>かか</rt></ruby>げる<ruby>極右政党<rt>きょくうせいとう</rt></ruby>から<ruby>州首相<rt>しゅうしゅしょう</rt></ruby>が<ruby>選出<rt>せんしゅつ</rt></ruby>されました。",
+          "zh": "主要政黨無法整合候選人，導致高舉反移民旗幟的極右翼政黨選出了州長。"
+        },
+        {
+          "jp": "この<ruby>事態<rt>じたい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けて、<ruby>街<rt>まち</rt></ruby>では<ruby>抗議<rt>こうぎ</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>が<ruby>相次<rt>あい次</rt></ruby>ぎました。<ruby>宣誓式<rt>せんせいしき</rt></ruby>が<ruby>一時<rt>いちじ</rt></ruby><ruby>中断<rt>ちゅうだん</rt></ruby>するなどのトラブルも<ruby>発生<rt>はっせい</rt></ruby>し、<ruby>大<rt>おお</rt></ruby>きな<ruby>転換点<rt>てんかんてん</rt></ruby>として<ruby>衝撃<rt>しょうげき</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がっています。",
+          "zh": "面對此一事態，街頭接連發生抗議活動。宣誓儀式甚至一度中斷，作為一個重大轉折點，衝擊正在擴大。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "極右",
+          "reading": "きょくう",
+          "pos": "名詞",
+          "meaning": "極右翼"
+        },
+        {
+          "word": "政権",
+          "reading": "せいけん",
+          "pos": "名詞",
+          "meaning": "政權"
+        },
+        {
+          "word": "誕生",
+          "reading": "たんじょう",
+          "pos": "名詞 / 動詞",
+          "meaning": "誕生"
+        },
+        {
+          "word": "抗議",
+          "reading": "こうぎ",
+          "pos": "名詞 / 動詞",
+          "meaning": "抗議"
+        },
+        {
+          "word": "中断",
+          "reading": "ちゅうだん",
+          "pos": "名詞 / 動詞",
+          "meaning": "中斷"
+        },
+        {
+          "word": "衝撃",
+          "reading": "しょうげき",
+          "pos": "名詞",
+          "meaning": "衝擊"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜はじめて",
+          "connection": "動詞「ます形」去掉ます ＋ はじめて",
+          "meaning": "初次……，第一次……",
+          "explanation": "表示某個動作或現象是歷史上或經驗中的第一次。",
+          "example": "これは<ruby>戦後<rt>せんご</rt></ruby>はじめての<ruby>出来事<rt>できごと</rt></ruby>です。"
+        },
+        {
+          "pattern": "〜受けて",
+          "connection": "名詞 ＋ を受けて",
+          "meaning": "受到……；基於……",
+          "explanation": "表示由於前項的事態、狀況或影響，而引起後項的反應或結果。",
+          "example": "この<ruby>結果<rt>けっか</rt></ruby>を<ruby>受<rt>う</rt></ruby>けて、<ruby>対策<rt>たいさく</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>す。"
+        },
+        {
+          "pattern": "〜相次ぐ",
+          "connection": "名詞 ＋ が相次ぐ",
+          "meaning": "相繼發生、接連出現",
+          "explanation": "表示同類的事情接二連三地發生。",
+          "example": "<ruby>街<rt>まち</rt></ruby>で<ruby>抗議<rt>こうぎ</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>が<ruby>相次<rt>あいつ</rt></ruby>いでいる。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ドイツの州で何が誕生しましたか？",
+          "options": [
+            "新しい移民政策",
+            "第二次世界大戦後の極右政権",
+            "主要政党の連合政府",
+            "新しい首都"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第一段明確指出：「ドイツの州で第二次世界大戦後はじめての極右政権が誕生しました。」（德國各州誕生了第二次世界大戰後首個極右翼政權）。"
+        },
+        {
+          "question": "極右政党から州首相が選出された理由は何ですか？",
+          "options": [
+            "主要政党が候補者を一本化できなかったから",
+            "移民の人々が全員投票したから",
+            "州首相が自ら立候補を取り下げたから",
+            "選挙が中止になったから"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章第二段提到：「主要政党が候補者を一本化することができず...州首相が選出されました。」（主要政黨無法整合候選人，導致極右翼政黨選出州長）。"
+        },
+        {
+          "question": "街の様子について正しいものはどれですか？",
+          "options": [
+            "お祝いムード一色だった",
+            "誰も何も関心を持たなかった",
+            "抗議活動が相次ぎ、宣誓式が一時中断するトラブルもあった",
+            "街が完全に封鎖されて出られなくなった"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章第三段提到：「街では抗議活動が相次ぎました。宣誓式が一時中断するトラブルも発生し...」（街頭接連出現抗議活動，宣誓式一度中斷等狀況也發生了）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261208-hNZz9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wNTdNajNjVHRDYVhseFZ6TE1pTnF4amZMX2ZrSk9qMVFFcHNpQkRvVUtZU0VtdXZHUTRoY0xfbm11cmdxczF3NlNqd3ltU0llZkxpSVlNcGdPWW9Oa054eV9JVzZ0N3pMQTRXMg?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "經濟",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>NY<rt>エヌワイ</rt></ruby>ダウ、<ruby>反発<rt>はんぱつ</rt></ruby>し<ruby>318<rt>さんびゃくじゅうはち</rt></ruby>ドル<ruby>高<rt>だか</rt></ruby> <ruby>暗号<rt>あんごう</rt></ruby><ruby>問題<rt>もんだい</rt></ruby>で<ruby>買<rt>か</rt></ruby>い",
+      "titleZh": "紐約股市道瓊指數反彈上漲318美元，因密碼安全問題引發資安類股買盤",
+      "summaryZh": "這則新聞報導了美國紐約股市道瓊指數在經歷下跌後出現反彈，上漲了318美元。由於市場關注暗號（加密/密碼）相關問題，資金轉向軟體與網路安全類股，帶動相關股票遭到搶購。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>先週<rt>せんしゅう</rt></ruby>まで<ruby>下落<rt>げらく</rt></ruby>していた<ruby>NY<rt>エヌワイ</rt></ruby>ダウは、4<ruby>日<rt>にち</rt></ruby>ぶりに<ruby>反発<rt>はんぱつ</rt></ruby>しました。",
+          "zh": "直到上週為止持續下跌的紐約道瓊指數，時隔四天出現了反彈。"
+        },
+        {
+          "jp": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>取引<rt>とりひき</rt></ruby>では、318ドル<ruby>高<rt>だか</rt></ruby>となり、<ruby>割安<rt>わりやす</rt></ruby><ruby>感<rt>かん</rt></ruby>の<ruby>出<rt>で</rt></ruby>た<ruby>銘柄<rt>めいがら</rt></ruby>に<ruby>買<rt>か</rt></ruby>いが<ruby>入<rt>はい</rt></ruby>りました。",
+          "zh": "在這次交易中，指數上漲了318美元，價格顯得便宜的股票受到了買盤青睞。"
+        },
+        {
+          "jp": "<ruby>特<rt>とく</rt></ruby>に、<ruby>暗号<rt>あんごう</rt></ruby><ruby>問題<rt>もんだい</rt></ruby>を<ruby>背景<rt>はいけい</rt></ruby>にしてサイバーセキュリティーやソフトウエアの<ruby>株<rt>かぶ</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>が集<ruby>あつ</rt></ruby>まっています。",
+          "zh": "特別是以密碼相關問題為背景，市場對網路安全以及軟體類股的關注度正在提高。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "反発",
+          "reading": "はんぱつ",
+          "pos": "名詞・動詞",
+          "meaning": "（股市等）反彈、回升"
+        },
+        {
+          "word": "暗号",
+          "reading": "あんごう",
+          "pos": "名詞",
+          "meaning": "密碼、加密"
+        },
+        {
+          "word": "割安感",
+          "reading": "わりやすかん",
+          "pos": "名詞",
+          "meaning": "划算感、價格偏低且具吸引力的感覺"
+        },
+        {
+          "word": "銘柄",
+          "reading": "めいがら",
+          "pos": "名詞",
+          "meaning": "（股票等的）銘牌、股票名稱"
+        },
+        {
+          "word": "背景",
+          "reading": "はいけい",
+          "pos": "名詞",
+          "meaning": "背景、起因"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ぶり",
+          "connection": "名詞（時間單位）＋ぶり",
+          "meaning": "隔了多久又...、時隔...",
+          "explanation": "表示相隔一段時間後再度發生某事。",
+          "example": "4日ぶりに反発しました。"
+        },
+        {
+          "pattern": "〜感",
+          "connection": "形容詞詞幹 / 名詞 ＋感",
+          "meaning": "...感、...的味道",
+          "explanation": "加在名詞或形容詞後方，表示某種心理感受或客觀呈現的感覺。",
+          "example": "割安感が出た銘柄に買いが入りました。"
+        },
+        {
+          "pattern": "〜を背景に",
+          "connection": "名詞 ＋ を背景に（して）",
+          "meaning": "以...為背景、憑藉...",
+          "explanation": "表示某個現象產生的社會、經濟等背景原因。",
+          "example": "暗号問題を背景にしてセキュリティ株に注目が集まっています。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "NYダウはこの日どうなりましたか。",
+          "options": [
+            "大幅に下落した",
+            "4日ぶりに反発し、318ドル高となった",
+            "取引が停止された",
+            "318ドル安となった"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「NYダウ、反発し318ドル高」「4日ぶりに反発しました」，可知道瓊指數時隔四天反彈，上漲了318美元。"
+        },
+        {
+          "question": "なぜ特定の株に買いが集まりましたか。",
+          "options": [
+            "暗号問題などが背景にあるから",
+            "政府が株を買うよう命令したから",
+            "すべての会社が倒産しかけているから",
+            "外国の会社が買収したから"
+          ],
+          "correctIndex": 0,
+          "explanation": "內文提到「暗号問題を背景にしてサイバーセキュリティーやソフトウエアの株に注目が集まっています」，因此是由暗號問題等背景所帶動。"
+        },
+        {
+          "question": "文中出現的「割安感」是什麼意思？",
+          "options": [
+            "價格變得很貴的感覺",
+            "股票賣不出去的感覺",
+            "價格相對於價值顯得便宜、划算的感覺",
+            "市場完全沒有交易的感覺"
+          ],
+          "correctIndex": 2,
+          "explanation": "「割安感」在經濟與股市用語中，是指商品或股票的價格比實際價值低，讓人覺得划算、便宜的感覺。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261208-FVRP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFbzFsTUlBZ3RvblBkZFBuYmNQdllFWXFFZERacHFLUHNUM1h3RTNxVV9YaFo4VDN2RHA3VWJPdmxvb3pmZFM5cDZfbmNyVnpjS2s1VGhUTzV2Z3RCV3hOejJkTU4zM0kxczFHM3VZNkJDUQ?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-08",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>私的<rt>してき</rt></ruby><ruby>訓練<rt>くんれん</rt></ruby>で<ruby>死亡<rt>しぼう</rt></ruby>した<ruby>自衛隊員<rt>じえいたいいん</rt></ruby>、<ruby>指導役<rt>しどうやく</rt></ruby>に「やめたい」と<ruby>伝<rt>つた</rt></ruby>えていた",
+      "titleZh": "因「私人訓練」死亡的20多歲自衛隊員，曾向指導者表示「想退出」",
+      "summaryZh": "報導指出，一名20多歲的自衛隊員在私下進行的訓練中不幸死亡。根據遺屬說法，死者生前曾向指導人員表達「想停止訓練」的意願，且過去參與時也曾受過骨折等傷勢。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>報道<rt>ほうどう</rt></ruby>によると、<ruby>私的<rt>してき</rt></ruby>な<ruby>訓練<rt>くんれん</rt></ruby>で20<ruby>代<rt>だい</rt></ruby>の<ruby>自衛隊員<rt>じえいたいいん</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>する<ruby>事件<rt>じけん</rt></ruby>があった。この<ruby>訓練<rt>くんれん</rt></ruby>について、<ruby>遺族<rt>いぞく</rt></ruby>は<ruby>亡<rt>な</rt></ruby>くなった<ruby>隊員<rt>たいいん</rt></ruby>が<ruby>前<rt>まえ</rt></ruby>から<ruby>指導役<rt>しどうやく</rt></ruby>に「やめたい」と<ruby>伝<rt>つた</rt></ruby>えていたと<ruby>証言<rt>しょうげん</rt></ruby>している。",
+          "zh": "根據日本報導，發生了一名20多歲自衛隊員在私人訓練中死亡的事件。關於這項訓練，遺屬證實去世的隊員先前曾向指導人員表達過「想退出」的意願。"
+        },
+        {
+          "jp": "<ruby>遺族<rt>いぞく</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>によると、<ruby>被害者<rt>ひがいしゃ</rt></ruby>は<ruby>過去<rt>かこ</rt></ruby>にもその<ruby>訓練<rt>くんれん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>した<ruby>際<rt>さい</rt></ruby>に<ruby>骨折<rt>こっせつ</rt></ruby>したことがあったという。にもかかわらず、<ruby>訓練<rt>くんれん</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>けられた<ruby>経緯<rt>けいい</rt></ruby>について<ruby>詳<rt>くわ</rt></ruby>しい<ruby>調査<rt>ちょうさ</rt></ruby>が<ruby>求<rt>もと</rt></ruby>められている。",
+          "zh": "根據遺屬說法，受害者過去參與該訓練時曾發生過骨折。儘管如此，對於訓練為何持續進行的來龍去脈，各界正要求展開詳細調查。"
+        },
+        {
+          "jp": "この<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>組織内<rt>そしきない</rt></ruby>でのハラスメントや<ruby>安全管理<rt>あんぜんかんり</rt></ruby>の<ruby>在<rt>あ</rt></ruby>り<ruby>方<rt>かた</rt></ruby>について、<ruby>社会的大<rt>しゃかいてきだい</rt></ruby>な<ruby>議論<rt>議論</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>んでいる。",
+          "zh": "這個問題引發了社會對於組織內部霸凌以及安全管理方式的廣泛討論。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "私的",
+          "reading": "してき",
+          "pos": "形容動詞",
+          "meaning": "私人的、非官方的"
+        },
+        {
+          "word": "自衛隊員",
+          "reading": "じえいたいいん",
+          "pos": "名詞",
+          "meaning": "自衛隊員"
+        },
+        {
+          "word": "遺族",
+          "reading": "いぞく",
+          "pos": "名詞",
+          "meaning": "遺屬、家屬"
+        },
+        {
+          "word": "証言",
+          "reading": "しょうげん",
+          "pos": "名詞/動詞",
+          "meaning": "證言、作證"
+        },
+        {
+          "word": "骨折",
+          "reading": "こっせつ",
+          "pos": "名詞/動詞",
+          "meaning": "骨折"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜によると",
+          "connection": "名詞 + によると",
+          "meaning": "根據……（消息來源）",
+          "explanation": "表示資訊的來源，常用於新聞報導或轉述他人的話。",
+          "example": "ニュースによると、明日は雨が降るそうです。"
+        },
+        {
+          "pattern": "〜たことがある",
+          "connection": "動詞た形 + ことがある",
+          "meaning": "曾經有過……的經驗",
+          "explanation": "用來表達過去曾經有過的經歷或經驗。",
+          "example": "私は日本へ行ったことがあります。"
+        },
+        {
+          "pattern": "〜が求められている",
+          "connection": "名詞 + が求められている",
+          "meaning": "被要求……、正尋求……",
+          "explanation": "被動語態的用法，表示社會或某個群體對某事的需求或期望。",
+          "example": "この仕事には正確さが求められている。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "亡くなった自衛隊員は、指導役に何と伝えていましたか？",
+          "options": [
+            "もっと訓練したい",
+            "やめたい",
+            "手伝ってほしい",
+            "骨折した"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章中提到，亡くなった隊員曾向指導役表示「やめたい」（想退出），因此選 2。"
+        },
+        {
+          "question": "この自衛隊員は過去の訓練でどうなりましたか？",
+          "options": [
+            "表彰された",
+            "昇進した",
+            "骨折した",
+            "退職した"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第二段，死者過去參與該訓練時曾發生過骨折（骨折した），因此選 3。"
+        },
+        {
+          "question": "本文中「私的訓練」指的是什麼性質的訓練？",
+          "options": [
+            "官方正式的海外訓練",
+            "私人的、非官方的訓練",
+            "學校舉辦的體育訓練",
+            "公開招募的公開訓練"
+          ],
+          "correctIndex": 1,
+          "explanation": "「私的（してき）」意為私人的、非官方的，因此選 2。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261208-M00_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wVjZGb21sV3U2dURmRU1URjhpQzR2Y2VBdG1SUkdMbG02R09pX3hMS2RiZFVFc0w5U2ZINTZYX1JucmItMHltMHlsb3pGVDVkNXpURVNVRU85ZHk3dzZONEFXLUFuOU1HTnNMOEdvUnNQNGNDbG9SNDUtY0M2c3M?oc=5",
