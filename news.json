@@ -1,6 +1,616 @@
 {
-  "updatedAt": "2026-12-09T13:31:59.163Z",
+  "updatedAt": "2026-12-09T19:00:12.313Z",
   "articles": [
+    {
+      "id": "nhk-20261209-bU0_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlaERUWkZJQUF4VEYwZmNIaEhlMXNkT3hXQ2s5cnlHV1p4RHBhejk3a0tyeC12Nll5ZmpYUTVhTF9vR0o5c3BOQlFkZ2lnWkFEdjdiUXA1RmF0M3R3OXRPOU9tbVpxeWhqc0lJd0NXak1GZGtDb1lURWVzcUVKcmM?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>自衛隊員<rt>じえいたいいん</rt></ruby>が<ruby>私的<rt>してき</rt></ruby>な<ruby>訓練<rt>くんれん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>に<ruby>死亡<rt>しぼう</rt></ruby>、<ruby>遺族<rt>いぞく</rt></ruby>が<ruby>涙<rt>なみだ</rt></ruby>の<ruby>会見<rt>かいけん</rt></ruby>",
+      "titleZh": "自衛隊員參與私下訓練後死亡，家屬流淚召開記者會",
+      "summaryZh": "一名陸上自衛隊三等陸尉在參與私下訓練後死亡，其家屬召開記者會淚訴遺憾，表示全身是傷令人十分不捨，希望釐清真相。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>陸上自衛隊<rt>りくじょうじえいたい</rt></ruby>の<ruby>隊員<rt>たいいん</rt></ruby>が、<ruby>私的<rt>してき</rt></ruby>な<ruby>訓練<rt>くんれん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>した<ruby>後<rt>あと</rt></ruby>に<ruby>死亡<rt>しぼう</rt></ruby>する<ruby>事件<rt>じけん</rt></ruby>がありました。<ruby>亡<rt>な</rt></ruby>くなったのは<ruby>入隊<rt>にゅうたい</rt></ruby>してまもない<ruby>若<rt>わか</rt></ruby>い<ruby>隊員<rt>たいいん</rt></ruby>でした。",
+          "zh": "發生了一起陸上自衛隊隊員在參與私下訓練後死亡的事件。去世的是剛入隊不久的年輕隊員。"
+        },
+        {
+          "jp": "9<ruby>日<rt>にち</rt></ruby>、<ruby>遺族<rt>いぞく</rt></ruby>が<ruby>記者会見<rt>きしゃかいけん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>き、「<ruby>全身<rt>ぜんしん</rt></ruby>が<ruby>傷<rt>きず</rt></ruby>だらけでかわいそうだった」と<ruby>涙<rt>なみだ</rt></ruby>ながらに<ruby>訴<rt>う訴</rt></ruby>えました。<ruby>家族<rt>かぞく</rt></ruby>は「<ruby>毎日<rt>まいにち</rt></ruby>とてもつらい」と<ruby>胸<rt>むね</rt></ruby>の<ruby>内<rt>うち</rt></ruby>を<ruby>明<rt>あか</rt></ruby>しました。",
+          "zh": "9日，家屬召開記者會，淚訴「全身都是傷，實在太可憐了」。家屬吐露心聲表示「每天都非常痛苦」。"
+        },
+        {
+          "jp": "<ruby>亡<rt>な</rt></ruby>くなった<ruby>隊員<rt>たいいん</rt></ruby>は<ruby>昨年<rt>さくねん</rt></ruby>の<ruby>秋<rt>あき</rt></ruby>、<ruby>家族<rt>かぞく</rt></ruby>に「<ruby>辞<rt>や</rt></ruby>めたい」と<ruby>相談<rt>そうだん</rt></ruby>していたということです。<ruby>遺族<rt>いぞく</rt></ruby>はもう<ruby>息子<rt>むすこ</rt></ruby>の<ruby>笑顔<rt>えがお</rt></ruby>を<ruby>見<rt>み</rt></ruby>られないと<ruby>悲<rt>かな</rt></ruby>しんでいます。",
+          "zh": "據悉，死者去年秋天曾向家人商量說「想辭職」。家屬難過地表示，再也看不到兒子的笑容了。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "遺族",
+          "reading": "いぞく",
+          "pos": "名詞",
+          "meaning": "遺族、家屬"
+        },
+        {
+          "word": "私的",
+          "reading": "してき",
+          "pos": "形容動詞",
+          "meaning": "私人的、私下的"
+        },
+        {
+          "word": "訓練",
+          "reading": "くんれん",
+          "pos": "名詞／動詞",
+          "meaning": "訓練"
+        },
+        {
+          "word": "会見",
+          "reading": "かいけん",
+          "pos": "名詞／動詞",
+          "meaning": "見面會、記者會"
+        },
+        {
+          "word": "訴える",
+          "reading": "う訴える",
+          "pos": "動詞",
+          "meaning": "訴說、申訴"
+        },
+        {
+          "word": "相談",
+          "reading": "そうだん",
+          "pos": "名詞／動詞",
+          "meaning": "商量、諮詢"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜た後に",
+          "connection": "動詞「た形」＋後に",
+          "meaning": "在……之後",
+          "explanation": "表示某個動作或事情完成之後，接著發生另一件事。",
+          "example": "訓練に参加した後に死亡する。(參與訓練之後死亡。)"
+        },
+        {
+          "pattern": "〜ながら",
+          "connection": "動詞「ます形」去掉ます ＋ ながら",
+          "meaning": "一邊……一邊……",
+          "explanation": "表示同一個人同時進行兩個動作，或帶有「雖然……但是……」的語氣（此處為伴隨動作或情緒）。",
+          "example": "遺族が涙ながらに訴えた。(家屬流著淚訴說。)"
+        },
+        {
+          "pattern": "〜てしまう / 〜ちゃう",
+          "connection": "動詞「て形」＋しまう",
+          "meaning": "……掉了／完全……（表示遺憾、完成）",
+          "explanation": "表示動作完全結束，或帶有說話者感到惋惜、遺憾的語氣。",
+          "example": "息子が亡くなってしまった。(兒子不幸過世了。)"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このニュースで亡くなったのはどのような人ですか。",
+          "options": [
+            "ベテランの警察官",
+            "入隊してまもない自衛隊員",
+            "引退した自衛隊の幹部",
+            "訓練を見学していた一般人"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第一段與摘要中提到，去世的是「入隊してまもない若い隊員（剛入隊不久的年輕隊員）」。"
+        },
+        {
+          "question": "遺族は記者会見でどのように訴えましたか。",
+          "options": [
+            "訓練はとても楽しかったと語った",
+            "全身傷だらけでかわいそうだったと涙ながらに訴えた",
+            "早く仕事に戻りたいと話した",
+            "国に対して多額の賠償を求めた"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段提到，遺族流淚訴說「全身が傷だらけでかわいそうだった（全身是傷，實在太可憐了）」。"
+        },
+        {
+          "question": "亡くなった隊員について、昨年の秋にどのようなことがありましたか。",
+          "options": [
+            "家族に「辞めたい」と相談していた",
+            "新しい仕事を見つけていた",
+            "大きな表彰を受けた",
+            "家族と海外旅行に行った"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章第三段提到，亡くなった隊員は昨年の秋、家族に「辞めたい」と相談していた（去世的隊員去年秋天曾向家人商量說「想辭職」）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-UkI_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CSzBCRWNuQXBNWlJTaHFUb1Z5NW94U0VTOWdiQS1FaDNXbjdmRUVYZjZjQnZYalJ2UnFlWFRvY2NyTEVmeEVMSllsSFc0aDRB?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "社會",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>政府<rt>せいふ</rt></ruby>、<ruby>緊急時<rt>きんきゅうじ</rt></ruby>の「<ruby>核<rt>かく</rt></ruby><ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>み」<ruby>容認<rt>ようにん</rt></ruby>を<ruby>検討<rt>けんとう</rt></ruby>へ",
+      "titleZh": "日本政府研討允許在緊急情況下「攜帶核武進入」",
+      "summaryZh": "日本政府正在研討在緊急情況下允許核武「領域通過」的例外規定，引發了反對聲浪與各界的關注與擔憂。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>日本<rt>にほん</rt></ruby><ruby>政府<rt>せいふ</rt></ruby>は、<ruby>国家<rt>こっか</rt></ruby><ruby>安全保障<rt>あんぜんほしょう</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>文書<rt>ぶんしょ</rt></ruby>に、<ruby>緊急時<rt>きんきゅうじ</rt></ruby>における「<ruby>核<rt>かく</rt></ruby><ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>み」の<ruby>例外<rt>れいがい</rt></ruby><ruby>規定<rt>きてい</rt></ruby>を<ruby>明記<rt>めいき</rt></ruby>する<ruby>方向<rt>ほうこう</rt></ruby>で<ruby>調整<rt>ちょうせい</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
+          "zh": "日本政府正朝著在國家安全相關文書中，明確記載緊急情況下「攜帶核武進入」之例外規定的方向進行協調。"
+        },
+        {
+          "jp": "これは「<ruby>非核三原則<rt>ひかくさんげんそく</rt></ruby>」（<ruby>核兵器<rt>かくへいき</rt></ruby>を「<ruby>持<rt>も</rt></ruby>たず、つくりず、<ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>ませず」）の<ruby>見直<rt>みなお</rt></ruby>しにつながるものであり、<ruby>与党<rt>よとう</rt></ruby><ruby>内<rt>ない</rt></ruby>や<ruby>被爆者<rt>ひばくしゃ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>から「<ruby>信頼<rt>しんらい</rt></ruby>を<ruby>失<rt>うしな</rt></ruby>う」などとして<ruby>強<rt>つよ</rt></ruby>い<ruby>懸念<rt>けねん</rt></ruby>や<ruby>反対<rt>はんたい</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。",
+          "zh": "這將導致「非核三原則」（不擁有、不製造、不運進核武器）的重新審視，執政黨內與被爆者之間紛紛發出「會失去信任」等強烈擔憂與反對的聲音。"
+        },
+        {
+          "jp": "<ruby>元外相<rt>もとがいしょう</rt></ruby>からも「<ruby>例外<rt>れいがい</rt></ruby>が<ruby>例外<rt>れいがい</rt></ruby>でなくなる」との<ruby>指摘<rt>してき</rt></ruby>がなされるなど、<ruby>今後<rt>こんご</rt></ruby>の<ruby>議論<rt>ぎろん</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>注目<rt>ちゅうもく</rt></ruby>が集<ruby>あつ<rt>あつ</rt></ruby>まっています。",
+          "zh": "前外相也指出「例外將不再是例外」，今後的議論備受各界關注。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "容認",
+          "reading": "ようにん",
+          "pos": "名詞・サ変動詞",
+          "meaning": "容許、承認"
+        },
+        {
+          "word": "持ち込み",
+          "reading": "もちこみ",
+          "pos": "名詞",
+          "meaning": "攜帶進入、帶入"
+        },
+        {
+          "word": "非核三原則",
+          "reading": "ひかくさんげんそく",
+          "pos": "專有名詞",
+          "meaning": "非核三原則（不擁有、不製造、不運進核武）"
+        },
+        {
+          "word": "見直し",
+          "reading": "みなおし",
+          "pos": "名詞",
+          "meaning": "重新審視、檢討"
+        },
+        {
+          "word": "懸念",
+          "reading": "けねん",
+          "pos": "名詞・サ変動詞",
+          "meaning": "擔心、憂慮"
+        },
+        {
+          "word": "与党",
+          "reading": "よとう",
+          "pos": "名詞",
+          "meaning": "執政黨"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜における / において",
+          "connection": "名詞 ＋ における / において",
+          "meaning": "在……（表示時間或空間的範圍）",
+          "explanation": "用於正式文書或新聞報導中，表示某個事件發生或存在的場所、情況或時間範圍。",
+          "example": "緊急時における対応を検討する。"
+        },
+        {
+          "pattern": "〜につながる",
+          "connection": "動詞辭書形 / 名詞 ＋ につながる",
+          "meaning": "導致、通往、連結到",
+          "explanation": "表示某一動作或情況引發了某個結果（多用於不好的結果或重大的轉變）。",
+          "example": "今回の決定が大きな問題につながる恐れがある。"
+        },
+        {
+          "pattern": "〜をめぐって / をめぐる",
+          "connection": "名詞 ＋ をめぐって / をめぐる",
+          "meaning": "圍繞著……",
+          "explanation": "表示以某個問題、事件為中心，各方展開議論、對立或爭論。",
+          "example": "非核三原則の見直しをめぐって、議論が続いている。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "日本政府此次檢討的核心內容是什麼？",
+          "options": [
+            "完全廢除國家安全保障文書",
+            "在緊急情況下允許核武的「領域通過」例外規定",
+            "增加日本國產的核武器數量",
+            "禁止所有外國船隻進入日本領海"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段，日本政府正朝著在安全保障文書中明記緊急情況下「核持ち込み」（核武攜帶進入）的例外規定方向進行調整。"
+        },
+        {
+          "question": "關於「非核三原則」，下列何者正確？",
+          "options": [
+            "指的是不擁有、不製造、不運進核武器",
+            "是日本最新的經濟發展方針",
+            "是反對黨提出的國防政策",
+            "已經獲得全體國民一致同意廢除"
+          ],
+          "correctIndex": 0,
+          "explanation": "文中所述的「非核三原則」即為日本長久以來的政策，內容為「核兵器を持たず、つくらず、持ち込ませず」（不擁有、不製造、不運進）。"
+        },
+        {
+          "question": "為什麼這項調整引發了反對與擔憂？",
+          "options": [
+            "因為會花費太多的國防預算",
+            "因為會導致與鄰國的貿易中斷",
+            "因為被認為會失去信任並違背非核精神",
+            "因為執政黨完全沒有跟任何人討論"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第二段，被爆者與黨內人士擔憂此舉會「失去信任」、「從祈求廢除核武的國家中失去對象」，因此引發強烈懸念與反對。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-Vms_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5faUdEM0xsN0Q0dVd5OWtqbkJOVkExbEliWlFTLUxDdXRRSFRtYkx2ZS15UzBERFJaQmo4bzdnWWQ3ZTNaZkQtS1VIOUFCcFN2V3VRU2dsMVUzUVAtYlRTUnRmRU1wM0VMTzVjWndfV2tyVHVPcDhLLUtOVmEzNVk?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>卓球<rt>たっきゅう</rt></ruby>のWTTファイナルズで<ruby>張本<rt>はりもと</rt></ruby><ruby>智和<rt>ともかず</rt></ruby>らがベスト8に<ruby>進出<rt>しんしゅつ</rt></ruby>",
+      "titleZh": "桌球WTT總決賽 張本智和等人晉級8強",
+      "summaryZh": "在WTT桌球總決賽中，日本選手張本智和擊敗對手晉級8強，下一場將與日本隊友戶上隼輔進行對決。同時，張本美和與戶上隼輔也在各自的比賽中表現出色，成功取得晉級資格。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>卓球<rt>たっきゅう</rt></ruby>のWTTファイナルズが<ruby>開催<rt>かいさい</rt></rubyされ、<ruby>日本<rt>にほん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>たちが<ruby>大活躍<rt>だいかつやく</rt></ruby>しています。<ruby>男子<rt>だんし</rt></ruby>の<ruby>張本<rt>はりもと</rt></ruby><ruby>智和<rt>ともかず</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>強豪<rt>きょうごう</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>ってベスト8に<ruby>進出<rt>しんしゅつ</rt></ruby>しました。",
+          "zh": "桌球WTT總決賽正在舉行，日本選手們表現十分活躍。男子選手張本智和擊敗強敵，成功晉級8強。"
+        },
+        {
+          "jp": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>準々決勝<rt>じゅんじゅんけっしょう</rt></ruby>では、<ruby>張本<rt>はりもと</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>と<ruby>戸上<rt>とがみ</rt></ruby><ruby>隼輔<rt>しゅんすけ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>日本人<rt>にほんじん</rt></ruby><ruby>対決<rt>たいけつ</rt></ruby>が行われます。<ruby>戸上<rt>とがみ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>も<ruby>元<rt>もと</rt></ruby><ruby>世界<rt>せかい</rt></ruby>1<ruby>位<rt>い</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>倒<rt>たお</rt></ruby>すなど、<ruby>絶好調<rt>ぜっこうちょう</rt></ruby>です。",
+          "zh": "在接下來的半準決賽中，將進行張本選手與戶上隼輔選手的日本內戰。戶上選手也擊敗了前世界第一的選手，目前狀態極佳。"
+        },
+        {
+          "jp": "<ruby>女子<rt>じょし</rt></ruby>でも、<ruby>張本<rt>はりもと</rt></ruby><ruby>美和<rt>みわ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>逆転<rt>ぎゃくてん</rt></ruby>で<ruby>勝利<rt>しょうり</rt></ruby>し、ベスト8に<ruby>入<rt>はい</rt></ruby>りました。<ruby>悲願<rt>ひがん</rt></ruby>の<ruby>初優勝<rt>はつゆうしょう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>して、<ruby>日本勢<rt>にほんぜい</rt></ruby>の<ruby>活躍<rt>かつやく</rt></ruby>から<ruby>目<rt>め</rt></ruby>が<ruby>離<rt>はな</rt></ruby>せません。",
+          "zh": "女子方面，張本美和選手也逆轉獲勝，進入8強。為了實現首次奪冠的宿願，日本選手們的表現備受關注。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "開催",
+          "reading": "かいさい",
+          "pos": "名詞 / 動詞",
+          "meaning": "舉辦、開辦"
+        },
+        {
+          "word": "破る",
+          "reading": "やぶる",
+          "pos": "動詞",
+          "meaning": "擊敗、打破"
+        },
+        {
+          "word": "進出",
+          "reading": "しんしゅつ",
+          "pos": "名詞 / 動詞",
+          "meaning": "晉級、打進"
+        },
+        {
+          "word": "対決",
+          "reading": "たいけつ",
+          "pos": "名詞 / 動詞",
+          "meaning": "對決、交鋒"
+        },
+        {
+          "word": "逆転",
+          "reading": "ぎゃくてん",
+          "pos": "名詞 / 動詞",
+          "meaning": "逆轉"
+        },
+        {
+          "word": "目指す",
+          "reading": "めざす",
+          "pos": "動詞",
+          "meaning": "以...為目標、瞄準"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を破る",
+          "connection": "名詞 + を + 破る",
+          "meaning": "擊敗某人、打敗對手",
+          "explanation": "用於體育比賽等場合，表示在競技中戰勝對手。",
+          "example": "張本選手は強豪を破ってベスト8に進出した。"
+        },
+        {
+          "pattern": "〜から目が離せない",
+          "connection": "名詞 + から + 目が離せない",
+          "meaning": "令人目不轉睛、無法將視線移開",
+          "explanation": "用來形容某事物非常精彩或引人注目，讓人一直想關注。",
+          "example": "日本勢の活躍から目が離せない。"
+        },
+        {
+          "pattern": "〜を目指して",
+          "connection": "名詞 + を目指して",
+          "meaning": "以...為目標而...",
+          "explanation": "表示朝著某個目標前進或努力。",
+          "example": "悲願の初優勝を目指して頑張ります。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "張本智和選手在這次比賽中取得了什麼結果？",
+          "options": [
+            "敗給了林昀儒",
+            "晉級了8強",
+            "已經獲得了冠軍",
+            "決定退出比賽"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段「張本智和選手は、強豪を破ってベスト8に進出了」，可知他晉級了8強。"
+        },
+        {
+          "question": "接下來的準々決勝（半準決賽）將會發生什麼事？",
+          "options": [
+            "張本智和將對戰中國選手",
+            "張本智和將與戶上隼輔進行日本人對決",
+            "比賽將會延期舉行",
+            "張本美和將對戰戶上隼輔"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第二段，準々決勝將進行「張本選手と戸上隼輔選手の日本人対決」。"
+        },
+        {
+          "question": "關於戶上隼輔選手，文中提到他怎麼樣？",
+          "options": [
+            "他因為受傷而放棄比賽",
+            "他輸給了元世界1位選手",
+            "他擊敗了元世界1位的中國選手",
+            "他目前狀態不太好"
+          ],
+          "correctIndex": 2,
+          "explanation": "摘要中提到「戸上隼輔が元世界1位の中国・林詩棟を下す」，正文也提到他狀態絕佳，擊敗了前世界第一的選手。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-VVRP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKTmt6Vnd1V2pDeFZ0UzY0WVd5b2lEY0llcHRpV0p3NDNBLWpYSTQ5TzdKcW9tU1d5QjBKY1p2YWFnbGhuQUxPZFRTVDJTSmNPcHEtX2pDUmwzNTJ6dXRyVzNYdlJkQ3NpZXBzQldoeUxEUQ?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>廣島<rt>ひろしま</rt></ruby>の<ruby>歯科<rt>しか</rt></ruby><ruby>医院<rt>いいん</rt></ruby>で<ruby>発砲<rt>はっぽう</rt></ruby><ruby>事件<rt>じけん</rt></ruby>、<ruby>男性<rt>だんせい</rt></ruby><ruby>院長<rt>いんちょう</rt></ruby>と<ruby>容疑者<rt>ようぎしゃ</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>",
+      "titleZh": "廣島牙醫診所發生槍擊事件，男性院長與嫌疑人雙雙身亡",
+      "summaryZh": "廣島市一間牙醫診所發生槍擊殺人事件，男性院長與開槍的85歲韓國籍男子雙雙死亡。警方目前朝殺人事件方向進行深入調查，現場也尋獲疑似手槍的凶器。",
+      "paragraphs": [
+        {
+          "jp": "9<ruby>日<rt>か</rt></ruby>、<ruby>廣島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>歯科<rt>しか</rt></ruby><ruby>医院<rt>いいん</rt></ruby>で、<ruby>銃<rt>じゅう</rt></ruby>で<ruby>撃<rt>う</rt></ruby>たれる<ruby>事件<rt>じけん</rt></ruby>が<ruby>起<rt>お</rt></ruby>こりました。<ruby>現場<rt>げんば</rt></ruby>から<ruby>男性<rt>だんせい</rt></ruby><ruby>院長<rt>いんちょう</rt></ruby>と<ruby>撃<rt>う</rt></ruby>ったとみられる85<ruby>歳<rt>さい</rt></ruby>の<ruby>韓国<rt>かんこく</rt></ruby><ruby>籍<rt>せき</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>の2<ruby>人<rt>にん</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>しているのが<ruby>見<rt>み</rt></ruby>つかりました。",
+          "zh": "9日，廣島市的一間牙醫診所發生了槍擊事件。警方在現場發現男性院長與疑似開槍的85歲韓國籍男子兩人已經死亡。"
+        },
+        {
+          "jp": "<ruby>警察<rt>けいさつ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>によると、<ruby>男<rt>おとこ</rt></ruby>は<ruby>診察<rt>しんさつ</rt></ruby>の<ruby>開始<rt>かいし</rt></ruby><ruby>直後<rt>ちょくご</rt></ruby>に<ruby>医院<rt>いいん</rt></ruby>を<ruby>訪<rt>とず</rt></ruby>れ、<ruby>持<rt>も</rt></ruby>っていた<ruby>拳銃<rt>けんじゅう</rt></ruby>で<ruby>歯科医師<rt>しかいし</rt></ruby>を<ruby>撃<rt>う</rt></ruby>ったとみられています。<ruby>知人<rt>ちじん</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>では、<ruby>男<rt>おとこ</rt></ruby>は<ruby>以前<rt>いぜん</rt></ruby>から<ruby>歯科医<rt>しかい</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して<ruby>不満<rt>ふまん</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていたということです。",
+          "zh": "根據警方說法，該男子在診察開始後不久造訪診所，疑似用攜帶的手槍射擊了牙醫。據熟人表示，該男子先前就對牙醫心存不滿。"
+        },
+        {
+          "jp": "<ruby>静<rt>しず</rt></ruby>かな<ruby>住宅<rt>じゅうたく</rt></ruby><ruby>街<rt>がい</rt></ruby>で<ruby>起<rt>お</rt></ruby>きた<ruby>突然<rt>とつぜん</rt></ruby>の<ruby>事件<rt>じけん</rt></ruby>に、<ruby>周辺<rt>しゅうへん</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きく<ruby>騒然<rt>そうぜん</rt></ruby>としました。<ruby>警察<rt>けいさつ</rt></ruby>は<ruby>殺人<rt>さつじん</rt></ruby><ruby>事件<rt>じけん</rt></ruby>として、<ruby>事件<rt>じけん</rt></ruby>の<ruby>詳<rt>くわ</rt></ruby>しい<ruby>経緯<rt>けいい</rt></ruby>を<ruby>慎重<rt>しんちょう</rt></ruby>に<ruby>捜査<rt>そうさ</rt></ruby>しています。",
+          "zh": "這起發生在寧靜住宅區的突發事件，讓周邊陷入一片騷動。警方已將此案作為殺人事件，正在審慎調查事件的詳細經過。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "歯科医院",
+          "reading": "しかいいん",
+          "pos": "名詞",
+          "meaning": "牙醫診所"
+        },
+        {
+          "word": "発砲",
+          "reading": "はっぽう",
+          "pos": "名詞/動詞",
+          "meaning": "開槍、發砲"
+        },
+        {
+          "word": "院長",
+          "reading": "いんちょう",
+          "pos": "名詞",
+          "meaning": "院長、館長"
+        },
+        {
+          "word": "拳銃",
+          "reading": "けんじゅう",
+          "pos": "名詞",
+          "meaning": "手槍"
+        },
+        {
+          "word": "不満",
+          "reading": "ふまん",
+          "pos": "名詞/形容動詞",
+          "meaning": "不滿"
+        },
+        {
+          "word": "捜査",
+          "reading": "そうさ",
+          "pos": "名詞/動詞",
+          "meaning": "搜查、偵辦"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜とみられる",
+          "connection": "動詞普通形 / 名詞 + とみられる",
+          "meaning": "推測、被認為是……",
+          "explanation": "用於客觀推測，常出現在新聞報導中，表示根據目前狀況推斷的可能性極高。",
+          "example": "現場から撃ったとみられる男の遺体が見つかった。"
+        },
+        {
+          "pattern": "〜直後（ちょくご）に",
+          "connection": "動詞た形 + 直後に",
+          "meaning": "剛……之後馬上……",
+          "explanation": "表示某個動作或事情結束後，緊接著發生另一件事。",
+          "example": "診察の開始直後に事件が起きた。"
+        },
+        {
+          "pattern": "〜に対して",
+          "connection": "名詞 + に対して",
+          "meaning": "對於、向……",
+          "explanation": "表示動作的對象或方向，或是針對某事物的態度、情感。",
+          "example": "彼は以前から歯科医に対して不満を持っていた。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このニュースの現場はどこですか。",
+          "options": [
+            "東京の大きな病院",
+            "広島の歯科医院",
+            "韓国の警察署",
+            "静かな住宅街の交番"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文第一段「広島の歯科医院で、銃で撃たれる事件が起こりました」，可知現場是廣島的牙醫診所。"
+        },
+        {
+          "question": "事件を起こしたとみられる男について、正しいものはどれですか。",
+          "options": [
+            "85歳の韓国籍の男である",
+            "病院の若い男性院長である",
+            "警察の捜査員である",
+            "事件後に逃走してまだ捕まっていない"
+          ],
+          "correctIndex": 0,
+          "explanation": "內文提到「撃ったとみられる85歳の韓国籍の男の2人が死亡しているのが見つかりました」，可知開槍男子為85歲韓國籍，且已死亡。"
+        },
+        {
+          "question": "男が犯行に至った動機について、知人は何と話していますか。",
+          "options": [
+            "歯科医にお金を借りたいと話していた",
+            "歯科医に対して不満を持っていた",
+            "新しい病院を作りたいと相談していた",
+            "治療の予約が取れなくて困っていた"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文第二段提及「知人の話では、男は以前から歯科医に対して不満を持っていたということです」，故選第2選項。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-ekE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBneTlpU2szQTlGemdodzB5LTJtUFMyMkNiN1JVdWFVX1NUbU5JaTJONWZWT3BtT3oyczQtTk1GWTVlb1p4VE1hSTcxUWUxSTUyWGxlRlMxWDJJZ1g1b0E0Q0dPdmhhVTBzeXdsUEdFdUhQQUVLLUQwQW5SUTY4MzA?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "國際",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>ウクライナ</ruby>の<ruby>大統領</ruby><rt>だいとうりょう</rt>、<ruby>米國</ruby><rt>べいこく</rt>の<ruby>政治</ruby><rt>せいじ</rt>に<ruby>関</ruby><rt>かん</rt>する<ruby>見解</ruby><rt>けんかい</rt>を<ruby>表明</ruby><rt>ひょうめい</rt>",
+      "titleZh": "烏克蘭總統發表對美國政治的見解",
+      "summaryZh": "烏克蘭總統澤倫斯基表示，美國前總統川普並不支持烏克蘭獲得勝利。同時，美國政界對於烏克蘭戰爭的結束方式以及雙方關係也出現了不同的意見與批評。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>ウクライナ</ruby>の<ruby>ゼレンスキー</ruby><ruby>大統領</ruby><rt>だいとうりょう</rt>は、アメリカのメディアのインタビューに<ruby>答</ruby><rt>こた</rt>え、トランプ<ruby>氏</ruby><rt>し</rt>は<ruby>ウクライナ</ruby>の<ruby>勝利</ruby><rt>しょうり</rt>を<ruby>望</ruby><rt>のぞ</rt>んでいないという<ruby>考</ruby><rt>かんが</rt>えを<ruby>示</ruby><rt>しめ</rt>しました。",
+          "zh": "烏克蘭總統澤倫斯基接受美國媒體訪問時表示，他認為川普並希望烏克蘭獲得勝利。"
+        },
+        {
+          "jp": "<ruby>一方</ruby><rt>いっぽう</rt>で、アメリカの<ruby>政治家</ruby><rt>せいじか</rt>からは、ウクライナ<ruby>戦争</ruby><rt>せんそう</rt>の<ruby>早期</ruby><rt>そうき</rt>な<ruby>終結</ruby><rt>しゅうけつ</rt>について<ruby>懐疑的</ruby><rt>かいぎてき</rt>な<ruby>見方</ruby><rt>みかた</rt>も<ruby>出</ruby><rt>で</rt>ており、<ruby>両國</ruby><rt>りょうこく</rt>の<ruby>關係</ruby><rt>かんけい</rt>をめぐる<ruby>議論</ruby><rt>ぎろん</rt>が<ruby>續</ruby><rt>つづ</rt>いています。",
+          "zh": "另一方面，美國政治人物對烏克蘭戰爭能否早期結束抱持懷疑態度，圍繞兩國關係的討論仍在持續。"
+        },
+        {
+          "jp": "<ruby>英國</ruby><rt>えいこく</rt>の<ruby>首相</ruby><rt>しゅしょう</rt>もウクライナの<ruby>情勢</ruby><rt>じょうせい</rt>について<ruby>言及</ruby><rt>げんきゅう</rt>するなど、<ruby>國際社會</ruby><rt>こくさいしゃかい</rt>の<ruby>關心</ruby><rt>かんしん</rt>が集<rt>あつ</rt>まっています。",
+          "zh": "英國首相也對烏克蘭局勢進行了提及，國際社會的關注正持續聚集。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "大統領",
+          "reading": "だいとうりょう",
+          "pos": "名詞",
+          "meaning": "總統"
+        },
+        {
+          "word": "勝利",
+          "reading": "しょうり",
+          "pos": "名詞",
+          "meaning": "勝利"
+        },
+        {
+          "word": "望む",
+          "reading": "のぞむ",
+          "pos": "動詞",
+          "meaning": "希望、盼望"
+        },
+        {
+          "word": "早期",
+          "reading": "そうき",
+          "pos": "名詞",
+          "meaning": "早期"
+        },
+        {
+          "word": "終結",
+          "reading": "しゅうけつ",
+          "pos": "名詞",
+          "meaning": "終結、結束"
+        },
+        {
+          "word": "懐疑的",
+          "reading": "かいぎてき",
+          "pos": "形容動詞",
+          "meaning": "懷疑的"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を望む",
+          "connection": "名詞 + を + 望む",
+          "meaning": "希望、盼望...",
+          "explanation": "表示心裡期盼某事或某物的實現。",
+          "example": "私たちは平和を望んでいます。"
+        },
+        {
+          "pattern": "〜一方（で）",
+          "connection": "動詞/形容詞普通形 + 一方、名詞である + 一方",
+          "meaning": "另一方面...",
+          "explanation": "用於對比兩種不同的情況或觀點。",
+          "example": "彼は勉強熱心な一方、スポーツも得意だ。"
+        },
+        {
+          "pattern": "〜について",
+          "connection": "名詞 + について",
+          "meaning": "關於...",
+          "explanation": "用於指出思考、說話或討論的對象主題。",
+          "example": "この問題について話し合いましょう。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ゼレンスキー氏はトランプ氏についてどのように述べていますか？",
+          "options": [
+            "ウクライナの勝利を強く望んでいる",
+            "ウクライナの勝利を望んでいない",
+            "ウクライナを全面的に支援すると約束した",
+            "戦争の早期終結を阻止しようとしている"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段，澤倫斯基表示川普並不希望烏克蘭獲得勝利，因此選項 2 為正確答案。"
+        },
+        {
+          "question": "文章中提到美國政治家對烏克蘭戰爭有什麼看法？",
+          "options": [
+            "認為戰爭會馬上結束",
+            "對戰爭的早期終結感到懷疑",
+            "決定完全停止援助",
+            "對烏克蘭表達感謝"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據第二段，美國政治家對烏克蘭戰爭的早期終結抱持「懐疑的（懷疑的）」態度。"
+        },
+        {
+          "question": "文中除了美國之外，還提及了哪一個國家的領導人對烏克蘭情勢做出反應？",
+          "options": [
+            "フランス",
+            "ドイツ",
+            "イギリス",
+            "ロシア"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據摘要與內文，除了美國與烏克蘭外，也提及了「英國（イギリス）」首相的相關動向。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261209-TUE_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CT0gxeVFycnZqMHVzYlYwaHJHeEtCNUtTNHpqalJTTnJrMWtma3BhMnNnVGNsOXpES3IxSGxkazRuUFlfUl9mTlN6dXBma3VFY0NiUmtTWnVvMDVwcEVqX0FwbWJLZlVEc01XZ0R2MA?oc=5",
