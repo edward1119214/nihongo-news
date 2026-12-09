@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-09T07:46:31.748Z",
+  "updatedAt": "2026-12-09T13:31:59.163Z",
   "articles": [
+    {
+      "id": "nhk-20261209-TUE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CT0gxeVFycnZqMHVzYlYwaHJHeEtCNUtTNHpqalJTTnJrMWtma3BhMnNnVGNsOXpES3IxSGxkazRuUFlfUl9mTlN6dXBma3VFY0NiUmtTWnVvMDVwcEVqX0FwbWJLZlVEc01XZ0R2MA?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>横浜<rt>よこはま</rt></ruby>で<ruby>開催<rt>かいさい</rt></ruby>される「GREEN×EXPO 2027」の<ruby>準備<rt>じゅんび</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む",
+      "titleZh": "橫濱舉辦的「GREEN×EXPO 2027」準備工作正在積極推進中",
+      "summaryZh": "本文介紹了2027年在橫濱舉辦的大規模花博會「GREEN×EXPO 2027」的最新籌備進展，包括集章活動、車站宣傳以及企業參與等盛り上げ取り組み。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>2027年<rt>にせんはななねん</rt></ruby>に<ruby>横浜市<rt>よこはまし</rt></ruby>で<ruby>開催<rt>かいさい</rt></ruby>される37<ruby>年<rt>ねん</rt></ruby>ぶりとなる<ruby>大規模<rt>だいきぼ</rt></ruby>な<ruby>花博<rt>はなはく</rt></ruby>「GREEN×EXPO 2027」の<ruby>開幕<rt>かいまく</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づいています。",
+          "zh": "2027年將在橫濱市舉辦、相隔37年的大規模花博會「GREEN×EXPO 2027」開幕日已日益臨近。"
+        },
+        {
+          "jp": "<ruby>公式<rt>こうしき</rt></ruby>のスタンプラリーや<ruby>駅長<rt>えきちょう</rt></ruby>たちによるPR<ruby>活動<rt>かつどう</rt></ruby>など、<ruby>地域<rt>ちいき</rt></ruby>を<ruby>盛<rt>も</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げるための<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みが<ruby>加速<rt>かそく</rt></ruby>しています。",
+          "zh": "官方集章活動以及車站長們的宣傳活動等，旨在炒熱地區氣氛的各項舉措正加速推進。"
+        },
+        {
+          "jp": "さらに、ローソンがAI<ruby>翻訳<rt>ほんやく</rt></ruby>アバターを<ruby>使<rt>つか</rt></ruby>った<ruby>接客<rt>せっきゃく</rt></ruby>を<ruby>導入<rt>どうにゅう</rt></ruby>するなど、さまざまな<ruby>企業<rt>きぎょう</rt></ruby>も<ruby>博覧会<rt>はくらんかい</rt></ruby>に<ruby>協力<rt>きょうりょく</rt></ruby>しています。",
+          "zh": "此外，羅森（LAWSON）便利商店也引進了使用AI翻譯虛擬形象的接待服務等，各企業也紛紛協力支持博覽會。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "開催",
+          "reading": "かいさい",
+          "pos": "名詞 / 動詞",
+          "meaning": "舉辦、開會"
+        },
+        {
+          "word": "大規模",
+          "reading": "だいきぼ",
+          "pos": "形容動詞",
+          "meaning": "大規模的"
+        },
+        {
+          "word": "開幕",
+          "reading": "かいまく",
+          "pos": "名詞 / 動詞",
+          "meaning": "開幕"
+        },
+        {
+          "word": "加速",
+          "reading": "かそく",
+          "pos": "名詞 / 動詞",
+          "meaning": "加速"
+        },
+        {
+          "word": "導入",
+          "reading": "どうにゅう",
+          "pos": "名詞 / 動詞",
+          "meaning": "引進、導入"
+        },
+        {
+          "word": "協力",
+          "reading": "きょうりょく",
+          "pos": "名詞 / 動詞",
+          "meaning": "協力、合作"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ぶり",
+          "connection": "名詞 ＋ ぶり",
+          "meaning": "相隔……時間、睽違……",
+          "explanation": "表示距離上一次發生某事經過了多久的時間。",
+          "example": "37年ぶりとなる大規模な花博。"
+        },
+        {
+          "pattern": "〜など",
+          "connection": "名詞 ＋ など",
+          "meaning": "等等、諸如……之類",
+          "explanation": "列舉數個例子時使用，表示還有其他未完全列出的事物。",
+          "example": "公式のスタンプラリーや駅長たちによるPR活動など。"
+        },
+        {
+          "pattern": "〜て、〜",
+          "connection": "動詞て形 ＋ ，",
+          "meaning": "……並且……（表示動作的連接或順序）",
+          "explanation": "用於連接多個動作或狀態。",
+          "example": "ローソンがAI翻訳アバターを使った接客を導入するなど、さまざまな企業も協力しています。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「GREEN×EXPO 2027」は、何年ぶりル的大規模な花博ですか。",
+          "options": [
+            "10年ぶり",
+            "20年ぶり",
+            "37年ぶり",
+            "100年ぶり"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第一段「37年ぶりとなる大規模な花博」，可知是睽違37年。"
+        },
+        {
+          "question": "文章中提到哪一家便利商店引進了AI翻譯アバター？",
+          "options": [
+            "セブンイレブン",
+            "ローソン",
+            "ファミリーマート",
+            "ミニストップ"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據第三段「ローソンがAI翻訳アバターを使った接客を導入する」，可知是羅森（ローソン）。"
+        },
+        {
+          "question": "這篇新聞主要在報導什麼內容？",
+          "options": [
+            "橫濱市花博會的準備與宣傳活動正積極推進",
+            "橫濱市即將停止舉辦所有大型活動",
+            "大阪萬博會將移至橫濱舉辦",
+            "橫濱車站將全面進行改建工程"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章主要圍繞著2027年橫濱花博的各項籌備、宣傳與企業協力等加速推進的現狀。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261209-haZz9vYz01",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YkpHQ2JadmR4Q0s4ZTRkR2NTbXJMWFROVnVsS2syRnRUbHJhbzNScWxaSEFwVDFGVGZmUnRnczlLUjZWQjhFNmFpUEFLZ3QzMnVOQWFRWG1FWkdDT25HcjhZZXB5RDFENEcxZg?oc=5",
