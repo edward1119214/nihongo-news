@@ -1,6 +1,372 @@
 {
-  "updatedAt": "2026-12-10T13:46:17.531Z",
+  "updatedAt": "2026-12-10T19:21:30.391Z",
   "articles": [
+    {
+      "id": "nhk-20261210-VVE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmVVRWUG1kOFplVkt6dmhLUzdwTGNvbE9zNkNpbXBoaThtUWt0NnhIYVhDVElXR2pIX1h4bDVTS2d2cGpsRGFkLVM3SzA2a3BVQmx5b0xRYjRxazhnQVpqMFEwQjRlUQ?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-10",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>福岡県<rt>ふくおかけん</rt></ruby><ruby>議会<rt>ぎかい</rt></ruby>の<ruby>百条<rt>ひゃくじょう</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>で、<ruby>金銭<rt>きんせん</rt></ruby><ruby>授受<rt>じゅじゅ</rt></ruby><ruby>疑惑<rt>ぎわく</rt></ruby>をめぐり<ruby>証人<rt>しょうにん</rt></ruby><ruby>尋問<rt>じんもん</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた",
+      "titleZh": "福岡縣議會百條委員會針對金錢授受疑惑舉行證人尋問",
+      "summaryZh": "福岡縣議會的百條委員會針對金錢授受問題首次舉行證人尋問。前副議長與相關人士的說法互相矛盾，事件持續延燒。同時，高額海外視察的公文書偽造問題也浮出檯面，引發各界關注。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>福岡県<rt>ふくおかけん</rt></ruby><ruby>議会<rt>ぎかい</rt></ruby>の<ruby>百条<rt>ひゃくじょう</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>で、<ruby>金銭<rt>きんせん</rt></ruby><ruby>授受<rt>じゅじゅ</rt></ruby>の<ruby>疑惑<rt>ぎわく</rt></ruby>をめぐる<ruby>初<rt>はつ</rt></ruby>の<ruby>証人<rt>しょうにん</rt></ruby><ruby>尋問<rt>じんもん</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われました。<ruby>中尾<rt>なかお</rt></ruby><ruby>前<rt>まえ</rt></ruby><ruby>副議長<rt>ふくぎちょう</rt></ruby>は「<ruby>寄付<rt>きふ</rt></ruby>の<ruby>相談<rt>そうだん</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた」と<ruby>主張<rt>しゅちょう</rt></ruby>しましたが、<ruby>吉松<rt>よしまつ</rt></ruby><ruby>氏<rt>し</rt></ruby>は「<ruby>全<rt>まった</rt></ruby>くのでたらめだ」と<ruby>厳<rt>き厳</rt></ruby>しく<ruby>否定<rt>ひてい</rt></ruby>しました。",
+          "zh": "福岡縣議會的百條委員會針對金錢授受疑惑舉行了首次證人尋問。中尾前副議長主張「曾接到捐款的諮詢」，但吉松先生嚴厲否定，表示「完全是胡說八道」。"
+        },
+        {
+          "jp": "<ruby>別<rt>べつ</rt></ruby>の<ruby>県議<rt>けんぎ</rt></ruby>からも「お金を<ruby>渡<rt>わた</rt></ruby>さないとなれないのが<ruby>慣例<rt>かんれい</rt></ruby>だった」という<ruby>驚<rt>おどろ</rt></ruby>きの<ruby>証言<rt>しょうげん</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。<ruby>金銭<rt>きんせん</rt></ruby>のやりとりをめぐり、<ruby>関係者<rt>かんけいしゃ</rt></ruby>の<ruby>発言<rt>はつげん</rt></ruby>が<ruby>食<rt>く</rt></ruby>い<ruby>違<rt>ちが</rt></ruby>っており、<ruby>真相<rt>しんそう</rt></ruby>の<ruby>解明<rt>かいめい</rt></ruby>が<ruby>求<rt>もと</rt></ruby>められています。",
+          "zh": "另一名縣議員也作出了「不付錢就無法當上，這是慣例」的驚人證言。圍繞著金錢往來，相關人士的發言出現分歧，各界正要求查明真相。"
+        },
+        {
+          "jp": "さらに、<ruby>高額<rt>こうがく</rt></ruby>な<ruby>海外<rt>かいがい</rt></ruby><ruby>視察<rt>しさつ</rt></ruby>をめぐる<ruby>公文書<rt>こうぶんしょ</rt></ruby><ruby>改ざん<rt>かいざん</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>も<ruby>浮上<rt>ふじょう</rt></ruby>しました。<ruby>視察<rt>しさつ</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>契約<rt>けいやく</rt></ruby>の<ruby>日付<rt>ひづけ</rt></ruby>を<ruby>偽装<rt>ぎそう</rt></ruby>したという<ruby>新<rt>しん</rt></ruby>たな<ruby>証言<rt>しょうげん</rt></ruby>もあり、<ruby>事件<rt>じけん</rt></ruby>はさらに<ruby>大<rt>おお</rt></ruby>きな<ruby>展開<rt>てんかい</rt></ruby>を見せそうです。",
+          "zh": "此外，關於高額海外考察的公文書偽造問題也浮出檯面。由於出現了考察前偽造合約日期的最新證言，這起事件似乎會迎來更大的發展。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "百条委員会",
+          "reading": "ひゃくじょういいんかい",
+          "pos": "名詞",
+          "meaning": "百條委員會（日本地方議會為調查重大違法或不當行為而設的特別委員會）"
+        },
+        {
+          "word": "証人尋問",
+          "reading": "しょうにんじんもん",
+          "pos": "名詞",
+          "meaning": "證人尋問"
+        },
+        {
+          "word": "主張",
+          "reading": "しゅちょう",
+          "pos": "名詞・動詞",
+          "meaning": "主張、堅持"
+        },
+        {
+          "word": "でたらめ",
+          "reading": "でたらめ",
+          "pos": "名詞・形容動詞",
+          "meaning": "胡說八道、無稽之談"
+        },
+        {
+          "word": "慣例",
+          "reading": "かんれい",
+          "pos": "名詞",
+          "meaning": "慣例、常規"
+        },
+        {
+          "word": "改ざん",
+          "reading": "かいざん",
+          "pos": "名詞・動詞",
+          "meaning": "竄改（文件等）"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "をめぐり / をめぐる",
+          "connection": "名詞 ＋ をめぐり / をめぐる ＋ 名詞",
+          "meaning": "圍繞著……、針對……",
+          "explanation": "表示以某個問題、話題為中心，周圍有多方展開討論、爭論或對立。",
+          "example": "その事件（じけん）をめぐり、さまざまな噂（うわさ）が流れている。"
+        },
+        {
+          "pattern": "~ないとなれない",
+          "connection": "動詞否定形（ない）＋と ＋ なれない",
+          "meaning": "如果不……就無法成為／當上……",
+          "explanation": "雙重否定句型，表示某種條件是達成特定身份或結果的必要前提。",
+          "example": "お金を払（はら）わないとなれないのが慣例だった。"
+        },
+        {
+          "pattern": "さらに",
+          "connection": "副詞",
+          "meaning": "更、更加、進一步",
+          "explanation": "用於在原有基礎上增加新的情況或程度加深。",
+          "example": "問題はさらに深刻（しんこく）な状況（じょうきょう）になった。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章指出，中尾前副議長在百條委員會上主張了什麼？",
+          "options": [
+            "曾收到捐款的諮詢",
+            "金錢授受完全是胡說八道",
+            "契約日期被惡意偽造了",
+            "海外視察的費用全數退還"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據第一段，「中尾前副議長は『寄付の相談を受けた』と主張しましたが」可知，他主張曾收到捐款相關的諮詢。"
+        },
+        {
+          "question": "吉松先生對於中尾前副議長的說法有什麼反應？",
+          "options": [
+            "表示完全贊同",
+            "嚴厲否定並說完全是胡說八道",
+            "要求對方公開道歉",
+            "拒絕出席委員會"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據第一段，「吉松氏は『全くのでたらめだ』と厳しく否定しました」可知，吉松先生嚴厲否定並認為那是胡說八道。"
+        },
+        {
+          "question": "除了金錢授受疑惑外，還浮現了什麼新問題？",
+          "options": [
+            "議員們集體出國旅遊的問題",
+            "辦公室租金過高的問題",
+            "高額海外視察的公文書改ざん（竄改）問題",
+            "選舉經費帳目不清的問題"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第三段，「さらに、高額な海外視察をめぐる公文書改ざんの問題も浮上しました」可知，還有高額海外視察的公文書竄改問題。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261210-3AzP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iMHJjTllIa0tzZWNnQmVEelE5SHdxcW5ZTVNHeWZjRVdRLUdYSXF2SmpaT0dmenZ0QVV3Si1XaUE2TTZaeUZoVWVuZTlsNGwzZnFiRTJNNGJkZF81TFRzNGFlVkxkWTNLRmItakp3?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-10",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>日本<rt>にほん</rt></ruby><ruby>足球<rt>さっかー</rt></ruby><ruby>協会<rt>きょうかい</rt></ruby>が<ruby>新<rt>しん</rt></ruby>しいリーグの<ruby>創設<rt>そうせつ</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>",
+      "titleZh": "日本足球協會宣布將創立新聯賽",
+      "summaryZh": "日本足球協會（JFA）宣布將重組聯賽體系，預計在2028-2029年賽季開幕新聯賽。此舉將在J3聯賽下方設立相當於第四級的新聯賽，並與J聯賽建立升降級制度，推動職業與業餘聯賽的改革。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>日本<rt>にほん</rt></ruby><ruby>足球<rt>さっかー</rt></ruby><ruby>協会<rt>きょうかい</rt></ruby>（JFA）は、<ruby>日本<rt>にほん</rt></ruby>のサッカーの<ruby>構造<rt>こうぞう</rt></ruby>を<ruby>変<rt>か</rt></ruby>えるため、<ruby>新<rt>しん</rt></ruby>しいリーグを<ruby>創設<rt>そうせつ</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。2028<ruby>年<rt>ねん</rt></ruby>から2029<ruby>年<rt>ねん</rt></ruby>のシーズンに<ruby>開幕<rt>かいまく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+          "zh": "日本足球協會（JFA）宣布將創立新聯賽，以改變日本足球的結構。預計在2028至2029賽季開幕。"
+        },
+        {
+          "jp": "<ruby>新<rt>しん</rt></ruby>しいリーグはJ3の<ruby>下<rt>した</rt></ruby>に<ruby>位置<rt>いち</rt></ruby>する4<ruby>部<rt>ぶ</rt></ruby><ruby>相当<rt>そうとう</rt></ruby>のリーグで、Jリーグへの<ruby>加盟<rt>かめい</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>すクラブが<ruby>参加<rt>さんか</rt></ruby>します。また、J3との<ruby>間<rt>あいだ</rt></ruby>で<ruby>昇格<rt>しょうかく</rt></ruby>や<ruby>降格<rt>こうかく</rt></ruby>も<ruby>行<rt>おこな</rt></ruby>われる<ruby>予定<rt>よてい</rt></ruby>です。",
+          "zh": "新聯賽將是位於J3下方、相當於第四級的聯賽，供以加盟J聯賽為目標的球會參與。此外，預計也將與J3聯賽進行升級與降級。"
+        },
+        {
+          "jp": "この<ruby>改革<rt>かいかく</rt></ruby>により、プロとアマチュアの<ruby>関係<rt>かんけい</rt></ruby>がより<ruby>明確<rt>めいかく</rt></ruby>になり、<ruby>日本<rt>にほん</rt></ruby>のサッカー<ruby>界<rt>かい</rt></ruby>のさらなる<ruby>発展<rt>はってん</rt></ruby>が<ruby>期待<rt>きたい</rt></ruby>されています。",
+          "zh": "透過這項改革，職業與業餘的關係將更加明確，並期望能促進日本足球界的進一步發展。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "創設",
+          "reading": "そうせつ",
+          "pos": "名詞 / 動詞",
+          "meaning": "創立、設立"
+        },
+        {
+          "word": "発表",
+          "reading": "はっぴょう",
+          "pos": "名詞 / 動詞",
+          "meaning": "發表、公布"
+        },
+        {
+          "word": "開幕",
+          "reading": "かいまく",
+          "pos": "名詞 / 動詞",
+          "meaning": "（賽季或演出）開幕、開幕式"
+        },
+        {
+          "word": "昇格",
+          "reading": "しょうかく",
+          "pos": "名詞 / 動詞",
+          "meaning": "升格、晉級"
+        },
+        {
+          "word": "降格",
+          "reading": "こうかく",
+          "pos": "名詞 / 動詞",
+          "meaning": "降級、降格"
+        },
+        {
+          "word": "改革",
+          "reading": "かいかく",
+          "pos": "名詞 / 動詞",
+          "meaning": "改革"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を<ruby>目指<rt>めざ</rt></ruby>す",
+          "connection": "名詞 + を目指す",
+          "meaning": "以……為目標",
+          "explanation": "用來表示朝著某個目標前進或努力。",
+          "example": "Jリーグへの<ruby>加盟<rt>かめい</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>すクラブが<ruby>参加<rt>さんか</rt></ruby>します。"
+        },
+        {
+          "pattern": "〜に<ruby>位置<rt>いち</rt></ruby>する",
+          "connection": "名詞 + に位置する",
+          "meaning": "位於……位置",
+          "explanation": "表示人事物在空間或組織體系中所處的位置或地位。",
+          "example": "<ruby>新<rt>しん</rt></ruby>しいリーグはJ3の<ruby>下<rt>した</rt></ruby>に<ruby>位置<rt>いち</rt></ruby>する。"
+        },
+        {
+          "pattern": "〜てから〜 / 〜により",
+          "connection": "名詞 + により",
+          "meaning": "根據…… / 由於…… / 透過……",
+          "explanation": "表示原因、手段或依據。",
+          "example": "この<ruby>改革<rt>かいかく</rt></ruby>により、プロとアマチュアの<ruby>関係<rt>かんけい</rt></ruby>が<ruby>明確<rt>めいかく</rt></ruby>になる。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "<ruby>新<rt>しん</rt></ruby>しいリーグはいつ<ruby>開幕<rt>かいまく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>ですか？",
+          "options": [
+            "2026-2027年シーズン",
+            "2027-2028年シーズン",
+            "2028-2029年シーズン",
+            "2030-2031年シーズン"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文第一段所述，新聯賽預計在 2028年至2029年的賽季開幕。"
+        },
+        {
+          "question": "<ruby>新<rt>しん</rt></ruby>しいリーグはどのリーグの<ruby>下<rt>した</rt></ruby>に<ruby>位置<rt>いち</rt></ruby>しますか？",
+          "options": [
+            "J1",
+            "J2",
+            "J3",
+            "JFA"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文第二段所述，新聯賽是位於 J3 下方的第4級相當聯賽。"
+        },
+        {
+          "question": "<ruby>新<rt>しん</rt></ruby>しいリーグとJ3の<ruby>間<rt>あいだ</rt></ruby>でどういうことが<ruby>行<rt>おこな</rt></ruby>われますか？",
+          "options": [
+            "選手の交換",
+            "昇格や降格",
+            "監督の移動",
+            "チームの合併"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文第二段所述，新聯賽與 J3 之間將會進行升格與降格制度。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261210-lRNP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzMnlzVjN0R1RCQWdMXzNEVXh5bWkxVkxIeVlNSDR0eV9HeHpoWmpFTDBPRlNfd2hJNFF1ZXFhZi03cVdObi1tMWFJbTM?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-10",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>人気<rt>にんき</rt></ruby>アイドル「M!LK」の<ruby>塩﨑太智<rt>しおざきだいち</rt></ruby>さんが「<ruby>青<rt>あお</rt></ruby>の<ruby>洞窟<rt>どうくつ</rt></ruby>」の<ruby>点灯<rt>てんとう</rt></ruby><ruby>式<rt>しき</rt></ruby>に<ruby>登場<rt>とうじょう</rt></ruby>",
+      "titleZh": "人氣偶像「M!LK」成員塩﨑太智出席「青之洞窟」點燈儀式",
+      "summaryZh": "人氣偶像團體 M!LK 的成員塩﨑太智日前出席了東京澀谷的知名冬季點燈活動「青之洞窟」點燈式。儘管當天遇到大雨，他依然帶著笑容登場，並親自點亮了象徵自己代表色的藍色燈飾，吸引了眾多粉絲關注。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>人気<rt>にんき</rt></ruby>グループ「M!LK」の<ruby>塩﨑太智<rt>しおざきだいち</rt></ruby>さんが、<ruby>東京<rt>とうきょう</rt></ruby>・<ruby>渋谷<rt>しぶや</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われた「<ruby>青<rt>あお</rt></ruby>の<ruby>洞窟<rt>どうくつ</rt></ruby>」の<ruby>点灯<rt>てんとう</rt></ruby><ruby>式<rt>しき</rt></ruby>にゲストとして<ruby>登場<rt>とうじょう</rt></ruby>しました。",
+          "zh": "人氣團體「M!LK」的塩﨑太智以嘉賓身分，出席了在東京澀谷舉辦的「青之洞窟」點燈儀式。"
+        },
+        {
+          "jp": "この日は<ruby>大雨<rt>おおあめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っていましたが、<ruby>会場<rt>かいじょう</rt></ruby>は<ruby>彼<rt>かれ</rt></ruby>の<ruby>御手洗<rt>メンバー</rt></ruby>カラーであるサファイアブルーの<ruby>光<rt>ひかり</rt></ruby>で<ruby>美<rt>うつく</rt></ruby>しく<ruby>染<rt>そ</rt></ruby>まりました。",
+          "zh": "雖然這天降下大雨，但會場被他專屬的成員代表色薩費爾藍（寶藍色）的光芒給美麗地渲染開來。"
+        },
+        {
+          "jp": "<ruby>塩﨑<rt>しおざき</rt></ruby>さんは「<ruby>青<rt>あお</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると<ruby>安心<rt>あんしん</rt></ruby>する」と<ruby>語<rt>かた</rt></ruby>り、ファンに<ruby>向<rt>む</rt></ruby>かって<ruby>素敵<rt>すてき</rt></ruby>な<ruby>笑顔<rt>えがお</rt></ruby>を<ruby>見<rt>み</rt></ruby>せました。",
+          "zh": "塩﨑表示「看到藍色就覺得安心」，並朝著粉絲們露出了燦爛的笑容。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "点灯式",
+          "reading": "てんとうしき",
+          "pos": "名詞",
+          "meaning": "點燈儀式"
+        },
+        {
+          "word": "登場",
+          "reading": "とうじょう",
+          "pos": "名詞/動詞",
+          "meaning": "登場、出場"
+        },
+        {
+          "word": "大雨",
+          "reading": "おおあめ",
+          "pos": "名詞",
+          "meaning": "大雨"
+        },
+        {
+          "word": "染まる",
+          "reading": "そまる",
+          "pos": "動詞",
+          "meaning": "染上、渲染"
+        },
+        {
+          "word": "安心",
+          "reading": "あんしん",
+          "pos": "名詞/形容動詞",
+          "meaning": "安心"
+        },
+        {
+          "word": "笑顔",
+          "reading": "えがお",
+          "pos": "名詞",
+          "meaning": "笑容"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜として",
+          "connection": "名詞 ＋ として",
+          "meaning": "作為……、以……身分",
+          "explanation": "表示人的身分、資格或事物的地位、角色。",
+          "example": "彼はゲストとしてイベントに<ruby>参加<rt>さんか</rt></ruby>した。"
+        },
+        {
+          "pattern": "〜て（逆接・原因）",
+          "connection": "動詞て形 ＋ が、〜",
+          "meaning": "雖然……但是……",
+          "explanation": "用於連接兩個對比的情況，或描述在某種狀況下卻發生了意料之外的事。",
+          "example": "雨が降っていましたが、試合は続けられた。"
+        },
+        {
+          "pattern": "〜に向かって",
+          "connection": "名詞 ＋ に向かって",
+          "meaning": "朝向……、對著……",
+          "explanation": "表示動作的方向或針對某個對象進行動作。",
+          "example": "客席に向かって手を振る。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "塩﨑太智さんが登場したイベントの名前は何ですか。",
+          "options": [
+            "青の洞窟",
+            "青い空のイベント",
+            "渋谷のイルミネーション",
+            "サファイアブルーの夜"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據文章第一段，他出席的是名為「青の洞窟」的點燈式。"
+        },
+        {
+          "question": "當天的天氣狀況如何？",
+          "options": [
+            "晴れ",
+            "大雨",
+            "雪",
+            "曇り"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據第二段內容「この日は大雨が降っていましたが」，可知當天降下大雨。"
+        },
+        {
+          "question": "塩﨑太智さんは青い光を見てどう感じると言っていましたか。",
+          "options": [
+            "寂しくなる",
+            "寒くなる",
+            "安心する",
+            "眠くなる"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第三段內容，塩﨑表示「青を見ると安心する」（看到藍色就覺得安心）。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261210-akE_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04djRpWkRPcHJaWm9Ud0FzS1VXTmNqN3ByLUxsV2ZtRUpacjEyM0dHd19sejFTanhpYlNWQVhuaVU4czdYWmMxTF9kcURUekV5R0NsSW45NGIzVXFGSW5JX2NaQU80Z0g4bEdVcHQxU203MElRS3ZCQnlPXy1KWjA?oc=5",
@@ -4458,366 +4824,6 @@
           ],
           "correctIndex": 0,
           "explanation": "「深刻」的日文讀音為「しんこく」。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-lF3P29jPTU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQanVGR2RBLVNrNEZ0ZndXQjI4UU9RLVF0SW4xN01DTnhDbnZ0X09seGRKNjlwZDNid2J6M2N6YzNyeFJBWHBJN3RQQlE2WWxyanBEOWE2ZGV0S1pfeFNIZE0xWG5LRVkwNXBHWFpSRnNUcDUwVkhjbTY3R1RTQjUyY0tLT3dwR1QzZGJ2Qw?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "國際",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>ドイツ<rt>どいつ</rt></ruby><ruby>戦後<rt>せんご</rt></ruby><ruby>初<rt>はつ</rt></ruby>の「<ruby>極右<rt>きょくう</rt></ruby>」<ruby>政権<rt>せいけん</rt></ruby><ruby>発足<rt>ほっそく</rt></ruby> <ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>不安<rt>ふあん</rt></ruby>と<ruby>期待<rt>きたい</rt></ruby>",
-      "titleZh": "德國戰後首度誕生「極右翼」政權 居民交織著不安與期待",
-      "summaryZh": "德國東部某州議會選出了極右翼政黨「另類選擇黨（AfD）」的成員擔任州長，這是第二次世界大戰後德國首次出現極右翼州政權。面對移民問題與物價高漲，當地居民的反應呈現出期待現狀改變與擔心民主受損的兩極化現象。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>ドイツ<rt>どいつ</rt></ruby>の<ruby>旧<rt>きゅう</rt></ruby><ruby>東独<rt>とうどく</rt></ruby>の<ruby>州議会<rt>しゅうぎかい</rt></ruby>で、<ruby>第<rt>だい</rt></ruby>2<ruby>次<rt>じ</rt></ruby><ruby>世界<rt>せかい</rt></ruby><ruby>大戦<rt>たいせん</rt></ruby><ruby>後<rt>ご</rt></ruby><ruby>初<rt>はつ</rt></ruby>となる<ruby>極右<rt>きょくう</rt></ruby>の<ruby>州政権<rt>しゅうせいけん</rt></ruby>が<ruby>発足<rt>ほっそく</rt></ruby>しました。<ruby>極右政党<rt>きょくうせいとう</rt></ruby>の<ruby>議員<rt>ぎいん</rt></ruby>が<ruby>州首相<rt>しゅしゅしょう</rt></ruby>に<ruby>選出<rt>せんしゅつ</rt></ruby>され、<ruby>多<rt>おお</rt></ruby>くのメディアで<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
-          "zh": "在德國前東德地區的州議會中，誕生了第二次世界大戰後首次的極右翼州政權。極右翼政黨的議員被選為州長，受到各大媒體的關注。"
-        },
-        {
-          "jp": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>政権<rt>せいけん</rt></ruby><ruby>誕生<rt>たんじょう</rt></ruby>の<ruby>背景<rt>はいけい</rt></ruby>には、<ruby>移民<rt>いみん</rt></ruby><ruby>問題<rt>もんだい</rt></ruby>や<ruby>物価高<rt>ぶっかだか</rt></ruby>に対する<ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>強<rt>つよ</rt></ruby>い<ruby>怒<rt>おこ</rt></ruby>りや<ruby>不満<rt>ふまん</rt></ruby>があります。<ruby>長年<rt>ながねん</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>の<ruby>格差<rt>かくさ</rt></ruby>に対する<ruby>劣等感<rt>れっとうかん</rt></ruby>も<ruby>影響<rt>えいきょう</rt></ruby>していると<ruby>言<rt>い</rt></ruby>われています。",
-          "zh": "這次政權誕生的背景，是居民對移民問題與物價高漲的強烈憤怒與不滿。據說長年的區域差距所帶來的劣等感也受到了影響。"
-        },
-        {
-          "jp": "<ruby>地域<rt>ちいき</rt></ruby>の<ruby>住民<rt>じゅうみん</rt></ruby>の間では、「<ruby>現状<rt>げんじょう</rt></ruby>を<ruby>変<rt>か</rt></ruby>えてほしい」という<ruby>期待<rt>きたい</rt></ruby>がある<ruby>一方<rt>いっぽう</rt></ruby>で、「<ruby>民主主義<rt>みんしゅしゅぎ</rt></ruby>を<ruby>守<rt>まも</rt></ruby>れ」という<ruby>不安<rt>ふあん</rt></ruby>の声もあり、<ruby>複雑<rt>ふくざつ</rt></ruby>な<ruby>感情<rt>かんじょう</rt></ruby>が<ruby>交差<rt>こうさ</rt></ruby>しています。",
-          "zh": "在當地居民之間，一方面有「希望能改變現狀」的期待，另一方面也有「守護民主主義」的不安聲音，複雜的情感相互交織。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "極右",
-          "reading": "きょくう",
-          "pos": "名詞",
-          "meaning": "極右翼"
-        },
-        {
-          "word": "発足",
-          "reading": "ほっそく",
-          "pos": "名詞・動詞",
-          "meaning": "成立、啟動（組織、政權等）"
-        },
-        {
-          "word": "物価高",
-          "reading": "ぶっかだか",
-          "pos": "名詞",
-          "meaning": "物價高漲"
-        },
-        {
-          "word": "選出",
-          "reading": "せんしゅつ",
-          "pos": "名詞・動詞",
-          "meaning": "選出"
-        },
-        {
-          "word": "交差",
-          "reading": "こうさ",
-          "pos": "名詞・動詞",
-          "meaning": "交錯、交叉"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜として",
-          "connection": "名詞 + として",
-          "meaning": "作為……、以……身分",
-          "explanation": "用來表示人或事物的身份、資格或職位。",
-          "example": "彼は<ruby>代表<rt>だいひょう</rt></ruby>として<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>した。"
-        },
-        {
-          "pattern": "〜に対する / 〜に対して",
-          "connection": "名詞 + に対する + 名詞 / 名詞 + に対して",
-          "meaning": "對於……、向著……",
-          "explanation": "用來表示動作或情感的對象。",
-          "example": "その<ruby>質問<rt>しつもん</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>答<rt>こた</rt></ruby>えた。"
-        },
-        {
-          "pattern": "〜一方（で）",
-          "connection": "動詞/形容詞普通形 + 一方、名詞である一方",
-          "meaning": "一方面……另一方面……",
-          "explanation": "用來對比兩個不同的情況或觀點。",
-          "example": "都会は便利な一方で、空気が悪い。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "ドイツで今回誕生したのはどのような政権ですか？",
-          "options": [
-            "戦後初の極左政権",
-            "戦後初の極右政権",
-            "戦後初めての連立政権",
-            "戦後初の無所属政権"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段，德國東部州議會選出了第二次世界大戰後首次的「極右」州政權。"
-        },
-        {
-          "question": "這次極右翼政權能獲得部分居民支持的背景原因是什麼？",
-          "options": [
-            "氣候變遷與能源危機",
-            "人口減少與高齡化",
-            "移民問題與物價高漲帶來的憤怒",
-            "觀光業的過度發展"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據第二段，背景是居民對移民問題與物價高漲的強烈憤怒與不滿。"
-        },
-        {
-          "question": "當地居民對於新政權的態度如何？",
-          "options": [
-            "全體居民都感到非常高興且沒有任何擔憂",
-            "全體居民都強烈反對並發動罷工",
-            "同時存在著想改變現狀的期待與擔心民主受損的不安",
-            "居民們對政治完全不關心"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據第三段，居民之間既有期待改變現狀的聲音，也有擔心民主的不安，情感交織在一起。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261208-MGs_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sV1dvNlJzYXJrdVJ4c0R6anBBUGN1ZXh6TjVTckVCblM3ZUNwSm14ZmVWeHpXaXBHcGRDNTRlcXFsVWpheEp3R1NoUDNXcFpvNlVRQTZJQ1NOa3QwV3g1MzJ3Z2xONWhVWEd0ako0X3gwTGhJTm5RQm8tRWNTd0k?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-08",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>金庫<rt>きんこ</rt></ruby>の<ruby>鈴木<rt>すずき</rt></ruby>さん、<ruby>強豪<rt>きょうごう</rt></ruby>パリSG<ruby>戦<rt>せん</rt></ruby>で<ruby>大活躍<rt>だいかつやく</rt></ruby>！<ruby>惜<rt>お</rt></ruby>しくも<ruby>失点<rt>しってん</rt></ruby>しドロー",
-      "titleZh": "日本門將鈴木彩艷在對陣強敵巴黎聖日耳曼時表現出色！可惜失球而戰成平局",
-      "summaryZh": "效力於阿斯頓維拉的日本代表門將鈴木彩艷，在歐洲冠軍聯賽中對戰強敵巴黎聖日耳曼。雖然在比賽即將結束前失守，錯失了完封對手的機會，但整場比賽表現搶眼，最終雙方以 1 比 1 言和。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>欧州<rt>おうしゅう</rt></ruby>チャンピオンズリーグの<ruby>試合<rt>しあい</rt></ruby>で、アストン・ビラの<ruby>日本代表<rt>にほんだいひょう</rt></ruby>GK<ruby>鈴木<rt>すずき</rt></ruby><ruby>彩<rt>さや</rt></ruby>艶がパリSGと<ruby>対戦<rt>たいせん</rt></ruby>しました。",
-          "zh": "在歐洲冠軍聯賽的比賽中，阿斯頓維拉的日本代表門將鈴木彩艷與巴黎聖日耳曼進行了對決。"
-        },
-        {
-          "jp": "<ruby>鈴木<rt>すずき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>好<rt>こう</rt></ruby>セーブを<ruby>連発<rt>れんぱつ</rt></ruby>し、<ruby>完封<rt>かんふう</rt></ruby>（<ruby>無失点<rt>むしってん</rt></ruby>）まであとすこしのところまで<ruby>迫<rt>せま</rt></ruby>りました。",
-          "zh": "鈴木選手連續撲救成功，距離完封（無失分）僅差一步之遙。"
-        },
-        {
-          "jp": "しかし、<ruby>最後<rt>さいご</rt></ruby>に<ruby>唯一<rt>ゆいいつ</rt></ruby>のシュートを<ruby>決<rt>き</rt></ruby>められてしまい、<ruby>試合<rt>しあい</rt></ruby>は１対１のドローに<ruby>終<rt>お</rt></ruby>わりました。",
-          "zh": "然而，在最後關頭被對手攻入了全場唯一的一次射門，比賽最終以 1 比 1 平手收場。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "失点",
-          "reading": "しってん",
-          "pos": "名詞 / 動詞",
-          "meaning": "失分、丟球"
-        },
-        {
-          "word": "完封",
-          "reading": "かんふう",
-          "pos": "名詞 / 動詞",
-          "meaning": "完封（讓對手得0分）"
-        },
-        {
-          "word": "対戦",
-          "reading": "たいせん",
-          "pos": "名詞 / 動詞",
-          "meaning": "對戰、比賽"
-        },
-        {
-          "word": "好セーブ",
-          "reading": "こうせーぶ",
-          "pos": "名詞",
-          "meaning": "精彩撲救"
-        },
-        {
-          "word": "唯一",
-          "reading": "ゆいいつ",
-          "pos": "名詞 / 形容動詞",
-          "meaning": "唯一"
-        },
-        {
-          "word": "引分ける",
-          "reading": "ひきわけずる",
-          "pos": "動詞",
-          "meaning": "打平、平局（新聞常用「ドロー」）"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜まで",
-          "connection": "名詞 + まで / 動詞辭書形 + の + まで",
-          "meaning": "直到……、甚至……",
-          "explanation": "表示達到某個極限或程度。",
-          "example": "完封まであとすこしのところまで迫りました。"
-        },
-        {
-          "pattern": "〜てしまう",
-          "connection": "動詞て形 + しまう",
-          "meaning": "不小心……、完全……",
-          "explanation": "表示動作的完成，或帶有遺憾、惋惜的語氣。",
-          "example": "唯一のシュートを決められてしまいました。"
-        },
-        {
-          "pattern": "〜として",
-          "connection": "名詞 + として",
-          "meaning": "作為……、以……身分",
-          "explanation": "表示立場、資格或身分。",
-          "example": "日本代表GKとして試合に出場しました。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "鈴木彩艷在這場比賽中的表現如何？",
-          "options": [
-            "整場比賽都沒有上場",
-            "完封了對手，獲得勝利",
-            "表現出色，但可惜在最後失球戰平",
-            "失了很多分，球隊大敗"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據文章內容，鈴木彩艷本場比賽表現極佳，距離完封僅一步之遙，但最終因失掉唯一的一球而以 1 比 1 平局收場。"
-        },
-        {
-          "question": "文章中「完封」的意思是什麼？",
-          "options": [
-            "進很多球",
-            "讓對手得零分（無失分）",
-            "比賽延期",
-            "球隊獲得冠軍"
-          ],
-          "correctIndex": 1,
-          "explanation": "在體育用語中，「完封」是指讓對手在整場比賽中無法取得任何分數（無失點）。"
-        },
-        {
-          "question": "這場比賽最後的結果是什麼？",
-          "options": [
-            "1對1平手（ドロー）",
-            "巴黎聖日耳曼獲勝",
-            "阿斯頓維拉大勝",
-            "比賽因雨取消"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章最後提到「試合は１対１のドローに終わりました」，即比賽以 1 比 1 平手結束。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261208-akE_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NDNpRHBJZDJudWMxZjlvMkd4TE1kb0RwR0FLYTl4ZUE1b042ZFVtX1RKMno4b0hYbTZGNnZzQXQ4dm1NWnU2UTI3RDJYMFZscnA4ODZyOXJaWUdLMWV2STI5Wl9WbkZsRWhwWTNGeDNkY0JmUzlMRzNuaGU0QjA?oc=5",
-      "level": "N2",
-      "levelLabel": "JLPT N2・中上級",
-      "category": "經濟",
-      "date": "2026-12-08",
-      "readTime": "約 3 分鐘",
-      "titleJp": "アメリカ<ruby>司法省<rt>しほうしょう</rt></ruby>、エヌビディアの<ruby>半導体<rt>はんどうたい</rt></ruby><ruby>密輸<rt>みつゆ</rt></ruby>で<ruby>中国<rt>ちゅうごく</rt></ruby><ruby>国籍<rt>こくせき</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>を<ruby>起訴<rt>きそ</rt></ruby>",
-      "titleZh": "美國司法部以走私輝達半導體為由 起訴中國籍男子",
-      "summaryZh": "美國司法部近日起訴了一名涉嫌違法走私輝達（NVIDIA）高效能半導體至中國的中國籍男子。調查顯示，相關企業的多名幹部可能與中國情報機構或工作人員有關聯，引發美國政府高度關注與調查。",
-      "paragraphs": [
-        {
-          "jp": "アメリカの<ruby>司法省<rt>しほうしょう</rt></ruby>は、アメリカの<ruby>企業<rt>きぎょう</rt></ruby>であるエヌビディアの<ruby>高度<rt>こうど</rt></ruby>な<ruby>半導体<rt>はんどうたい</rt></ruby>を<ruby>不正<rt>ふせい</rt></ruby>に<ruby>密輸<rt>みつゆ</rt></ruby>したとして、<ruby>中国<rt>ちゅうごく</rt></ruby><ruby>国籍<rt>こくせき</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>を<ruby>起訴<rt>きそ</rt></ruby>しました。この<ruby>事件<rt>じけん</rt></ruby>は、<ruby>国家<rt>こっか</rt></ruby>の<ruby>安全保障<rt>あんぜんほしょう</rt></ruby>にかかわる<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>問題<rt>もんだい</rt></ruby>として<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
-          "zh": "美國司法部以非法走私美國企業輝達的高階半導體為由，起訴了一名中國籍男子。此事件作為關乎國家安全的重大問題，正受到高度關注。"
-        },
-        {
-          "jp": "また、<ruby>関係<rt>かんけい</rt></ruby>する<ruby>企業<rt>きぎょう</rt></ruby>「メガスピード」の<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>幹部<rt>かんぶ</rt></ruby>が、<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>当局<rt>とうきょく</rt></ruby>や<ruby>情報<rt>じょうほう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>と<ruby>接触<rt>せっしょく</rt></ruby>していた<ruby>疑<rt>うたが</rt></ruby>いがあることも<ruby>報<rt>ほう</rt></ruby>じられています。",
-          "zh": "此外，報導也指出，相關企業「Mega Speed」的多名幹部涉嫌與中國當局或情報機構進行接觸。"
-        },
-        {
-          "jp": "これらの<ruby>幹部<rt>かんぶ</rt></ruby>が<ruby>工作員<rt>こうさくいん</rt></ruby>であった<ruby>可能性<rt>かのうせい</rt></ruby>も<ruby>浮上<rt>ふじょう</rt></ruby>しており、アメリカ<ruby>政府<rt>せいふ</rt></ruby>は<ruby>引<rt>ひ</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>き<ruby>厳<rt>き厳</rt></ruby>しく<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
-          "zh": "這些幹部具有工作人員（特工）可能性的說法也浮出檯面，美國政府正持續展開嚴格調查。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "司法省",
-          "reading": "しほうしょう",
-          "pos": "名詞",
-          "meaning": "司法部"
-        },
-        {
-          "word": "密輸",
-          "reading": "みつゆ",
-          "pos": "名詞・動詞",
-          "meaning": "走私"
-        },
-        {
-          "word": "起訴",
-          "reading": "きそ",
-          "pos": "名詞・動詞",
-          "meaning": "起訴"
-        },
-        {
-          "word": "幹部",
-          "reading": "かんぶ",
-          "pos": "名詞",
-          "meaning": "幹部、高層"
-        },
-        {
-          "word": "接触",
-          "reading": "せっしょく",
-          "pos": "名詞・動詞",
-          "meaning": "接觸"
-        },
-        {
-          "word": "安全保障",
-          "reading": "あんぜんほしょう",
-          "pos": "名詞",
-          "meaning": "安全保障"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "～として",
-          "connection": "名詞 ＋ として",
-          "meaning": "作為……、以……身分",
-          "explanation": "表示資格、身分或立場。",
-          "example": "この事件は国家の安全保障にかかわる重要な問題として注目されている。"
-        },
-        {
-          "pattern": "～にかかわる",
-          "connection": "名詞 ＋ にかかわる",
-          "meaning": "關係到、牽涉到",
-          "explanation": "表示對某事物有重大影響或有密切關係。",
-          "example": "これは会社の信用にかかわる重大なミスだ。"
-        },
-        {
-          "pattern": "～ぬき / ぬきで",
-          "connection": "名詞 ＋ ぬきで",
-          "meaning": "省去……、不包含……",
-          "explanation": "表示把原本應有的事物去除或省去不談。",
-          "example": "冗談ぬきで、この問題は真剣に考えなければならない。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "アメリカ司法省が中国籍の男を起訴した理由は何ですか？",
-          "options": [
-            "会社の機密情報を盗んだから",
-            "エヌビディアの半導体を密輸したから",
-            "アメリカで不法滞在していたから",
-            "情報機関の工作員だったから"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段開頭「エヌビディアの高度な半導体を不正に密輸したとして、中国国籍の男を起訴しました」，可知原因是走私輝達的半導體。"
-        },
-        {
-          "question": "文章中提到「メガスピード」の複数幹部について、どのような疑いがありますか？",
-          "options": [
-            "アメリカから不当に資金を借りていた",
-            "会社の利益を隠蔽していた",
-            "中国の当局や情報機関と接触していた",
-            "半導体の価格を操作していた"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據文章第二段「複数の幹部が、中国の当局や情報機関と接触していた疑いがある」，可知他們涉嫌與中國當局或情報機構接觸。"
-        },
-        {
-          "question": "本文的主題最適合歸類在哪一個領域？",
-          "options": [
-            "體育",
-            "文化",
-            "經濟",
-            "娛樂"
-          ],
-          "correctIndex": 2,
-          "explanation": "新聞內容涉及半導體企業、跨國貿易與美國司法調查，最適合歸類於「經濟」或科技經貿相關領域。"
         }
       ]
     }
