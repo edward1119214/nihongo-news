@@ -1,6 +1,976 @@
 {
-  "updatedAt": "2026-12-09T19:00:12.313Z",
+  "updatedAt": "2026-12-10T01:35:34.514Z",
   "articles": [
+    {
+      "id": "nhk-20261210-dVZz9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOazRKdmJ2aHlnaGxzYTBrdVhyTjVOY1dhcDVBc09wblVrc2h1dndmVV92QW1hUHZXWVVyUDNHM2p5X3cycU1DOEVPLXRkdkhxVkI3UE1TY1pNVUJWZWVhYkpiSnVJRUtSMlVwUg?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "經濟",
+      "date": "2026-12-10",
+      "readTime": "約 3 分鐘",
+      "titleJp": "ホンダ<ruby>社長<rt>しゃちょう</rt></ruby>に<ruby>49<rt>よんじゅうきゅう</rt></ruby><ruby>歳<rt>さい</rt></ruby>の<ruby>四竈<rt>しかま</rt></ruby><ruby>真人<rt>まさと</rt></ruby><ruby>取締<rt>とりしま</rt></ruby>り<ruby>役<rt>やく</rt></ruby>",
+      "titleZh": "本田社長由49歲的董事四竈真人擔任",
+      "summaryZh": "日本汽車大廠本田（Honda）宣布進行重大的人事異動，將由49歲的技術出身董事四竈真人接任新社長，而現任社長三部敏宏則轉任沒有代表權的會長。這是本田約半世紀以來再次出現40世代的年輕社長，備受各界關注。",
+      "paragraphs": [
+        {
+          "jp": "ホンダは、<ruby>新<rt>しん</rt></ruby><ruby>社長<rt>しゃちょう</rt></ruby>に<ruby>49<rt>よんじゅうきゅう</rt></ruby><ruby>歳<rt>さい</rt></ruby>の<ruby>四竈<rt>しかま</rt></ruby><ruby>真人<rt>まさと</rt></ruby><ruby>取締<rt>とりしま</rt></ruby>り<ruby>役<rt>やく</rt></ruby>が<ruby>昇格<rt>しょうかく</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+          "zh": "本田發表了新社長由49歲的董事四竈真人升任的消息。"
+        },
+        {
+          "jp": "ホンダで40<ruby>代<rt>だい</rt></ruby>の<ruby>社長<rt>しゃちょう</rt></ruby>が<ruby>誕生<rt>たんじょう</rt></ruby>するのは、およそ<ruby>半世紀<rt>はんせいき</rt></ruby>ぶりとなります。",
+          "zh": "本田誕生40多歲的社長，大約是半個世紀以來的首次。"
+        },
+        {
+          "jp": "<ruby>現在<rt>げんざい</rt></ruby>の<ruby>三部<rt>さんべ</rt></ruby><ruby>敏宏<rt>としひろ</rt></ruby><ruby>社長<rt>しゃちょう</rt></ruby>は、<ruby>代表権<rt>だいひょうけん</rt></ruby>のない<ruby>会長<rt>かいちょう</rt></ruby>に<ruby>就任<rt>しゅうにん</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+          "zh": "現任社長三部敏宏預計將就任沒有代表權的會長。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "社長",
+          "reading": "しゃちょう",
+          "pos": "名詞",
+          "meaning": "總經理、社長"
+        },
+        {
+          "word": "取締役",
+          "reading": "とりしまりやく",
+          "pos": "名詞",
+          "meaning": "董事"
+        },
+        {
+          "word": "昇格",
+          "reading": "しょうかく",
+          "pos": "名詞・動詞",
+          "meaning": "晉升、升格"
+        },
+        {
+          "word": "発表",
+          "reading": "はっぴょう",
+          "pos": "名詞・動詞",
+          "meaning": "發表、公布"
+        },
+        {
+          "word": "誕生",
+          "reading": "たんじょう",
+          "pos": "名詞・動詞",
+          "meaning": "誕生"
+        },
+        {
+          "word": "就任",
+          "reading": "しゅうにん",
+          "pos": "名詞・動詞",
+          "meaning": "就職、就任"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~に",
+          "connection": "名詞 + に",
+          "meaning": "成為……、擔任……（表示變化或決定結果）",
+          "explanation": "用於表示人事的任命或職位的變動結果。",
+          "example": "ホンダの社長に四竈氏が就任します。"
+        },
+        {
+          "pattern": "~ぶり",
+          "connection": "時間詞（年、月等） + ぶり",
+          "meaning": "時隔……、相隔……",
+          "explanation": "表示距離上次發生某事經過了多久的時間。",
+          "example": "40代の社長は半世紀ぶりです。"
+        },
+        {
+          "pattern": "~する予定だ",
+          "connection": "動詞辭書形 + 予定だ",
+          "meaning": "預定……、計畫……",
+          "explanation": "用於表達未來的計畫或預定發生的事情。",
+          "example": "三部氏は会長に就任する予定です。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ホンダの新社長に就任する四竈真人氏の年齢はいくつですか。",
+          "options": [
+            "30代",
+            "40代",
+            "50代",
+            "60代"
+          ],
+          "correctIndex": 1,
+          "explanation": "新聞中提到新社長四竈真人是49歲，因此屬於40代（40多歲）。"
+        },
+        {
+          "question": "現任的三部敏宏社長將轉任什麼職位？",
+          "options": [
+            "代表権のある会長",
+            "代表権のない会長",
+            "相談役",
+            "退職"
+          ],
+          "correctIndex": 1,
+          "explanation": "新聞摘要中明確指出「三部敏宏氏は代表権のない会長に」（三部敏宏轉任沒有代表權的會長）。"
+        },
+        {
+          "question": "ホンダで40代の社長が誕生するのはどのくらいの期間ぶりですか。",
+          "options": [
+            "約10年ぶり",
+            "約20年ぶり",
+            "約半世紀ぶり",
+            "約1世紀ぶり"
+          ],
+          "correctIndex": 2,
+          "explanation": "內文提到「およそ半世紀ぶりとなります」（大約是半個世紀以來的首次）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-bk0_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aWmZkNW42TTVUMEJjd1dhLVhQSzVDcjIwcEpGQzAyUFBKeUdSSFptdkQ5WmxaTHJQSVBjTlNIdDJxRkNaemxsenE2dnBFUE9xYzJRN3dHUDRRX1E3bzVsaVpoOERKdWdKVDU1VHZ3QmU0Tmo1QjN5NWYwVkpFWnM?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>富士<rt>ふじ</rt></ruby>テレビの<ruby>井上<rt>いのうえ</rt></ruby><ruby>清華<rt>せいか</rt></ruby>アナウンサーが<ruby>朝<rt>あさ</rt></ruby>の<ruby>番組<rt>ばんぐみ</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだ",
+      "titleZh": "富士電視台主播井上清華請假缺席早間節目",
+      "summaryZh": "富士電視台人氣主播井上清華缺席了她主持的晨間節目《Mezamashi TV》，同台主播伊藤利尋在節目中向觀眾說明了相關情況。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>朝<rt>あさ</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby><ruby>番組<rt>ばんぐみ</rt></ruby>「めざましテレビ」でメイン<ruby>司会<rt>しかい</rt></ruby>を<ruby>務<rt>つと</rt></ruby>めている<ruby>井上<rt>いのうえ</rt></ruby><ruby>清華<rt>せいか</rt></ruby>アナウンサーが、<ruby>番組<rt>ばんぐみ</rt></ruby>を<ruby>休<rt>やす</rt></ruby>むことが<ruby>分<rt>わ</rt></ruby>かった。",
+          "zh": "據悉，在早間資訊節目《Mezamashi TV》擔任主要主持人的井上清華主播請假缺席了節目。"
+        },
+        {
+          "jp": "<ruby>番組<rt>ばんぐみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>同<rt>おな</rt></ruby>じく<ruby>出演<rt>しゅつえん</rt></ruby>している<ruby>伊藤<rt>いとう</rt></ruby><ruby>利尋<rt>としひろ</rt></ruby>アナウンサーが<ruby>井上<rt>いのうえ</rt></ruby>さんの<ruby>不在<rt>ふざい</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>した。",
+          "zh": "在節目中，同台出演的伊藤利尋主播針對井上主播的缺席情況進行了說明。"
+        },
+        {
+          "jp": "<ruby>視聴者<rt>しちょうしゃ</rt></ruby>からは<ruby>心配<rt>しんぱい</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ているが、<ruby>体調<rt>たいちょう</rt></ruby>の<ruby>回復<rt>かいふく</rt></ruby>と<ruby>早<rt>はや</rt></ruby>い<ruby>復帰<rt>ふっき</rt></ruby>が<ruby>望<rt>のぞ</rt></ruby>まれている。",
+          "zh": "雖然觀眾們紛紛表示擔憂，但大家都期盼她能早日恢復健康並重返工作崗位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "司会",
+          "reading": "しかい",
+          "pos": "名詞",
+          "meaning": "主持、司儀"
+        },
+        {
+          "word": "務める",
+          "reading": "つとめる",
+          "pos": "動詞",
+          "meaning": "擔任、工作"
+        },
+        {
+          "word": "休む",
+          "reading": "やすむ",
+          "pos": "動詞",
+          "meaning": "請假、休息"
+        },
+        {
+          "word": "説明",
+          "reading": "せつめい",
+          "pos": "名詞",
+          "meaning": "說明、解釋"
+        },
+        {
+          "word": "不在",
+          "reading": "ふざい",
+          "pos": "名詞",
+          "meaning": "不在、不在場"
+        },
+        {
+          "word": "回復",
+          "reading": "かいふく",
+          "pos": "名詞",
+          "meaning": "恢復、康復"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を務める",
+          "connection": "名詞 + を + 務める",
+          "meaning": "擔任……職務",
+          "explanation": "表示在某個崗位上擔任特定的工作或角色。",
+          "example": "彼女は番組のメイン司会を務めている。"
+        },
+        {
+          "pattern": "〜について",
+          "connection": "名詞 + について",
+          "meaning": "關於……、對於……",
+          "explanation": "用來提示說話或思考的主題、對象。",
+          "example": "井上さんの不在について伊藤アナが説明した。"
+        },
+        {
+          "pattern": "〜が望まれる",
+          "connection": "動詞連用形 / 名詞 + が望まれる",
+          "meaning": "期望……、希望……",
+          "explanation": "被動態的用法，表示客觀上大家的期望或期盼。",
+          "example": "早い復帰が望まれている。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "井上清華アナウンサーはどの番組のメイン司会を務めていますか。",
+          "options": [
+            "めざましテレビ",
+            "ニュースステーション",
+            "おはよう日本",
+            "情報ライブ"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據文章第一段，井上清華擔任早間情報節目《めざましテレビ》（Mezamashi TV）的主要主持人。"
+        },
+        {
+          "question": "誰が井上さんの不在について説明しましたか。",
+          "options": [
+            "井上清華自身",
+            "伊藤利尋アナウンサー",
+            "視聴者",
+            "番組のプロデューサー"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第二段，是由同台的伊藤利尋主播（伊藤利尋アナウンサー）進行說明的。"
+        },
+        {
+          "question": "文章の最後で、井上アナにどのようなことが望まれていますか。",
+          "options": [
+            "番組を辞めること",
+            "海外へ行くこと",
+            "体調の回復と早い復帰",
+            "新しい仕事に挑戦すること"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第三段，大家都希望她能恢復健康並早日歸隊（体調の回復と早い復帰が望まれている）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-VkI_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OSWlLWTB0SGpURFVOSnFwZDlWMDFXT0RsY1AwaVZjZTRRWXRmc0NrMjdEbXFpY09uSC1zdDRvTGhmV0lmV3hpWGJxNThyb1VB?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>福岡<rt>ふくおか</rt></ruby><ruby>県議会<rt>けんぎかい</rt></ruby>の<ruby>視察<rt>しさつ</rt></ruby>、<ruby>行程表<rt>こうていひょう</rt></ruby><ruby>改ざん<rt>かいざん</rt></ruby>か",
+      "titleZh": "福岡縣議會視察行程表疑遭竄改",
+      "summaryZh": "報導指出福岡縣議會的海外視察活動中，涉嫌為了滿足議員的私人需求而竄改行程表、減少公務。此外，百條委員會也要求現職國會議員等相關人士出面接受調查。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>福岡<rt>ふくおか</rt></ruby><ruby>県議会<rt>けんぎかい</rt></ruby>の<ruby>海外<rt>かいがい</rt></ruby><ruby>視察<rt>しさつ</rt></ruby>をめぐり、<ruby>行程表<rt>こうていひょう</rt></ruby>が<ruby>改ざん<rt>かいざん</rt></ruby>された<ruby>疑<rt>うたが</rt></ruby>いがあることがわかりました。",
+          "zh": "關於福岡縣議會的海外視察，傳出行程表疑似遭到竄改的問題。"
+        },
+        {
+          "jp": "<ruby>議員<rt>ぎいん</rt></ruby>からの「<ruby>公務<rt>こうむ</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らしてほしい」という<ruby>要望<rt>ようぼう</rt></ruby>により、<ruby>計画<rt>けいかく</rt></ruby>が<ruby>変更<rt>へんこう</rt></ruby>されたと<ruby>報<rt>ほう</rt></ruby>じられています。",
+          "zh": "據報導，是由於議員提出「希望減少公務」的要求，因而變更了計畫。"
+        },
+        {
+          "jp": "<ruby>問題<rt>もんだい</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べるため、<ruby>百条委員会<rt>ひゃくじょういいんかい</rt></ruby>は<ruby>元<rt>もと</rt></ruby><ruby>議長<rt>ぎちょう</rt></ruby>の<ruby>国会議員<rt>こっかいぎいん</rt></ruby>らに対して、<ruby>出頭<rt>しゅっとう</rt></ruby>して<ruby>事情<rt>じじょう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>するよう<ruby>求<rt>もと</rt></ruby>めています。",
+          "zh": "為了調查此問題，百條委員會已要求前議長等國會議員出席並說明事情經過。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "視察",
+          "reading": "しさつ",
+          "pos": "名詞",
+          "meaning": "視察、實地考察"
+        },
+        {
+          "word": "行程表",
+          "reading": "こうていひょう",
+          "pos": "名詞",
+          "meaning": "行程表、計畫表"
+        },
+        {
+          "word": "改ざん",
+          "reading": "かいざん",
+          "pos": "名詞",
+          "meaning": "竄改、偽造"
+        },
+        {
+          "word": "要望",
+          "reading": "ようぼう",
+          "pos": "名詞",
+          "meaning": "要求、請求"
+        },
+        {
+          "word": "出頭",
+          "reading": "しゅっとう",
+          "pos": "名詞",
+          "meaning": "出面、到案"
+        },
+        {
+          "word": "調査",
+          "reading": "ちょうさ",
+          "pos": "名詞",
+          "meaning": "調查"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜をめぐり",
+          "connection": "名詞 + をめぐり",
+          "meaning": "圍繞著……、關於……",
+          "explanation": "用於提出某個問題、爭議或話題的中心焦點。",
+          "example": "その事件をめぐり、様々なうわさが流れている。"
+        },
+        {
+          "pattern": "〜により",
+          "connection": "名詞 + により",
+          "meaning": "由於……、根據……",
+          "explanation": "表示原因、理由或依據、手段。",
+          "example": "大雨により、電車が止まりました。"
+        },
+        {
+          "pattern": "〜よう求める",
+          "connection": "動詞辭書形/ない形 + よう + 求める",
+          "meaning": "要求（某人）做……",
+          "explanation": "表示向某人提出請求或要求執行某項動作。",
+          "example": "警察は目撃者に協力を求めた。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このニュースで、福岡県議会の視察に関してどのような疑いがありますか。",
+          "options": [
+            "行程表被修改減少了公務",
+            "議員們拒絕出國視察",
+            "視察的費用全部退還給民眾",
+            "議長取消了所有的會議"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章中提到「行程表が改ざんされた疑いがある」以及「公務を減らしてほしいという要望により計画が変更された」，因此選 0。"
+        },
+        {
+          "question": "百条委員会はどう対応していますか。",
+          "options": [
+            "解散了議會",
+            "要求相關議員出頭說明",
+            "表揚了議員們的表現",
+            "改變了海外視察的預算"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章最後一段指出「百条委員会は元議長の国会議員らに対して、出頭して事情を説明するよう求めています」，因此選 1。"
+        },
+        {
+          "question": "「改ざん」の意味として正しいものはどれですか。",
+          "options": [
+            "公開真相",
+            "製作新的計畫",
+            "竄改、偽造文件",
+            "取消行程"
+          ],
+          "correctIndex": 2,
+          "explanation": "「改ざん」指的是為了掩飾或達到特定目的而私自竄改（文件、數據等），因此選 2。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-V2M_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zOXRBbzJYdDNpTWhuUlBEbDhnNFFNTWVwWVNmSHA0dUEtU3NvUG41V2xYaTUzQXRiU2xTUTRMVmhDLTdBVnJ3dWlHT1J1MHRBWjlmUG1wOTJFYXFnUF9fSW94bjNZaGRfaDNtMUYxaUk5Z294WnUzTFQ4UzVudWc?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "國際",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>中国<rt>ちゅうごく</rt></ruby>が<ruby>軍用<rt>ぐんよう</rt></ruby>「<ruby>人型<rt>ひとがた</rt></ruby>ロボット」を<ruby>公開<rt>こうかい</rt></ruby>",
+      "titleZh": "中國公開軍用「人形機器人」",
+      "summaryZh": "中國近日公開了軍用人形機器人，並展示其與武裝四足機器狗協同作戰的姿態。隨著美中兩國在機器人兵士開發上的競爭加劇，未來這類科技可能被投入實際戰場，引發國際關注。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>企業<rt>きぎょう</rt></ruby>が、<ruby>軍用<rt>ぐんよう</rt></ruby>の「<ruby>人型<rt>ひとがた</rt></ruby>ロボット」を<ruby>新<rt>あたら</rt></ruby>しく<ruby>公開<rt>こうかい</rt></ruby>しました。このロボットは、<ruby>人間<rt>にんげん</rt></ruby>のような<ruby>複雑<rt>ふくざつ</rt></ruby>な<ruby>動<rt>うご</rt></ruby>きができるのが<ruby>特徴<rt>とくちょう</rt></ruby>です。",
+          "zh": "中國企業新公開了一款軍用「人形機器人」。這款機器人的特點是能夠做出像人類一樣複雜的動作。"
+        },
+        {
+          "jp": "<ruby>発表<rt>はっぴょう</rt></ruby>された<ruby>映像<rt>えいぞう</rt></ruby>では、<ruby>武装<rt>ぶそう</rt></ruby>した<ruby>四足<rt>よんそく</rt></ruby><ruby>歩行<rt>ほこう</rt></ruby>ロボットと<ruby>連携<rt>れんけい</rt></ruby>して<ruby>動<rt>うご</rt></ruby>く「ロボット<ruby>兵士<rt>へいし</rt></ruby>」の<ruby>姿<rt>すがた</rt></ruby>が<ruby>確認<rt>かくにん</rt></ruby>できました。",
+          "zh": "在發布的影片中，可以確認到與武裝四足步行機器人協同運作的「機器人士兵」身影。"
+        },
+        {
+          "jp": "<ruby>現在<rt>げんざい</rt></ruby>、<ruby>米国<rt>べいこく</rt></ruby>と<ruby>中国<rt>ちゅうごく</rt></ruby>の間<rt>あいだ</rt></ruby>でロボット<ruby>兵士<rt>へいし</rt></ruby>の<ruby>開発<rt>かいはつ</rt></ruby><ruby>競争<rt>きょうそう</rt></ruby>が<ruby>加速<rt>かそく</rt></ruby>しています。<ruby>将来<rt>しょうらい</rt></ruby>、<ruby>実際<rt>じっさい</rt></ruby>の<ruby>戦闘<rt>せんとう</rt></ruby>に<ruby>投入<rt>とうにゅう</rt></ruby>されることが<ruby>懸念<rt>けねん</rt></ruby>されています。",
+          "zh": "目前，美國與中國之間的機器人士兵開發競爭正在加速。外界擔憂未來這些技術將被投入實際戰鬥中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "軍用",
+          "reading": "ぐんよう",
+          "pos": "名詞",
+          "meaning": "軍用"
+        },
+        {
+          "word": "人型ロボット",
+          "reading": "ひとがたロボット",
+          "pos": "名詞",
+          "meaning": "人形機器人"
+        },
+        {
+          "word": "公開",
+          "reading": "こうかい",
+          "pos": "名詞・動詞",
+          "meaning": "公開、發布"
+        },
+        {
+          "word": "連携",
+          "reading": "れんけい",
+          "pos": "名詞・動詞",
+          "meaning": "連攜、配合、協同"
+        },
+        {
+          "word": "開発競争",
+          "reading": "かいはつきょうそう",
+          "pos": "名詞",
+          "meaning": "開發競爭"
+        },
+        {
+          "word": "投入",
+          "reading": "とうにゅう",
+          "pos": "名詞・動詞",
+          "meaning": "投入、投入使用"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ような / ように",
+          "connection": "名詞 + のような / 動詞基本形 + ような",
+          "meaning": "像……一樣的 / 像……一樣地",
+          "explanation": "用於舉例或比喻，表示與某事物相似的性質或狀態。",
+          "example": "人間のような複雑な動きができる。(能夠做出像人類一樣複雜的動作。)"
+        },
+        {
+          "pattern": "〜ていく / 〜てくる",
+          "connection": "動詞て形 + いく / くる",
+          "meaning": "逐漸…… / 越來越……（表示變化或趨勢的發展）",
+          "explanation": "「加速していく」表示開發競爭正朝著更加激烈的方向發展（時間上的持續與發展）。",
+          "example": "開発競争が加速している。(開發競爭正在加速。)"
+        },
+        {
+          "pattern": "〜られる（受身形）",
+          "connection": "五段動詞未然形+あれる / 上下一段動詞未然形+られる",
+          "meaning": "被……",
+          "explanation": "表示動作的承受者，新聞或正式報導中常用於客觀描述事實或狀況。",
+          "example": "新しいロボットが公開された。(新的機器人被公開了。)"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ニュースによると、中国が新しく公開したのは何ですか。",
+          "options": [
+            "軍用のドローン",
+            "軍用の人型ロボット",
+            "無人の自動運転車",
+            "新型のステルス戦闘機"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文第一段「中国の企業が、軍用の『人型ロボット』を新しく公開しました。」可知，公開的是軍用人形機器人。"
+        },
+        {
+          "question": "この人型ロボットと一緒に動く姿が確認されたのはどれですか。",
+          "options": [
+            "武装した四足歩行ロボット",
+            "人間の兵士",
+            "無人の戦闘ヘリ",
+            "最新型の戦車"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據內文第二段「武装した四足歩行ロボットと連携して動く『ロボット兵士』の姿が確認できました」可知，是與武裝四足步行機器人協同運作。"
+        },
+        {
+          "question": "現在、どの国々の間でロボット兵士の開発競争が加速していますか。",
+          "options": [
+            "日本と中国",
+            "アメリカとロシア",
+            "アメリカと中国",
+            "イギリスと中国"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文第三段「現在、米国と中国の間でロボット兵士の開発競争が加速しています」可知，是美國與中國。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-14Vj9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZTlkTkNBNm9sVE9EMlZmM0NqODRXdTViVlIxclFfUmlZTEJlcHlBa29rWUxSTlhyQmtYTktKM0pDdGFKWWJRckJIbzlIV2hHSnFiOGRzMWhBT3A2SmxV?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "經濟",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>円相場<rt>えんそうば</rt></ruby>、<ruby>一時<rt>いちじ</rt></ruby>1ドル＝161<ruby>円台<rt>えんだい</rt></ruby><ruby>後半<rt>こうはん</rt></ruby>に<ruby>下落<rt>げらく</rt></ruby>",
+      "titleZh": "日圓匯率一度跌至1美元兌161日圓後半",
+      "summaryZh": "由於市場猜測美國聯準會（FRB）可能轉向積極升息，導致日圓兌美元匯率一度貶至161日圓後半，創下約4個半月以來的最低水準。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>東京<rt>とうきょう</rt></ruby><ruby>外国為替<rt>がいこくかわせ</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>で、<ruby>円<rt>えん</rt></ruby>の<ruby>下落<rt>げらく</rt></ruby>が<ruby>進<rt>すす</rt></ruby>み、<ruby>一時<rt>いちじ</rt></ruby>1ドル＝161<ruby>円台<rt>えんだい</rt></ruby><ruby>後半<rt>こうはん</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>しました。これは<ruby>約<rt>やく</rt></ruby>4<ruby>ヶ月半<rt>かげはん</rt></ruby>ぶりの<ruby>安<rt>やす</rt></ruby>い<ruby>水準<rt>すいじゅん</rt></ruby>となります。",
+          "zh": "在東京外匯市場上，日圓貶值持續，一度記錄到1美元兌161日圓後半。這是大約4個半月以來的低水準。"
+        },
+        {
+          "jp": "<ruby>背景<rt>はいけい</rt></ruby>には、アメリカの<ruby>中央銀行<rt>ちゅうおうぎんこう</rt></ruby>にあたるFRB（<ruby>連邦準備制度理事会<rt>れんぽうじゅんびせいどりじかい</rt></ruby>）が<ruby>今後<rt>こんご</rt></ruby>の<ruby>利<rt>り</rt></ruby>上げに<ruby>前向き<rt>まえむき</rt></ruby>になるのではないかという<ruby>観測<rt>かんそく</rt></ruby>があります。",
+          "zh": "其背景是有市場觀點認為，相當於美國中央銀行聯準會（FRB）的機構，未來可能會轉向積極升息。"
+        },
+        {
+          "jp": "<ruby>市場<rt>しじょう</rt></ruby>では<ruby>急激<rt>きゅうげき</rt></ruby>な<ruby>円安<rt>えんやす</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、<ruby>政府<rt>せいふ</rt></ruby>・<ruby>日銀<rt>にちぎん</rt></ruby>による<ruby>為替介入<rt>かわせかいにゅう</rt></ruby>への<ruby>警戒感<rt>けいかいかん</rt></ruby>も<ruby>高<rt>たか</rt></ruby>まっています。",
+          "zh": "面對急劇的日圓貶值，市場對政府與日本銀行進行匯率干預的警戒感也隨之升高。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "円相場",
+          "reading": "えんそうば",
+          "pos": "名詞",
+          "meaning": "日圓匯率"
+        },
+        {
+          "word": "下落",
+          "reading": "げらく",
+          "pos": "名詞・動詞",
+          "meaning": "下跌、下降"
+        },
+        {
+          "word": "水準",
+          "reading": "すいじゅん",
+          "pos": "名詞",
+          "meaning": "水準、水準"
+        },
+        {
+          "word": "背景",
+          "reading": "はいけい",
+          "pos": "名詞",
+          "meaning": "背景"
+        },
+        {
+          "word": "観測",
+          "reading": "かんそく",
+          "pos": "名詞・動詞",
+          "meaning": "觀測、預測、看法"
+        },
+        {
+          "word": "警戒感",
+          "reading": "けいかいかん",
+          "pos": "名詞",
+          "meaning": "警戒感"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "～にあたる",
+          "connection": "名詞 ＋ にあたる",
+          "meaning": "相當於……、符合……",
+          "explanation": "用於表示兩者在職能、地位或價值上是相對應的。",
+          "example": "アメリカの中央銀行にあたるFRBが利上げの観測を示した。"
+        },
+        {
+          "pattern": "～のではないか",
+          "connection": "動詞／形容詞／名詞（普通形） ＋ のではないか",
+          "meaning": "該不會是……吧？、是不是……呢？",
+          "explanation": "用於委婉地表達說話者的推測或意見。",
+          "example": "今後、さらに金利が上がるのではないかと言われている。"
+        },
+        {
+          "pattern": "～に対して",
+          "connection": "名詞 ＋ に対して",
+          "meaning": "對於……、相對於……",
+          "explanation": "表示對象、針對某個事物採取某種態度或動作。",
+          "example": "急激な円安に対して、政府が対策を検討している。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ニュースによると、円相場は一時どのくらいの水準になりましたか。",
+          "options": [
+            "1ドル＝150円台",
+            "1ドル＝161円台後半",
+            "1ドル＝170円台",
+            "1ドル＝160円台前半"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第一段明確指出「一時1ドル＝161円台後半を記録しました」，因此正確答案是 161円台後半。"
+        },
+        {
+          "question": "円安が進んだ主な背景は何ですか。",
+          "options": [
+            "日本が急に金利を下げたこと",
+            "FRBが利上げに前向きであるという観測",
+            "アメリカの経済が完全に停止したこと",
+            "政府が為替介入を行ったこと"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段提到「FRBが今後の利上げに前向きになるのではないかという観測があります」，因此背景是FRB可能升息的觀測。"
+        },
+        {
+          "question": "市場では何に対する警戒感が高まっていますか。",
+          "options": [
+            "物価の急激な下落",
+            "株価の全面的な暴騰",
+            "急激な円安に対する為替介入",
+            "海外からの観光客の減少"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章第三段提到「市場では急激な円安に対して、政府・日銀による為替介入への警戒感も高まっています」，因此是針對急激円安的干預警戒感。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-MFU_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uQVFBaTVsUzN5bFhLbDBhbzU0b210N1BKS0RETGdfSjQtc0ppLU5CTXlWdGloODhqRnh0Ui1fYWQ2amZQUDNTWEJ6bXRSQjZzamdpNWkwUFdDYzgycWtNb3NwMXBqbS0tamcxTkhsNVB1ZEZISzdTUWF4dWdxd0U?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>大人気<rt>大人気</rt></ruby>のバラエティ<ruby>番組<rt>ばんぐみ</rt></ruby>「<ruby>名探偵<rt>めいたんてい</rt></ruby><ruby>津田<rt>つだ</rt></ruby>」に<ruby>大物<rt>おおもの</rt></ruby><ruby>芸人<rt>げいにん</rt></ruby>が<ruby>立候補<rt>りっこうほ</rt></ruby>？",
+      "titleZh": "超人氣綜藝節目「名偵探津田」竟然有大牌搞笑藝人爭相報名？",
+      "summaryZh": "日本熱門綜藝節目衍生企劃「名偵探津田」話題不斷，不僅有大牌搞笑藝人表示想參加，節目中的各種細節與劇情走向也在網路引發觀眾熱烈討論與考察。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>話題<rt>わだい</rt></ruby>のバラエティ<ruby>番組<rt>ばんぐみ</rt></ruby>「<ruby>名探偵<rt>めいたんてい</rt></ruby><ruby>津田<rt>つだ</rt></ruby>」で、まさかの<ruby>大物<rt>おおもの</rt></ruby><ruby>芸人<rt>げいにん</rt></ruby>が<ruby>出演<rt>しゅつえん</rt></ruby>に<ruby>立候補<rt>りっこうほ</rt></ruby>したことがわかりました。<ruby>番組<rt>ばんぐみ</rt></ruby>のMCを<ruby>務<rt>つと</rt></ruby>める<ruby>川島<rt>かわしま</rt></ruby><ruby>明<rt>あきら</rt></ruby>さんは、その<ruby>意外<rt>いがい</rt></ruby>な<ruby>人物<rt>じんぶつ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>明<rt>あか</rt></ruby>し、「ちょっと<ruby>腰<rt>こし</rt></ruby>が<ruby>浮<rt>う</rt></ruby>いた（とても<ruby>驚<rt>おどろ</rt></ruby>いた）」と<ruby>語<rt>かた</rt></ruby>りました。",
+          "zh": "在話題綜藝節目「名偵探津田」中，竟然有大牌搞笑藝人表態想要參演。擔任節目主持人的川島明透露了這位意外人物的名字，並表示自己當時「屁股都抬了起來（非常驚訝）」。"
+        },
+        {
+          "jp": "<ruby>番組<rt>ばんぐみ</rt></ruby>では、<ruby>死体役<rt>したいやく</rt></ruby>の<ruby>美少女<rt>びしょうじょ</rt></ruby>の<ruby>正体<rt>しょうたい</rt></ruby>や、<ruby>人気<rt>にんき</rt></ruby>ドラマ『VIVANT』との<ruby>深<rt>ふか</rt></ruby>いつながりが<ruby>噂<rt>うわさ</rt></ruby>されるなど、<ruby>視聴者<rt>しちょうしゃ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>でさまざまな<ruby>考察<rt>こうさつ</rt></ruby>が<ruby>熱<rt>ねつ</rt></ruby>を<br>おびています。",
+          "zh": "在節目中，飾演屍體的美少女真實身份，以及被傳出與人氣電視劇《VIVANT》有深厚關聯等話題，在觀眾之間引發了各種熱烈的劇情推測與討論。"
+        },
+        {
+          "jp": "TVerなどの<ruby>配信<rt>はいしん</rt></ruby>サービスでも、<ruby>名場面<rt>めいばめん</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>が<ruby>詳細<rt>しょうさい</rt></ruby>に<ruby>紹介<rt>しょうかい</rt></ruby>されており、もう<ruby>一度<rt>いちど</rt></ruby>あの<ruby>名言<rt>めいげん</rt></ruby>や<ruby>表情<rt>ひょうじょう</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむことができます。",
+          "zh": "在TVer等串流平台上，也詳細標註了名場面的時間點，讓觀眾可以再次回味那些經典名言與表情。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "立候補",
+          "reading": "りっこうほ",
+          "pos": "名詞・動詞",
+          "meaning": "參選、報名候選"
+        },
+        {
+          "word": "大物",
+          "reading": "おおもの",
+          "pos": "名詞",
+          "meaning": "大人物、大牌"
+        },
+        {
+          "word": "正体",
+          "reading": "しょうたい",
+          "pos": "名詞",
+          "meaning": "真面目、真實身份"
+        },
+        {
+          "word": "視聴者",
+          "reading": "しちょうしゃ",
+          "pos": "名詞",
+          "meaning": "觀眾"
+        },
+        {
+          "word": "考察",
+          "reading": "こうさつ",
+          "pos": "名詞・動詞",
+          "meaning": "考察、推測、分析"
+        },
+        {
+          "word": "配信",
+          "reading": "はいしん",
+          "pos": "名詞・動詞",
+          "meaning": "發布、串流播放"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜によると / 〜によれば",
+          "connection": "名詞 + によると",
+          "meaning": "根據...",
+          "explanation": "用於表示消息來源，指出情報是根據某人或某個媒體所說的。",
+          "example": "ニュースによると、明日は雨が降るそうです。"
+        },
+        {
+          "pattern": "〜てしまう",
+          "connection": "動詞て形 + しまう",
+          "meaning": "不小心...、徹底...",
+          "explanation": "表示動作完全結束，或帶有遺憾、惋惜的心情。",
+          "example": "宿題を全部やってしまいました。"
+        },
+        {
+          "pattern": "〜ような / ように",
+          "connection": "名詞 + のような / 動詞基本形 + ような",
+          "meaning": "像...一樣的",
+          "explanation": "用於舉例或比喻，表示相似的狀態或性質。",
+          "example": "彼のような立派な人になりたいです。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "川島明さんが「ちょっと腰が浮いた」と言った理由は何ですか？",
+          "options": [
+            "椅子が壊れたから",
+            "大物芸人が出演に立候補したから",
+            "ドラマの撮影に遅刻したから",
+            "視聴率がとても低かったから"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段，川島明因為聽到有「大物芸人（大牌搞笑藝人）」主動報名出演節目，感到非常驚訝，所以說自己「腰が浮いた」。"
+        },
+        {
+          "question": "文章中提到觀眾們在做什麼？",
+          "options": [
+            "批評主持人的表現不好",
+            "要求節目立刻停播",
+            "針對被害者和劇情展開各種考察",
+            "投票選出最差的搞笑藝人"
+          ],
+          "correctIndex": 2,
+          "explanation": "第二段中提到「視聴者の間でさまざまな考察が熱をおびています」，也就是觀眾們針對死體役、與其他電視劇的關聯等進行了熱烈的考察。"
+        },
+        {
+          "question": "關於TVer等平台的敘述，下列何者正確？",
+          "options": [
+            "已經無法在網路上觀看了",
+            "詳細標註了名場面的時間，方便觀眾重溫",
+            "需要付費才能看到名場面",
+            "只有海外觀眾才能使用"
+          ],
+          "correctIndex": 1,
+          "explanation": "第三段提及「名場面の時間が詳細に紹介されており、もう一度あの名言や表情を楽しむことができます」，即詳細記錄了名場面時間，方便觀眾再次觀賞。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-VVE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TbmRsaUtSdHkwM0d6MUtfUUd4N0N1RnIzZDd2d0RQQVRlREI2eU5BV2lLakFDZFM0SF9fcDVnTWg2aGtSd3hPdjdFRmJHU0tZRks2YzNLa1JRME1iYXFzWFY2YVJCUQ?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "生活",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>10日<rt>とおか</rt></ruby>の<ruby>服装<rt>ふくそう</rt></ruby><ruby>指数<rt>しすう</rt></ruby>：<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で<ruby>雨<rt>あめ</rt></ruby>、<ruby>気温<rt>きおん</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じた<ruby>服<rt>ふく</rt></ruby>選びを",
+      "titleZh": "10日服裝指數：廣範圍降雨，請根據氣溫選擇合適衣物",
+      "summaryZh": "氣象預報指出，10日日本許多地區將迎來降雨，且白天也會感受到涼意。氣象單位提醒民眾注意氣溫變化，選擇保暖且適合雨天的衣物，未來幾天西日本地區甚至可能出現警報級的大雨。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>10日<rt>とおか</rt></ruby>は、<ruby>九州<rt>きゅうしゅう</rt></ruby>から<ruby>関東<rt>かんとう</rt></ruby>にかけての<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るでしょう。<ruby>東北<rt>とうほく</rt></ruby>でも<ruby>次第<rt>しだい</rt></ruby>に<ruby>雨<rt>あめ</rt></ruby>や<ruby>雪<rt>ゆき</rt></ruby>に<ruby>変<rt>か</rt></ruby>わると<ruby>予想<rt>よそう</rt></ruby>されています。",
+          "zh": "10日從九州到關東的廣大範圍將會下雨。預計東北地區也會逐漸轉為雨或雪。"
+        },
+        {
+          "jp": "<ruby>天気<rt>てんき</rt></ruby>がすっきりせず、<ruby>昼間<rt>ひるま</rt></ruby>でも<ruby>寒<rt>さむ</rt></ruby>さを<ruby>感<rt>かん</rt></ruby>じるため、<ruby>温<rt>あたた</rt></ruby>かい<ruby>服装<rt>ふくそう</rt></ruby>をすることが<ruby>勧<rt>すす</rt></ruby>められています。<ruby>夕方<rt>ゆうがた</rt></ruby><ruby>以降<rt>いこう</rt></ruby>は<ruby>傘<rt>かさ</rt></ruby>が<ruby>手放<rt>てばな</rt></ruby>せないでしょう。",
+          "zh": "由於天氣陰沉，即使在白天也能感受到寒意，因此建議穿著溫暖的衣物。傍晚以後雨傘將不可或缺。"
+        },
+        {
+          "jp": "また、<ruby>西日本<rt>にしにほん</rt></ruby>では<ruby>低気圧<rt>ていきあつ</rt></ruby>の<ruby>発達<rt>はったつ</rt></ruby>により、「<ruby>警報<rt>けいほう</rt></ruby><ruby>級<rt>きゅう</rt></ruby>の<ruby>大雨<rt>おおあめ</rt></ruby>」になる<ruby>可能性<rt>かのうせい</rt></ruby>があります。<ruby>来週<rt>らいしゅう</rt></ruby>にかけては<ruby>強<rt>つよ</rt></ruby>い<ruby>寒気<rt>かんき</rt></ruby>も<ruby>南下<rt>なんか</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みです。",
+          "zh": "此外，西日本地區因低氣壓發展，有可能出現「警報級大雨」。預計接下來到下週，強烈的寒氣也將南下。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "服装指数",
+          "reading": "ふくそうしすう",
+          "pos": "名詞",
+          "meaning": "服裝指數（根據氣象建議穿衣的指標）"
+        },
+        {
+          "word": "範囲",
+          "reading": "はんい",
+          "pos": "名詞",
+          "meaning": "範圍"
+        },
+        {
+          "word": "次第",
+          "reading": "しだい",
+          "pos": "副詞",
+          "meaning": "逐漸、漸漸"
+        },
+        {
+          "word": "手放せない",
+          "reading": "てばなせない",
+          "pos": "形容詞",
+          "meaning": "不能離手、不可或缺"
+        },
+        {
+          "word": "低気圧",
+          "reading": "ていきあつ",
+          "pos": "名詞",
+          "meaning": "低氣壓"
+        },
+        {
+          "word": "寒気",
+          "reading": "かんき",
+          "pos": "名詞",
+          "meaning": "寒氣、冷空氣"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜に応じた / に応じて",
+          "connection": "名詞 + に応じた / に応じて",
+          "meaning": "根據……、依照……",
+          "explanation": "表示根據前項的情況、條件或需求來做出對應的調整或行動。",
+          "example": "気温に応じて、服装を調整してください。"
+        },
+        {
+          "pattern": "〜にかけて",
+          "connection": "名詞 + にかけて",
+          "meaning": "從……到……（連接時間或空間）",
+          "explanation": "表示某個動作或現象持續發生於一段時間或空間之中。",
+          "example": "西日本では13日から14日にかけて大雨のおそれがあります。"
+        },
+        {
+          "pattern": "〜ほど / ほどだ",
+          "connection": "名詞 / 動詞連体形 + ほど",
+          "meaning": "到了……的程度、相當於……",
+          "explanation": "用於表現程度的極端，或達到某種程度的狀態。",
+          "example": "警報級の大雨になる可能性もあります。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "10日的氣象狀況如何？",
+          "options": [
+            "各地天氣晴朗，氣溫非常高",
+            "廣泛地區降雨，白天也需要穿著溫暖的衣物",
+            "完全不會下雨，但有強烈寒風",
+            "只有北海道地區會下大雨"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文，10日九州到關東等廣泛地區有雨，且白天也感受到寒意，建議穿著溫暖的衣物。"
+        },
+        {
+          "question": "西日本地區可能出現什麼狀況？",
+          "options": [
+            "櫻花提早盛開",
+            "連續一個月的晴天",
+            "警報級的大雨",
+            "強烈的地震"
+          ],
+          "correctIndex": 2,
+          "explanation": "內文中提到，西日本地區因為低氣壓發展，有可能出現「警報級的大雨」。"
+        },
+        {
+          "question": "文中的「次第に」是什麼意思？",
+          "options": [
+            "突然",
+            "馬上",
+            "逐漸、漸漸",
+            "絕對"
+          ],
+          "correctIndex": 2,
+          "explanation": "「次第に」表示情況一點一點地發生變化，即「逐漸、漸漸」的意思。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261209-RTA_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yb18tQUxiUzNKYTNVajdRUFRRVmlCNW5YV3cxUmE4SHpGRW5Vdmo2cWlpUlhHLWJfVklnV0s4b25yTU9QTDFoMkRSbXNtemN5a190RkNFMlNkM3pGQkVoT0JHc2Y2QnROOWFkTEhYWlPSAXhBVV95cUxOY1o2VkRHazJBdHNCQk9CdlNaYnhHUUh1TTRHRER5a2czeTZfYnFwVEZMSVZQUXdBbFZqblU1VHdDbjJ3RnlEek9WcWx0a3ZPRnNHbk5DZS05Z3pwb0lLc0ROYmpnLWFJREtlYzBpZWh3dURuRXRxTE0?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-09",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>阪神<rt>はんしん</rt></ruby>は<ruby>補強<rt>ほきょう</rt></ruby>で<ruby>戦力<rt>せんりょく</rt></ruby><ruby>確保<rt>かくほ</rt></ruby>、<ruby>新<rt>しん</rt></ruby>しい<ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>育成<rt>いくせい</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>",
+      "titleZh": "阪神虎透過補強確保戰力，新選手的培育受到關注",
+      "summaryZh": "本文報導日本職棒阪神虎隊透過自由球員（FA）與新洋將補強來確保戰力，並探討透過「現役選手選秀」加入球隊的年輕強打候補山村崇嘉將如何被長期培育。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>阪神<rt>はんしん</rt></ruby>タイガースは、<ruby>FA<rt>エフエー</rt></ruby>や<ruby>新<rt>しん</rt></ruby>しい<ruby>外国人<rt>がいこじん</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>補強<rt>ほきょう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>い、<ruby>来季<rt>らいき</rt></ruby>の<ruby>戦力<rt>せんりょく</rt></ruby>をしっかりと<ruby>確保<rt>かくほ</rt></ruby>しました。",
+          "zh": "阪神虎隊透過自由球員與新外籍選手的補強，確實確保了來季的戰力。"
+        },
+        {
+          "jp": "また、「<ruby>現役<rt>げんえき</rt></ruby>ドラフト」という<ruby>制度<rt>せいど</rt></ruby>を<ruby>通<rt>つう</rt></ruby>じて、<ruby>西武<rt>せいぶ</rt></ruby>から<ruby>大砲<rt>たいほう</rt></ruby><ruby>候補<rt>こうほ</rt></ruby>である<ruby>山村<rt>やまむら</rt></ruby><ruby>崇嘉<rt>たかよし</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>獲得<rt>かくとく</rt></ruby>しました。",
+          "zh": "此外，透過「現役選手選秀」制度，從西武隊獲得了重砲候補山村崇嘉選手。"
+        },
+        {
+          "jp": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>主軸<rt>しゅじく</rt></ruby>として、<ruby>焦<rt>あせ</rt></ruby>らずじっくりと<ruby>育成<rt>いくせい</rt></ruby>される<ruby>方針<rt>ほうしん</rt></ruby>です。",
+          "zh": "球團方針是將他視為未來的核心打者，不急躁地進行長時間的精心培育。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "補強",
+          "reading": "ほきょう",
+          "pos": "名詞・サ行動詞",
+          "meaning": "補強、充實"
+        },
+        {
+          "word": "確保",
+          "reading": "かくほ",
+          "pos": "名詞・サ行動詞",
+          "meaning": "確保、保持"
+        },
+        {
+          "word": "獲得",
+          "reading": "かくとく",
+          "pos": "名詞・サ行動詞",
+          "meaning": "獲得、取得"
+        },
+        {
+          "word": "育成",
+          "reading": "いくせい",
+          "pos": "名詞・サ行動詞",
+          "meaning": "培育、養育"
+        },
+        {
+          "word": "大砲",
+          "reading": "たいほう",
+          "pos": "名詞",
+          "meaning": "大砲、長打能力強的打者"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を通じて / 〜を通して",
+          "connection": "名詞 ＋ を通じて",
+          "meaning": "透過、經由",
+          "explanation": "表示透過某種手段、方法或媒介來達成某個動作或目標。",
+          "example": "インターネットを<ruby>通<rt>つう</rt></ruby>じて<ruby>世界中<rt>せかいじゅう</rt></ruby>のニュースを<ruby>知<rt>し</rt></ruby>ることができる。"
+        },
+        {
+          "pattern": "〜として",
+          "connection": "名詞 ＋ として",
+          "meaning": "作為……、以……身分",
+          "explanation": "表示某人或某物的資格、地位、名義或角色。",
+          "example": "彼は<ruby>留学生<rt>りゅうがくせい</rt></ruby>として日本に来ました。"
+        },
+        {
+          "pattern": "しっかりと",
+          "connection": "副詞",
+          "meaning": "好好地、扎實地",
+          "explanation": "形容動作確實、充分，沒有馬虎。",
+          "example": "テストの前にしっかりと勉強してください。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "阪神タイガースは来季の戦力をどのように確保しましたか？",
+          "options": [
+            "選手を全員クイズで選んだ",
+            "FAや新外国人選手の補強を行った",
+            "新しい球場を建てた",
+            "試合を行わないことにした"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段，阪神虎隊是透過「FAや新しい外国人選手の補強」來確保來季戰力的。"
+        },
+        {
+          "question": "山村崇嘉選手はどのチームから加入しましたか？",
+          "options": [
+            "巨人",
+            "阪神",
+            "西武",
+            "ソフトバンク"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第二段，山村崇嘉選手是從「西武」透過現役選秀加入阪神的。"
+        },
+        {
+          "question": "文章中提到對山村崇嘉選手的培育方針是什麼？",
+          "options": [
+            "立刻讓他打先發並給予極大壓力",
+            "焦らずじっくりと育成する",
+            "馬上讓他轉隊到其他國家",
+            "不進行任何訓練"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第三段，球團對他的方針是「焦らずじっくりと育成する」（不急躁地慢慢培育）。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261209-bU0_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlaERUWkZJQUF4VEYwZmNIaEhlMXNkT3hXQ2s5cnlHV1p4RHBhejk3a0tyeC12Nll5ZmpYUTVhTF9vR0o5c3BOQlFkZ2lnWkFEdjdiUXA1RmF0M3R3OXRPOU9tbVpxeWhqc0lJd0NXak1GZGtDb1lURWVzcUVKcmM?oc=5",
