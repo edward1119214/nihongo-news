@@ -1,6 +1,1342 @@
 {
-  "updatedAt": "2026-12-11T01:31:32.849Z",
+  "updatedAt": "2026-12-11T07:47:03.553Z",
   "articles": [
+    {
+      "id": "nhk-20261211-hscj9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BNGNFbkk0MmFBZkczSUZQanlWQ0d2RnpxNkZWazdSTVFHQXJMOUhENUcwUXZYZHA2d1ZRVDNYVWhrN1p3emJCbXhyZ3A0Vi14VTN5NERzcGNjQm16ZHlr?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "經濟",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>が<ruby>会見<rt>かいけん</rt></ruby>、<ruby>顧客<rt>こきゃく</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby><ruby>漏洩<rt>ろうえい</rt></ruby>で<ruby>謝罪<rt>しゃざい</rt></ruby>",
+      "titleZh": "樂天證券舉行記者會，為客戶資訊外洩致歉",
+      "summaryZh": "樂天證券因發生客戶資產與個人資訊外洩問題，社長楠雄治於今日召開記者會說明。這是事件發布後的首次記者會，樂天證券宣布將向受影響的約 271 萬名客戶每人發放 2000 日圓作為補償與致歉。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>は、<ruby>顧客<rt>こきゃく</rt></ruby>の<ruby>資産<rt>しさん</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>や<ruby>個人<rt>こじん</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏洩<rt>ろうえい</rt></ruby>した<ruby>問題<rt>もんだい</rt></ruby>について、<ruby>午後<rt>ごご</rt></ruby>に<ruby>記者<rt>きしゃ</rt></ruby><ruby>会見<rt>かいけん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>いました。",
+          "zh": "樂天證券針對客戶資產資訊與個人資訊外洩的問題，於下午舉行了記者會。"
+        },
+        {
+          "jp": "これは<ruby>情報<rt>じょうほう</rt></ruby><ruby>漏洩<rt>ろうえい</rt></ruby>が<ruby>発覚<rt>はっかく</rt></ruby>した<ruby>後<rt>あと</rt></ruby>、<ruby>初<rt>はじ</rt></ruby>めての<ruby>会見<rt>かいけん</rt></ruby>となります。<ruby>楠<rt>くすのき</rt></ruby><ruby>社長<rt>しゃちょう</rt></ruby>らは<ruby>会見<rt>かいけん</rt></ruby>の<ruby>場<rt>ば</rt></ruby>で、<ruby>関係者<rt>かんけいしゃ</rt></ruby>や<ruby>顧客<rt>こきゃく</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>深<rt>ふか</rt></ruby>く<ruby>頭<rt>あたま</rt></ruby>を<ruby>下<rt>さげ</rt></ruby>げました。",
+          "zh": "這是資訊外洩發布後的首次記者會。楠社長等人在會場上，向相關人員與客戶深深鞠躬致歉。"
+        },
+        {
+          "jp": "今回のトラブルでは約271万件が対象となり、被害を受けた顧客に対して一人あたり2000円のお詫びを行う方針が発表されました。",
+          "zh": "此次事件影響約 271 萬筆資料，官方並發表了將向受害客戶每人發放 2000 日圓致歉方針。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "証券",
+          "reading": "しょうけん",
+          "pos": "名詞",
+          "meaning": "證券"
+        },
+        {
+          "word": "情報漏洩",
+          "reading": "じょうほうろうえい",
+          "pos": "名詞",
+          "meaning": "資訊外洩"
+        },
+        {
+          "word": "発覚",
+          "reading": "はっかく",
+          "pos": "名詞・動詞",
+          "meaning": "東窗事發、暴露、發覺"
+        },
+        {
+          "word": "記者会見",
+          "reading": "きしゃかいけん",
+          "pos": "名詞",
+          "meaning": "記者會"
+        },
+        {
+          "word": "対象",
+          "reading": "たいしょう",
+          "pos": "名詞",
+          "meaning": "對象"
+        },
+        {
+          "word": "お詫び",
+          "reading": "おわび",
+          "pos": "名詞",
+          "meaning": "道歉"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜について",
+          "connection": "名詞 + について",
+          "meaning": "關於〜、對於〜",
+          "explanation": "用於提示說話或文章的主題、針對某個事項進行說明。",
+          "example": "情報漏洩の問題について、社長が会見を行いました。"
+        },
+        {
+          "pattern": "〜てから / 後",
+          "connection": "動詞「て形」+ から / 名詞 + の + 後",
+          "meaning": "……之後",
+          "explanation": "表示某個動作或事件發生之後，接著發生另一個動作或狀態。",
+          "example": "情報漏洩が発覚した後に、初めて会見が行われました。"
+        },
+        {
+          "pattern": "〜あたり",
+          "connection": "名詞 + あたり",
+          "meaning": "每〜、平均每〜",
+          "explanation": "表示均分或比例的基準單位。",
+          "example": "被害を受けた顧客に対して、一人あたり2000円を支払います。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "楽天証券の記者会見はいつ行われましたか？",
+          "options": [
+            "情報漏洩が発覚する前",
+            "情報漏洩が発覚した後で初めて",
+            "情報漏洩がない状態のとき",
+            "記者会見は行われなかった"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「これは情報漏洩が発覚した後、初めての会見となります」，可知這是發覺資訊外洩後的首次記者會。"
+        },
+        {
+          "question": "今回のトラブルで、対象となった件数はどのくらいですか？",
+          "options": [
+            "約271万件",
+            "約2000件",
+            "約271万人の社長",
+            "件数は発表されていない"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據內文「今回のトラブルでは約271万件が対象となり」，可知對象件數約為 271 萬件。"
+        },
+        {
+          "question": "被害を受けた顧客に対して、どのような対応が発表されましたか？",
+          "options": [
+            "一人あたり2000円のお詫びを行う",
+            "株の取引を禁止する",
+            "会社の名前を完全にかえる",
+            "全員を解雇する"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據內文「被害を受けた顧客に対して一人あたり2000円のお詫びを行う方針が発表されました」，可知會發放每人 2000 日圓作為道歉補償。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-RkM_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zcHYtVENJNW5qclA2TlVNNlc0aGhQWlA0TzA0WHotc1pnY2dmVE1JLUtQS0VGRUxYSWZsSG1ybERxQldHZjFMYS1rR1JzTDFC?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>大量<rt>たいりょう</rt></ruby>の<ruby>懸賞品<rt>けんしょうひん</rt></ruby>が<ruby>未発送<rt>みはっそう</rt></ruby>、<ruby>講談社<rt>こうだんしゃ</rt></ruby>が<ruby>謝罪<rt>しゃざい</rt></ruby>",
+      "titleZh": "大量懸賞獎品未發貨，講談社公開道歉",
+      "summaryZh": "知名出版社講談社近日承認，旗下多本雜誌如《週刊少年Magazine》與《ViVi》的讀者懸賞企劃中，竟然有超過5500人以上的獎品遲遲未發送。官方已正式道歉，並宣佈暫時停止所有懸賞企劃。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>講談社<rt>こうだんしゃ</rt></ruby>は、<ruby>雑誌<rt>ざっし</rt></ruby>の<ruby>懸賞企画<rt>けんしょうきかく</rt></ruby>で<ruby>当選者<rt>とうせんしゃ</rt></ruby>に<ruby>賞品<rt>しょうひん</rt></ruby>を<ruby>送<rt>おく</rt></ruby>りていなかったと<ruby>発表<rt>はっぴょう</rt></ruby>し、<ruby>謝罪<rt>しゃざい</rt></ruby>しました。",
+          "zh": "講談社發表聲明承認，在雜誌的懸賞企劃中未能將獎品寄送給中獎者，並為此致歉。"
+        },
+        {
+          "jp": "<ruby>対象<rt>たいしょう</rt></ruby>となったのは、『<ruby>少年<rt>しょうねん</rt></ruby>マガジン』や『<ruby>ViVi<rt>ヴィヴィ</rt></ruby>』などで、のべ<ruby>五千五百人以上<rt>ごせんごひゃくにんいじょう</rt></ruby>に<ruby>上<rt>のぼ</rt></ruby>ります。",
+          "zh": "受影響的範圍包含《週刊少年Magazine》與《ViVi》等雜誌，總計超過5500人以上。"
+        },
+        {
+          "jp": "<ruby>同社<rt>どうしゃ</rt></ruby>は<ruby>管理体制<rt>かんりたいせい</rt></ruby>の<ruby>不備<rt>ふび</rt></ruby>を<ruby>認<rt>みと</rt></ruby>め、<ruby>懸賞企画<rt>けんしょうきかく</rt></ruby>を<ruby>当面<rt>とうめん</rt></ruby><ruby>中止<rt>ちゅうし</rt></ruby>すると<ruby>明<rt>あか</rt></ruby>らかにしました。",
+          "zh": "該公司承認管理體系有疏失，並表明將暫時中止所有的懸賞企劃。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "懸賞品",
+          "reading": "けんしょうひん",
+          "pos": "名詞",
+          "meaning": "懸賞獎品"
+        },
+        {
+          "word": "未発送",
+          "reading": "みはっそう",
+          "pos": "名詞",
+          "meaning": "尚未發貨、未寄出"
+        },
+        {
+          "word": "謝罪",
+          "reading": "しゃざい",
+          "pos": "名詞/動詞",
+          "meaning": "道歉"
+        },
+        {
+          "word": "対象",
+          "reading": "たいしょう",
+          "pos": "名詞",
+          "meaning": "對象、範圍"
+        },
+        {
+          "word": "不備",
+          "reading": "ふび",
+          "pos": "名詞",
+          "meaning": "疏忽、不齊全、缺失"
+        },
+        {
+          "word": "中止",
+          "reading": "ちゅうし",
+          "pos": "名詞/動詞",
+          "meaning": "中止、停止"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜に上る（のぼる）",
+          "connection": "名詞 + に上る",
+          "meaning": "高達、達到（某個數量或規模）",
+          "explanation": "用於表示數量、金額或規模之大，本新聞中用來形容受影響人數達到五千五百人以上。",
+          "example": "被害総額は100億円に上る。"
+        },
+        {
+          "pattern": "〜ていない",
+          "connection": "動詞て形 + いない",
+          "meaning": "沒有進行某動作、一直處於未完成狀態",
+          "explanation": "表示動作尚未發生或持續未做某事。新聞中用「送りていなかった」（句中簡化或口語常見的未送出狀態）來描述。",
+          "example": "宿題をまだやっていません。"
+        },
+        {
+          "pattern": "当面（とうめん）",
+          "connection": "副詞",
+          "meaning": "暫時、眼前",
+          "explanation": "表示在當前的一段時間內維持某種狀態或暫不改變。",
+          "example": "当面の間、この方針で進めます。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "講談社這次發生了什麼問題？",
+          "options": [
+            "雜誌停止發行",
+            "大量懸賞獎品未發送給得獎者",
+            "舉辦了5500場活動",
+            "總公司要搬遷到東京都文京區"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章內容，講談社的懸賞企劃有大量獎品未發送給得獎者，人數超過5500人，因此引發問題並道歉。"
+        },
+        {
+          "question": "受影響的雜誌包含下列哪一本？",
+          "options": [
+            "週刊少年JUMP",
+            "ViVi",
+            "non-no",
+            "CanCam"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段明確指出，受影響的包含『少年マガジン』與『ViVi』等雜誌。"
+        },
+        {
+          "question": "講談社對於這次事件採取了什麼處置？",
+          "options": [
+            "宣佈倒閉",
+            "將獎品價格加倍發放",
+            "當面中止懸賞企劃",
+            "暫時中止懸賞企劃"
+          ],
+          "correctIndex": 3,
+          "explanation": "根據文章最後一段「懸賞企画を当面中止にする」，可知講談社決定暫時停止懸賞企劃。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-BaQT9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04dTFwbHBHWi1YdUc2THBZYnZ6aWV6UHdscmNyLXVjRmp4QlFRdlRSb3JlOVVCYVczVjU3bWxacjBVLTlGVnM2MGpLa0NXQmxyb3NsRUY0QlMwZUZJVE9ZdXluSWMwVlkwb2w0ZA?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "經濟",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>東京<rt>とうきょう</rt></ruby><ruby>株式<rt>かぶしき</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>、<ruby>日経<rt>にっけい</rt></ruby><ruby>平均<rt>へいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>が<ruby>大幅<rt>おおはば</rt></ruby><ruby>反落<rt>はんらく</rt></ruby> AI<ruby>投資<rt>とうし</rt></ruby>への<ruby>懸念<rt>けねん</rt></ruby>で",
+      "titleZh": "東京股市日經平均股價大幅回落 因對AI投資的疑慮",
+      "summaryZh": "11日東京股市受到人工智慧（AI）投資前景疑慮及美國升息警戒的影響，日經平均股價大幅下跌，終場跌破5萬8000日圓大關，幾乎呈現全面下跌的局面。",
+      "paragraphs": [
+        {
+          "jp": "11<ruby>日<rt>にち</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby><ruby>株式<rt>かぶしき</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>では、<ruby>日経<rt>にっけい</rt></ruby><ruby>平均<rt>へいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>が<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>反落<rt>はんらく</rt></ruby>し、<ruby>終値<rt>おわりね</rt></ruby>は5<ruby>万<rt>まん</rt></ruby>8000<ruby>円<rt>えん</rt></ruby>を<ruby>割<rt>わ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>みました。",
+          "zh": "11日的東京股市中，日經平均股價大幅回落，收盤跌破5萬8000日圓。"
+        },
+        {
+          "jp": "<ruby>下落<rt>げらく</rt></ruby>の<ruby>主<rt>おも</rt></ruby>な<ruby>原因<rt>げんいん</rt></ruby>は、AI（<ruby>人工<rt>じんこう</rt></ruby><ruby>知能<rt>ちのう</rt></ruby>）<ruby>関連<rt>かんれん</rt></ruby>の<ruby>投資<rt>とうし</rt></ruby>の<ruby>先行き<rt>さきゆき</rt></ruby>に対する<ruby>懸念<rt>けねん</rt></ruby>や、アメリカにおける<ruby>利上<rt>りあ</rt></ruby>げへの<ruby>警戒<rt>けいかい</rt></ruby><ruby>感<rt>かん</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まったことです。",
+          "zh": "下跌的主要原因是市場對AI（人工智慧）相關投資的前景產生疑慮，以及美國升息的警戒感增強。"
+        },
+        {
+          "jp": "<ruby>市場<rt>しじょう</rt></ruby>では、<ruby>売<rt>う</rt></ruby>り<ruby>一巡<rt>いちじゅん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>の<ruby>底堅<rt>そこがた</rt></ruby>さを見極めつつ、<ruby>安値<rt>やすね</rt></ruby>での<ruby>買<rt>か</rt></ruby>い<ruby>時<rt>どき</rt></ruby>を<ruby>探<rt>さが</rt></ruby>る<ruby>動<rt>うご</rt></ruby>きが<ruby>見<rt>み</rt></ruby>られます。",
+          "zh": "在市場中，投資人在觀察賣壓消化後的支撐力道之同時，也正在尋找低價買進的時機。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "反落",
+          "reading": "はんらく",
+          "pos": "名詞/動詞",
+          "meaning": "（股市等）漲後下跌，回落"
+        },
+        {
+          "word": "懸念",
+          "reading": "けねん",
+          "pos": "名詞/動詞",
+          "meaning": "擔憂、疑慮"
+        },
+        {
+          "word": "割れ",
+          "reading": "われ",
+          "pos": "名詞",
+          "meaning": "跌破、低於（某個數值）"
+        },
+        {
+          "word": "警戒",
+          "reading": "けいかい",
+          "pos": "名詞/動詞",
+          "meaning": "警戒、防備"
+        },
+        {
+          "word": "底堅い",
+          "reading": "そこがたい",
+          "pos": "形容詞",
+          "meaning": "（行情等）基礎堅實、有支撐力"
+        },
+        {
+          "word": "押し目",
+          "reading": "おしめ",
+          "pos": "名詞",
+          "meaning": "（股市）回檔、回跌後暫時下跌的低點"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜に対する",
+          "connection": "名詞 + に対する",
+          "meaning": "對於……、針對……",
+          "explanation": "表示動作或情感的對象，常用於表達「對某事物的看法、反應或態度」。",
+          "example": "AI<ruby>投資<rt>とうし</rt></ruby>の<ruby>先行き<rt>さきゆき</rt></ruby>に対する<ruby>懸念<rt>けねん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっている。"
+        },
+        {
+          "pattern": "〜を割る",
+          "connection": "名詞 + を割る / 割り込む",
+          "meaning": "跌破、低於……",
+          "explanation": "多用於經濟新聞或數字統計，表示價格、預算或標準低於某個特定的基準線。",
+          "example": "株価が5万<ruby>円<rt>えん</rt></ruby>を<ruby>割<rt>わ</rt></ruby>った。"
+        },
+        {
+          "pattern": "〜つつ（も）",
+          "connection": "動詞連用形（ます形）+ つつ",
+          "meaning": "一邊……一邊……；雖然……但……",
+          "explanation": "在此句中表示「在做某事（觀察支撐力道）的同時，進行另一項動作（尋找買點）」。",
+          "example": "リスクを<ruby>確認<rt>かくにん</rt></ruby>しつつ、<ruby>投資<rt>とうし</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このニュースによると、日経平均株価が大幅に下落した主な原因は何ですか。",
+          "options": [
+            "日本国内の金利が急激に下がったため",
+            "AI投資の先行きに対する懸念や米利上げの警戒感",
+            "外国為替市場で円高が急速に進んだため",
+            "すべての企業が業績悪化を正式に発表したため"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文第二段所述，下跌的主要原因是AI投資先後期的懸念以及美國利息調升的警戒感增強。"
+        },
+        {
+          "question": "「5万8000円を割り込む」という表現の意味として正しいものはどれですか。",
+          "options": [
+            "株価がちょうど5万8000円になった",
+            "株価が5万8000円を超えて上昇した",
+            "株価が5万8000円より低くなった",
+            "株価の取引が5万8000円で終了した"
+          ],
+          "correctIndex": 2,
+          "explanation": "「割る」或「割り込む」在財經用語中指「跌破、低於」某個數值。"
+        },
+        {
+          "question": "市場の現在の動きについて、正しい説明はどれですか。",
+          "options": [
+            "すべての投資家が株式市場から撤退している",
+            "売り一巡後の底堅さを見極め、買い時を探っている",
+            "AI関連の株だけが例外なく急上昇している",
+            "政府が株価を下げるための新しい政策を出した"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文第三段，市場正「売り一巡後の底堅さを見極めつつ押し目を探る」（在觀察賣壓消化後的支撐的同時尋找買點）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-VUU_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VNVBDNjdLTFU4b084bENMQjR1Y1pNTUhrNzk2V0NtRlhuWUZwMlh2ZDY5NDgtNkpVT2liZTVBV3piT2xfVmhfclVYWlBfNDVOUS1WOTR4WjBDa3RQMmNSdHY4aUhubVVPcmdsRFBZVl8wWklqcDZyODNPdmFtbUE?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>卓球<rt>たっきゅう</rt></ruby>の<ruby>早田<rt>はやた</rt></ruby>ひな<ruby>選手<rt>せんしゅ</rt></ruby>、<ruby>世界<rt>せかい</rt></ruby>ランク1<ruby>位<rt>い</rt></ruby>の<ruby>王<rt>おう</rt></ruby><ruby>曼昱<rt>まんいく</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>から<ruby>初<rt>はつ</rt></ruby><ruby>勝利<rt>しょうり</rt></ruby>",
+      "titleZh": "桌球選手早田希娜擊敗世界排名第一的王曼昱，取得對戰首勝",
+      "summaryZh": "在香港舉行的WTT決賽中，日本桌球選手早田希娜苦戰獲勝，擊敗了世界排名第一的中國選手王曼昱，成功晉級前八強。這是早田首次在正式比賽中戰勝王曼昱。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>卓球<rt>たっきゅう</rt></ruby>のWTTファイナルズで、<ruby>日本<rt>にほん</rt></ruby>の<ruby>早田<rt>はやた</rt></ruby>ひな<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>世界<rt>せかい</rt></ruby>ランキング1<ruby>位<rt>い</rt></ruby>の<ruby>王<rt>おう</rt></ruby><ruby>曼昱<rt>まんいく</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>と<ruby>対戦<rt>たいせん</rt></ruby>しました。",
+          "zh": "在桌球WTT決賽中，日本選手早田希娜對上了世界排名第一的王曼昱選手。"
+        },
+        {
+          "jp": "<ruby>早田<rt>はやた</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は「どの<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>準備<rt>じゅんび</rt></ruby>しても<ruby>上回<rt>うとまわ</rt></ruby>られてしまう」と、<ruby>相手<rt>あいて</rt></ruby>の<ruby>壁<rt>かべ</rt></ruby>の<ruby>厚<rt>あつ</rt></ruby>さを<ruby>語<rt>かた</rt></ruby>りましたが、フルゲームの<ruby>死闘<rt>しとう</rt></ruby>を<ruby>制<rt>せい</rt></ruby>して<ruby>初<rt>はつ</rt></ruby>の<ruby>勝利<rt>しょうり</rt></ruby>を<ruby>手<rt>て</rt></ruby>にしました。",
+          "zh": "早田選手談到對手的高牆時表示「無論準備了什麼技術都被對方超越」，但她挺住了滿局的死戰，拿下了首場勝利。"
+        },
+        {
+          "jp": "<ruby>追い込<rt>おいこ</rt></ruby>まれた<ruby>状況<rt>じょうきょう</rt></ruby>のなかでも、「<ruby>試合<rt>しあい</rt></ruby>が<rt>おわ</rt></ruby>ってしまう<ruby>寂<rt>さび</rt></ruby>しさのほうがすこしあった」と<ruby>笑顔<rt>えがお</rt></ruby>を<ruby>見<rt>み</rt></ruby>せながら、ベスト8への<ruby>進出<rt>しんしゅつ</rt></ruby>を<ruby>喜<rt>よろこ</rt></ruby>びました。",
+          "zh": "即使在被逼入絕境的情況下，她也展現笑容表示「反而有一點比賽快要結束的寂寞感」，並高興地慶祝晉級前八強。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "初勝利",
+          "reading": "はつしょうり",
+          "pos": "名詞",
+          "meaning": "首次勝利、初勝"
+        },
+        {
+          "word": "対戦",
+          "reading": "たいせん",
+          "pos": "名詞/動詞",
+          "meaning": "對戰、比賽"
+        },
+        {
+          "word": "技術",
+          "reading": "ぎじゅつ",
+          "pos": "名詞",
+          "meaning": "技術"
+        },
+        {
+          "word": "上回る",
+          "reading": "うわまわる",
+          "pos": "動詞",
+          "meaning": "超過、超越"
+        },
+        {
+          "word": "状況",
+          "reading": "じょうきょう",
+          "pos": "名詞",
+          "meaning": "情況、狀況"
+        },
+        {
+          "word": "進出",
+          "reading": "しんしゅつ",
+          "pos": "名詞/動詞",
+          "meaning": "晉級、進軍"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ても",
+          "connection": "動詞て形・形容詞て形 ＋ も / 名詞・形容動詞語幹 ＋ で＋も",
+          "meaning": "即使……也……",
+          "explanation": "表示逆接條件，即使發生前項的情況，後項的結果也不會改變。",
+          "example": "どの技術を準備しても上回られてしまう。"
+        },
+        {
+          "pattern": "〜の中（で）",
+          "connection": "名詞 ＋ のなかで",
+          "meaning": "在……之中",
+          "explanation": "表示在某個範圍、空間、或抽象的狀況狀態之中。",
+          "example": "追い込まれた状況のなかでも、笑顔を見せた。"
+        },
+        {
+          "pattern": "〜てしまう",
+          "connection": "動詞て形 ＋ しまう",
+          "meaning": "……掉（表示動作完全結束、遺憾或惋惜）",
+          "explanation": "用來表示動作全部完成，或是帶有無法挽回、遺憾的語氣。",
+          "example": "試合が終わってしまう寂しさがあった。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "早田ひな選手が今回の試合で対戦した相手は誰ですか？",
+          "options": [
+            "王楚欽選手",
+            "王曼昱選手",
+            "林詩棟選手",
+            "戸上隼輔選手"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章與摘要，早田希娜在本次比賽中對戰並擊敗的是世界排名第一的中國選手「王曼昱」。"
+        },
+        {
+          "question": "早田選手は試合についてどのように語っていますか？",
+          "options": [
+            "どの技術を準備しても相手に上回られてしまった",
+            "簡単に勝ててラッキーだった",
+            "相手は全然強くなかった",
+            "準備した技術がすべて完璧に決まった"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章中提到早田選手表示「どの技術を準備しても上回られてしまう」（無論準備了什麼技術都被對方超越），說明對手實力非常強勁。"
+        },
+        {
+          "question": "追い込まれた状況の中で、早田選手はどんな気持ちがあったと言っていますか？",
+          "options": [
+            "早く試合が終わってほしかった",
+            "怖くて逃げ出したい気持ちがあった",
+            "試合が終わってしまう寂しさのほうが少しあった",
+            "絶対に負けるという絶望感があった"
+          ],
+          "correctIndex": 2,
+          "explanation": "內文第三段明確指出：「終わっちゃうさみしさの方が、少しあった」（反而有一點比賽快要結束的寂寞感）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-FFRP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5aWxPZ2RhVnYxaGZ2UDI3Zy1EbjVlMXpLZVpaOWxud3FyNmVNc21MaG9QaHJCM2wyOU1Ia05EVEJmc3RkMnBuSmRmaEdaQWZzcWYxRjB5eDJqNTd5Z0phSXBRMVZHOWZnakFnSml3blJpQQ?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>大分<rt>おおいた</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>を<ruby>離陸<rt>りりく</rt></ruby>した<ruby>小型機<rt>こがたき</rt></ruby>が<ruby>消息<rt>しょうそく</rt></ruby><ruby>不明<rt>ふめい</rt></ruby>、<ruby>海上保安庁<rt>かいじょうほあんちょう</rt></ruby>などが<ruby>捜索<rt>そうさく</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>",
+      "titleZh": "從大分機場起飛的小型機行蹤不明，海上保安廳等單位正在搜救中",
+      "summaryZh": "一架在訓練期間從大分機場起飛的小型飛機失去聯繫，機上載有3人。海上保安廳等相關單位目前正在愛媛縣佐田岬附近的海域進行全力搜救。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>訓練<rt>くんれん</rt></ruby>のために<ruby>大分<rt>おおいた</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>を<ruby>離陸<rt>りりく</rt></ruby>した<ruby>小型機<rt>こがたき</rt></ruby>が、<ruby>連絡<rt>れんらく</rt></ruby>がとれなくなっていることがわかりました。",
+          "zh": "據了解，一架為了訓練而從大分機場起飛的小型飛機，目前已經失聯。"
+        },
+        {
+          "jp": "<ruby>機内<rt>きない</rt></ruby>には20<ruby>代<rt>だい</rt></ruby>から60<ruby>代<rt>だい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>3<ruby>人<rt>にん</rt></ruby>（<ruby>教官<rt>きょうかん</rt></ruby>2<ruby>人<rt>にん</rt></ruby>と<ruby>訓練生<rt>くんれんせい</rt></ruby>1<ruby>人<rt>にん</rt></ruby>）が<ruby>搭乗<rt>とうじょう</rt></ruby>していたということです。",
+          "zh": "據悉，機上載有20多歲至60多歲的男性共3人（包括2名教官和1名學員）。"
+        },
+        {
+          "jp": "<ruby>海上保安庁<rt>かいじょうほあんちょう</rt></ruby>などは、<ruby>愛媛県<rt>えひめけん</rt></ruby>の<ruby>佐田岬<rt>さだみさき</rt></ruby><ruby>沖<rt>おき</rt></ruby>の<ruby>海域<rt>かいいき</rt></ruby>で<ruby>油<rt>あぶら</rt></ruby>が<ruby>確認<rt>かくにん</rt></ruby>されたことなどから、<ruby>周辺<rt>しゅうへん</rt></ruby>で<ruby>懸命<rt>けんめい</rt></ruby>の<ruby>捜索<rt>そうさく</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けています。",
+          "zh": "海上保安廳等單位由於在愛媛縣佐田岬外海域確認了油漬等跡象，目前正持續在周邊進行全力搜救。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "離陸",
+          "reading": "りりく",
+          "pos": "名詞・動詞",
+          "meaning": "起飛"
+        },
+        {
+          "word": "消息不明",
+          "reading": "しょうそくふめい",
+          "pos": "名詞",
+          "meaning": "行蹤不明、失去聯繫"
+        },
+        {
+          "word": "搭乗",
+          "reading": "とうじょう",
+          "pos": "名詞・動詞",
+          "meaning": "搭乘、登機"
+        },
+        {
+          "word": "海上保安庁",
+          "reading": "かいじょうほあんちょう",
+          "pos": "名詞",
+          "meaning": "海上保安廳"
+        },
+        {
+          "word": "捜索",
+          "reading": "そうさく",
+          "pos": "名詞・動詞",
+          "meaning": "搜查、搜救"
+        },
+        {
+          "word": "海域",
+          "reading": "かいいき",
+          "pos": "名詞",
+          "meaning": "海域"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ている",
+          "connection": "動詞て形 + いる",
+          "meaning": "正在……、狀態持續中",
+          "explanation": "表示動作正在進行或狀態的持續。新聞中常用來描述事件正在發生或進行中的狀態。",
+          "example": "海上保安庁などが佐田岬沖で<ruby>捜索<rt>そうさく</rt></ruby>している。"
+        },
+        {
+          "pattern": "〜ということだ",
+          "connection": "普通形 + ということだ",
+          "meaning": "據說……、意思是……",
+          "explanation": "用於傳達從他人那裡聽到的消息或根據情況得出的結論（傳聞、報導）。",
+          "example": "男性3人が<ruby>搭乗<rt>とうじょう</rt></ruby>していたということだ。"
+        },
+        {
+          "pattern": "〜から",
+          "connection": "名詞/動詞/形容詞普通形 + から",
+          "meaning": "因為……",
+          "explanation": "表原因或理由，常用於說明某個行動或判斷依據的理由。",
+          "example": "<ruby>海域<rt>かいいき</rt></ruby>で<ruby>油<rt>あぶら</rt></ruby>が<ruby>確認<rt>かくにん</rt></ruby>されたことなどから、<ruby>捜索<rt>そうさく</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けている。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このニュースの小型機には何人が搭乗していましたか。",
+          "options": [
+            "2人",
+            "3人",
+            "4人",
+            "人数はわからない"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段指出：「機内には20代から60代の男性3人が搭乗していた」，因此正確答案是3人。"
+        },
+        {
+          "question": "小型機はどのような目的で飛行していましたか。",
+          "options": [
+            "観光のため",
+            "仕事の移動のため",
+            "訓練のため",
+            "救助活動のため"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章第一段提到「訓練のために大分空港を離陸した小型機」，可知是為了訓練而飛行的。"
+        },
+        {
+          "question": "現在、どこで捜索が行われていますか。",
+          "options": [
+            "大分空港の滑走路",
+            "愛媛県の佐田岬沖の海域",
+            "東京湾",
+            "山の中"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第三段提到「愛媛県の佐田岬沖の海域で…懸命の捜索を続けています」，可知搜救地點在愛媛縣佐田岬外海。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-EIxP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVXlwSERjVV84ckVGY3A1VzBkVGt5LTlwWFZKYUF4dUpOaHlSSkJSeUJkXy1jcUZESXZrek9LOU1BVFRDdDM3UmxGcE03T2lQTHduamJZWnBKUUttYzRyOFBYdktLMEhYaXFkbWxWM0JaZjBxOXVqNFBiNzl6NHpWaWNB0gF4QVVfeXFMT0FjVGREV2ZvTFRCU2c5b2Y3VzNITzJzeHVhQkpUNnFQOWl5LU5zWGwxREMzNGVVZHZRMjVnU05Jbm9BTFdMc0VzZHdkWnFUcFZFU21jT2VETmtyaEZUU0pBdm91YWpLOGd2S1Y2UldHaGRhdVltOTB1?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>阪神<rt>はんしん</rt></ruby>が<ruby>新<rt>しん</rt></ruby>しいユニホームを<ruby>発表<rt>はっぴょう</rt></ruby>！<ruby>来季<rt>らいき</rt></ruby>のビジターは<ruby>新<rt>しん</rt></ruby>カラー",
+      "titleZh": "阪神虎發表新球衣！來季客場球衣採用新色彩",
+      "summaryZh": "日本職棒阪神虎隊公布了全新的球衣設計，其中客場球衣採用了獨特的棕卡其色，在網路上引發熱烈討論。球隊目標是達成三連霸，選手們穿上象徵全新戰鬥服的球衣，展現出帥氣的新風貌。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>日本<rt>にほん</rt></ruby><ruby>プロ野球<rt>やきゅう</rt></ruby>の<ruby>阪神<rt>はんしん</rt></ruby>タイガースは、<ruby>来季<rt>らいき</rt></ruby>の<ruby>３<rt>さん</rt></ruby><ruby>連覇<rt>れんぱ</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>して、<ruby>新<rt>しん</rt></ruby>しいユニホームを<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+          "zh": "日本職棒阪神虎隊為了朝著來季的三連霸邁進，發表了全新的球衣。"
+        },
+        {
+          "jp": "とりわけ、ビジターユニホームの<ruby>新<rt>しん</rt></ruby>しいベースカラーであるブラウンカーキが「<ruby>新鮮<rt>しんせん</rt></ruby>でかっこいい」と、SNSなどで大きな<ruby>話題<rt>わだい</rt></ruby>になっています。",
+          "zh": "特別是客場球衣採用了全新的基調色彩——棕卡其色，被認為「新鮮又帥氣」，在社群網路上成為熱門話題。"
+        },
+        {
+          "jp": "<ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>近本<rt>ちかもと</rt></ruby><ruby>光司<rt>こうじ</rt></ruby>も「さらにかっこよく<ruby>変<rt>か</rt></ruby>わった」と<ruby>喜<rt>よろこ</rt></ruby>んでおり、<ruby>伝統<rt>でんとう</rt></ruby>の<ruby>縦<rt>たて</rt></ruby>じまも<ruby>引<rt>ひ</rt></ruby>き<ruby>継<rt>つ</rt></ruby>がれています。",
+          "zh": "球員近本光司也高興地表示「變得更帥了」，同時球衣也繼承了傳統的直條紋設計。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "発表",
+          "reading": "はっぴょう",
+          "pos": "名詞 / 動詞",
+          "meaning": "發表、公布"
+        },
+        {
+          "word": "連覇",
+          "reading": "れんぱ",
+          "pos": "名詞",
+          "meaning": "連勝、連續奪冠"
+        },
+        {
+          "word": "目指す",
+          "reading": "めざす",
+          "pos": "動詞",
+          "meaning": "以...為目標"
+        },
+        {
+          "word": "話題",
+          "reading": "わだい",
+          "pos": "名詞",
+          "meaning": "話題、議論的焦點"
+        },
+        {
+          "word": "伝統",
+          "reading": "でんとう",
+          "pos": "名詞",
+          "meaning": "傳統"
+        },
+        {
+          "word": "引き継ぐ",
+          "reading": "ひきつぐ",
+          "pos": "動詞",
+          "meaning": "繼承、接替"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を目指して",
+          "connection": "名詞 + を目指して",
+          "meaning": "以...為目標",
+          "explanation": "表示朝著某個目標前進或努力。",
+          "example": "優勝を目指して、毎日練習しています。"
+        },
+        {
+          "pattern": "〜て（動詞て形）",
+          "connection": "動詞て形",
+          "meaning": "表示動作的連接、原因或並列",
+          "explanation": "用於連接多個動作或句子，使語氣流暢。",
+          "example": "新ユニホームを発表し、話題になっています。"
+        },
+        {
+          "pattern": "さらに",
+          "connection": "副詞",
+          "meaning": "更加、進一步",
+          "explanation": "表示程度比以前更高或更進一步。",
+          "example": "練習を重ねて、さらに強くなった。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "阪神タイガースが新ユニホームを発表した主な目的は何ですか？",
+          "options": [
+            "ファンを増やすため",
+            "来季の３連覇を目指すため",
+            "チームの名前を変えるため",
+            "試合のチケットを高く売るため"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第一段提到「来季の３連覇を目指して、新しいユニホームを発表しました」，因此正確答案是為了朝著來季的三連霸邁進。"
+        },
+        {
+          "question": "今回の新ユニホームで、SNSなどで話題になったビジターのカラーは何ですか？",
+          "options": [
+            "真っ赤なカラー",
+            "ブラウンカーキ",
+            "鮮やかなブルー",
+            "純白のカラー"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段指出，ビジターユニホーム的ベースカラー是ブラウンカーキ（棕卡其色），引發了話題。"
+        },
+        {
+          "question": "選手である近本光司はこの新しいユニホームについてどう言っていますか？",
+          "options": [
+            "昔のほうがよかった",
+            "少し地味になった",
+            "さらにかっこよく変わった",
+            "重くて動きにくい"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章第三段提及，近本光司說「さらにかっこよく変わった」（變得更帥了）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-M2M_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KRmtxUU5maWtTUExic3MyWUpQYTJCZ1djNXBIR2FGanhNSktNNXpCTEpObHIxYjAtX3F6Vml4SEcxTEhZSWttN2VYN3N6Rl9rRzZVVm93LUJJN2NndTFVd2dxZmxqSVZqLVp1YmMtSzNVVkRRMDF2VkMzWEw0U3c?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>夫婦<rt>ふうふ</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>を<ruby>描<rt>えが</rt></ruby>く<ruby>番組<rt>ばんぐみ</rt></ruby>で、<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>が<ruby>意見<rt>いけん</rt></ruby>を<ruby>語<rt>かた</rt></ruby>る",
+      "titleZh": "探討夫妻關係的節目中，出演者發表了各自的意見",
+      "summaryZh": "本文介紹了一檔以夫妻關係為主題的熱門綜藝節目最新集數。節目中邀請了眾多名人嘉賓，針對夫妻間的溝通問題與生活習慣展開熱烈討論，引發觀眾共鳴。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>夫婦<rt>ふうふ</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>をテーマにした<ruby>番組<rt>ばんぐみ</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。<ruby>番組<rt>ばんぐみ</rt></ruby>のなかでは、<ruby>様々<rt>さまざま</rt></ruby>な<ruby>夫婦<rt>ふうふ</rt></ruby>が<ruby>登場<rt>とうじょう</rt></ruby>し、お<ruby>互<rt>たが</rt></ruby>いの<ruby>不満<rt>ふまん</rt></ruby>や<ruby>悩<rt>なや</rt></ruby>みを<ruby>打<rt>う</rt></ruby>ち<ruby>明<rt>あけ</rt></ruby>けました。",
+          "zh": "最近，以夫妻問題為主題的節目備受關注。在節目中，各種夫妻登場，坦白了彼此的不滿與煩惱。"
+        },
+        {
+          "jp": "<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>のひとりは、<ruby>夫<rt>おっと</rt></ruby>の<ruby>発言<rt>はつげん</rt></ruby>に<ruby>苦言<rt>くげん</rt></ruby>を<ruby>呈<rt>てい</rt></ruby>し、<ruby>真剣<rt>しんけん</rt></ruby>に<ruby>話<rt>はなし</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う<ruby>大切<rt>たいせつ</rt></ruby>さを<ruby>語<rt>かた</rt></ruby>りました。<ruby>別<rt>べつ</rt></ruby>のカップルも、<ruby>関係<rt>かんけい</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>しようと<ruby>涙<rt>なみだ</rt></ruby>を<ruby>流<rt>なが</rt></ruby>すシーンがありました。",
+          "zh": "其中一位出演者對丈夫的發言提出批評，並講述了認真溝通的重要性。另一對情侶也有為了改善關係而落淚的場面。"
+        },
+        {
+          "jp": "<ruby>司会者<rt>しかいしゃ</rt></ruby>やゲストも<ruby>一緒<rt>いっしょ</rt></ruby>になって、<ruby>夫婦<rt>ふうふ</rt></ruby>が<ruby>良<rt>よ</rt></ruby>い<ruby>関係<rt>かんけい</rt></ruby>を<ruby>築<rt>きず</rt></ruby>くためのヒントについて<ruby>盛<rt>さか</rt></ruby>んに<ruby>議論<rt>ぎろん</rt></ruby>しました。",
+          "zh": "主持人和嘉賓也一同熱烈討論了關於夫妻建立良好關係的提示。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "夫婦",
+          "reading": "ふうふ",
+          "pos": "名詞",
+          "meaning": "夫妻"
+        },
+        {
+          "word": "注目",
+          "reading": "ちゅうもく",
+          "pos": "名詞/動詞",
+          "meaning": "關注"
+        },
+        {
+          "word": "不満",
+          "reading": "ふまん",
+          "pos": "名詞/形容動詞",
+          "meaning": "不滿"
+        },
+        {
+          "word": "改善",
+          "reading": "かいぜん",
+          "pos": "名詞/動詞",
+          "meaning": "改善"
+        },
+        {
+          "word": "議論",
+          "reading": "ぎろん",
+          "pos": "名詞/動詞",
+          "meaning": "議論、討論"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~をテーマにする",
+          "connection": "名詞 + をテーマにする",
+          "meaning": "以……為主題",
+          "explanation": "表示將某個主題作為討論或創作的中心。",
+          "example": "家族の絆をテーマにした映画を見ました。"
+        },
+        {
+          "pattern": "~ようとする",
+          "connection": "動詞意向形 + とする",
+          "meaning": "試圖……、想要……",
+          "explanation": "表示企圖進行某個動作或處於即將發生的狀態。",
+          "example": "問題解決しようと、話し合いを始めました。"
+        },
+        {
+          "pattern": "~合（あ）う",
+          "connection": "動詞連用形（去掉ます） + 合う",
+          "meaning": "互相……",
+          "explanation": "表示兩個人或多個人共同且互相進行某個動作。",
+          "example": "お互いの意見を話し合う。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章中提到最近什麼主題的節目受到了關注？",
+          "options": [
+            "料理とグルメ",
+            "夫婦の問題",
+            "最新のテクノロジー",
+            "世界の旅行"
+          ],
+          "correctIndex": 1,
+          "explanation": "第一段明確指出「最近、夫婦の問題をテーマにした番組が注目を集めています」，因此正確答案是夫妻的問題。"
+        },
+        {
+          "question": "節目中出演者和嘉賓們在做什麼？",
+          "options": [
+            "互相爭吵並決定離婚",
+            "一起料理美食",
+            "討論夫妻建立良好關係的提示",
+            "比賽誰哭得最傷心"
+          ],
+          "correctIndex": 2,
+          "explanation": "第三段提到司會者和嘉賓一起熱烈討論了關於夫妻建立良好關係的提示。"
+        },
+        {
+          "question": "關於文章內容，下列何者正確？",
+          "options": [
+            "所有的夫妻一開始感情就非常好",
+            "節目中完全沒有人哭泣",
+            "有出演者對丈夫的發言提出了批評",
+            "這是一檔關於科技的新聞"
+          ],
+          "correctIndex": 2,
+          "explanation": "第二段提到「出演者のひとりは、夫の発言に苦言を呈し」，即有出演者對丈夫的發言提出批評。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-RTA_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ekI0RlZ1UnBoVGk1cG1uZGhLcUxKV1I0dU0tc0tva2xFODhXRzdCNUJLWUxsU19kNm1XNXlONUMzcWZIdU5JakRCWThTVWhvaFpYWm9xUURwM2N0ODlZZENHYmJ5Y0pZUjF1Q3MxenlCUG5uVXF6RGxhRHFMRE0?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>劇場版<rt>げきじょうばん</rt></ruby>「<ruby>薬屋<rt>くすりや</rt></ruby>のひとりごと」のコラボメニューが<ruby>登場<rt>とうじょう</rt></ruby>！<ruby>特典<rt>とくてん</rt></ruby>も<ruby>満載<rt>まんさい</rt></ruby>",
+      "titleZh": "劇場版《藥師少女的獨語》合作餐點登場！特典內容也十分豐富",
+      "summaryZh": "人氣動畫《劇場版 藥師少女的獨語 亡妃的秘寶》上映後獲得熱烈好評，各大電影院與咖啡廳紛紛推出貓貓與壬氏的聯名特色餐點與限定周邊，吸引大批粉絲前往朝聖。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>大人気<rt>だいにんき</rt></ruby>アニメーション「<ruby>劇場版<rt>げきじょうばん</rt></ruby> <ruby>薬屋<rt>くすりや</rt></ruby>のひとりごと <ruby>亡妃<rt>ぼうひ</rt></ruby>の<ruby>秘宝<rt>ひほう</rt></ruby>」の<ruby>公開<rt>こうかい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて、T・ジョイ<ruby>系列<rt>けいれつ</rt></ruby>の<ruby>劇場<rt>げきじょう</rt></ruby>などで<ruby>様々<rt>さまざま</rt></ruby>なコラボメニューが<ruby>展開<rt>てんかい</rt></ruby>されています。",
+          "jp_ruby": "<ruby>大人気<rt>だいにんき</rt></ruby>アニメーション「<ruby>劇場版<rt>げきじょうばん</rt></ruby> <ruby>薬屋<rt>くすりや</rt></ruby>のひとりごと <ruby>亡妃<rt>ぼうひ</rt></ruby>の<ruby>秘宝<rt>ひほう</rt></ruby>」の<ruby>公開<rt>こうかい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて、T・ジョイ<ruby>系列<rt>けいれつ</rt></ruby>の<ruby>劇場<rt>げきじょう</rt></ruby>などで<ruby>様々<rt>さまざま</rt></ruby>なコラボメニューが<ruby>展開<rt>てんかい</rt></ruby>されています。",
+          "zh": "配合人氣動畫《劇場版 藥師少女的獨語 亡妃的秘寶》上映，T・ジョイ系列的電影院等處推出了各式各樣的合作聯名餐點。"
+        },
+        {
+          "jp": "<ruby>主人公<rt>しゅじんこう</rt></ruby>である<ruby>猫猫<rt>マオマオ</rt></ruby>と<ruby>壬氏<rt>ジンシ</rt></ruby>をイメージしたドリンクや、<ruby>中華<rt>ちゅうか</rt></ruby>まんなどのユニークなメニューが<ruby>用意<rt>ようい</rt></ruby>されており、<ruby>注文<rt>ちゅうもん</rt></ruby>すると<ruby>先着<rt>せんちゃく</rt></ruby>で「クリアしおり」がもらえます。",
+          "jp_ruby": "<ruby>主人公<rt>しゅじんこう</rt></ruby>である<ruby>猫猫<rt>マオマオ</rt></ruby>と<ruby>壬氏<rt>ジンシ</rt></ruby>をイメージしたドリンクや、<ruby>中華<rt>ちゅうか</rt></ruby>まんなどのユニークなメニューが<ruby>用意<rt>ようい</rt></ruby>されており、<ruby>注文<rt>ちゅうもん</rt></ruby>すると<ruby>先着<rt>せんちゃく</rt></ruby>で「クリアしおり」がもらえます。",
+          "zh": "現場準備了以主角貓貓與壬氏為主題的飲料，以及中華包子等獨特的餐點，只要點餐就能以先到先得的方式獲得透明書籤。"
+        },
+        {
+          "jp": "さらに、12<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>からは<ruby>特製<rt>とくせい</rt></ruby>カフェも<ruby>順次<rt>じゅんじ</rt></ruby><ruby>開催<rt>かいさい</rt></ruby>され、<ruby>限定<rt>げんてい</rt></ruby>グッズや<ruby>予約<rt>よやく</rt></ruby><ruby>特典<rt>とくてん</rt></ruby>なども<ruby>充実<rt>じゅうじつ</rt></ruby>しており、ファンの<ruby>間<rt>あいだ</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>となっています。",
+          "jp_ruby": "さらに、12<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>からは<ruby>特製<rt>とくせい</rt></ruby>カフェも<ruby>順次<rt>じゅんじ</rt></ruby><ruby>開催<rt>かいさい</rt></ruby>され、<ruby>限定<rt>げんてい</rt></ruby>グッズや<ruby>予約<rt>よやく</rt></ruby><ruby>特典<rt>とくてん</rt></ruby>なども<ruby>充実<rt>じゅうじつ</rt></ruby>しており、ファンの<ruby>間<rt>あいだ</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>となっています。",
+          "zh": "此外，從12月11日起也將陸續舉辦特製咖啡廳，限定商品與預約特典等內容也十分豐富，在粉絲之間成為了熱門話題。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "公開",
+          "reading": "こうかい",
+          "pos": "名詞 / 動詞",
+          "meaning": "上映、公開"
+        },
+        {
+          "word": "展開",
+          "reading": "てんかい",
+          "pos": "名詞 / 動詞",
+          "meaning": "展開、推展"
+        },
+        {
+          "word": "先着",
+          "reading": "せんちゃく",
+          "pos": "名詞",
+          "meaning": "先到、優先"
+        },
+        {
+          "word": "限定",
+          "reading": "げんてい",
+          "pos": "名詞 / 動詞",
+          "meaning": "限定"
+        },
+        {
+          "word": "充実",
+          "reading": "じゅうじつ",
+          "pos": "名詞 / 動詞",
+          "meaning": "充實、完備"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜に合（あ）わせて",
+          "connection": "名詞 + に合わせて",
+          "meaning": "配合……、順應……",
+          "explanation": "表示配合某個時間、時期或狀況來做出相應的動作。",
+          "example": "映画（えいが）の公開（こうかい）に合わせて、グッズが発売（はつばい）された。"
+        },
+        {
+          "pattern": "〜て（動詞て形）",
+          "connection": "動詞て形 + おり",
+          "meaning": "……而且……（「ております」的中頓形，表持續或狀態）",
+          "explanation": "用於連接多個句子或狀態，比「て」更有禮貌或更具書面語感。",
+          "example": "メニューが用意（ようい）されており、特典（とくてん）ももらえる。"
+        },
+        {
+          "pattern": "〜から",
+          "connection": "時間／理由 + から",
+          "meaning": "從……起、因為……",
+          "explanation": "在此處表示時間的起點（從某日開始）。",
+          "example": "12月11日（にち）からはカフェも開催（かいさい）されます。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "這次電影院推出的合作餐點中，點餐可以得到什麼先着特典？",
+          "options": [
+            "限定漫畫",
+            "クリアしおり（透明書籤）",
+            "特製馬克杯",
+            "聲優親筆簽名板"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段明確指出：「注文すると先着で『クリアしおり』がもらえます。」（只要點餐就能以先到先得的方式獲得透明書籤）。"
+        },
+        {
+          "question": "特製主題咖啡廳從什麼時候開始順次舉辦？",
+          "options": [
+            "12月1日",
+            "12月11日",
+            "12月25日",
+            "明年1月1日"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第三段提到：「12月11日からは特製カフェも順次開催され……」（從12月11日起特製咖啡廳也將陸續舉辦……）。"
+        },
+        {
+          "question": "下列關於這篇新聞的敘述，哪一項是正確的？",
+          "options": [
+            "只有販售飲料，沒有販售食物",
+            "完全沒有任何預約特典",
+            "粉絲們對這次的劇場版與合作活動反應非常熱烈",
+            "電影已經下檔，不再有任何周邊"
+          ],
+          "correctIndex": 2,
+          "explanation": "新聞摘要與內文皆提到粉絲們給予「大満足」「絶賛の嵐」以及「大きな話題となっています」等正面且熱烈的反應。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-Vm4_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhaXFiTzhrcWFNOVFMY1JwLVZVMjBQSlFlTWhlRzZMNkczc0VOcjgxZ2k1cHpUYTNfME9TUF9CZWdtMmZXZEY1ekgzdmlfbEpRbXJDYlE0YlBNSU1kZjZLNnVn?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "國際",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>イスラエル<rt>いすらえる</rt></ruby>で４<ruby>年<rt>ねん</rt></ruby>ぶり<ruby>政権交代<rt>せいけんこうたい</rt></ruby>、<ruby>新<rt>しん</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>にアイゼンコット<ruby>氏<rt>し</rt></ruby>",
+      "titleZh": "以色列時隔四年實現政權輪替，愛森科特出任新總理",
+      "summaryZh": "以色列睽違四年發生政權交替，長期執政的納坦雅胡卸任，由前軍方參謀總長愛森科特出任新總理。此政權更迭引發國際社會及中東地區高度關注，伊朗與迦薩地區也對此做出不同反應。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>イスラエル<rt>いすらえる</rt></ruby>で４<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>政権交代<rt>せいけんこうたい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きました。<ruby>長<rt>なが</rt></ruby>く<ruby>続<rt>つづ</rt></ruby>いたネタニヤフ<ruby>氏<rt>し</rt></ruby>が<ruby>退陣<rt>たいじん</rt></ruby>し、アイゼンコット<ruby>氏<rt>し</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しい<ruby>首相<rt>しゅしょう</rt></ruby>に<ruby>就任<rt>しゅうにん</rt></ruby>しました。",
+          "zh": "以色列時隔四年發生了政權輪替。長期執政的納坦雅胡卸任，愛森科特就任新總理。"
+        },
+        {
+          "jp": "アイゼンコット<ruby>氏<rt>し</rt></ruby>は<ruby>軍<rt>ぐん</rt></ruby>の<ruby>元<rt>もと</rt></ruby><ruby>参謀総長<rt>さんぼうそうちょう</rt></ruby>です。<ruby>彼<rt>かれ</rt></ruby>の<ruby>就任<rt>しゅうにん</rt></ruby>について、<ruby>米国<rt>べいこく</rt></ruby>のトランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>と<ruby>電話会談<rt>でんわかいだん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>うなど、<ruby>外交<rt>がいこう</rt></ruby>の<ruby>行方<rt>ゆくえ</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>が集<ruby>ま<rt>あ</rt></ruby>たまっています。",
+          "zh": "愛森科特曾任軍方參謀總長。關於他的就任，外界正關注其外交動向，包括與美國總統川普進行了電話會談等。"
+        },
+        {
+          "jp": "ネタニヤフ<ruby>氏<rt>し</rt></ruby>の<ruby>退陣<rt>たいじん</rt></ruby>により、イランやガザ<ruby>地区<rt>ちく</rt></ruby>からもさまざまな<ruby>反応<rt>はんのう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。<ruby>中東<rt>ちゅうとう</rt></ruby>の<ruby>政治<rt>せいじ</rt></ruby>バランスがどのように<ruby>変化<rt>へんか</rt></ruby>するのか、<ruby>世界<rt>せかい</rt></ruby>が<ruby>見守<rt>みまも</rt></ruby>っています。",
+          "zh": "隨著納坦雅胡的卸任，伊朗與迦薩地區也做出了各種反應。中東的政治平衡將會如何變化，全世界都在密切關注。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "政権交代",
+          "reading": "せいけんこうたい",
+          "pos": "名詞",
+          "meaning": "政權輪替"
+        },
+        {
+          "word": "退陣",
+          "reading": "たいじん",
+          "pos": "名詞・動詞",
+          "meaning": "下台、卸任"
+        },
+        {
+          "word": "首相",
+          "reading": "しゅしょう",
+          "pos": "名詞",
+          "meaning": "首相、總理"
+        },
+        {
+          "word": "就任",
+          "reading": "しゅうにん",
+          "pos": "名詞・動詞",
+          "meaning": "就職、就任"
+        },
+        {
+          "word": "行方",
+          "reading": "ゆくえ",
+          "pos": "名詞",
+          "meaning": "去向、下落、動向"
+        },
+        {
+          "word": "反応",
+          "reading": "はんのう",
+          "pos": "名詞・動詞",
+          "meaning": "反應"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ぶり",
+          "connection": "名詞 + ぶり",
+          "meaning": "隔了多久、時隔……",
+          "explanation": "表示距離上一次發生某事經過了多長時間。",
+          "example": "4年ぶりに政権交代が起きました。（時隔四年發生了政權輪替。）"
+        },
+        {
+          "pattern": "〜について",
+          "connection": "名詞 + について",
+          "meaning": "關於……、對於……",
+          "explanation": "用於提出某個主題或對象進行討論或說明。",
+          "example": "彼の就任について、様々な意見があります。（關於他的就任，有各種不同的意見。）"
+        },
+        {
+          "pattern": "〜ように",
+          "connection": "動詞普通形 / 名詞の + ように",
+          "meaning": "像……一樣、如同……",
+          "explanation": "用來比喻某種狀態或情況，或表示按照某種方式。",
+          "example": "世界が注目しているように、平和が訪れてほしい。（正如世界所關注的那樣，希望和平能夠到來。）"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章中提到誰出任以色列的新首相？",
+          "options": [
+            "ネタニヤフ氏",
+            "トランプ氏",
+            "アイゼンコット氏",
+            "イランの高官"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第一段所述，長期執政的納坦雅胡（ネタニヤフ）退陣，由愛森科特（アイゼンコット）就任新總理。"
+        },
+        {
+          "question": "アイゼンコット新首相は以前どんな役職についていましたか？",
+          "options": [
+            "軍の元参謀総長",
+            "米国のトランプ大統領",
+            "イランの最高指導者",
+            "ガザ地区のリーダー"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據文章第二段開頭「アイゼンコット氏は軍の元参謀総長です」，可知他曾任軍方參謀總長。"
+        },
+        {
+          "question": "以色列距離上一次政權交替經過了多久？",
+          "options": [
+            "1年",
+            "2年",
+            "3年",
+            "4年"
+          ],
+          "correctIndex": 3,
+          "explanation": "文章標題與第一段皆指出，這是「4年ぶり」（時隔4年）發生的政權交替。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-T0E_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15OU10cU4wRXI3OFk5ZXVCaTYxaUM2LTI0ei1uaHZvRGlnUWdCLW9BTE1MaGMyOWdtU05ySmRLTVlhNWJsd1BMM2wzMWVzeEFKRlphOA?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>足球<rt>さっかー</rt></ruby>の<ruby>久保建英<rt>くぼたけふさ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>大活躍<rt>だいかつやく</rt></ruby>！<ruby>試合<rt>しあい</rt></ruby>を<ruby>大逆転<rt>だいぎゃくてん</rt></ruby><ruby>勝利<rt>しょうり</rt></ruby>に<ruby>導<rt>みちび</rt></ruby>く",
+      "titleZh": "足球選手久保建英大放異彩！帶領球隊大逆轉獲勝",
+      "summaryZh": "日本足球選手久保建英在歐洲聯賽中表現亮眼，單場貢獻2個進球與1次助攻，帶領球隊從0比2落後的劣勢中成功大逆轉，獲得全場最高評價。",
+      "paragraphs": [
+        {
+          "jp": "サッカーの<ruby>欧州<rt>おうしゅう</rt></ruby>リーグで、<ruby>日本代表<rt>にほんだいひょう</rt></ruby>の<ruby>久保建英<rt>くぼたけふさ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>大活躍<rt>だいかつやく</rt></ruby>しました。<ruby>試合<rt>しあい</rt></ruby>の<ruby>前半<rt>ぜんはん</rt></ruby>でチームは0対2とリードされていましたが、<ruby>久保<rt>くぼ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>全<rt>ぜん</rt></ruby>ての<ruby>得点<rt>とくてん</rt></ruby>に<ruby>絡<rt>から</rt></ruby>む<ruby>大爆発<rt>だいばくはつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>せました。",
+          "jpRich": "サッカーの欧州(おうしゅう)リーグで、日本代表(にほんだいひょう)の久保建英(くぼたけふさ)選手(せんしゅ)が大活躍(だいかつやく)しました。試合(しあい)の前半(ぜんはん)でチームは0対2とリードされていましたが、久保(くぼ)選手(せんしゅ)が全(ぜん)ての得点(とくてん)に絡(から)む大爆発(だいばくはつ)を見(み)せました。",
+          "zh": "在歐洲足球聯賽中，日本代表隊的久保建英選手表現非常活躍。比賽前半場球隊以0比2落後，但久保選手展現了參與所有進球的精采表現。"
+        },
+        {
+          "jp": "この<ruby>試合<rt>しあい</rt></ruby>で<ruby>久保<rt>くぼ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は2つの<ruby>得点<rt>とくてん</rt></ruby>を<ruby>決<rt>き</rt></ruby>め、さらに1つのアシストを<ruby>記録<rt>きろく</rt></ruby>しました。<ruby>両軍<rt>りょうぐん</rt></ruby>の<ruby>最高<rt>さいこう</rt></ruby><ruby>評価<rt>ひょうか</rt></ruby>となる「9点」がつけられ、チームを<ruby>大逆転<rt>だいぎゃくてん</rt></ruby><ruby>勝利<rt>しょうり</rt></ruby>へと<ruby>導<rt>みちび</rt></ruby>きました。",
+          "jpRich": "この試合(しあい)で久保(くぼ)選手(せんしゅ)は2つの得点(とくてん)を決(き)め、さらに1つのアシストを記録(きろく)しました。両軍(りょうぐん)の最高(さいこう)評価(ひょうか)となる「9点」がつけられ、チームを大逆転(だいぎゃくてん)勝利(しょうり)へと導(みちび)きました。",
+          "zh": "在這場比賽中，久保選手攻入2球，並交出1次助攻。他獲得了兩隊最高的「9分」評價，帶領球隊獲得了大逆轉的勝利。"
+        },
+        {
+          "jp": "<ruby>最近<rt>さいきん</rt></ruby>は<ruby>試合<rt>しあい</rt></ruby><ruby>出場<rt>しゅつじょう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>っているものの、<ruby>今回<rt>こんかい</rt></ruby>の<ruby>活躍<rt>かつやく</rt></ruby>により「このゴールが<ruby>流<rt>なが</rt></ruby>れを<ruby>変<rt>か</rt></ruby>えるきっかけになればいい」と<ruby>前<rt>まえ</rt></ruby>を<ruby>向<rt>む</rt></ruby>いています。",
+          "jpRich": "最近(さいきん)は試合(しあい)出場(しゅつじょう)が減(へ)っているものの、今回(こんかい)の活躍(かつやく)により「このゴールが流れ(ながれ)を変(か)えるきっかけになればいい」と前(まえ)を向(む)いています。",
+          "zh": "雖然最近出賽機會減少，但藉由這次的活躍，他正面表示：「希望這個進球能成為改變形勢的契機。」"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "大活躍",
+          "reading": "だいかつやく",
+          "pos": "名詞・動詞",
+          "meaning": "非常活躍、大顯身手"
+        },
+        {
+          "word": "逆転",
+          "reading": "ぎゃくてん",
+          "pos": "名詞・動詞",
+          "meaning": "逆轉"
+        },
+        {
+          "word": "評価",
+          "reading": "ひょうか",
+          "pos": "名詞・動詞",
+          "meaning": "評價、評分"
+        },
+        {
+          "word": "出場",
+          "reading": "しゅつじょう",
+          "pos": "名詞・動詞",
+          "meaning": "出場、參賽"
+        },
+        {
+          "word": "きっかけ",
+          "reading": "きっかけ",
+          "pos": "名詞",
+          "meaning": "契機、開端"
+        },
+        {
+          "word": "導く",
+          "reading": "みちびく",
+          "pos": "動詞",
+          "meaning": "引導、帶領"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を…に導く",
+          "connection": "名詞 + を + 名詞 + に + 導く",
+          "meaning": "引導/帶領...走向...",
+          "explanation": "表示將某人或某事引導至某種結果或狀態。",
+          "example": "チームを勝利に導く。"
+        },
+        {
+          "pattern": "〜ものの",
+          "connection": "動詞/形容詞普通形 + ものの",
+          "meaning": "雖然...但是...",
+          "explanation": "表示客觀上雖然承認前項的事實，但後項卻出現與之相反或意料之外的情況。",
+          "example": "練習したものの、試合には負けた。"
+        },
+        {
+          "pattern": "〜ばいい",
+          "connection": "動詞假定形ば + いい",
+          "meaning": "要是...就好了、如果...的話就好",
+          "explanation": "用於表達說話者的願望或建議，希望某種情況能夠實現。",
+          "example": "この薬を飲めばいい。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "久保建英選手在這場比賽中的表現如何？",
+          "options": [
+            "沒有上場比賽",
+            "獲得兩隊最低的評價",
+            "進了2球並有1次助攻，帶領球隊大逆轉",
+            "球隊大勝，但他沒有參與進球"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第二段，久保選手在這場比賽中得了2分並有1次助攻，帶領球隊逆轉勝。"
+        },
+        {
+          "question": "關於久保選手最近的狀況，文章提到什麼？",
+          "options": [
+            "比賽出場次數減少了",
+            "受了重傷無法再踢球",
+            "決定轉隊到其他國家的球隊",
+            "已經宣佈要退休"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據文章第三段，「最近は試合出場が減っているものの」提到最近出賽次數減少。"
+        },
+        {
+          "question": "「試合の前半でチームは0対2とリードされていましたが」這句話的意思是？",
+          "options": [
+            "比賽前半場球隊以2比0領先",
+            "比賽前半場球隊以0比2落後",
+            "比賽結束時雙方平手",
+            "比賽前半場雙方都沒有進球"
+          ],
+          "correctIndex": 1,
+          "explanation": "「リードされていました」意指被對方領先（落後），比數是0對2。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261211-OXY_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZdE5TVThKXzNuNTF6TENiU1RCQUNmMzRLMVBWbWRoMDR3b1lva0hfVWFYN1BHQUNYM0trbHRRUko0Qm9nek5xRVQ0TFFsajRpSkNnWWxJQVZpb19mYmFpT1ZvcDBQR1ZZSTlBYThSMXlJZk9v?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-11",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>福岡県議会<rt>ふくおかけんぎかい</rt></ruby>の<ruby>金銭授受<rt>きんせんじゅじゅ</rt></ruby><ruby>疑惑<rt>ぎわく</rt></ruby>：<ruby>前副議長<rt>ぜんふくぎちょう</rt></ruby>の<ruby>主張<rt>しゅちょう</rt></ruby>に<ruby>対<rt>たい</rt></ruby>し「すべてうそ」と<ruby>反論<rt>はんろん</rt></ruby>",
+      "titleZh": "福岡縣議會金錢授受疑惑：前副議長的主張遭反駁「全都是謊言」",
+      "summaryZh": "福岡縣議會近期爆發金錢授受疑雲與海外視察違規事件。前副議長在百條委員會中提出新主張，但遭到告發議員強烈否認，指其說謊。同時，縣議員在禁煙飯店吸菸的違規補償費也遭爆料以業務委託費名義不正當支出，引發社會關注。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>福岡県議会<rt>ふくおかけんぎかい</rt></ruby>の<ruby>金銭授受<rt>きんせんじゅじゅ</rt></ruby><ruby>疑惑<rt>ぎわく</rt></ruby>をめぐり、<ruby>中尾正幸<rt>なかおまさゆき</rt></ruby><ruby>前副議長<rt>ぜんふくぎちょう</rt></ruby>が<ruby>百条委員会<rt>ひゃくじょういいんかい</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>主張<rt>しゅちょう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>いました。",
+          "zh": "關於福岡縣議會的金錢授受疑惑，中尾正幸前副議長在百條委員會中提出了新的主張。"
+        },
+        {
+          "jp": "しかし、<ruby>吉松源昭<rt>よしまつもとあき</rt></ruby><ruby>議員<rt>ぎいん</rt></ruby>は「<ruby>一<rt>いち</rt></ruby>から<ruby>十<rt>じゅう</rt></ruby>まですべてうそだ」と<ruby>厳<rt>きび</rt></ruby>しく<ruby>批判<rt>ひはん</rt></ruby>し、<ruby>議論<rt>ぎろん</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+          "zh": "然而，吉松源昭議員嚴厲批評「從一到十全都是謊言」，議論目前仍持續進行中。"
+        },
+        {
+          "jp": "さらに、<ruby>海外視察<rt>かいがいしさつ</rt></ruby>の<ruby>際<rt>さい</rt></ruby>に<ruby>禁煙<rt>きんえん</rt></ruby>ホテルで<ruby>喫煙<rt>きつえん</rt></ruby>した<ruby>議員<rt>ぎいん</rt></ruby>の<ruby>補償費<rt>ほしょうひ</rt></ruby>を、<ruby>県<rt>けん</rt></ruby>が<ruby>不正<rt>ふせい</rt></ruby>に<ruby>支出<rt>ししゅつ</rt></ruby>していたことも<ruby>判明<rt>はんめい</rt></ruby>しました。",
+          "zh": "此外，亦查出縣方曾不正當地支付議員在海外視察時於禁煙飯店吸菸的補償費。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "疑惑",
+          "reading": "ぎわく",
+          "pos": "名詞",
+          "meaning": "疑惑、懷疑"
+        },
+        {
+          "word": "主張",
+          "reading": "しゅちょう",
+          "pos": "名詞 / 動詞",
+          "meaning": "主張、聲稱"
+        },
+        {
+          "word": "反論",
+          "reading": "はんろん",
+          "pos": "名詞 / 動詞",
+          "meaning": "反駁、反對意見"
+        },
+        {
+          "word": "批判",
+          "reading": "ひはん",
+          "pos": "名詞 / 動詞",
+          "meaning": "批判、批評"
+        },
+        {
+          "word": "判明",
+          "reading": "はんめい",
+          "pos": "名詞 / 動詞",
+          "meaning": "查明、弄清楚"
+        },
+        {
+          "word": "不正",
+          "reading": "ふせい",
+          "pos": "名詞 / 形容動詞",
+          "meaning": "不正當、違法、舞弊"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜をめぐり / 〜をめぐって",
+          "connection": "名詞 ＋ をめぐり",
+          "meaning": "圍繞著……、關於……",
+          "explanation": "用於表示以某個問題或話題為中心，有多方議論或爭端。",
+          "example": "その事件をめぐって、様々な噂が流れている。"
+        },
+        {
+          "pattern": "〜から〜まで",
+          "connection": "名詞 ＋ から ＋ 名詞 ＋ まで",
+          "meaning": "從……到……（範圍或程度）",
+          "explanation": "表示時間、空間或程度的起點與終點。本文中「一から十まで」表示全部、徹底。",
+          "example": "最初から最後まで、彼の話は信用できない。"
+        },
+        {
+          "pattern": "〜の際（に）",
+          "connection": "動詞普通形/名詞＋の ＋ 際（に）",
+          "meaning": "在……時候、當……之際",
+          "explanation": "比「〜時（とき）」更正式的表達方式，常用於新聞或商業場合。",
+          "example": "ご搭乗の際に、搭乗券を拝見いたします。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "吉松源昭議員對中尾正幸前副議長的主張有什麼反應？",
+          "options": [
+            "完全同意對方的說法",
+            "認為對方說的話全都是謊言",
+            "表示需要再調查看看",
+            "沒有做出任何回應"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文，吉松源昭議員批評「一から十まですべてうそだ」（從一到十全都是謊言）。"
+        },
+        {
+          "question": "除了金錢授受疑惑外，新聞中還提到了福岡縣議會的什麼問題？",
+          "options": [
+            "議員涉嫌在海外視察的禁煙飯店吸菸並由縣府不正當支出補償費",
+            "縣長涉嫌貪污公款購買私人車輛",
+            "議會大樓改建預算嚴重超支",
+            "議員集體出國旅遊未向民眾報告"
+          ],
+          "correctIndex": 0,
+          "explanation": "內文第三段提到「海外視察の際に禁煙ホテルで喫煙した議員の補償費を、県が不正に支出していた」。"
+        },
+        {
+          "question": "文中的「判明」是什麼意思？",
+          "options": [
+            "判決明瞭",
+            "查明、弄清楚",
+            "不明確",
+            "猜測"
+          ],
+          "correctIndex": 1,
+          "explanation": "「判明（はんめい）」在日文中是指透過調查將原本不明的事實查明清楚。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261210-RUU_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xUEFTMFhEUUFFaG9vZG5tLTJDSEdSajlnbEJ6dXBGdS10ODNQdE9VdG4wWTZSdnhGR1hsb29LOW1MU0k5TDRsWFpCM3pEWXR5RWhIQm1rX2F6azJyR0hYUndRUnZqeVd6OGZKU2QzdTlCQUd0NWhQSUV3SFVSOEE?oc=5",
@@ -3488,1336 +4824,6 @@
           ],
           "correctIndex": 0,
           "explanation": "文章第三段提到，亡くなった隊員は昨年の秋、家族に「辞めたい」と相談していた（去世的隊員去年秋天曾向家人商量說「想辭職」）。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-UkI_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CSzBCRWNuQXBNWlJTaHFUb1Z5NW94U0VTOWdiQS1FaDNXbjdmRUVYZjZjQnZYalJ2UnFlWFRvY2NyTEVmeEVMSllsSFc0aDRB?oc=5",
-      "level": "N2",
-      "levelLabel": "JLPT N2・中上級",
-      "category": "社會",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>政府<rt>せいふ</rt></ruby>、<ruby>緊急時<rt>きんきゅうじ</rt></ruby>の「<ruby>核<rt>かく</rt></ruby><ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>み」<ruby>容認<rt>ようにん</rt></ruby>を<ruby>検討<rt>けんとう</rt></ruby>へ",
-      "titleZh": "日本政府研討允許在緊急情況下「攜帶核武進入」",
-      "summaryZh": "日本政府正在研討在緊急情況下允許核武「領域通過」的例外規定，引發了反對聲浪與各界的關注與擔憂。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>日本<rt>にほん</rt></ruby><ruby>政府<rt>せいふ</rt></ruby>は、<ruby>国家<rt>こっか</rt></ruby><ruby>安全保障<rt>あんぜんほしょう</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>文書<rt>ぶんしょ</rt></ruby>に、<ruby>緊急時<rt>きんきゅうじ</rt></ruby>における「<ruby>核<rt>かく</rt></ruby><ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>み」の<ruby>例外<rt>れいがい</rt></ruby><ruby>規定<rt>きてい</rt></ruby>を<ruby>明記<rt>めいき</rt></ruby>する<ruby>方向<rt>ほうこう</rt></ruby>で<ruby>調整<rt>ちょうせい</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
-          "zh": "日本政府正朝著在國家安全相關文書中，明確記載緊急情況下「攜帶核武進入」之例外規定的方向進行協調。"
-        },
-        {
-          "jp": "これは「<ruby>非核三原則<rt>ひかくさんげんそく</rt></ruby>」（<ruby>核兵器<rt>かくへいき</rt></ruby>を「<ruby>持<rt>も</rt></ruby>たず、つくりず、<ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>ませず」）の<ruby>見直<rt>みなお</rt></ruby>しにつながるものであり、<ruby>与党<rt>よとう</rt></ruby><ruby>内<rt>ない</rt></ruby>や<ruby>被爆者<rt>ひばくしゃ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>から「<ruby>信頼<rt>しんらい</rt></ruby>を<ruby>失<rt>うしな</rt></ruby>う」などとして<ruby>強<rt>つよ</rt></ruby>い<ruby>懸念<rt>けねん</rt></ruby>や<ruby>反対<rt>はんたい</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。",
-          "zh": "這將導致「非核三原則」（不擁有、不製造、不運進核武器）的重新審視，執政黨內與被爆者之間紛紛發出「會失去信任」等強烈擔憂與反對的聲音。"
-        },
-        {
-          "jp": "<ruby>元外相<rt>もとがいしょう</rt></ruby>からも「<ruby>例外<rt>れいがい</rt></ruby>が<ruby>例外<rt>れいがい</rt></ruby>でなくなる」との<ruby>指摘<rt>してき</rt></ruby>がなされるなど、<ruby>今後<rt>こんご</rt></ruby>の<ruby>議論<rt>ぎろん</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>注目<rt>ちゅうもく</rt></ruby>が集<ruby>あつ<rt>あつ</rt></ruby>まっています。",
-          "zh": "前外相也指出「例外將不再是例外」，今後的議論備受各界關注。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "容認",
-          "reading": "ようにん",
-          "pos": "名詞・サ変動詞",
-          "meaning": "容許、承認"
-        },
-        {
-          "word": "持ち込み",
-          "reading": "もちこみ",
-          "pos": "名詞",
-          "meaning": "攜帶進入、帶入"
-        },
-        {
-          "word": "非核三原則",
-          "reading": "ひかくさんげんそく",
-          "pos": "專有名詞",
-          "meaning": "非核三原則（不擁有、不製造、不運進核武）"
-        },
-        {
-          "word": "見直し",
-          "reading": "みなおし",
-          "pos": "名詞",
-          "meaning": "重新審視、檢討"
-        },
-        {
-          "word": "懸念",
-          "reading": "けねん",
-          "pos": "名詞・サ変動詞",
-          "meaning": "擔心、憂慮"
-        },
-        {
-          "word": "与党",
-          "reading": "よとう",
-          "pos": "名詞",
-          "meaning": "執政黨"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜における / において",
-          "connection": "名詞 ＋ における / において",
-          "meaning": "在……（表示時間或空間的範圍）",
-          "explanation": "用於正式文書或新聞報導中，表示某個事件發生或存在的場所、情況或時間範圍。",
-          "example": "緊急時における対応を検討する。"
-        },
-        {
-          "pattern": "〜につながる",
-          "connection": "動詞辭書形 / 名詞 ＋ につながる",
-          "meaning": "導致、通往、連結到",
-          "explanation": "表示某一動作或情況引發了某個結果（多用於不好的結果或重大的轉變）。",
-          "example": "今回の決定が大きな問題につながる恐れがある。"
-        },
-        {
-          "pattern": "〜をめぐって / をめぐる",
-          "connection": "名詞 ＋ をめぐって / をめぐる",
-          "meaning": "圍繞著……",
-          "explanation": "表示以某個問題、事件為中心，各方展開議論、對立或爭論。",
-          "example": "非核三原則の見直しをめぐって、議論が続いている。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "日本政府此次檢討的核心內容是什麼？",
-          "options": [
-            "完全廢除國家安全保障文書",
-            "在緊急情況下允許核武的「領域通過」例外規定",
-            "增加日本國產的核武器數量",
-            "禁止所有外國船隻進入日本領海"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段，日本政府正朝著在安全保障文書中明記緊急情況下「核持ち込み」（核武攜帶進入）的例外規定方向進行調整。"
-        },
-        {
-          "question": "關於「非核三原則」，下列何者正確？",
-          "options": [
-            "指的是不擁有、不製造、不運進核武器",
-            "是日本最新的經濟發展方針",
-            "是反對黨提出的國防政策",
-            "已經獲得全體國民一致同意廢除"
-          ],
-          "correctIndex": 0,
-          "explanation": "文中所述的「非核三原則」即為日本長久以來的政策，內容為「核兵器を持たず、つくらず、持ち込ませず」（不擁有、不製造、不運進）。"
-        },
-        {
-          "question": "為什麼這項調整引發了反對與擔憂？",
-          "options": [
-            "因為會花費太多的國防預算",
-            "因為會導致與鄰國的貿易中斷",
-            "因為被認為會失去信任並違背非核精神",
-            "因為執政黨完全沒有跟任何人討論"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據第二段，被爆者與黨內人士擔憂此舉會「失去信任」、「從祈求廢除核武的國家中失去對象」，因此引發強烈懸念與反對。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-Vms_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5faUdEM0xsN0Q0dVd5OWtqbkJOVkExbEliWlFTLUxDdXRRSFRtYkx2ZS15UzBERFJaQmo4bzdnWWQ3ZTNaZkQtS1VIOUFCcFN2V3VRU2dsMVUzUVAtYlRTUnRmRU1wM0VMTzVjWndfV2tyVHVPcDhLLUtOVmEzNVk?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>卓球<rt>たっきゅう</rt></ruby>のWTTファイナルズで<ruby>張本<rt>はりもと</rt></ruby><ruby>智和<rt>ともかず</rt></ruby>らがベスト8に<ruby>進出<rt>しんしゅつ</rt></ruby>",
-      "titleZh": "桌球WTT總決賽 張本智和等人晉級8強",
-      "summaryZh": "在WTT桌球總決賽中，日本選手張本智和擊敗對手晉級8強，下一場將與日本隊友戶上隼輔進行對決。同時，張本美和與戶上隼輔也在各自的比賽中表現出色，成功取得晉級資格。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>卓球<rt>たっきゅう</rt></ruby>のWTTファイナルズが<ruby>開催<rt>かいさい</rt></rubyされ、<ruby>日本<rt>にほん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>たちが<ruby>大活躍<rt>だいかつやく</rt></ruby>しています。<ruby>男子<rt>だんし</rt></ruby>の<ruby>張本<rt>はりもと</rt></ruby><ruby>智和<rt>ともかず</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>強豪<rt>きょうごう</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>ってベスト8に<ruby>進出<rt>しんしゅつ</rt></ruby>しました。",
-          "zh": "桌球WTT總決賽正在舉行，日本選手們表現十分活躍。男子選手張本智和擊敗強敵，成功晉級8強。"
-        },
-        {
-          "jp": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>準々決勝<rt>じゅんじゅんけっしょう</rt></ruby>では、<ruby>張本<rt>はりもと</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>と<ruby>戸上<rt>とがみ</rt></ruby><ruby>隼輔<rt>しゅんすけ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>日本人<rt>にほんじん</rt></ruby><ruby>対決<rt>たいけつ</rt></ruby>が行われます。<ruby>戸上<rt>とがみ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>も<ruby>元<rt>もと</rt></ruby><ruby>世界<rt>せかい</rt></ruby>1<ruby>位<rt>い</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>倒<rt>たお</rt></ruby>すなど、<ruby>絶好調<rt>ぜっこうちょう</rt></ruby>です。",
-          "zh": "在接下來的半準決賽中，將進行張本選手與戶上隼輔選手的日本內戰。戶上選手也擊敗了前世界第一的選手，目前狀態極佳。"
-        },
-        {
-          "jp": "<ruby>女子<rt>じょし</rt></ruby>でも、<ruby>張本<rt>はりもと</rt></ruby><ruby>美和<rt>みわ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>逆転<rt>ぎゃくてん</rt></ruby>で<ruby>勝利<rt>しょうり</rt></ruby>し、ベスト8に<ruby>入<rt>はい</rt></ruby>りました。<ruby>悲願<rt>ひがん</rt></ruby>の<ruby>初優勝<rt>はつゆうしょう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>して、<ruby>日本勢<rt>にほんぜい</rt></ruby>の<ruby>活躍<rt>かつやく</rt></ruby>から<ruby>目<rt>め</rt></ruby>が<ruby>離<rt>はな</rt></ruby>せません。",
-          "zh": "女子方面，張本美和選手也逆轉獲勝，進入8強。為了實現首次奪冠的宿願，日本選手們的表現備受關注。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "開催",
-          "reading": "かいさい",
-          "pos": "名詞 / 動詞",
-          "meaning": "舉辦、開辦"
-        },
-        {
-          "word": "破る",
-          "reading": "やぶる",
-          "pos": "動詞",
-          "meaning": "擊敗、打破"
-        },
-        {
-          "word": "進出",
-          "reading": "しんしゅつ",
-          "pos": "名詞 / 動詞",
-          "meaning": "晉級、打進"
-        },
-        {
-          "word": "対決",
-          "reading": "たいけつ",
-          "pos": "名詞 / 動詞",
-          "meaning": "對決、交鋒"
-        },
-        {
-          "word": "逆転",
-          "reading": "ぎゃくてん",
-          "pos": "名詞 / 動詞",
-          "meaning": "逆轉"
-        },
-        {
-          "word": "目指す",
-          "reading": "めざす",
-          "pos": "動詞",
-          "meaning": "以...為目標、瞄準"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜を破る",
-          "connection": "名詞 + を + 破る",
-          "meaning": "擊敗某人、打敗對手",
-          "explanation": "用於體育比賽等場合，表示在競技中戰勝對手。",
-          "example": "張本選手は強豪を破ってベスト8に進出した。"
-        },
-        {
-          "pattern": "〜から目が離せない",
-          "connection": "名詞 + から + 目が離せない",
-          "meaning": "令人目不轉睛、無法將視線移開",
-          "explanation": "用來形容某事物非常精彩或引人注目，讓人一直想關注。",
-          "example": "日本勢の活躍から目が離せない。"
-        },
-        {
-          "pattern": "〜を目指して",
-          "connection": "名詞 + を目指して",
-          "meaning": "以...為目標而...",
-          "explanation": "表示朝著某個目標前進或努力。",
-          "example": "悲願の初優勝を目指して頑張ります。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "張本智和選手在這次比賽中取得了什麼結果？",
-          "options": [
-            "敗給了林昀儒",
-            "晉級了8強",
-            "已經獲得了冠軍",
-            "決定退出比賽"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段「張本智和選手は、強豪を破ってベスト8に進出了」，可知他晉級了8強。"
-        },
-        {
-          "question": "接下來的準々決勝（半準決賽）將會發生什麼事？",
-          "options": [
-            "張本智和將對戰中國選手",
-            "張本智和將與戶上隼輔進行日本人對決",
-            "比賽將會延期舉行",
-            "張本美和將對戰戶上隼輔"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第二段，準々決勝將進行「張本選手と戸上隼輔選手の日本人対決」。"
-        },
-        {
-          "question": "關於戶上隼輔選手，文中提到他怎麼樣？",
-          "options": [
-            "他因為受傷而放棄比賽",
-            "他輸給了元世界1位選手",
-            "他擊敗了元世界1位的中國選手",
-            "他目前狀態不太好"
-          ],
-          "correctIndex": 2,
-          "explanation": "摘要中提到「戸上隼輔が元世界1位の中国・林詩棟を下す」，正文也提到他狀態絕佳，擊敗了前世界第一的選手。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-VVRP29jPTU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKTmt6Vnd1V2pDeFZ0UzY0WVd5b2lEY0llcHRpV0p3NDNBLWpYSTQ5TzdKcW9tU1d5QjBKY1p2YWFnbGhuQUxPZFRTVDJTSmNPcHEtX2pDUmwzNTJ6dXRyVzNYdlJkQ3NpZXBzQldoeUxEUQ?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>廣島<rt>ひろしま</rt></ruby>の<ruby>歯科<rt>しか</rt></ruby><ruby>医院<rt>いいん</rt></ruby>で<ruby>発砲<rt>はっぽう</rt></ruby><ruby>事件<rt>じけん</rt></ruby>、<ruby>男性<rt>だんせい</rt></ruby><ruby>院長<rt>いんちょう</rt></ruby>と<ruby>容疑者<rt>ようぎしゃ</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>",
-      "titleZh": "廣島牙醫診所發生槍擊事件，男性院長與嫌疑人雙雙身亡",
-      "summaryZh": "廣島市一間牙醫診所發生槍擊殺人事件，男性院長與開槍的85歲韓國籍男子雙雙死亡。警方目前朝殺人事件方向進行深入調查，現場也尋獲疑似手槍的凶器。",
-      "paragraphs": [
-        {
-          "jp": "9<ruby>日<rt>か</rt></ruby>、<ruby>廣島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>歯科<rt>しか</rt></ruby><ruby>医院<rt>いいん</rt></ruby>で、<ruby>銃<rt>じゅう</rt></ruby>で<ruby>撃<rt>う</rt></ruby>たれる<ruby>事件<rt>じけん</rt></ruby>が<ruby>起<rt>お</rt></ruby>こりました。<ruby>現場<rt>げんば</rt></ruby>から<ruby>男性<rt>だんせい</rt></ruby><ruby>院長<rt>いんちょう</rt></ruby>と<ruby>撃<rt>う</rt></ruby>ったとみられる85<ruby>歳<rt>さい</rt></ruby>の<ruby>韓国<rt>かんこく</rt></ruby><ruby>籍<rt>せき</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>の2<ruby>人<rt>にん</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>しているのが<ruby>見<rt>み</rt></ruby>つかりました。",
-          "zh": "9日，廣島市的一間牙醫診所發生了槍擊事件。警方在現場發現男性院長與疑似開槍的85歲韓國籍男子兩人已經死亡。"
-        },
-        {
-          "jp": "<ruby>警察<rt>けいさつ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>によると、<ruby>男<rt>おとこ</rt></ruby>は<ruby>診察<rt>しんさつ</rt></ruby>の<ruby>開始<rt>かいし</rt></ruby><ruby>直後<rt>ちょくご</rt></ruby>に<ruby>医院<rt>いいん</rt></ruby>を<ruby>訪<rt>とず</rt></ruby>れ、<ruby>持<rt>も</rt></ruby>っていた<ruby>拳銃<rt>けんじゅう</rt></ruby>で<ruby>歯科医師<rt>しかいし</rt></ruby>を<ruby>撃<rt>う</rt></ruby>ったとみられています。<ruby>知人<rt>ちじん</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>では、<ruby>男<rt>おとこ</rt></ruby>は<ruby>以前<rt>いぜん</rt></ruby>から<ruby>歯科医<rt>しかい</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して<ruby>不満<rt>ふまん</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていたということです。",
-          "zh": "根據警方說法，該男子在診察開始後不久造訪診所，疑似用攜帶的手槍射擊了牙醫。據熟人表示，該男子先前就對牙醫心存不滿。"
-        },
-        {
-          "jp": "<ruby>静<rt>しず</rt></ruby>かな<ruby>住宅<rt>じゅうたく</rt></ruby><ruby>街<rt>がい</rt></ruby>で<ruby>起<rt>お</rt></ruby>きた<ruby>突然<rt>とつぜん</rt></ruby>の<ruby>事件<rt>じけん</rt></ruby>に、<ruby>周辺<rt>しゅうへん</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きく<ruby>騒然<rt>そうぜん</rt></ruby>としました。<ruby>警察<rt>けいさつ</rt></ruby>は<ruby>殺人<rt>さつじん</rt></ruby><ruby>事件<rt>じけん</rt></ruby>として、<ruby>事件<rt>じけん</rt></ruby>の<ruby>詳<rt>くわ</rt></ruby>しい<ruby>経緯<rt>けいい</rt></ruby>を<ruby>慎重<rt>しんちょう</rt></ruby>に<ruby>捜査<rt>そうさ</rt></ruby>しています。",
-          "zh": "這起發生在寧靜住宅區的突發事件，讓周邊陷入一片騷動。警方已將此案作為殺人事件，正在審慎調查事件的詳細經過。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "歯科医院",
-          "reading": "しかいいん",
-          "pos": "名詞",
-          "meaning": "牙醫診所"
-        },
-        {
-          "word": "発砲",
-          "reading": "はっぽう",
-          "pos": "名詞/動詞",
-          "meaning": "開槍、發砲"
-        },
-        {
-          "word": "院長",
-          "reading": "いんちょう",
-          "pos": "名詞",
-          "meaning": "院長、館長"
-        },
-        {
-          "word": "拳銃",
-          "reading": "けんじゅう",
-          "pos": "名詞",
-          "meaning": "手槍"
-        },
-        {
-          "word": "不満",
-          "reading": "ふまん",
-          "pos": "名詞/形容動詞",
-          "meaning": "不滿"
-        },
-        {
-          "word": "捜査",
-          "reading": "そうさ",
-          "pos": "名詞/動詞",
-          "meaning": "搜查、偵辦"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜とみられる",
-          "connection": "動詞普通形 / 名詞 + とみられる",
-          "meaning": "推測、被認為是……",
-          "explanation": "用於客觀推測，常出現在新聞報導中，表示根據目前狀況推斷的可能性極高。",
-          "example": "現場から撃ったとみられる男の遺体が見つかった。"
-        },
-        {
-          "pattern": "〜直後（ちょくご）に",
-          "connection": "動詞た形 + 直後に",
-          "meaning": "剛……之後馬上……",
-          "explanation": "表示某個動作或事情結束後，緊接著發生另一件事。",
-          "example": "診察の開始直後に事件が起きた。"
-        },
-        {
-          "pattern": "〜に対して",
-          "connection": "名詞 + に対して",
-          "meaning": "對於、向……",
-          "explanation": "表示動作的對象或方向，或是針對某事物的態度、情感。",
-          "example": "彼は以前から歯科医に対して不満を持っていた。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "このニュースの現場はどこですか。",
-          "options": [
-            "東京の大きな病院",
-            "広島の歯科医院",
-            "韓国の警察署",
-            "静かな住宅街の交番"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文第一段「広島の歯科医院で、銃で撃たれる事件が起こりました」，可知現場是廣島的牙醫診所。"
-        },
-        {
-          "question": "事件を起こしたとみられる男について、正しいものはどれですか。",
-          "options": [
-            "85歳の韓国籍の男である",
-            "病院の若い男性院長である",
-            "警察の捜査員である",
-            "事件後に逃走してまだ捕まっていない"
-          ],
-          "correctIndex": 0,
-          "explanation": "內文提到「撃ったとみられる85歳の韓国籍の男の2人が死亡しているのが見つかりました」，可知開槍男子為85歲韓國籍，且已死亡。"
-        },
-        {
-          "question": "男が犯行に至った動機について、知人は何と話していますか。",
-          "options": [
-            "歯科医にお金を借りたいと話していた",
-            "歯科医に対して不満を持っていた",
-            "新しい病院を作りたいと相談していた",
-            "治療の予約が取れなくて困っていた"
-          ],
-          "correctIndex": 1,
-          "explanation": "內文第二段提及「知人の話では、男は以前から歯科医に対して不満を持っていたということです」，故選第2選項。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-ekE_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBneTlpU2szQTlGemdodzB5LTJtUFMyMkNiN1JVdWFVX1NUbU5JaTJONWZWT3BtT3oyczQtTk1GWTVlb1p4VE1hSTcxUWUxSTUyWGxlRlMxWDJJZ1g1b0E0Q0dPdmhhVTBzeXdsUEdFdUhQQUVLLUQwQW5SUTY4MzA?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "國際",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>ウクライナ</ruby>の<ruby>大統領</ruby><rt>だいとうりょう</rt>、<ruby>米國</ruby><rt>べいこく</rt>の<ruby>政治</ruby><rt>せいじ</rt>に<ruby>関</ruby><rt>かん</rt>する<ruby>見解</ruby><rt>けんかい</rt>を<ruby>表明</ruby><rt>ひょうめい</rt>",
-      "titleZh": "烏克蘭總統發表對美國政治的見解",
-      "summaryZh": "烏克蘭總統澤倫斯基表示，美國前總統川普並不支持烏克蘭獲得勝利。同時，美國政界對於烏克蘭戰爭的結束方式以及雙方關係也出現了不同的意見與批評。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>ウクライナ</ruby>の<ruby>ゼレンスキー</ruby><ruby>大統領</ruby><rt>だいとうりょう</rt>は、アメリカのメディアのインタビューに<ruby>答</ruby><rt>こた</rt>え、トランプ<ruby>氏</ruby><rt>し</rt>は<ruby>ウクライナ</ruby>の<ruby>勝利</ruby><rt>しょうり</rt>を<ruby>望</ruby><rt>のぞ</rt>んでいないという<ruby>考</ruby><rt>かんが</rt>えを<ruby>示</ruby><rt>しめ</rt>しました。",
-          "zh": "烏克蘭總統澤倫斯基接受美國媒體訪問時表示，他認為川普並希望烏克蘭獲得勝利。"
-        },
-        {
-          "jp": "<ruby>一方</ruby><rt>いっぽう</rt>で、アメリカの<ruby>政治家</ruby><rt>せいじか</rt>からは、ウクライナ<ruby>戦争</ruby><rt>せんそう</rt>の<ruby>早期</ruby><rt>そうき</rt>な<ruby>終結</ruby><rt>しゅうけつ</rt>について<ruby>懐疑的</ruby><rt>かいぎてき</rt>な<ruby>見方</ruby><rt>みかた</rt>も<ruby>出</ruby><rt>で</rt>ており、<ruby>両國</ruby><rt>りょうこく</rt>の<ruby>關係</ruby><rt>かんけい</rt>をめぐる<ruby>議論</ruby><rt>ぎろん</rt>が<ruby>續</ruby><rt>つづ</rt>いています。",
-          "zh": "另一方面，美國政治人物對烏克蘭戰爭能否早期結束抱持懷疑態度，圍繞兩國關係的討論仍在持續。"
-        },
-        {
-          "jp": "<ruby>英國</ruby><rt>えいこく</rt>の<ruby>首相</ruby><rt>しゅしょう</rt>もウクライナの<ruby>情勢</ruby><rt>じょうせい</rt>について<ruby>言及</ruby><rt>げんきゅう</rt>するなど、<ruby>國際社會</ruby><rt>こくさいしゃかい</rt>の<ruby>關心</ruby><rt>かんしん</rt>が集<rt>あつ</rt>まっています。",
-          "zh": "英國首相也對烏克蘭局勢進行了提及，國際社會的關注正持續聚集。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "大統領",
-          "reading": "だいとうりょう",
-          "pos": "名詞",
-          "meaning": "總統"
-        },
-        {
-          "word": "勝利",
-          "reading": "しょうり",
-          "pos": "名詞",
-          "meaning": "勝利"
-        },
-        {
-          "word": "望む",
-          "reading": "のぞむ",
-          "pos": "動詞",
-          "meaning": "希望、盼望"
-        },
-        {
-          "word": "早期",
-          "reading": "そうき",
-          "pos": "名詞",
-          "meaning": "早期"
-        },
-        {
-          "word": "終結",
-          "reading": "しゅうけつ",
-          "pos": "名詞",
-          "meaning": "終結、結束"
-        },
-        {
-          "word": "懐疑的",
-          "reading": "かいぎてき",
-          "pos": "形容動詞",
-          "meaning": "懷疑的"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜を望む",
-          "connection": "名詞 + を + 望む",
-          "meaning": "希望、盼望...",
-          "explanation": "表示心裡期盼某事或某物的實現。",
-          "example": "私たちは平和を望んでいます。"
-        },
-        {
-          "pattern": "〜一方（で）",
-          "connection": "動詞/形容詞普通形 + 一方、名詞である + 一方",
-          "meaning": "另一方面...",
-          "explanation": "用於對比兩種不同的情況或觀點。",
-          "example": "彼は勉強熱心な一方、スポーツも得意だ。"
-        },
-        {
-          "pattern": "〜について",
-          "connection": "名詞 + について",
-          "meaning": "關於...",
-          "explanation": "用於指出思考、說話或討論的對象主題。",
-          "example": "この問題について話し合いましょう。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "ゼレンスキー氏はトランプ氏についてどのように述べていますか？",
-          "options": [
-            "ウクライナの勝利を強く望んでいる",
-            "ウクライナの勝利を望んでいない",
-            "ウクライナを全面的に支援すると約束した",
-            "戦争の早期終結を阻止しようとしている"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段，澤倫斯基表示川普並不希望烏克蘭獲得勝利，因此選項 2 為正確答案。"
-        },
-        {
-          "question": "文章中提到美國政治家對烏克蘭戰爭有什麼看法？",
-          "options": [
-            "認為戰爭會馬上結束",
-            "對戰爭的早期終結感到懷疑",
-            "決定完全停止援助",
-            "對烏克蘭表達感謝"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據第二段，美國政治家對烏克蘭戰爭的早期終結抱持「懐疑的（懷疑的）」態度。"
-        },
-        {
-          "question": "文中除了美國之外，還提及了哪一個國家的領導人對烏克蘭情勢做出反應？",
-          "options": [
-            "フランス",
-            "ドイツ",
-            "イギリス",
-            "ロシア"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據摘要與內文，除了美國與烏克蘭外，也提及了「英國（イギリス）」首相的相關動向。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-TUE_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CT0gxeVFycnZqMHVzYlYwaHJHeEtCNUtTNHpqalJTTnJrMWtma3BhMnNnVGNsOXpES3IxSGxkazRuUFlfUl9mTlN6dXBma3VFY0NiUmtTWnVvMDVwcEVqX0FwbWJLZlVEc01XZ0R2MA?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>横浜<rt>よこはま</rt></ruby>で<ruby>開催<rt>かいさい</rt></ruby>される「GREEN×EXPO 2027」の<ruby>準備<rt>じゅんび</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む",
-      "titleZh": "橫濱舉辦的「GREEN×EXPO 2027」準備工作正在積極推進中",
-      "summaryZh": "本文介紹了2027年在橫濱舉辦的大規模花博會「GREEN×EXPO 2027」的最新籌備進展，包括集章活動、車站宣傳以及企業參與等盛り上げ取り組み。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>2027年<rt>にせんはななねん</rt></ruby>に<ruby>横浜市<rt>よこはまし</rt></ruby>で<ruby>開催<rt>かいさい</rt></ruby>される37<ruby>年<rt>ねん</rt></ruby>ぶりとなる<ruby>大規模<rt>だいきぼ</rt></ruby>な<ruby>花博<rt>はなはく</rt></ruby>「GREEN×EXPO 2027」の<ruby>開幕<rt>かいまく</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づいています。",
-          "zh": "2027年將在橫濱市舉辦、相隔37年的大規模花博會「GREEN×EXPO 2027」開幕日已日益臨近。"
-        },
-        {
-          "jp": "<ruby>公式<rt>こうしき</rt></ruby>のスタンプラリーや<ruby>駅長<rt>えきちょう</rt></ruby>たちによるPR<ruby>活動<rt>かつどう</rt></ruby>など、<ruby>地域<rt>ちいき</rt></ruby>を<ruby>盛<rt>も</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げるための<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みが<ruby>加速<rt>かそく</rt></ruby>しています。",
-          "zh": "官方集章活動以及車站長們的宣傳活動等，旨在炒熱地區氣氛的各項舉措正加速推進。"
-        },
-        {
-          "jp": "さらに、ローソンがAI<ruby>翻訳<rt>ほんやく</rt></ruby>アバターを<ruby>使<rt>つか</rt></ruby>った<ruby>接客<rt>せっきゃく</rt></ruby>を<ruby>導入<rt>どうにゅう</rt></ruby>するなど、さまざまな<ruby>企業<rt>きぎょう</rt></ruby>も<ruby>博覧会<rt>はくらんかい</rt></ruby>に<ruby>協力<rt>きょうりょく</rt></ruby>しています。",
-          "zh": "此外，羅森（LAWSON）便利商店也引進了使用AI翻譯虛擬形象的接待服務等，各企業也紛紛協力支持博覽會。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "開催",
-          "reading": "かいさい",
-          "pos": "名詞 / 動詞",
-          "meaning": "舉辦、開會"
-        },
-        {
-          "word": "大規模",
-          "reading": "だいきぼ",
-          "pos": "形容動詞",
-          "meaning": "大規模的"
-        },
-        {
-          "word": "開幕",
-          "reading": "かいまく",
-          "pos": "名詞 / 動詞",
-          "meaning": "開幕"
-        },
-        {
-          "word": "加速",
-          "reading": "かそく",
-          "pos": "名詞 / 動詞",
-          "meaning": "加速"
-        },
-        {
-          "word": "導入",
-          "reading": "どうにゅう",
-          "pos": "名詞 / 動詞",
-          "meaning": "引進、導入"
-        },
-        {
-          "word": "協力",
-          "reading": "きょうりょく",
-          "pos": "名詞 / 動詞",
-          "meaning": "協力、合作"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜ぶり",
-          "connection": "名詞 ＋ ぶり",
-          "meaning": "相隔……時間、睽違……",
-          "explanation": "表示距離上一次發生某事經過了多久的時間。",
-          "example": "37年ぶりとなる大規模な花博。"
-        },
-        {
-          "pattern": "〜など",
-          "connection": "名詞 ＋ など",
-          "meaning": "等等、諸如……之類",
-          "explanation": "列舉數個例子時使用，表示還有其他未完全列出的事物。",
-          "example": "公式のスタンプラリーや駅長たちによるPR活動など。"
-        },
-        {
-          "pattern": "〜て、〜",
-          "connection": "動詞て形 ＋ ，",
-          "meaning": "……並且……（表示動作的連接或順序）",
-          "explanation": "用於連接多個動作或狀態。",
-          "example": "ローソンがAI翻訳アバターを使った接客を導入するなど、さまざまな企業も協力しています。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "「GREEN×EXPO 2027」は、何年ぶりル的大規模な花博ですか。",
-          "options": [
-            "10年ぶり",
-            "20年ぶり",
-            "37年ぶり",
-            "100年ぶり"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據文章第一段「37年ぶりとなる大規模な花博」，可知是睽違37年。"
-        },
-        {
-          "question": "文章中提到哪一家便利商店引進了AI翻譯アバター？",
-          "options": [
-            "セブンイレブン",
-            "ローソン",
-            "ファミリーマート",
-            "ミニストップ"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據第三段「ローソンがAI翻訳アバターを使った接客を導入する」，可知是羅森（ローソン）。"
-        },
-        {
-          "question": "這篇新聞主要在報導什麼內容？",
-          "options": [
-            "橫濱市花博會的準備與宣傳活動正積極推進",
-            "橫濱市即將停止舉辦所有大型活動",
-            "大阪萬博會將移至橫濱舉辦",
-            "橫濱車站將全面進行改建工程"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章主要圍繞著2027年橫濱花博的各項籌備、宣傳與企業協力等加速推進的現狀。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-haZz9vYz01",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YkpHQ2JadmR4Q0s4ZTRkR2NTbXJMWFROVnVsS2syRnRUbHJhbzNScWxaSEFwVDFGVGZmUnRnczlLUjZWQjhFNmFpUEFLZ3QzMnVOQWFRWG1FWkdDT25HcjhZZXB5RDFENEcxZg?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "經濟",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>東証<rt>とうしょう</rt></ruby><ruby>株価<rt>かか</rt></ruby>は<ruby>大幅<rt>おおはば</rt></ruby><ruby>反落<rt>はんらく</rt></ruby>、半<ruby>導体<rt>どうたい</rt></ruby><ruby>関連<rt>かんれん</rt></ruby>が<ruby>値下<rt>ねさ</rt></ruby>がり",
-      "titleZh": "東京股市大幅回落，半導體相關股票下跌",
-      "summaryZh": "東京股市日經平均指數出現反彈後的下跌，跌幅超過600點。受到美國聯準會（FOMC）會議前的警戒情緒影響，半導體相關股票遭到賣出，市場資金轉向非AI類股。",
-      "paragraphs": [
-        {
-          "jp": "9<ruby>日<rt>か</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby><ruby>株式<rt>かぶしき</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>で、<ruby>日経<rt>にっけい</rt></ruby><ruby>平均<rt>へいきん</rt></ruby><ruby>株価<rt>かか</rt></ruby>は<ruby>反落<rt>はんらく</rt></ruby>しました。<ruby>前日<rt>ぜんじつ</rt></ruby>より657<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなり、<ruby>大幅<rt>おおはば</rt></ruby>な<ruby>下落<rt>げらく</rt></ruby>となりました。",
-          "zh": "9日的東京股市中，日經平均股價呈現反彈回落。比前一天下跌了657日圓，出現大幅下落。"
-        },
-        {
-          "jp": "AI<ruby>株<rt>かぶ</rt></ruby>は<ruby>調整<rt>ちょうせい</rt></ruby><ruby>局面<rt>きょくめん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>り、<ruby>半導体<rt>はんどうたい</rt></ruby><ruby>関連<rt>かんれん</rt></ruby>の<ruby>銘柄<rt>めいがら</rt></ruby>に<ruby>売<rt>う</rt></ruby>り<ruby>注文<rt>ちゅうもん</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりました。キオクシアなどの<ruby>株価<rt>かか</rt></ruby>も<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>下<rt>さ</rt></ruby>がりました。",
-          "zh": "AI相關股票進入調整局面，半導體相關的股票湧現賣單。鎧俠（Kioxia）等公司的股價也大幅下跌。"
-        },
-        {
-          "jp": "<ruby>今週<rt>こんしゅう</rt></ruby>はFOMC（<ruby>連邦<rt>れんぽう</rt></ruby><ruby>公開<rt>こうかい</rt></ruby><ruby>市場<rt>しじょう</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>）を<ruby>控<rt>ひか</rt></ruby>えて、<ruby>投資家<rt>とうしか</rt></ruby>の<ruby>警戒感<rt>けいかいかん</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まっています。「<ruby>非<rt>ひ</rt></ruby>AIセクター」への<ruby>資金<rt>しきん</rt></ruby>の<ruby>移動<rt>いどう</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
-          "zh": "由於本週將舉行FOMC（聯邦公開市場委員會），投資人的警戒感增強。資金流向「非AI板塊」的情況備受關注。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "反落",
-          "reading": "はんらく",
-          "pos": "名詞 / 動詞",
-          "meaning": "反彈後下跌"
-        },
-        {
-          "word": "大幅",
-          "reading": "おおはば",
-          "pos": "形容動詞 / 副詞",
-          "meaning": "大幅度、顯著"
-        },
-        {
-          "word": "調整局面",
-          "reading": "ちょうせいきょくめん",
-          "pos": "名詞",
-          "meaning": "調整階段（股市用語）"
-        },
-        {
-          "word": "銘柄",
-          "reading": "めいがら",
-          "pos": "名詞",
-          "meaning": "股票名稱、股票代號"
-        },
-        {
-          "word": "警戒感",
-          "reading": "けいかいかん",
-          "pos": "名詞",
-          "meaning": "警戒感、戒心"
-        },
-        {
-          "word": "資金",
-          "reading": "しきん",
-          "pos": "名詞",
-          "meaning": "資金"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜にともなって / 〜につれて",
-          "connection": "動詞辭書形 / 名詞 + につれて",
-          "meaning": "隨著……，伴隨……",
-          "explanation": "表示隨著前項的變化，後項也跟著發生相應的變化。",
-          "example": "株価の下落につれて、投資家の不安が強まった。"
-        },
-        {
-          "pattern": "〜を控えて",
-          "connection": "名詞 + を控えて",
-          "meaning": "臨近、蓄勢待發、即將面臨",
-          "explanation": "表示某個重要的活動、事件即將到來，在此之前採取某種準備或保持警戒。",
-          "example": "試験を控えて、毎日夜遅くまで勉強している。"
-        },
-        {
-          "pattern": "〜に注目が集まる",
-          "connection": "名詞 + に注目が集まる",
-          "meaning": "備受矚目、吸引眾人目光",
-          "explanation": "用來表示某個議題或方向成為眾人討論和關心的焦點。",
-          "example": "新しい環境技術に多くの注目が集まっている。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "9日の東京株式市場で、日経平均株価はどうなりましたか。",
-          "options": [
-            "大幅に上昇した",
-            "反落して値下がりした",
-            "取引が中止された",
-            "去年の最高値を更新した"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文第一段「9日の東京株式市場で、日経平均株価は反落しました。前日より657円安くなり…」可知，日經平均股價下跌了。"
-        },
-        {
-          "question": "なぜ半導体関連の銘柄に売り注文が集まりましたか。",
-          "options": [
-            "半導体会社がすべて倒産したから",
-            "AI株が調整局面に入ったから",
-            "政府が半導体の売買を禁止したから",
-            "外国人が日本株をすべて売ったから"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文第二段「AI株は調整局面に入り、半導体関連の銘柄に売り注文が集まりました。」可知，主因是AI股票進入調整局面。"
-        },
-        {
-          "question": "投資家の警戒感が強まっている理由の一つは何ですか。",
-          "options": [
-            "FOMCを控えているから",
-            "円の価値が完全に消滅したから",
-            "市場が完全に閉鎖されるから",
-            "新しいAIが開発されたから"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據內文第三段「今週はFOMC（連邦公開市場委員会）を控えて、投資家の警戒感が強まっています。」可知，原因是即將舉行FOMC會議。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-V3M_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzSnZocWFwdWNuRkxSR1BIeGZnMEgzV1FOOVlCeGE5bmdMeWJaTnJmSVoxWk5JQjZMQjBBS2U0RTlVZGI3NXYxQm85MEp6U29xcGhYT3RDX3pTOVNCS1BVVlJCdHFPZnNtbTc5NUNKbW51QjNTTC11cHkzcURUOWs?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>羽田<rt>はねだ</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>などであ<ruby>機<rt>き</rt></ruby><ruby>場<rt>じょう</rt></ruby>システムに<ruby>障害<rt>しょうがい</rt></ruby>、JALとANAで<ruby>欠航<rt>けっこう</rt></ruby>の<ruby>可能性<rt>かのうせい</rt></ruby>",
-      "titleZh": "羽田機場等處機場系統發生故障，JAL與ANA有停飛可能",
-      "summaryZh": "日本羽田機場等數個機場的航空公司系統發生故障，日本航空（JAL）與全日空（ANA）的登機手續等作業受到影響，部分航班出現延誤或停飛，目前正在調查詳細狀況。",
-      "paragraphs": [
-        {
-          "jp": "9<ruby>日<rt>にち</rt></ruby>、<ruby>羽田<rt>はねだ</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>や<ruby>伊丹<rt>いたみ</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>など<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>空港<rt>くうこう</rt></ruby>で、<ruby>日本航空<rt>にほんこうくう</rt></ruby>（JAL）と<ruby>全日本空輸<rt>ぜんにっぽんくうゆ</rt></ruby>（ANA）の<ruby>搭乗<rt>とうじょう</rt></ruby><ruby>手続<rt>てづく</rt></ruby>きシステムに<ruby>不具合<rt>ふぐあい</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>しました。",
-          "zh": "9日，在羽田機場與伊丹機場等多個機場，日本航空（JAL）與全日空（ANA）的登機手續系統發生了故障。"
-        },
-        {
-          "jp": "この<ruby>影響<rt>えいきょう</rt></ruby>で、JALでは<ruby>一時期<rt>いちじき</rt></ruby><ruby>搭乗<rt>とうじょう</rt></ruby><ruby>手続<rt>てづく</rt></ruby>きができないなどのトラブルが<ruby>起<rt>お</rt></ruby>き、ANAも<ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>しています。",
-          "zh": "受此影響，JAL一度發生無法辦理登機手續等問題，ANA也正在調查狀況。"
-        },
-        {
-          "jp": "すでに<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>便<rt>びん</rt></ruby>で<ruby>遅延<rt>ちえん</rt></ruby>や<ruby>欠航<rt>けっこう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ており、<ruby>利用客<rt>りようきゃく</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がっています。",
-          "zh": "多個航班已經出現延誤或停飛，對旅客的影響正在擴大。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "システム障害",
-          "reading": "システムしょうがい",
-          "pos": "名詞",
-          "meaning": "系統故障"
-        },
-        {
-          "word": "欠航",
-          "reading": "けっこう",
-          "pos": "名詞",
-          "meaning": "（航班、船隻）停航、取消"
-        },
-        {
-          "word": "搭乗手続き",
-          "reading": "とうじょうてづくき",
-          "pos": "名詞",
-          "meaning": "登機手續"
-        },
-        {
-          "word": "不具合",
-          "reading": "ふぐあい",
-          "pos": "名詞",
-          "meaning": "故障、異常、毛病"
-        },
-        {
-          "word": "遅延",
-          "reading": "ちえん",
-          "pos": "名詞",
-          "meaning": "延誤、遲延"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜など",
-          "connection": "名詞 ＋ など",
-          "meaning": "……等（列舉其中一部分）",
-          "explanation": "用於列舉數個例子，表示除了提到的事物之外還有其他的。",
-          "example": "羽田空港や伊丹空港などでシステムの不具合が発生しました。"
-        },
-        {
-          "pattern": "〜ている",
-          "connection": "動詞「て形」 ＋ いる",
-          "meaning": "正在……／狀態持續中",
-          "explanation": "表示動作正在進行，或是動作完成後的狀態持續中。",
-          "example": "ANAも状況を調査しています。"
-        },
-        {
-          "pattern": "〜が出る / 可能性",
-          "connection": "名詞 ＋ が出る ／ 動詞辭書形 ＋ 可能性",
-          "meaning": "出現……／有可能……",
-          "explanation": "「〜が出る」表示出現某種結果或狀況；「可能性」表示有某種發生的機率。",
-          "example": "複数便で欠航が出る可能性が有ります。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "今回のニュースで、システム障害が起きたのはどこの会社ですか。",
-          "options": [
-            "JALとANA",
-            "JR東日本とJR東海",
-            "日本のすべてのバス会社",
-            "東京電力"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據文章第一段，發生系統故障的是日本航空（JAL）與全日空（ANA）。"
-        },
-        {
-          "question": "システム障害によって、どのような影響が出ていますか。",
-          "options": [
-            "すべての飛行機が永久に廃止された",
-            "搭乗手続きに影響が出て、遅延や欠航が発生している",
-            "空港の建物がすべて倒壊した",
-            "乗客全員が海外旅行に行けなくなった"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章中提到登機手續系統有不具合，並且已經有多個航班出現延誤（遅延）與停飛（欠航）。"
-        },
-        {
-          "question": "文中の「不具合」の意味として最も適当なものはどれですか。",
-          "options": [
-            "順調な状態",
-            "綺麗な景色",
-            "故障や異常な状態",
-            "新しいサービス"
-          ],
-          "correctIndex": 2,
-          "explanation": "「不具合」在日文中通常指機器、系統等發生故障、異常或不順暢的情況。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-SGM_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JV0dBS2VBeUxnNjFIbm9YNklVenFDU29nX0UxSnlWWUo2VjB5bnpyd2dSTmFYUk51ODZ6WGJsQ0xpR3JwVTNoWl9tenBIaTdadk1WMHQ4aEZBelI4UE1Wd1ZOQ0dGczZ0N0E0Vzc2THN0UkNwNHc?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "國際",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>サウジアラビア</ruby>の<ruby>高層</ruby><ruby>ビル</ruby>が<ruby>攻撃</ruby>か、<ruby>代表的</ruby>な<ruby>建築</ruby>物「<ruby>王国</ruby>の<ruby>中心</ruby>」",
-      "titleZh": "沙烏地阿拉伯高層建築遭攻擊？代表性建築「王國中心」受損",
-      "summaryZh": "沙烏地阿拉伯首都利雅德的知名超高層地標「王國中心」疑似遭到葉門反抗軍胡塞派的飛彈攻擊。這起攻擊造成至少13人受傷，引發國際社會關注中東地區的安全情勢。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>サウジアラビア</ruby>の<ruby>首都</ruby>リヤドにある<ruby>高層</ruby><ruby>ビル</ruby>「<ruby>キングダム</ruby>・<ruby>センター</ruby>」が、<ruby>攻撃</ruby>を<ruby>受</ruby>けたもようです。<ruby>現地</ruby>の<ruby>報道</ruby>によると、<ruby>反</ruby><ruby>政府</ruby><ruby>勢力</ruby>の<ruby>攻撃</ruby>とみられています。",
-          "zh": "位於沙烏地阿拉伯首都利雅德的高層大樓「王國中心」似乎受到了攻擊。根據當地報導，這被認為是反政府勢力的攻擊。"
-        },
-        {
-          "jp": "<ruby>被害</ruby>に<ruby>遭</ruby>ったビルは<ruby>高さ</ruby>が約<ruby>300</ruby><ruby>米</ruby>ートルあり、<ruby>首都</ruby>の<ruby>象徴</ruby>とされる<ruby>代表的</ruby>な<ruby>建築</ruby><ruby>物</ruby>です。この<ruby>攻撃</ruby>により、<ruby>建物</ruby>が<ruby>損傷</ruby>し、すくなくとも<ruby>13<ruby>人</ruby>が<ruby>負傷</ruby>したとのことです。",
-          "zh": "受害的大樓高度約300公尺，是被視為首都象徵的代表性建築物。據說這次攻擊導致建築物受損，至少有13人受傷。"
-        },
-        {
-          "jp": "<ruby>当局</ruby>や<ruby>関係</ruby><ruby>機関</ruby>は、<ruby>飛翔</ruby><ruby>体</ruby>がどこから<ruby>発射</ruby>されたのかなど、<ruby>詳細</ruby>な<ruby>状況</ruby>を<ruby>急</ruby>いで<ruby>調査</ruby>しています。<ruby>中東</ruby>の<ruby>安全保障</ruby>に<ruby>対</ruby>する<ruby>懸念</ruby>がさらに<ruby>高</ruby>まっています。",
-          "zh": "當局與相關機構正緊急調查飛行物是從哪裡發射等詳細狀況。外界對中東安全保障的擔憂進一步升高。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "高層ビル",
-          "reading": "こうそうびる",
-          "pos": "名詞",
-          "meaning": "高樓大廈"
-        },
-        {
-          "word": "攻撃",
-          "reading": "こうげき",
-          "pos": "名詞・動詞",
-          "meaning": "攻擊"
-        },
-        {
-          "word": "首都",
-          "reading": "しゅと",
-          "pos": "名詞",
-          "meaning": "首都"
-        },
-        {
-          "word": "象徴",
-          "reading": "しょうちょう",
-          "pos": "名詞",
-          "meaning": "象徵"
-        },
-        {
-          "word": "負傷",
-          "reading": "ふしょう",
-          "pos": "名詞・動詞",
-          "meaning": "負傷、受傷"
-        },
-        {
-          "word": "調査",
-          "reading": "ちょうさ",
-          "pos": "名詞・動詞",
-          "meaning": "調查"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜か",
-          "connection": "普通形 + か",
-          "meaning": "表示不確定、猜測（「是否...」、「...吧」）",
-          "explanation": "用於新聞標題或文章中，表示某個事件推測可能發生，但尚未完全證實。",
-          "example": "サウジ高層ビルに<ruby>攻撃</ruby>か（沙烏地高層建築遭到攻擊？）"
-        },
-        {
-          "pattern": "〜とされる",
-          "connection": "名詞 + とされる",
-          "meaning": "被認為是…、被視為…",
-          "explanation": "客觀地表達一般社會大眾或權威機構的看法、認定。",
-          "example": "<ruby>首都</ruby>の<ruby>象徴</ruby>とされる<ruby>代表的</ruby>な<ruby>建築</ruby><ruby>物</ruby>です。（被視為首都象徵的代表性建築物。）"
-        },
-        {
-          "pattern": "〜とのことだ",
-          "connection": "普通形 + とのことだ",
-          "meaning": "聽說…、據說…",
-          "explanation": "用於轉述從他人、報導或官方聽來、收到的消息內容。",
-          "example": "13<ruby>人</ruby>が<ruby>負傷</ruby>したとのことです。（據說有13人受傷。）"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "サウジの「キングダム・センター」の特徴について正しいものはどれですか。",
-          "options": [
-            "高さが約300メートルの高層ビルである",
-            "事件で完全に全壊してしまった",
-            "首都ではなく地方にあるビルである",
-            "被害者は一人もいなかった"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章中提到「被害に遭ったビルは高さが約300メートルあり...」，可知其高度約為300公尺的高層建築。"
-        },
-        {
-          "question": "今回の攻撃による人的被害はどうでしたか。",
-          "options": [
-            "死者は出なかったが、負傷者が少なくとも13人出た",
-            "負傷者は一人もいなかった",
-            "13人の死亡が確認された",
-            "詳細な人数はまったく分かっていない"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章第二段指出「建物が損傷し、すくなくとも13人が負傷したとのことです」，因此至少有13人受傷。"
-        },
-        {
-          "question": "「〜とされる」の意味として最も近いものはどれですか。",
-          "options": [
-            "被認為是…、被視為…",
-            "絕對不做…",
-            "只好…",
-            "想要做…"
-          ],
-          "correctIndex": 0,
-          "explanation": "「〜とされる」常用於客觀表達社會大眾或機構的普遍看法、認定，意即「被認為是…」。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-a2s_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQUFphUlBaOGhCY19lb1czQnl3RTlocE9hUm05UkdJZDhjVGtlMFVhVVNwMGhKdm82RzRLbFNTcE10Y185Y0FkN3BYM3dmVVVhMkZyTkhKOVJDRWJpVTlFTFJJTDQ3QXVCZXhLWFV6MFB0TnY0d3ZzUWVuenVkZkk?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>プロ野球<rt>プロやきゅう</rt></ruby>の<ruby>第<rt>だい</rt></ruby>5<ruby>回<rt>かい</rt></ruby><ruby>現役<rt>げんえき</rt></ruby>ドラフトが<ruby>開催<rt>かいさい</rt></ruby>",
-      "titleZh": "職棒第5屆現役選秀會正式舉辦",
-      "summaryZh": "日本職棒第5屆「現役選秀會」於9日下午以非公開線上形式舉行。為了活化球員轉隊，今年修改了部分規定，各球隊的策略與過去選秀成果也成為球迷討論的焦點。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>日本<rt>にほん</rt></ruby>のプロ<ruby>野球<rt>やきゅう</rt></ruby>で、<ruby>第<rt>だい</rt></ruby>5<ruby>回<rt>かい</rt></ruby>となる「<ruby>現役<rt>げんえき</rt></ruby>ドラフト」が9<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>1<ruby>時<rt>じ</rt></ruby>から<ruby>非公開<rt>ひこうかい</rt></ruby>のオンラインで<ruby>開催<rt>かいさい</rt></ruby>されました。",
-          "zh": "日本職棒第5屆「現役選秀會」於9日下午1點起，以非公開的線上形式舉辦。"
-        },
-        {
-          "jp": "この<ruby>制度<rt>せいど</rt></ruby>は、<ruby>出場<rt>しゅつじょう</rt></ruby>の<ruby>機会<rt>きかい</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない<ruby>選手<rt>せんしゅ</rt></ruby>に<ruby>他<rt>ほか</rt></ruby>のチームで<ruby>活躍<rt>かつやく</rt></ruby>するチャンスを<ruby>与<rt>あた</rt></ruby>えるためのものです。1<ruby>年<rt>ねん</rt></ruby>ごとに<ruby>移籍<rt>いせき</rt></ruby>を<ruby>活発<rt>かっぱつ</rt></ruby>にするため、<ruby>今年<rt>ことし</rt></ruby>は<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>規定<rt>きてい</rt></ruby>が<ruby>改正<rt>かいせい</rt></ruby>されました。",
-          "zh": "這項制度旨在為出場機會較少的球員提供在其他球隊活躍的機會。為了活化每年球員的轉隊，今年修改了部分規定。"
-        },
-        {
-          "jp": "これまでの<ruby>開催<rt>かいさい</rt></ruby>では、<ruby>新<rt>しん</rt></ruby>しいチームで<ruby>大<rt>おお</rt></ruby>きく<ruby>成長<rt>せいちょう</rt></ruby>しブレークする<ruby>選手<rt>せんしゅ</rt></ruby>もおり、<ruby>各<rt>かく</rt></ruby>チームの<ruby>戦略<rt>せんりゃく</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>が集<ruby>集<rt>あつ</rt></ruby>まっています。",
-          "zh": "在以往的舉辦中，也有球員全新球隊中大幅成長並大放異彩，各球隊的策略也備受關注。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "現役",
-          "reading": "げんえき",
-          "pos": "名詞",
-          "meaning": "現役、現職"
-        },
-        {
-          "word": "非公開",
-          "reading": "ひこうかい",
-          "pos": "名詞",
-          "meaning": "不公開"
-        },
-        {
-          "word": "移籍",
-          "reading": "いせき",
-          "pos": "名詞・動詞",
-          "meaning": "（運動員）轉隊、跳槽"
-        },
-        {
-          "word": "活発",
-          "reading": "かっぱつ",
-          "pos": "形容動詞",
-          "meaning": "活躍、活絡"
-        },
-        {
-          "word": "規定",
-          "reading": "きてい",
-          "pos": "名詞",
-          "meaning": "規定、規則"
-        },
-        {
-          "word": "改正",
-          "reading": "かいせい",
-          "pos": "名詞・動詞",
-          "meaning": "修改、改正（法規等）"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜ため（に）",
-          "connection": "名詞＋の / 動詞辭書形 ＋ ため（に）",
-          "meaning": "為了……",
-          "explanation": "表示為了達成某個目的或目標而進行某項行動。",
-          "example": "出場(しゅつじょう)の機会(きかい)を増(ふ)やすために、練習(れんしゅう)する。"
-        },
-        {
-          "pattern": "〜ようにする",
-          "connection": "動詞辭書形 / 可能形 ＋ ようにする",
-          "meaning": "努力做到……、試圖……",
-          "explanation": "表示為了讓某個情況發生或持續，而努力去做某事。",
-          "example": "毎日(まいにち)日本語(にほんご)を話(はな)すようにしている。"
-        },
-        {
-          "pattern": "〜れる／られる（受身）",
-          "connection": "動詞變化（一類動詞a段＋れる、二類動詞＋られる）",
-          "meaning": "被……",
-          "explanation": "日文的被動態，用於動作承受者為主語的句型。",
-          "example": "多くのファンに注目(ちゅうもく)されている。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "今年の現役ドラフトはどのように開催されましたか？",
-          "options": [
-            "公開で球場で行われた",
-            "非公開のオンラインで行われた",
-            "テレビで生放送された",
-            "ファン参加型で行われた"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章中提到「非公開のオンラインで開催されました」（以非公開的線上形式舉辦），因此選第2個選項。"
-        },
-        {
-          "question": "現役ドラフトという制度の目的は何ですか？",
-          "options": [
-            "試合のチケットを安く売ること",
-            "新人選手をたくさん獲得すること",
-            "出場機会が少ない選手に活躍のチャンスを与えること",
-            "プロ野球チームを増やすこと"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章指出該制度是「出場(しゅつじょう)の機会(きかい)が少(すく)ない<ruby>選手<rt>せんしゅ</rt></ruby>に<ruby>他<rt>ほか</rt></ruby>のチームで<ruby>活躍<rt>かつやく</rt></ruby>するチャンスを<ruby>与<rt>あた</rt></ruby>える」（給予出場機會少的球員在其他球隊活躍的機會），因此選第3個選項。"
-        },
-        {
-          "question": "今年為了讓移籍更活絡，採取了什麼行動？",
-          "options": [
-            "廢除所有規則",
-            "修改部分規定",
-            "增加比賽場次",
-            "減少球隊數量"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第二段提到「今年(ことし)は一部(いちぶ)の規定(きてい)が改正(かいせい)されました」（今年修改了部分規定），因此選第2個選項。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-RGc_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90WEttVVJuZzd5SmtJVUlXZ0pNcGNKNzFlb1Utdm40dThCWXh0a1FTUU5RaTdoZ1pyWlotSjhha0t4SjZiNURmWEUzams2TEZIWVQ3YVYwM05QTmh3R3dUMS1kdl83M1pqUi1YY04yYllMLWp3SWtUcTNib2NDeDg?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "娛樂",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>俳優<rt>はいゆう</rt></ruby>の<ruby>松下洸平<rt>まつしたこうへい</rt></ruby>さんが<ruby>映画<rt>えいが</rt></ruby>のイベントに<ruby>登場<rt>とうじょう</rt></ruby>、<ruby>壮大<rt>そうだい</rt></ruby>な<ruby>映像<rt>えいぞう</rt></ruby>に<ruby>大興奮<rt>だいこうふん</rt></ruby>",
-      "titleZh": "演員松下洸平出席電影活動，對壯麗的影像體驗感到非常興奮",
-      "summaryZh": "日本演員松下洸平近日出席電影相關活動，體驗了充滿臨場感的壯大影像，並在現場展現獨特的演技與熱情，引起粉絲關注。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>俳優<rt>はいゆう</rt></ruby>の<ruby>松下洸平<rt>まつしたこうへい</rt></ruby>さんが、<ruby>映画<rt>えいが</rt></ruby>のイベントに<ruby>参加<rt>さんか</rt></ruby>しました。<ruby>彼<rt>かれ</rt></ruby>は<ruby>壮大<rt>そうだい</rt></ruby>な<ruby>映像<rt>えいぞう</rt></ruby><ruby>体験<rt>たいけん</rt></ruby>をして、とても<ruby>大興奮<rt>だいこうふん</rt></ruby>したと<ruby>語<rt>かた</rt></ruby>りました。",
-          "zh": "演員松下洸平參加了電影活動。他表示體驗了壯麗的影像，感到非常興奮。"
-        },
-        {
-          "jp": "イベントでは、<ruby>劇中<rt>げきちゅう</rt></ruby>に<ruby>登場<rt>とうじょう</rt></ruby>するクリーチャーのモノマネを<ruby>生<rt>なま</rt></ruby>で<ruby>披露<rt>ひろう</rt></ruby>し、「<ruby>常<rt>つね</rt></ruby>に<ruby>練習<rt>れんしゅう</rt></ruby>しています」と<ruby>笑<rt>わら</rt></ruby>いを<ruby>誘<rt>さ誘</rt></ruby>いました。",
-          "zh": "在活動中，他現場模仿了劇中登場的生物，並笑著說「我隨時都在練習」，引起了大家的笑聲。"
-        },
-        {
-          "jp": "また、<ruby>亡<rt>な</rt></ruby>き<ruby>恩師<rt>おんし</rt></ruby>の<ruby>教<rt>おし</rt></ruby>えを<ruby>胸<rt>むね</rt></ruby>に、これからは「<ruby>孤高<rt>ここう</rt></ruby>のヒーロー」を<ruby>演<rt>えん</rt></ruby>じたいと<ruby>自身<rt>じしん</rt></ruby>の<ruby>演技<rt>えんぎ</rt></ruby>への<ruby>意気込み<rt>いきごみ</rt></ruby>を<ruby>明<rt>あか</rt></ruby>しました。",
-          "zh": "此外，他懷著已故恩師的教誨，透露了未來想飾演「孤高英雄」的演技抱負。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "俳優",
-          "reading": "はいゆう",
-          "pos": "名詞",
-          "meaning": "演員"
-        },
-        {
-          "word": "壮大",
-          "reading": "そうだい",
-          "pos": "形容動詞",
-          "meaning": "壯大、宏偉"
-        },
-        {
-          "word": "興奮",
-          "reading": "こうふん",
-          "pos": "名詞・動詞",
-          "meaning": "興奮"
-        },
-        {
-          "word": "披露",
-          "reading": "ひろう",
-          "pos": "名詞・動詞",
-          "meaning": "表演、發表、公開"
-        },
-        {
-          "word": "恩師",
-          "reading": "おんし",
-          "pos": "名詞",
-          "meaning": "恩師"
-        },
-        {
-          "word": "意気込み",
-          "reading": "いきごみ",
-          "pos": "名詞",
-          "meaning": "幹勁、熱情、抱負"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~てみる",
-          "connection": "動詞て形 + みる",
-          "meaning": "嘗試做某事",
-          "explanation": "表示試著進行某項動作或體驗看看。",
-          "example": "おいしそうだから、このケーキを食べてみる。"
-        },
-        {
-          "pattern": "~を胸に",
-          "connection": "名詞 + を胸に",
-          "meaning": "懷著、銘記在心",
-          "explanation": "表示將某種心情、教誨或回憶銘記在心中作為動力。",
-          "example": "親の教えを胸に、頑張って生きていきます。"
-        },
-        {
-          "pattern": "~たい",
-          "connection": "動詞ます形去掉ます + たい",
-          "meaning": "想要做某事",
-          "explanation": "表示說話者自身的願望。",
-          "example": "来年、日本へ旅行に行きたいです。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "松下洸平さんはイベントでどのような様子でしたか？",
-          "options": [
-            "退屈していた",
-            "壮大な映像体験に大興奮していた",
-            "怒っていた",
-            "眠そうだった"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段「壮大な映像体験をして、とても大興奮したと語りました」，可知他對壯大的映像體驗感到非常興奮。"
-        },
-        {
-          "question": "松下さんはイベントで何を「生披露」しましたか？",
-          "options": [
-            "歌",
-            "ダンス",
-            "クリーチャーのモノマネ",
-            "マジック"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據第二段「劇中に登場するクリーチャーのモノマネを生で披露し」，可知他現場模仿了劇中的生物。"
-        },
-        {
-          "question": "松下さんが将来演じてみたいと言っているのはどんな役ですか？",
-          "options": [
-            "孤高のヒーロー",
-            "優しいお父さん",
-            "コミカルなサラリーマン",
-            "悪役のボス"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據第三段「これからは『孤高のヒーロー』を演じたいと」，可知他想演孤高的英雄。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-bEU_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82aGFzUDgwWUVxQ2QwR1VQSy1zXzNFUjktZUd0VnphUlVnb2tBQTRvSWV5M2h2NU1iS0N0amJrNEZGcHgwSURGamtaRkhfOGZKeklnd050UjJtNVRHb3c0UEw2TUZZRXdmQkxqNHd2OWhHWVNuMkdhQ1NtYlJOblE?oc=5",
-      "level": "N2",
-      "levelLabel": "JLPT N2・中上級",
-      "category": "國際",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "米<ruby>民主党<rt>みんしゅとう</rt></ruby>の<ruby>急進<rt>きゅうしん</rt></ruby><ruby>左派<rt>さは</rt></ruby><ruby>議員<rt>ぎいん</rt></ruby>、２０２８<ruby>年<rt>ねん</rt></ruby><ruby>大統領選<rt>だいとうりょうせん</rt></ruby>の<ruby>出馬<rt>しゅつば</rt></ruby><ruby>見送<rt>みお</rt></ruby>りへ",
-      "titleZh": "美國民主黨知名激進左派議員放棄參選2028年總統大選",
-      "summaryZh": "美國民主黨左派代表人物亞歷山大·歐加シオ-科特斯宣布將競選參議員，並放棄參加2028年的總統大選。這一決定在黨內引起了不小的波動，也對未來總統候選人的提名競爭格局產生了影響。",
-      "paragraphs": [
-        {
-          "jp": "アメリカ<ruby>民主党<rt>みんしゅとう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>急進<rt>きゅうしん</rt></ruby><ruby>左派<rt>さは</rt></ruby>の<ruby>代表格<rt>だいひょうかく</rt></ruby>として<ruby>知<rt>し</rt></ruby>られる<ruby>女性<rt>じょせい</rt></ruby><ruby>議員<rt>ぎいん</rt></ruby>が、２０２８<ruby>年<rt>ねん</rt></ruby>の<ruby>大統領選<rt>だいとうりょうせん</rt></ruby>への<ruby>出馬<rt>しゅつば</rt></ruby>を<ruby>見送<rt>みお</rt></ruby>る<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>固<rt>かた</rt></ruby>めました。",
-          "zh": "美國民主黨內被視為激進左派代表人物的女議員，已確定放棄參加2028年總統大選的方針。"
-        },
-        {
-          "jp": "その<ruby>代<rt>か</rt></ruby>わりに<ruby>同<rt>おな</rt></ruby>じ<ruby>議員<rt>ぎいん</rt></ruby>が<ruby>上院選<rt>じょういんせん</rt></ruby>への<ruby>出馬<rt>しゅつば</rt></ruby>を<ruby>表明<rt>ひょうめい</rt></ruby>したことで、<ruby>米国<rt>べいこく</rt></ruby>の<ruby>政治<rt>せいじ</rt></ruby>の<ruby>動向<rt>どうこう</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>波紋<rt>はもん</rt></ruby>を<ruby>呼<<rt>よ</rt></ruby>んでいます。",
-          "zh": "取而代之的是，該議員宣布參選參議院選舉，這在美國政治動向中引起了不小的漣漪。"
-        },
-        {
-          "jp": "この<ruby>決定<rt>けってい</rt></ruby>により、<ruby>次期<rt>じき</rt></ruby><ruby>大統領選<rt>だいとうりょうせん</rt></ruby>における<ruby>候補者<rt>こうほしゃ</rt></ruby>の<ruby>指名争<rt>しめいは、</rt></ruby><ruby>構図<rt>こうず</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>わることになると<ruby>見<rt>み</rt></ruby>られています。",
-          "zh": "外界認為，這項決定將使下屆總統大選的候選人提名競爭格局發生巨大變化。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "急進左派",
-          "reading": "きゅうしんさは",
-          "pos": "名詞",
-          "meaning": "急進左派"
-        },
-        {
-          "word": "出馬見送り",
-          "reading": "しゅつばみおくり",
-          "pos": "名詞",
-          "meaning": "放棄參選、暫緩參選"
-        },
-        {
-          "word": "代表格",
-          "reading": "だいひょうかく",
-          "pos": "名詞",
-          "meaning": "代表人物、典型代表"
-        },
-        {
-          "word": "波紋を呼ぶ",
-          "reading": "はもんをよぶ",
-          "pos": "慣用句",
-          "meaning": "引起波瀾、引起反響"
-        },
-        {
-          "word": "構図",
-          "reading": "こうず",
-          "pos": "名詞",
-          "meaning": "結構、格局、構圖"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜をめぐって / 〜をめぐる",
-          "connection": "名詞 + をめぐって / をめぐる",
-          "meaning": "圍繞著……",
-          "explanation": "表示以某個問題或話題為中心，周圍展開議論、爭奪或關注。",
-          "example": "大統領選の候補者指名をめぐって、様々な憶測が飛び交っている。"
-        },
-        {
-          "pattern": "〜として知られる",
-          "connection": "名詞 + として知られる",
-          "meaning": "以……身分/名義而聞名",
-          "explanation": "表示某人或某物以某種特質、身分或成就廣為人知。",
-          "example": "彼女は党内の急進左派の代表格として知られている。"
-        },
-        {
-          "pattern": "〜にともなって / 〜にともない",
-          "connection": "名詞 / 動詞辭書形 + の + にともなって",
-          "meaning": "伴隨著……，隨著……",
-          "explanation": "表示隨著前項變化的發生，後項也隨之發生變化。",
-          "example": "候補者の出馬見送りにともない、選挙の構図が大きく変わった。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "文章中提到這位女性議員做了什麼決定？",
-          "options": [
-            "放棄大統領選並改參選上院選",
-            "同時參選大統領與上院選",
-            "徹底退出美國民主黨",
-            "宣布無限期延後所有選舉"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據文章內容，該議員放棄了2028年的大統領選（總統大選），轉而表明參選上院選（參議員選舉）。"
-        },
-        {
-          "question": "「波紋を呼ぶ」在文中的意思是什麼？",
-          "options": [
-            "引起水波蕩漾",
-            "引起社會或政壇的波動與反響",
-            "呼叫同黨的議員",
-            "發起選舉造勢活動"
-          ],
-          "correctIndex": 1,
-          "explanation": "「波紋を呼ぶ」是一個慣用句，用來比喻某事的發生在周圍引起了波瀾、影響或巨大的反響。"
-        },
-        {
-          "question": "關於這次事件帶來的影響，下列何者正確？",
-          "options": [
-            "對美國政治沒有任何影響",
-            "民主黨已經確定了總統候選人",
-            "影響了未來總統候選人指名爭奪的格局",
-            "共和黨因此獲得了全面勝利"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據第一段與第三段，此舉對候選人的指名爭奪格局產生了影響，將使局勢發生變化。"
         }
       ]
     }
