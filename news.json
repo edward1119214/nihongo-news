@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-12-10T19:21:30.391Z",
+  "updatedAt": "2026-12-11T01:31:32.849Z",
   "articles": [
+    {
+      "id": "nhk-20261210-RUU_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xUEFTMFhEUUFFaG9vZG5tLTJDSEdSajlnbEJ6dXBGdS10ODNQdE9VdG4wWTZSdnhGR1hsb29LOW1MU0k5TDRsWFpCM3pEWXR5RWhIQm1rX2F6azJyR0hYUndRUnZqeVd6OGZKU2QzdTlCQUd0NWhQSUV3SFVSOEE?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-10",
+      "readTime": "約 3 分鐘",
+      "titleJp": "NHK<ruby>大河<rt>たいが</rt></ruby>ドラマ「<ruby>豊臣<rt>とよとみ</rt></ruby><ruby>兄弟<rt>きょうだい</rt></ruby>！」の<ruby>最終回<rt>さいしゅうかい</rt></ruby>が12<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>nichi</rt></ruby>に<ruby>放送<rt>ほうそう</rt></ruby>される",
+      "titleZh": "NHK大河劇「豐臣兄弟！」最終回將於12月13日播出",
+      "summaryZh": "熱門NHK大河劇「豐臣兄弟！」即將迎來最終回。天下人豐臣秀吉與弟弟秀長的故事將走向完結，徳川家康與前田利家也將被託付心願，劇情備受關注。",
+      "paragraphs": [
+        {
+          "jp": "NHKの<ruby>人気<rt>にんき</rt></ruby><ruby>大河<rt>たいが</rt></ruby>ドラマ「<ruby>豊臣<rt>とよとみ</rt></ruby><ruby>兄弟<rt>きょうだい</rt></ruby>！」は、いよいよ<ruby>最終回<rt>さいしゅうかい</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えます。12<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>の<ruby>放送<rt>ほうそう</rt></ruby>では、「<ruby>天下<rt>てんか</rt></ruby>の<ruby>先<rt>さき</rt></ruby>に」というタイトルで、<ruby>物語<rt>ものがたり</rt></ruby>がクライマックスを<ruby>楽<rt>たの</rt></ruby>しめます。",
+          "zh": "NHK的人氣大河劇「豐臣兄弟！」終於迎來最終回。在12月13日的播出中，以「天下之前」為題，故事將迎來高潮。"
+        },
+        {
+          "jp": "<ruby>天下<rt>てんか</rt></ruby>をとった2<ruby>人<rt>にん</rt></ruby>である<ruby>豊臣<rt>とよとみ</rt></ruby><ruby>秀吉<rt>ひでよし</rt></ruby>と<ruby>秀長<rt>ひでなが</rt></ruby>の<ruby>歩<rt>あゆ</rt></ruby>みが<ruby>描<rt>えが</rt></ruby>かれます。<ruby>徳川<rt>とくがわ</rt></ruby><ruby>家康<rt>いえやす</rt></ruby>や<ruby>前田<rt>まえだ</rt></ruby><ruby>利家<rt>としいえ</rt></ruby>に<ruby>願<rt>ねが</rt></ruby>いを<ruby>託<rt>たく</rt></ruby>し、<ruby>秀長<rt>ひでなが</rt></ruby>の<ruby>思<rt>おも</rt></ruby>いがどのように<ruby>伝<rt>つた</rt></ruby>わるか、<ruby>視聴者<rt>しちょうしゃ</rt></ruby>の<ruby>期待<rt>きたい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっています。",
+          "zh": "劇中描繪了奪得天下的兩人——豐臣秀吉與秀長的路程。他們將心願託付給德川家康與前田利家，秀長的想法將如何傳達，觀眾的期待感正不斷升高。"
+        },
+        {
+          "jp": "<ruby>秀長<rt>ひでなが</rt></ruby>は<ruby>大和郡山<rt>やまとこおりやま</rt></ruby>へと<ruby>向<rt>むか</rt></ruby>かい、それぞれの<ruby>運命<rt>うんめい</rt></ruby>が大きく<ruby>動<rt>うご</rt></ruby>きます。<ruby>歴史<rt>れきし</rt></ruby>ファンだけでなく、多くの<ruby>人<rt>ひと</rt></ruby>がこの<ruby>感動的<rt>かんどうてき</rt></ruby>なフィナーレを<ruby>注目<rt>ちゅうもく</rt></ruby>しています。",
+          "zh": "秀長前往大和郡山，各自的命運都有了巨大的轉變。不僅是歷史迷，許多人都正關注著這個感人的結局。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "大河ドラマ",
+          "reading": "たいがどらま",
+          "pos": "名詞",
+          "meaning": "大河劇（NHK製作的長篇歷史電視劇）"
+        },
+        {
+          "word": "最終回",
+          "reading": "さいしゅうかい",
+          "pos": "名詞",
+          "meaning": "最終回、完結篇"
+        },
+        {
+          "word": "託す",
+          "reading": "たくす",
+          "pos": "動詞",
+          "meaning": "託付、寄託"
+        },
+        {
+          "word": "放送",
+          "reading": "ほうそう",
+          "pos": "名詞/動詞",
+          "meaning": "播出、廣播"
+        },
+        {
+          "word": "運命",
+          "reading": "うんめい",
+          "pos": "名詞",
+          "meaning": "命運"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~に～を託す",
+          "connection": "名詞 + に + 名詞 + を + 託す",
+          "meaning": "把...託付給...",
+          "explanation": "表示將心願、物品或責任交託給某人。",
+          "example": "未来の夢を子どもたちに託す。"
+        },
+        {
+          "pattern": "~に向かう",
+          "connection": "名詞 + に + 向かう",
+          "meaning": "朝向...、前往...",
+          "explanation": "表示朝著某個方向或地點前進。",
+          "example": "彼は駅に向かっています。"
+        },
+        {
+          "pattern": "どのように",
+          "connection": "疑問副詞",
+          "meaning": "如何、怎麼樣",
+          "explanation": "用來詢問方法、狀態或情況。",
+          "example": "この問題はどのように解決しますか。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「豊臣兄弟！」の最終回はいつ放送されますか？",
+          "options": [
+            "12月10日",
+            "12月13日",
+            "12月15日",
+            "12月31日"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第一段提到「12月13日の放送では...」，因此正確答案是12月13日。"
+        },
+        {
+          "question": "文中で、家康や利家に願いを託したのは誰ですか？",
+          "options": [
+            "秀吉",
+            "秀長",
+            "徳川家康",
+            "織田信長"
+          ],
+          "correctIndex": 1,
+          "explanation": "第二段提到「家康、利家に願い託す秀長」，可知是秀長將心願託付給他們。"
+        },
+        {
+          "question": "秀長は最終的にどこへ向かいますか？",
+          "options": [
+            "大和郡山",
+            "東京",
+            "大阪",
+            "京都"
+          ],
+          "correctIndex": 0,
+          "explanation": "第三段開頭明確指出「秀長は大和郡山へと向かい」，故選大和郡山。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261210-VVE_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmVVRWUG1kOFplVkt6dmhLUzdwTGNvbE9zNkNpbXBoaThtUWt0NnhIYVhDVElXR2pIX1h4bDVTS2d2cGpsRGFkLVM3SzA2a3BVQmx5b0xRYjRxazhnQVpqMFEwQjRlUQ?oc=5",
@@ -4702,128 +4818,6 @@
           ],
           "correctIndex": 2,
           "explanation": "根據第一段與第三段，此舉對候選人的指名爭奪格局產生了影響，將使局勢發生變化。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261209-RkI_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YcUo4alpEM3FQSFV2Tk5ZMWpodXBLOGVjLXpNZHJneFUzYnVCWlZUUWQ1U0NTcjBxVXNHdnpXdzdrS0VaQnF6QzUzVkV1VUFB?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-09",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>中部</ruby><ruby>電力</ruby><ruby>浜岡</ruby><ruby>原発</ruby>のデータ<ruby>改ざん</ruby><ruby>問題</ruby>、「<ruby>最</ruby>も<ruby>深刻</ruby>なレベル」と<ruby>規制庁</ruby>が<ruby>評価</ruby>",
-      "titleZh": "中部電力濱岡核電廠數據竄改問題 規制廳評估為「最嚴重級別」",
-      "summaryZh": "中部電力公司旗下的濱岡核電廠爆出數據竄改問題，日本原子力規制廳認為這是「最深刻（嚴重）的級別」，並方針決定給予違法（不正）的評價。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>中部</ruby><ruby>電力</ruby>が<ruby>運営</ruby>する<ruby>浜岡</ruby><ruby>原発</ruby>で、<ruby>重要</ruby>なデータの<ruby>改ざん</ruby>が<ruby>発覚</ruby>し、大きな<ruby>問題</ruby>となっています。",
-          "zh": "由中部電力營運的濱岡核電廠被揭發竄改重要數據，演變成重大問題。"
-        },
-        {
-          "jp": "この<ruby>問題</ruby>について、<ruby>原子力</ruby><ruby>規制庁</ruby>は「<ruby>最</ruby>も<ruby>深刻</ruby>なレベル」であるとの<ruby>認識</ruby>を<ruby>示</ruby>しました。",
-          "zh": "針對此問題，原子力規制廳表示認識到這是「最嚴重的級別」。"
-        },
-        {
-          "jp": "<ruby>規制庁</ruby>は、これを<ruby>不正</ruby>な<ruby>行為</ruby>として<ruby>厳格</ruby>に<ruby>評価</ruby>する<ruby>方針</ruby>を<ruby>固</ruby>めました。",
-          "zh": "規制廳已確立方針，將此視為違法行為進行嚴格評估。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "電力",
-          "reading": "でんりょく",
-          "pos": "名詞",
-          "meaning": "電力"
-        },
-        {
-          "word": "原発",
-          "reading": "げんぱつ",
-          "pos": "名詞",
-          "meaning": "核電廠"
-        },
-        {
-          "word": "改ざん",
-          "reading": "かいざん",
-          "pos": "名詞・他動詞",
-          "meaning": "竄改"
-        },
-        {
-          "word": "深刻",
-          "reading": "しんこく",
-          "pos": "形容動詞",
-          "meaning": "嚴重"
-        },
-        {
-          "word": "規制庁",
-          "reading": "きせいちょう",
-          "pos": "名詞",
-          "meaning": "（日本）原子力規制廳"
-        },
-        {
-          "word": "方針",
-          "reading": "ほうしん",
-          "pos": "名詞",
-          "meaning": "方針、政策"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜について",
-          "connection": "名詞 + について",
-          "meaning": "關於、對於",
-          "explanation": "用於提出某個主題或討論的對象。",
-          "example": "この<ruby>問題</ruby>について、みんなで<ruby>話し合</ruby>います。"
-        },
-        {
-          "pattern": "〜とする / 〜とする方針",
-          "connection": "名詞/動詞 + とする方針",
-          "meaning": "將……視為 / 決定……的方向",
-          "explanation": "表示決定採取某種立場或方針。",
-          "example": "これを<ruby>違反</ruby>とす​​る<ruby>方針</ruby>です。"
-        },
-        {
-          "pattern": "〜という",
-          "connection": "句子 + という",
-          "meaning": "據說、……的（內容）",
-          "explanation": "用來引用傳聞或是說明某個名詞的具體內容。",
-          "example": "「<ruby>最</ruby>も<ruby>深刻</ruby>なレベル」であるという<ruby>認識</ruby>を示した。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "浜岡原発で何が発覚しましたか。",
-          "options": [
-            "データの改ざん",
-            "電気の不足",
-            "新しい設備の完成",
-            "職員のストライキ"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章第一段提到「重要データの改ざんが発覚し」（重要數據的竄改被揭發），因此選 0。"
-        },
-        {
-          "question": "原子力規制庁はこの問題をどのように評価する方針ですか。",
-          "options": [
-            "問題ないとする方針",
-            "不正な評価とする方針",
-            "少し様子を見る方針",
-            "表彰する方針"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第三段提及「規制庁は、これを不正な行為として厳格に評価する方針を固めました」，故選 1。"
-        },
-        {
-          "question": "「深刻」の正しい読み方はどれですか。",
-          "options": [
-            "しんこく",
-            "しんかく",
-            "せいこく",
-            "せいかく"
-          ],
-          "correctIndex": 0,
-          "explanation": "「深刻」的日文讀音為「しんこく」。"
         }
       ]
     }
