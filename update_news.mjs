@@ -16,6 +16,23 @@ const FEEDS = [
   { url: 'https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '娛樂' }
 ];
 
+const jstFormatter = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Tokyo',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit'
+});
+
+function toJstDateString(dateObj) {
+  return jstFormatter.format(dateObj);
+}
+
+function addDaysToIso(isoDate, deltaDays) {
+  const dt = new Date(`${isoDate}T12:00:00+09:00`);
+  dt.setDate(dt.getDate() + deltaDays);
+  return toJstDateString(dt);
+}
+
 function decodeXmlEntities(str = '') {
   return str
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
@@ -27,7 +44,14 @@ function decodeXmlEntities(str = '') {
     .trim();
 }
 
-function parseRssItems(xml, defaultCategory) {
+function cleanJapaneseRubySpacing(html = '') {
+  return String(html)
+    .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF>])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF<])/g, '$1$2')
+    .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF>])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF<])/g, '$1$2')
+    .trim();
+}
+
+function parseRssItems(xml, defaultCategory, forcedDate = null) {
   const items = [];
   const itemRegex = /<item>([\s\S]*?)<\/item>/g;
   let match;
@@ -46,9 +70,17 @@ function parseRssItems(xml, defaultCategory) {
     const rssImageUrl = candidateImg && !isGenericIcon ? candidateImg : '';
     const cleanDesc = description.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
     const pubMs = new Date(pubDate || 0).getTime();
-    const isFresh = !isNaN(pubMs) && (Date.now() - pubMs) <= 7 * 24 * 60 * 60 * 1000;
+    const isFresh = forcedDate ? true : (!isNaN(pubMs) && (Date.now() - pubMs) <= 7 * 24 * 60 * 60 * 1000);
     if (title && link && isFresh) {
-      items.push({ title, link, pubDate, description: cleanDesc, defaultCategory, imageUrl: rssImageUrl });
+      items.push({
+        title,
+        link,
+        pubDate,
+        forcedDate,
+        description: cleanDesc,
+        defaultCategory,
+        imageUrl: rssImageUrl
+      });
     }
   }
   return items;
@@ -67,7 +99,6 @@ async function fetchLatestRssItems() {
       console.warn(`Failed to fetch ${feed.url}:`, err.message);
     }
   }
-  // Deduplicate by link and sort newest-first
   const seen = new Set();
   return all
     .filter(item => {
@@ -79,12 +110,46 @@ async function fetchLatestRssItems() {
     .slice(0, 12);
 }
 
-async function generateLessonFromNews(item) {
-  const isoDate = item.pubDate && !isNaN(new Date(item.pubDate))
-    ? new Date(item.pubDate).toISOString().slice(0, 10)
-    : new Date().toISOString().slice(0, 10);
+async function fetchBackfillItemsForMissingDates(existingArticles) {
+  const countByDate = new Map();
+  for (const a of existingArticles) {
+    if (a.date) countByDate.set(a.date, (countByDate.get(a.date) || 0) + 1);
+  }
+  const todayJst = toJstDateString(new Date());
+  const backfill = [];
 
-  const prompt = `你是一位專業的日語教師，請根據以下最新的 NHK 日本新聞標題與摘要，改寫成適合日語學習者的分級新聞研習教材，並以嚴格的 JSON 格式輸出。
+  // Check past 5 calendar days (excluding today which main feeds cover) and fill any gap day
+  for (let offset = 1; offset <= 5; offset++) {
+    const targetDate = addDaysToIso(todayJst, -offset);
+    if ((countByDate.get(targetDate) || 0) >= 2) continue;
+    const afterDate = addDaysToIso(targetDate, -1);
+    const beforeDate = addDaysToIso(targetDate, 1);
+    const query = encodeURIComponent(`日本 ニュース after:${afterDate} before:${beforeDate}`);
+    const url = `https://news.google.com/rss/search?q=${query}&hl=ja&gl=JP&ceid=JP:ja`;
+    try {
+      const resp = await fetch(url, { headers: { 'User-Agent': 'NihongoNewsLab/1.0' } });
+      if (!resp.ok) continue;
+      const xml = await resp.text();
+      const items = parseRssItems(xml, '社會', targetDate).slice(0, 2);
+      if (items.length > 0) {
+        console.log(`Backfilling ${items.length} article(s) for missing date ${targetDate}`);
+        backfill.push(...items);
+      }
+    } catch (err) {
+      console.warn(`Backfill fetch failed for ${targetDate}:`, err.message);
+    }
+  }
+  return backfill;
+}
+
+async function generateLessonFromNews(item) {
+  const isoDate = item.forcedDate
+    ? item.forcedDate
+    : (item.pubDate && !isNaN(new Date(item.pubDate))
+      ? toJstDateString(new Date(item.pubDate))
+      : toJstDateString(new Date()));
+
+  const prompt = `你是一位專業的日語教師，請根據以下最新日本新聞標題與摘要，改寫成適合日語學習者的分級新聞研習教材，並以嚴格的 JSON 格式輸出。
 
 新聞標題：${item.title}
 新聞摘要：${item.description || item.title}
@@ -93,7 +158,7 @@ async function generateLessonFromNews(item) {
 
 請遵守以下要求：
 1. 判斷這則新聞最適合的 JLPT 難度（"N5" | "N4" | "N3" | "N2" | "N1"），並依該難度撰寫 3 段簡潔自然的日文新聞摘要。
-2. 所有日文標題 (titleJp) 與內文 (paragraphs[].jp) 中的漢字，務必使用 HTML <ruby>漢字<rt>かんじ</rt></ruby> 標註假名。
+2. 所有日文標題 (titleJp) 與內文 (paragraphs[].jp) 中的漢字，務必使用 HTML <ruby>漢字<rt>かんじ</rt></ruby> 標註假名；請勿在日文單字或助詞之間插入半形空白（例如寫「が<ruby>最終回<rt>さいしゅうかい</rt></ruby>を」，不要寫「が <ruby>最終回<rt>さいしゅうかい</rt></ruby> を」），以確保語音朗讀抑揚頓挫自然。
 3. 提供流暢的台灣繁體中文對照翻譯 (titleZh, summaryZh, paragraphs[].zh)。
 4. 挑選 5-6 個重點單字 (vocab: word, reading, pos, meaning) 與 3 個重點文法 (grammar: pattern, connection, meaning, explanation, example)。
 5. 設計 3 題 JLPT 風格的日文閱讀理解單選題 (quiz: question, options[4個], correctIndex[0-3], explanation[繁體中文解析])。
@@ -147,6 +212,14 @@ async function generateLessonFromNews(item) {
   if (!rawText) throw new Error('Empty Gemini response');
 
   const parsed = JSON.parse(rawText);
+  if (parsed.titleJp) parsed.titleJp = cleanJapaneseRubySpacing(parsed.titleJp);
+  if (Array.isArray(parsed.paragraphs)) {
+    parsed.paragraphs = parsed.paragraphs.map(p => ({
+      ...p,
+      jp: cleanJapaneseRubySpacing(p.jp || '')
+    }));
+  }
+
   let imageUrl = item.imageUrl || '';
   if (!imageUrl && item.link) {
     try {
@@ -173,7 +246,8 @@ async function generateLessonFromNews(item) {
     id: `nhk-${isoDate.replace(/-/g, '')}-${slug}`,
     sourceUrl: item.link,
     ...(imageUrl ? { imageUrl } : {}),
-    ...parsed
+    ...parsed,
+    date: isoDate
   };
 }
 
@@ -190,12 +264,14 @@ async function main() {
   const existingIds = new Set(existingArticles.map(a => a.id));
   const existingUrls = new Set(existingArticles.map(a => a.sourceUrl).filter(Boolean));
 
-  const rssItems = await fetchLatestRssItems();
-  console.log(`Fetched ${rssItems.length} latest NHK RSS items.`);
+  const latestItems = await fetchLatestRssItems();
+  const backfillItems = await fetchBackfillItemsForMissingDates(existingArticles);
+  const combinedQueue = [...latestItems, ...backfillItems];
+  console.log(`Queued ${latestItems.length} latest + ${backfillItems.length} backfill RSS items.`);
 
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   const newLessons = [];
-  for (const item of rssItems) {
+  for (const item of combinedQueue) {
     if (existingUrls.has(item.link)) {
       console.log(`Skipping already processed: ${item.title}`);
       continue;
@@ -206,6 +282,8 @@ async function main() {
         const lesson = await generateLessonFromNews(item);
         if (!existingIds.has(lesson.id)) {
           newLessons.push(lesson);
+          existingIds.add(lesson.id);
+          existingUrls.add(item.link);
         }
         await sleep(4500);
         break;
@@ -223,7 +301,7 @@ async function main() {
 
   const merged = [...newLessons, ...existingArticles]
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
-    .slice(0, 40);
+    .slice(0, 80);
 
   const output = {
     updatedAt: new Date().toISOString(),

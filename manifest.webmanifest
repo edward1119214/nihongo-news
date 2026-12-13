@@ -1,0 +1,26 @@
+{
+  "name": "日本每日新聞閱讀",
+  "short_name": "日語新聞",
+  "description": "JLPT N5–N1 分級日本新聞閱讀、漢字假名標註、日語韻律朗讀、單字文法本與每日 3 篇進度追蹤",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#17101E",
+  "theme_color": "#EC4899",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

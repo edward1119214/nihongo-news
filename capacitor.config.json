@@ -1,0 +1,10 @@
+{
+  "appId": "io.github.edward1119214.nihongonews",
+  "appName": "日本每日新聞閱讀",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://edward1119214.github.io/nihongo-news/",
+    "cleartext": false
+  }
+}
