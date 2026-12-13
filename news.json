@@ -1,6 +1,601 @@
 {
-  "updatedAt": "2026-12-13T13:16:31.464Z",
+  "updatedAt": "2026-12-13T19:07:05.626Z",
   "articles": [
+    {
+      "id": "nhk-20261213-pGMz9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XTkdRNVFacGJ2TXZmdUUzSWlNeXVxYzZXVVpWZ3dmWmw2enh1QmZpT25UbVIwMTBUSkFTbEZoRHlVUnl4bHZqeXpKTEFZLWljYkZaN215b2lPejY5WjF3?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-13",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>漫才師<rt>まんざいし</rt></ruby>の<ruby>宮川<rt>みやがわ</rt></ruby><ruby>花子<rt>はなこ</rt></ruby>さんの<ruby>通夜<rt>つや</rt></ruby>が<ruby>営<営>いとなま</営></ruby>れ、<ruby>夫<rt>おっと</rt></ruby>の<ruby>大助<rt>だいすけ</rt></ruby>さんが<ruby>悲<rt>かな</rt></ruby>しみを<ruby>語<rt>かた</rt></ruby>った",
+      "titleZh": "知名漫才師宮川花子舉行守靈夜，丈夫大助訴說不捨與悲傷",
+      "summaryZh": "日本知名漫才師宮川花子離世，各界好友與演藝人員紛紛出席守靈夜致哀。丈夫宮川大助在受訪時流露出對妻子深深的思念與不捨，回憶起她生前的點滴。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>夫婦<rt>ふうふ</rt></ruby><ruby>漫才師<rt>まんざいし</rt></ruby>、<ruby>宮川<rt>みやがわ</rt></ruby><ruby>花子<rt>はなこ</rt></ruby>さんの<ruby>通夜<rt>つや</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われました。",
+          "zh": "日本知名的夫妻漫才師宮川花子的守靈夜舉行了。"
+        },
+        {
+          "jp": "<ruby>会場<rt>かいじょう</rt></ruby>には、<ruby>多<rt>おお</rt></ruby>くの<ruby>芸人<rt>げいにん</rt></ruby>や<ruby>関係者<rt>かんけいしゃ</rt></ruby>が<ruby>参列<rt>さんれつ</rt></ruby>し、<ruby>早<rt>はや</rt></ruby>すぎる<ruby>死<rt>し</rt></ruby>を<ruby>惜<rt>お</rt></ruby>しみました。",
+          "zh": "會場上有許多藝人與相關人士出席，對她的驟然離世感到惋惜。"
+        },
+        {
+          "jp": "<ruby>夫<rt>おっと</rt></ruby>の<ruby>大助<rt>だいすけ</rt></ruby>さんは、「<ruby>本当<rt>ほんとう</rt></ruby>にいとおしい<ruby>存在<rt>そんざい</rt></ruby>だった」と<ruby>語<rt>かた</rt></ruby>り、<ruby>妻<rt>つま</rt></ruby>への<ruby>深<rt>ふか</rt></ruby>い<ruby>愛情<rt>あいじょう</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>しました。",
+          "zh": "丈夫大助表示「真的是非常珍愛的存在」，表達了對妻子深深的愛意。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "通夜",
+          "reading": "つや",
+          "pos": "名詞",
+          "meaning": "守靈夜"
+        },
+        {
+          "word": "漫才師",
+          "reading": "まんざいし",
+          "pos": "名詞",
+          "meaning": "漫才師（日本傳統搞笑藝人）"
+        },
+        {
+          "word": "参列",
+          "reading": "さんれつ",
+          "pos": "名詞 / 動詞",
+          "meaning": "參加（典禮、葬禮等）"
+        },
+        {
+          "word": "惜しむ",
+          "reading": "おしむ",
+          "pos": "動詞",
+          "meaning": "惋惜、捨不得"
+        },
+        {
+          "word": "いとおしい",
+          "reading": "いとおしい",
+          "pos": "形容詞",
+          "meaning": "可愛的、令人憐愛的、珍貴的"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~が行われる (~が おこなわれる)",
+          "connection": "名詞（活動、典禮等）+ が行われる",
+          "meaning": "舉辦、舉行",
+          "explanation": "用於表示某個活動、典禮或會議正在或已經被舉辦。",
+          "example": "明日、ここでコンサートが行われます。"
+        },
+        {
+          "pattern": "~を惜しむ (~を おしむ)",
+          "connection": "名詞 + を惜しむ",
+          "meaning": "惋惜、依依不捨",
+          "explanation": "表示對於人、物的離去或時間的流逝感到捨不得或惋惜。",
+          "example": "名残を惜しみながら、パーティーはお開きになった。"
+        },
+        {
+          "pattern": "~て表す (~て あらわす)",
+          "connection": "動詞te形 + 表す",
+          "meaning": "透過...來表達",
+          "explanation": "表示用某種行動或言語來將內心的情感或意思表現出來。",
+          "example": "感謝の気持ちを込めて手紙を書くことで、気持ちを表します。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章中提到誰的通夜（守靈夜）被舉行了？",
+          "options": [
+            "宮川大助",
+            "宮川花子",
+            "桂文枝",
+            "ぼんちおさむ"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章標題與內文，舉行通夜的是知名漫才師「宮川花子」さん。"
+        },
+        {
+          "question": "丈夫宮川大助對妻子表達了什麼樣的情感？",
+          "options": [
+            "感到非常生氣",
+            "覺得鬆了一口氣",
+            "覺得非常珍愛與不捨（いとおしい）",
+            "希望她趕快回來工作"
+          ],
+          "correctIndex": 2,
+          "explanation": "內文與標題中提到大助さん說「いとおしい」（珍愛、憐愛），表達了對妻子深深的思念與不捨。"
+        },
+        {
+          "question": "下列哪一個選項的詞彙意思是「守靈夜」？",
+          "options": [
+            "参列",
+            "漫才師",
+            "通夜",
+            "存在"
+          ],
+          "correctIndex": 2,
+          "explanation": "「通夜（つや）」在日文中即是指人過世後的「守靈夜」。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261213-FaUj9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHlkX3g5anM3bjNCMV9OLWlUejIyX0VSQm1fcnVwM3htQWFJbkIwMy0zVEtlNkppbmZua0hQRVMwVXUyaURzUzBzUmMtcEZyNEhmSjl6V0kyUXU3OWN5Nzg5dTFPTmhwQ0o2ejMxSXJtN3FKbHo5U2NENEhmbEpmTzY5SGLSAYoBQVVfeXFMT3JPZFQxMEtybzRlVVF5MFIyYU9FMjRRaFR6NTdXcFF6YzVIbUItNHZiX2Y1UjYzRnJlQmhnVVNIcVU1Mm1kSHNIVGJrZC1rYmo3N20wY01uV1dlLVNXZXZmQnpEdFBsMXgxOTltcGxxdWgxVllHREx6TEg3Rk1HSU5iblNocC0wV1ZR?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-13",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>女子<rt>じょし</rt></ruby><ruby>跳躍<rt>ちょうやく</rt></ruby>W杯：<ruby>伊藤<rt>いとう</rt></ruby><ruby>有希<rt>ゆき</rt></ruby>が<ruby>2<rt>に</rt></ruby><ruby>位<rt>い</rt></ruby>で<ruby>表彰台<rt>ひょうしょうだい</rt></ruby>へ、<ruby>今季<rt>こんき</rt></ruby><ruby>限<rt>かぎ</rt></ruby>りでの<ruby>引退<rt>いんたい</rt></ruby><ruby>表明<rt>ひょうめい</rt></ruby>もチームを<ruby>牽引<rt>けんいん</rt></ruby>",
+      "titleZh": "女子跳台滑雪世界盃：伊藤有希奪下第二名登上頒獎台，雖已表明本季結束後引退仍帶領團隊",
+      "summaryZh": "在最新一場女子跳台滑雪世界盃個人賽中，日本選手伊藤有希在第二跳急起直追，最終獲得第二名，連續兩天站上頒獎台。雖然她已宣佈本季為選手生涯最後一年，但依然展現強大實力，帶領著日本代表隊向前邁進。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>女子<rt>じょし</rt></ruby><ruby>跳躍<rt>ちょうやく</rt></ruby>のワールドカップ（W<ruby>杯<rt>はい</rt></ruby>）<ruby>個人<rt>こじん</rt></ruby><ruby>第<rt>だい</rt></ruby>8<ruby>戦<rt>せん</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われ、<ruby>日本<rt>にほん</rt></ruby>の<ruby>伊藤<rt>いとう</rt></ruby><ruby>有希<rt>ゆき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が2<ruby>位<rt>い</rt></ruby>になった。",
+          "zh": "女子跳台滑雪世界盃個人賽第8站舉行，日本選手伊藤有希獲得第二名。"
+        },
+        {
+          "jp": "<ruby>伊藤<rt>いとう</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は2<ruby>回目<rt>かいめ</rt></ruby>の<ruby>跳躍<rt>ちょうやく</rt></ruby>で125.5メートルの<ruby>好記録<rt>こうきろく</rt></ruby>を<ruby>出<rt>だ</rt></ruby>し、5<ruby>位<rt>い</rt></ruby>から2<ruby>位<rt>い</rt></ruby>へと<ruby>順位<rt>じゅんい</rt></ruby>を<ruby>浮上<rt>ふじょう</rt></ruby>させた。これで2<ruby>日<rt>にち</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>の<ruby>表彰台<rt>ひょうしょうだい</rt></ruby>となった。",
+          "zh": "伊藤選手在第二跳創下125.5公尺的好成績，從第五名竄升至第二名。這是她連續兩天站上頒獎台。"
+        },
+        {
+          "jp": "<ruby>今季<rt>こんき</rt></ruby><ruby>限<rt>かぎ</rt></ruby>りでの<ruby>引退<rt>いんたい</rt></ruby>を<ruby>表明<rt>ひょうめい</rt></ruby>しているものの、ベテランとしてチームをしっかり<ruby>牽引<rt>けんいん</rt></ruby>している。なお、<ruby>丸山<rt>まるやま</rt></ruby><ruby>希<rt>のぞみ</rt></ruby>は4<ruby>位<rt>い</rt></ruby>、<ruby>髙梨<rt>たかなし</rt></ruby><ruby>沙羅<rt>さら</rt></ruby>は22<ruby>位<rt>い</rt></ruby>だった。",
+          "zh": "儘管她已表明本季結束後將引退，但身為資深選手仍穩健地帶領著團隊。另外，丸山希獲得第四名，高梨沙羅獲得第二十二名。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "跳躍",
+          "reading": "ちょうやく",
+          "pos": "名詞",
+          "meaning": "跳躍、滑雪跳躍"
+        },
+        {
+          "word": "表彰台",
+          "reading": "ひょうしょうだい",
+          "pos": "名詞",
+          "meaning": "頒獎台"
+        },
+        {
+          "word": "引退",
+          "reading": "いんたい",
+          "pos": "名詞/動詞",
+          "meaning": "引退、退休"
+        },
+        {
+          "word": "牽引",
+          "reading": "けんいん",
+          "pos": "名詞/動詞",
+          "meaning": "牽引、帶領、領導"
+        },
+        {
+          "word": "浮上",
+          "reading": "ふじょう",
+          "pos": "名詞/動詞",
+          "meaning": "浮上、上升（名次等）"
+        },
+        {
+          "word": "連続",
+          "reading": "れんぞく",
+          "pos": "名詞",
+          "meaning": "連續"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜限り (〜かぎり)",
+          "connection": "動詞辭書形/た形、名詞+の + 限り",
+          "meaning": "在～的期間內 / 僅限於～",
+          "explanation": "表示範圍的極限或限定條件。本新聞中「今季限り」表示「僅限於本季（本季結束為止）」。",
+          "example": "今年限りでこのお店は閉まります。"
+        },
+        {
+          "pattern": "〜ものの",
+          "connection": "動詞/形容詞普通形 + ものの",
+          "meaning": "雖然～但是～",
+          "explanation": "用於逆接，表示「雖然前項是事實，但後項卻出現了與預期相反或不太理想的情況」。",
+          "example": "練習したものの、試合には勝てなかった。"
+        },
+        {
+          "pattern": "〜へと",
+          "connection": "名詞 + へと",
+          "meaning": "朝向～、往～（方向轉變）",
+          "explanation": "「へ」表示方向，「と」表示變化的結果，合起來強調朝某個狀態或方向劇烈轉變。",
+          "example": "状況は好転へと向かっている。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "伊藤有希選手在此次比賽中獲得了第幾名？",
+          "options": [
+            "1位",
+            "2位",
+            "4位",
+            "22位"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「伊藤有希選手が2位になった」，伊藤選手獲得第二名。"
+        },
+        {
+          "question": "關於伊藤選手的現狀，下列何者正確？",
+          "options": [
+            "她已經決定永遠不引退",
+            "她已表明本季結束後將引退",
+            "她今年剛轉為職業選手",
+            "她本季一場比賽都沒有參加"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文中提到「今季限りでの引退を表明している」，即她已表明本季結束後引退。"
+        },
+        {
+          "question": "伊藤選手在第幾跳時名次上升？",
+          "options": [
+            "1回目",
+            "2回目",
+            "3回目",
+            "預選"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文指出「2回目の跳躍で...5位から2位へと順位を浮上させた」，是在第二跳時名次上升。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261213-RGVT9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VU3JYUUU4Ui12VjJmajJwLUh2R0FmTHM4UDJqTmZJd19fdGVqM1FwVE9aY3hwQkdMdDc5WVBHSEJMbVZRN25BeHZYZ014S1NfM3dMSkRYLVpJVkV1U2tQbU5KOS1JWl81OXN4Z0VJcFdOdFU?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-13",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>男子</ruby><rt>だんし</rt>・<ruby>女子</ruby><rt>じょし</rt>・シニアの<ruby> golf</ruby><rt>ゴルフ</rt>の<ruby>団体戦</ruby><rt>だんたいせん</rt>で<ruby>PGA</ruby>チームが<ruby>優勝</ruby><rt>ゆうしょう</rt>",
+      "titleZh": "男子、女子、資深選手的高爾夫團體賽中，PGA團隊獲得優勝",
+      "summaryZh": "在日立3ツアーズ選手権高爾夫團體對抗賽中，PGA（資深選手）團隊憑藉強大實力，相隔8年再度奪下冠軍；女子選手團隊挑戰4連霸失利，男子選手則獲得第3名。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>日本</ruby><rt>にほん</rt>の<ruby>ゴルフ</ruby><ruby>界</ruby><rt>かい</rt>を<ruby>代表</ruby><rt>だいひょう</rt>する<ruby>男子</ruby><rt>だんし</rt>、<ruby>女子</ruby><rt>じょし</rt>、シニアの<ruby>3</ruby><rt>さん</rt><ruby>団体</ruby><rt>だんたい</rt>が<ruby>戦</ruby><rt>たたか</rt>う<ruby>大会</ruby><rt>たいかい</rt>が<ruby>行</ruby><rt>おこな</rt>われました。",
+          "zh": "代表日本高爾夫球界的男子、女子以及資深選手三個團體所展開的賽事熱烈舉行。"
+        },
+        {
+          "jp": "<ruby>今年</ruby><rt>ことし</rt>の<ruby>大会</ruby><rt>たいかい</rt>では、シニアチームが<ruby>8</ruby><rt>はち</rt><ruby>年</ruby><rt>ねん</rt><rt></rt><ruby>ぶり</ruby>に<ruby>優勝</ruby><rt>ゆうしょう</rt>を<ruby>飾</ruby><rt>かざ</rt>り、<ruby>強</ruby><rt>つよ</rt>さを見せつけました。",
+          "zh": "在今年的比賽中，資深選手團隊相隔8年再度奪冠，展現了強大的實力。"
+        },
+        {
+          "jp": "<ruby>一方</ruby><rt>いっぽう</rt>、<ruby>連覇</ruby><rt>れんぱ</rt>を<ruby>目指</ruby><rt>めざ</rt>していた<ruby>女子</ruby><rt>じょし</rt>チームは<ruby>届</ruby><rt>とど</rt>かず、<ruby>男子</ruby><rt>だんし</rt>チームは<ruby>3</ruby><rt>さん</rt><ruby>位</ruby><rt>い</rt>という<ruby>結果</ruby><rt>けっか</rt>になりました。",
+          "zh": "另一方面，力求連霸的女子團隊未能如願，而男子團隊則獲得了第3名的成績。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "団体戦",
+          "reading": "だんたいせん",
+          "pos": "名詞",
+          "meaning": "團體賽"
+        },
+        {
+          "word": "優勝",
+          "reading": "ゆうしょう",
+          "pos": "名詞 / 動詞",
+          "meaning": "優勝、冠軍"
+        },
+        {
+          "word": "目指す",
+          "reading": "めざす",
+          "pos": "動詞",
+          "meaning": "目標是、放眼於"
+        },
+        {
+          "word": "結果",
+          "reading": "けっか",
+          "pos": "名詞",
+          "meaning": "結果"
+        },
+        {
+          "word": "代表",
+          "reading": "だいひょう",
+          "pos": "名詞 / 動詞",
+          "meaning": "代表"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ぶり",
+          "connection": "名詞 + ぶり",
+          "meaning": "隔了……之後、時隔……",
+          "explanation": "表示相隔一段時間後再度進行相同的動作或發生相同的情況。",
+          "example": "8年ぶりに優勝しました。"
+        },
+        {
+          "pattern": "〜を目指す",
+          "connection": "名詞 + を目指す",
+          "meaning": "以……為目標",
+          "explanation": "表示心中懷抱某個目標並朝那個方向前進。",
+          "example": "連覇を目指して頑張ります。"
+        },
+        {
+          "pattern": "〜という",
+          "connection": "普通形 + という",
+          "meaning": "……的（用於說明內容或名義）",
+          "explanation": "用來連接名詞，說明前面具體內容或狀態。",
+          "example": "3位という結果になりました。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "今回のゴルフの大会で優勝したのはどのチームですか。",
+          "options": [
+            "男子チーム",
+            "女子チーム",
+            "シニアチーム",
+            "すべてのチーム"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文「シニアチームが8年ぶりに優勝を飾り」，可知是資深選手（シニア）團隊獲得優勝。"
+        },
+        {
+          "question": "シニアチームの優勝は何年ぶりですか。",
+          "options": [
+            "3年ぶり",
+            "4年ぶり",
+            "8年ぶり",
+            "94年ぶり"
+          ],
+          "correctIndex": 2,
+          "explanation": "內文明確提到「シニアチームが8年ぶりに優勝を飾り」，因此是相隔8年。"
+        },
+        {
+          "question": "女子チームについての説明で正しいものはどれですか。",
+          "options": [
+            "優勝した",
+            "4連覇を果たした",
+            "連覇を目指したが届かなかった",
+            "男子チームと一緒だった"
+          ],
+          "correctIndex": 2,
+          "explanation": "內文提到「連覇を目指していた女子チームは届かず」，表示女子團隊目標是連霸但未能達成。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261213-M2M_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EOS1QaklvMFhuRTVZbUREVGR3WHZxcjliWUVmMnlOWlRQSVJKcG80WWl3Y2RONllfci1WYUJ1SVR2YklLWmo0TnR5LXlnaWZpS3UzY2xIa0NOUGdGTmEyaUJ4OFlxWHFEZlVla2FvcDBpNm9YTXBQclRORVZaN3c?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-13",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>東京<rt>とうきょう</rt></ruby>コミコン2026<ruby>閉幕<rt>へいまく</rt></ruby>でハプニング！マーク・ラファロがケーキを<ruby>落<rt>お</rt></ruby>とす",
+      "titleZh": "東京漫畫展 2026 閉幕典禮發生插曲！马克·鲁法洛不小心摔落蛋糕",
+      "summaryZh": "本文報導了在千葉舉辦的「東京漫畫展 2026」盛大閉幕。活動中不僅有好萊塢巨星馬克·魯法洛慶生時發生的有趣插曲，尼可拉斯·凱吉還演唱了原創的日本美食歌曲，淺野忠信也與偶像熱情擁抱，現場氣氛非常熱烈，充滿對日本的喜愛。",
+      "paragraphs": [
+        {
+          "jp": "13<ruby>日<rt>にち</rt></ruby>、<ruby>千葉県<rt>ちばけん</rt></ruby>で<ruby>開催<rt>かいさい</rt></ruby>された「<ruby>東京<rt>とうきょう</rt></ruby>コミコン2026」が<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>閉幕<rt>へいまく</rt></ruby>しました。<ruby>会場<rt>かいじょう</rt></ruby>には<ruby>多<rt>おお</rt></ruby>くのファンが<ruby>集<rt>あつ</rt></ruby>まり、<ruby>大盛況<rt>だいせいきょう</rt></ruby>となりました。",
+          "zh": "13日，在千葉縣舉辦的「東京漫畫展 2026」順利閉幕。會場聚集了許多粉絲，場面非常盛大熱鬧。"
+        },
+        {
+          "jp": "<ruby>閉幕<rt>へいまく</rt></ruby>セレモニーでは、<ruby>俳優<rt>はいゆう</rt></ruby>のマーク・ラファロさんの<ruby>誕生日<rt>たんじょうび</rt></ruby>を<ruby>祝<rt>いわ</rt></ruby>うケーキが登場しましたが、<ruby>思<rt>おも</rt></ruby>わずケーキを盛大にこぼしてしまうハプニングがあり、<ruby>会場<rt>かいじょう</rt></ruby>を<ruby>笑<rt>わら</rt></ruby>わせました。",
+          "zh": "在閉幕典禮上，出現了慶祝演員馬克·魯法洛生日的蛋糕，但他不小心把蛋糕弄得亂七八糟，引發了現場的一陣笑聲。"
+        },
+        {
+          "jp": "また、ニコラス・ケイジさんがオリジナルの日本語の歌を披露したり、浅野忠信さんが憧れの俳優と熱いハグを交わしたりするなど、日米のスターたちの交流がファンの心を熱くさせました。",
+          "zh": "此外，尼可拉斯·凱吉發表了原創的日文歌曲，淺野忠信也與憧憬的演員熱情擁抱，日美巨星們的交流讓粉絲們的心情十分激動。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "閉幕",
+          "reading": "へいまく",
+          "pos": "名詞・サ変動詞",
+          "meaning": "閉幕、結束"
+        },
+        {
+          "word": "会場",
+          "reading": "かいじょう",
+          "pos": "名詞",
+          "meaning": "會場"
+        },
+        {
+          "word": "祝う",
+          "reading": "いわう",
+          "pos": "動詞",
+          "meaning": "慶祝"
+        },
+        {
+          "word": "登場",
+          "reading": "とうじょう",
+          "pos": "名詞・サ変動詞",
+          "meaning": "登場、出現"
+        },
+        {
+          "word": "交流",
+          "reading": "こうりゅう",
+          "pos": "名詞・サ変動詞",
+          "meaning": "交流"
+        },
+        {
+          "word": "憧れ",
+          "reading": "あこがれ",
+          "pos": "名詞",
+          "meaning": "嚮往、憧憬"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~を祝う",
+          "connection": "名詞 + を + 祝う",
+          "meaning": "慶祝...",
+          "explanation": "用於表達對某人或某個節慶、生日等事件的祝福。",
+          "example": "友だちの誕生日を祝う。"
+        },
+        {
+          "pattern": "~てしまう",
+          "connection": "動詞て形 + しまう",
+          "meaning": "不小心...、徹底...",
+          "explanation": "表示動作的完成，或帶有遺憾、惋惜、非本意的情緒。",
+          "example": "大切な書類を忘れてしまった。"
+        },
+        {
+          "pattern": "~たり ~たりする",
+          "connection": "動詞た形 + り、動詞た形 + りする",
+          "meaning": "又...又...、時而...時而...",
+          "explanation": "列舉多個動作中的一部分，暗示動作交替進行或不只這些動作。",
+          "example": "日曜日には本を読んだり、映画を見たりします。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "東京コミコン2026の閉幕セレモニーで、マーク・ラファロさんに何が起きましたか？",
+          "options": [
+            "誕生日ケーキを盛大にこぼしてしまった",
+            "日本語の歌を披露した",
+            "浅野忠信とハグをした",
+            "おでんの歌を歌った"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據文章第二段所述，閉幕典禮上馬克·ラファロ的慶生蛋糕發生了不小心把它弄倒/こぼす（灑落、弄翻）的插曲。"
+        },
+        {
+          "question": "文章中提到ニコラス・ケイジは何をしましたか？",
+          "options": [
+            "ケーキを落とした",
+            "オリジナルの日本語の歌を披露した",
+            "映画の監督をした",
+            "日本語のテストを受けた"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據第三段所述，尼可拉斯·凱吉（ニコラス・ケイジ）發表（披露）了原創的日文歌曲。"
+        },
+        {
+          "question": "本文的主要活動「東京コミコン2026」是在哪裡舉行的？",
+          "options": [
+            "東京都内",
+            "千葉県",
+            "大阪府",
+            "京都府"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據第一段第一句「13日、千葉県で開催された...」可知，活動是在千葉縣舉辦的。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261213-TkY_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qUVQwU2ZIUHFYbnoxbEJNWThjY0dKZjE1X2FUaUwzTFdqVnBlRlUtQVhKTTVoVVYwaThmSm82OEdpZDl4QVJWWk9lU3FSUklJOWpqNU9NSV9aUXdTVmtlRFRzZ2Vqb250MVNF?oc=5",
+      "level": "N4",
+      "levelLabel": "JLPT N4・初中級",
+      "category": "生活",
+      "date": "2026-12-13",
+      "readTime": "約 3 分鐘",
+      "titleJp": "14<ruby>日<rt>にち</rt></ruby>は<ruby>九州<rt>きゅうしゅう</rt></ruby>から<ruby>関東<rt>かんとう</rt></ruby>で<ruby>雨<rt>あめ</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>は<ruby>真冬<rt>まふゆ</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さに",
+      "titleZh": "14日九州至關東地區有雨，東京將迎來嚴冬般的寒冷",
+      "summaryZh": "氣象預報指出，14日（週一）日本從九州到關東地區將會下雨，東京都心的氣溫預計只有9度，十分寒冷。東北地區平地也可能下雪，部分地區需注意大雨、暴風及土石災害。",
+      "paragraphs": [
+        {
+          "jp": "14<ruby>日<rt>にち</rt></ruby>は<ruby>九州<rt>きゅうしゅう</rt></ruby>から<ruby>関東<rt>かんとう</rt></ruby>にかけて<ruby>広<rt>ひろ</rt></ruby>く<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るでしょう。<ruby>低気圧<rt>ていきあつ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で<ruby>天気<rt>てんき</rt></ruby>が<ruby>荒<rt>あ</rt></ruby>れ、<ruby>警報級<rt>けいほうきゅう</rt></ruby>の<ruby>大雨<rt>おおあめ</rt></ruby>や<ruby>暴風<rt>ぼうふう</rt></ruby>になる<ruby>所<rt>ところ</rt></ruby>もありそうです。",
+          "jpHtml": "14<ruby>日<rt>にち</rt></ruby>は<ruby>九州<rt>きゅうしゅう</rt></ruby>から<ruby>関東<rt>かんとう</rt></ruby>にかけて<ruby>広<rt>ひろ</rt></ruby>く<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るでしょう。<ruby>低気圧<rt>ていきあつ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で<ruby>天気<rt>てんき</rt></ruby>が<ruby>荒<rt>あ</rt></ruby>れ、<ruby>警報級<rt>けいほうきゅう</rt></ruby>の<ruby>大雨<rt>おおあめ</rt></ruby>や<ruby>暴風<rt>ぼうふう</rt></ruby>になる<ruby>所<rt>ところ</rt></ruby>もありそうです。",
+          "zh": "14日從九州到關東地區將廣泛降雨。受低氣壓影響，天氣將變得惡劣，部分地區可能會出現警戒級別的大雨或暴風。"
+        },
+        {
+          "jp": "<ruby>東京都心<rt>とうきょうとしん</rt></ruby>の<ruby>最高気温<rt>さいこうきおん</rt></ruby>は9<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>で、<ruby>真冬<rt>まふゆ</rt></ruby>のような<ruby>寒<rt>さむ</rt></ruby>さになります。<ruby>朝<rt>あさ</rt></ruby>の<ruby>通勤<rt>つうきん</rt></ruby>や<ruby>通学<rt>つうがく</rt></ruby>は<ruby>時間<rt>じかん</rt></ruby>に<ruby>余裕<rt>よゆう</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>出<rt>で</rt></ruby>かけましょう。",
+          "jpHtml": "<ruby>東京都心<rt>とうきょうとしん</rt></ruby>の<ruby>最高気温<rt>さいこうきおん</rt></ruby>は9<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>で、<ruby>真冬<rt>まふゆ</rt></ruby>のような<ruby>寒<rt>さむ</rt></ruby>さになります。<ruby>朝<rt>あさ</rt></ruby>の<ruby>通勤<rt>つうきん</rt></ruby>や<ruby>通学<rt>つうがく</rt></ruby>は<ruby>時間<rt>じかん</rt></ruby>に<ruby>余裕<rt>よゆう</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>出<rt>で</rt></ruby>かけましょう。",
+          "zh": "東京都心的最高氣溫預計為9度，將變得像嚴冬一樣寒冷。早晨通勤和通學時，請預留充足的時間出門。"
+        },
+        {
+          "jp": "<ruby>東北地方<rt>とうほくちほう</rt></ruby>では、<ruby>平地<rt>へいち</rt></ruby>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>があるでしょう。<ruby>土砂災害<rt>どしゃさいがい</rt></ruby>や<ruby>低地<rt>ていち</rt></ruby>の<ruby>浸水<rt>しんすい</rt></ruby>にも<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
+          "jpHtml": "<ruby>東北地方<rt>とうほくちほう</rt></ruby>では、<ruby>平地<rt>へいち</rt></ruby>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>があるでしょう。<ruby>土砂災害<rt>どしゃさいがい</rt></ruby>や<ruby>低地<rt>ていち</rt></ruby>の<ruby>浸水<rt>しんすい</rt></ruby>にも<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
+          "zh": "在東北地區，平地也可能會下雪。請務必注意土石災害以及低窪地區的積水。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "真冬",
+          "reading": "まふゆ",
+          "pos": "名詞",
+          "meaning": "嚴冬、隆冬"
+        },
+        {
+          "word": "低気圧",
+          "reading": "ていきあつ",
+          "pos": "名詞",
+          "meaning": "低氣壓"
+        },
+        {
+          "word": "暴風",
+          "reading": "ぼうふう",
+          "pos": "名詞",
+          "meaning": "暴風"
+        },
+        {
+          "word": "余裕",
+          "reading": "よゆう",
+          "pos": "名詞",
+          "meaning": "寬裕、充裕"
+        },
+        {
+          "word": "浸水",
+          "reading": "しんすい",
+          "pos": "名詞・動詞",
+          "meaning": "浸水、淹水"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "～にかけて",
+          "connection": "名詞 ＋ にかけて",
+          "meaning": "從……到……（表示時間或空間的持續範圍）",
+          "explanation": "用於連接某個範圍的起點與終點。",
+          "example": "14日は九州から関東にかけて雨が降るでしょう。"
+        },
+        {
+          "pattern": "～のような",
+          "connection": "名詞 ＋ のような ＋ 名詞",
+          "meaning": "像……一樣的",
+          "explanation": "用於比喻，表示具有某種特徵或性質。",
+          "example": "東京は真冬のような寒さになります。"
+        },
+        {
+          "pattern": "～ておく / ～ておきます",
+          "connection": "動詞「て形」 ＋ おく",
+          "meaning": "事先做好某事",
+          "explanation": "表示為了某個目的預先做好準備工作（口語常簡縮為 とく）。",
+          "example": "時間にもっと余裕を持っておきましょう。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "14日、東京都心の最高気温は何度くらいになると予想されていますか？",
+          "options": [
+            "9度",
+            "14度",
+            "19度",
+            "24度"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章中提到「東京都心の最高気温は9度の予想で、真冬のような寒さになります」，因此正確答案是9度。"
+        },
+        {
+          "question": "14日の天気について、正しいものはどれですか？",
+          "options": [
+            "九州から関東まで広く晴れる",
+            "東北地方では平地でも雪が降る所がある",
+            "全国的にとても暖かい一日になる",
+            "風はまったく吹かない"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第三段明確指出「東北地方では、平地でも雪が降る所があるでしょう」，因此選項2正確。"
+        },
+        {
+          "question": "氣象預報建議通勤和通學的人應該怎麼做？",
+          "options": [
+            "提早出門，預留時間",
+            "不要出門待在家裡",
+            "改搭乘飛機通勤",
+            "不需要帶雨傘"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章第二段提到「朝の通勤や通学は時間に余裕を持って出かけましょう」，意指通勤通學時要在時間上保持寬裕（提早出門）。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261213-elE_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JVWQ4MmduMWRXU25IZDdqS2RsTUhnVVN5MWpTcVluYVdIUHNTM1RRRWZzSFdIelhUREdZU1pXVGtFaXlnTkJoYnVSQmZQckNUQTE2OWxZOVkzeHFRdW5DeUlyQzUxQXhhcTByUUlja2Q0NHJ1bThrZTd3YzBYSzQ?oc=5",
@@ -4211,610 +4806,6 @@
           ],
           "correctIndex": 2,
           "explanation": "根據內文「お姫さまになったような気分になれると絶賛の声が集まっています」，網友讚賞他的細心讓人有如變成公主般開心。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261212-ZaUz9vYz01",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aVWZNa3lfQ21GRWlwU0pQb2I2ZTRsNWRtUE9sRFlUd3FiMlgwWHJ2ZlVGZ3hvclFWTnkybXM5TURGNVpaNHdqTjVaeFlrQzBTZ1NYZVdkZEtIOVh1dVdmbm1lTjk4YVZS?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "國際",
-      "date": "2026-12-12",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>北朝鮮<rt>きたちょうせん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>を「<ruby>重要<rt>じゅうよう</rt></ruby><ruby>標的<rt>ひょうてき</rt></ruby>」に<ruby>決定<rt>けってい</rt></ruby>",
-      "titleZh": "北朝鮮決定將日本列為「重要標的」",
-      "summaryZh": "北朝鮮反對日本在北海道部署長射程飛彈，並在12的重要會議中宣布，已將日本指定為攻擊目標，引發國際社會關注。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>北朝鮮<rt>きたちょうせん</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>北海道<rt>ほっかいどう</rt></ruby>へのミサイル<ruby>配備<rt>はいび</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>く<ruby>反発<rt>はんぱつ</rt></ruby>しています。",
-          "zh": "北朝鮮對於日本在北海道部署飛彈一事強烈反彈。"
-        },
-        {
-          "jp": "12<ruby>月<rt>がつ</rt></ruby>の<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>会議<rt>かいぎ</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>を「<ruby>重要<rt>じゅうよう</rt></ruby><ruby>標的<rt>ひょうてき</rt></ruby>」に<ruby>指定<rt>してい</rt></ruby>したと<ruby>表明<rt>ひょうめい</rt></ruby>しました。",
-          "zh": "其在12月的重型會議中表明，已將日本指定為「重要標的」。"
-        },
-        {
-          "jp": "<ruby>今後<rt>こんご</rt></ruby>の<ruby>動向<rt>どうこう</rt></ruby>について、<ruby>日本<rt>にほん</rt></ruby>の<ruby>政府<rt>せいふ</rt></ruby>も<ruby>警戒<rt>けいかい</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>めています。",
-          "zh": "關於今後的動向，日本政府也正加強警戒。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "重要標的",
-          "reading": "じゅうようひょうてき",
-          "pos": "名詞",
-          "meaning": "重要目標"
-        },
-        {
-          "word": "配備",
-          "reading": "はいび",
-          "pos": "名詞・動詞",
-          "meaning": "部署、配置"
-        },
-        {
-          "word": "反発",
-          "reading": "はんぱつ",
-          "pos": "名詞・動詞",
-          "meaning": "反彈、抗拒"
-        },
-        {
-          "word": "指定",
-          "reading": "してい",
-          "pos": "名詞・動詞",
-          "meaning": "指定"
-        },
-        {
-          "word": "表明",
-          "reading": "ひょうめい",
-          "pos": "名詞・動詞",
-          "meaning": "表明、聲明"
-        },
-        {
-          "word": "警戒",
-          "reading": "けいかい",
-          "pos": "名詞・動詞",
-          "meaning": "警戒"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜に<ruby>対<rt>たい</rt></ruby>して / 〜に対する",
-          "connection": "名詞 ＋ に対して",
-          "meaning": "對於……、針對……",
-          "explanation": "表示動作或態度的對象。",
-          "example": "ミサイル配備に対して、強く反発しています。"
-        },
-        {
-          "pattern": "〜として",
-          "connection": "名詞 ＋ として",
-          "meaning": "作為……",
-          "explanation": "表示人的身分、資格或事物的立場、資格。",
-          "example": "日本を重要標的として指定しました。"
-        },
-        {
-          "pattern": "〜て（理由・原因）",
-          "connection": "動詞連用形（て形）",
-          "meaning": "因為……而……",
-          "explanation": "表示前項為後項的原因或理由。",
-          "example": "北海道へのミサイル配備に反発し、警告を出した。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "北朝鮮が日本を「重要標的」に指定した理由は何ですか？",
-          "options": [
-            "日本が経済制裁を行ったから",
-            "日本が北海道へミサイルを配備することに反発したから",
-            "日本が外国の会議で北朝鮮を批判したから",
-            "日本が新しい法律を作ったから"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章內容，北朝鮮是因為反對日本在北海道部署飛彈（ミサイル配備），才將日本指定為重要標的。"
-        },
-        {
-          "question": "北朝鮮はこの決定をいつの会議で表明しましたか？",
-          "options": [
-            "10月の会議",
-            "11月の会議",
-            "12月の会議",
-            "1月の会議"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據文章「12月の重要会議で決定と表明」，是在12月的會議中表明的。"
-        },
-        {
-          "question": "文中の「反発」の意味として正しいものはどれですか？",
-          "options": [
-            "贊成、同意",
-            "反對、抗拒",
-            "合作、支援",
-            "忽視、不管"
-          ],
-          "correctIndex": 1,
-          "explanation": "「反発（はんぱつ）」在新聞脈絡中是指對某事感到不滿、反對與抗拒。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261212-VVE_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BaXlUSWZzblNtQzBSR1VFMDk2MzQ4dDZuMGxubjVmQTFsd2lJMlNTcHhVZ3Q2ejkzUHYzc2pRMFAtZlA0SHlmM0FBMUpOMkRWempJOThCQ0dJbUZZWS0wUkprMTNIUQ?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "娛樂",
-      "date": "2026-12-12",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>漫才師<rt>まんざいし</rt></ruby>の<ruby>宮川<rt>みやがわ</rt></ruby><ruby>花子<rt>はなこ</rt></ruby>さんが<ruby>亡<rt>な</rt></ruby>くなり、<ruby>芸能界<rt>げいのうかい</rt></ruby>から<ruby>悲<rt>かな</rt></ruby>しみの<ruby>声<rt>こえ</rt></ruby>",
-      "titleZh": "知名漫才師宮川花子逝世，演藝圈傳達哀悼之聲",
-      "summaryZh": "日本知名女性漫才師宮川花子不幸逝世，享壽72歲。許多演藝圈好友與同行紛紛表達哀悼，回憶她生前總是帶給周圍的人滿滿元氣，就像太陽一樣溫暖。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>女性<rt>じょせい</rt></ruby><ruby>漫才師<rt>まんざいし</rt></ruby>の<ruby>宮川<rt>みやがわ</rt></ruby><ruby>花子<rt>はなこ</rt></ruby>さんが<ruby>亡<rt>な</rt></ruby>くなりました。72<ruby>歳<rt>さい</rt></ruby>でした。",
-          "zh": "知名的女性漫才師宮川花子過世了，享壽72歲。"
-        },
-        {
-          "jp": "<ruby>桂<rt>かつら</rt></ruby><ruby>文枝<rt>ぶんし</rt></ruby>さんは「<ruby>絵<rt>え</rt></ruby>に<ruby>描<rt>えが</rt></ruby>いたようなおしどり<ruby>夫婦<rt>ふうふ</rt></ruby>だった」と<ruby>話<rt>はな</rt></ruby>し、<ruby>西川<rt>にしかわ</rt></ruby>きよしさんは「<ruby>周<rt>まわ</rt></ruby>りのみんなを<ruby>元気<rt>げんき</rt></ruby>にしてくれる<ruby>太陽<rt>たいよう</rt></ruby>のようだった」と<ruby>追悼<rt>ついとう</rt></ruby>しました。",
-          "zh": "桂文枝表示「兩人是如畫一般鶼鰈情深的夫妻」，西川きよし則追悼說「她就像是讓周圍大家都充滿元氣的太陽一樣。」"
-        },
-        {
-          "jp": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>死<rt>し</rt></ruby>を<ruby>惜<rt>お</rt></ruby>しむファンや<ruby>関係者<rt>かんけいしゃ</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いており、12<ruby>日<rt>にち</rt></ruby>からは<ruby>献花台<rt>けんかだい</rt></ruby>が<ruby>設置<rt>せっち</rt></ruby>されます。",
-          "zh": "感到不捨的粉絲與相關人士的聲音持續不斷，12日起將設置獻花台。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "漫才師",
-          "reading": "まんざいし",
-          "pos": "名詞",
-          "meaning": "漫才師、相聲演員"
-        },
-        {
-          "word": "亡くなる",
-          "reading": "なくなる",
-          "pos": "動詞",
-          "meaning": "去世、死亡"
-        },
-        {
-          "word": "夫婦",
-          "reading": "ふうふ",
-          "pos": "名詞",
-          "meaning": "夫妻"
-        },
-        {
-          "word": "太陽",
-          "reading": "たいよう",
-          "pos": "名詞",
-          "meaning": "太陽"
-        },
-        {
-          "word": "追悼",
-          "reading": "ついとう",
-          "pos": "名詞・サ行動詞",
-          "meaning": "追悼"
-        },
-        {
-          "word": "設置",
-          "reading": "せっち",
-          "pos": "名詞・サ行動詞",
-          "meaning": "設置、設立"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜のようだ",
-          "connection": "名詞 + のようだ / 動詞・形容詞連体形 + ようだ",
-          "meaning": "好像……、宛如……",
-          "explanation": "用於比喻，表示某事物與其他事物相似。",
-          "example": "彼女は太陽のようでした。"
-        },
-        {
-          "pattern": "〜てくれる",
-          "connection": "動詞て形 + くれる",
-          "meaning": "為我（們）做……",
-          "explanation": "表示某人為主語以外的人（通常包括說話者）做出某種恩惠或好意的行為。",
-          "example": "周りのみんなを元気にしてくれる。"
-        },
-        {
-          "pattern": "絵に描いたような",
-          "connection": "慣用語",
-          "meaning": "如畫一般的、標準的、典型的",
-          "explanation": "用來形容某人事物完美符合某種理想狀態或典型形象。",
-          "example": "絵に描いたようなおしどり夫婦。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "宮川花子さんは何歳で亡くなりましたか？",
-          "options": [
-            "62歳",
-            "72歳",
-            "82歳",
-            "70歳"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章內容，宮川花子さん去世時是 72 歳。"
-        },
-        {
-          "question": "西川きよしさんは宮川花子さんを何に例えましたか？",
-          "options": [
-            "月",
-            "花",
-            "太陽",
-            "星"
-          ],
-          "correctIndex": 2,
-          "explanation": "內文中西川きよしさん表示「周りのみんなを元気にしてくれる太陽のようでした」，將她比作太陽。"
-        },
-        {
-          "question": "文章中提到從幾號開始設置獻花台？",
-          "options": [
-            "10日",
-            "11日",
-            "12日",
-            "15日"
-          ],
-          "correctIndex": 2,
-          "explanation": "內文最後一句提到「12日からは献花台が設置されます」，因此是12日。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261212-MWs_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUQWdOMW1HZThvRVVVWENJQ3hJc3I0NVlnc3k4Z1R1RXV6d0ZCYjFRT3U1TFdUeVpkWWZzWlk3Vk5Nc3ZESHIyLVdmQzFmbUdWOWdoR3VxRVJBNFp3R2QxcUJJbS1aVU50M1lGcXRLWlc3TjZLMFhwclJ1dEJyM1k?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-12",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>島田<rt>しまだ</rt></ruby><ruby>麻央<rt>まお</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby><ruby>歴代<rt>れきだい</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>で<ruby>初優勝<rt>はつゆうしょう</rt></ruby>！<ruby>日本<rt>にほん</rt></ruby><ruby>女子<rt>じょし</rt></ruby>が<ruby>表彰台<rt>ひょうしょうだい</rt></ruby>を<ruby>独占<rt>どくせん</rt></ruby>",
-      "titleZh": "島田麻央選手以日本歷代最高分首次奪冠！日本女子選手包辦頒獎台",
-      "summaryZh": "在花式滑冰大獎賽總決賽中，日本選手島田麻央以破紀錄的高分奪得女子單人滑冠軍。同時，中井亞美獲得第二名，千葉百音獲得第三名，這是日本女子選手歷史上首次包辦前三名的頒獎台。",
-      "paragraphs": [
-        {
-          "jp": "フィギュアスケートのグランプリファイナル<ruby>女子<rt>じょし</rt></ruby>シングルで、<ruby>島田<rt>しまだ</rt></ruby><ruby>麻央<rt>まお</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby><ruby>歴代<rt>れきだい</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>となる２４７．４２<ruby>点<rt>てん</rt></ruby>をマークし、<ruby>初優勝<rt>はつゆうしょう</rt></ruby>を<ruby>果<rt>は</rt></ruby>たしました。",
-          "zh": "在花式滑冰大獎賽總決賽女子單人滑項目中，島田麻央選手獲得了日本歷代最高的247.42分，實現了首次奪冠。"
-        },
-        {
-          "jp": "<ruby>島田<rt>しまだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>大技<rt>おおわざ</rt></ruby>の４<ruby>回転<rt>かいてん</rt></ruby>ジャンプを<ruby>含<rt>ふく</rt></ruby>め、すべてのジャンプを<ruby>美<rt>うつく</rt></ruby>しく<ruby>着氷<rt>ちゃくひょう</rt></ruby>しました。<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>安定<rt>あんてい</rt></ruby>した<ruby>演技<rt>えんぎ</rt></ruby>が<ruby>高得点<rt>こうとくてん</rt></ruby>につながりました。",
-          "zh": "島田選手包含高難度的四周跳在內，完美落地了所有的跳躍。她穩定的表現帶來了高分。"
-        },
-        {
-          "jp": "さらに、<ruby>中井<rt>なかい</rt></ruby><ruby>亜美<rt>あみ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が２<ruby>位<rt>い</rt></ruby>、<ruby>千葉<rt>ちば</rt></ruby><ruby>百音<rt>もね</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が３<ruby>位<rt>い</rt></ruby>となり、<ruby>日本<rt>にほん</rt></ruby><ruby>女子<rt>じょし</rt></ruby><ruby>史上<rt>しじょう</rt></ruby><ruby>初<rt>はつ</rt></ruby>となる<ruby>表彰台<rt>ひょうしょうだい</rt></ruby>の<ruby>独占<rt>どくせん</rt></ruby>を<ruby>達成<rt>たっせい</rt></ruby>しました。",
-          "zh": "此外，中井亞美選手獲得第二名，千葉百音選手獲得第三名，達成了日本女子史上首次包辦頒獎台的壯舉。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "優勝",
-          "reading": "ゆうしょう",
-          "pos": "名詞 / 動詞",
-          "meaning": "冠軍、獲勝"
-        },
-        {
-          "word": "歴代",
-          "reading": "れきだい",
-          "pos": "名詞",
-          "meaning": "歷代、歷任"
-        },
-        {
-          "word": "着氷",
-          "reading": "ちゃくひょう",
-          "pos": "名詞 / 動詞",
-          "meaning": "（花式滑冰等）著冰、成功落地"
-        },
-        {
-          "word": "独占",
-          "reading": "どくせん",
-          "pos": "名詞 / 動詞",
-          "meaning": "獨佔、包辦"
-        },
-        {
-          "word": "演技",
-          "reading": "えんぎ",
-          "pos": "名詞 / 動詞",
-          "meaning": "表演、演出"
-        },
-        {
-          "word": "達成",
-          "reading": "たっせい",
-          "pos": "名詞 / 動詞",
-          "meaning": "達成"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜となる",
-          "connection": "名詞 ＋ となる",
-          "meaning": "成為……、變成……",
-          "explanation": "表示狀態的變化或結果。在此用於表達「成為日本歷代最高分」。",
-          "example": "今年の夏は記録的な暑さとなった。"
-        },
-        {
-          "pattern": "〜を含む / 〜を含め",
-          "connection": "名詞 ＋ を含め",
-          "meaning": "包含……在內",
-          "explanation": "用於列舉時，表示把某個事物算在整體範圍之內。",
-          "example": "朝食代を含めて、宿泊費は1万円です。"
-        },
-        {
-          "pattern": "〜史上初",
-          "connection": "名詞（歷史時期等） ＋ 史上初",
-          "meaning": "史上首次、歷史上第一次",
-          "explanation": "表示在某個長久的歷史當中，這是第一次發生。常與「日本女子史上初」等結合使用。",
-          "example": "これは我が国において史上初の試みである。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "島田麻央選手在這次比賽中獲得了什麼成績？",
-          "options": [
-            "日本歷代最高分並首次奪冠",
-            "打破世界紀錄但獲得第二名",
-            "因為失誤而無緣頒獎台",
-            "僅在短曲項目中取得第一名"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據內文第一段，島田麻央選手以「日本歴代最高となる２４７．４２点をマークし、初優勝を果たしました」可知，她獲得了日本歷代最高分並首次奪冠。"
-        },
-        {
-          "question": "文章中提到的日本女子選手表現如何？",
-          "options": [
-            "只有島田選手一人進入前三名",
-            "中井選手獲得冠軍，島田選手獲得第二名",
-            "日本女子選手史上首次包辦了前三名",
-            "千葉選手獲得第一名，中井選手獲得第三名"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文第三段「日本女子史上初となる表彰台の独占を達成しました」，島田選手第一、中井選手第二、千葉選手第三，包辦了頒獎台。"
-        },
-        {
-          "question": "島田選手在跳躍表現上有什麼特點？",
-          "options": [
-            "放棄了高難度的四周跳",
-            "包含四周跳在內，所有的跳躍都成功著冰",
-            "只有四周跳出現了失誤",
-            "沒有完成任何一個跳躍"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文第二段「４回転ジャンプを含め、すべてのジャンプを美しく着氷しました」，說明她包含四周跳在內的跳躍都完美落地。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261212-MXc_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FVkVjcVFPNlQzVzVycWJOQkZSTDhEbFVzUTRKYy1rVl9SUXdINEZ6QzktZmJVOXhBXzROVUpXVE1DaGkzcmY4R3BKRnhDeS1w?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "科技",
-      "date": "2026-12-12",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>若者<rt>わかもの</rt></ruby>の<ruby>生成<rt>せいせい</rt></ruby>AI<ruby>利用率<rt>りようりつ</rt></ruby>が8<ruby>割<rt>わり</rt></ruby>に、<ruby>仙台大<rt>せんだいだい</rt></ruby><ruby>調査<rt>ちょうさ</rt></ruby>",
-      "titleZh": "仙台大學調查：年輕人的生成式AI利用率達八成",
-      "summaryZh": "根據仙台大學的最新調查顯示，年輕人使用生成式AI的比例從2024年的三成大幅上升至八成，「AI已成為日常生活的一部分」。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>仙台大学<rt>せんだいだいがく</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>によると、<ruby>若者<rt>わかもの</rt></ruby>の<ruby>間<*ま</rt></ruby>で<ruby>生成<rt>せいせい</rt></ruby>AIを<ruby>利用<rt>りよう</rt></ruby>する<ruby>割合<rt>わりあい</rt></ruby>が8<ruby>割<rt>わり</rt></ruby>に<ruby>達<rt>たっ</rt></ruby>したことがわかりました。",
-          "zh": "根據仙台大學的調查，年輕人之間利用生成式AI的比例達到八成。"
-        },
-        {
-          "jp": "これは2024<ruby>年<rt>ねん</rt></ruby>の3<ruby>割<rt>わり</rt></ruby>から<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>上昇<rt>じょうしょう</rt></ruby>したもので、<ruby>急速<rt>きゅうそく</rt></ruby>にAIが<ruby>普及<rt>ふきゅう</rt></ruby>していることを<ruby>示<rt>しめ</rt></ruby>しています。",
-          "zh": "這比2024年的三成大幅上升，顯示出AI正快速普及。"
-        },
-        {
-          "jp": "<ruby>調査<rt>ちょうさ</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えた<ruby>学生<rt>がくせい</rt></ruby>からは「AIはすでに<ruby>日常<rt>にちじょう</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>だ」という<ruby>声<rt>こえ</rt></ruby>も<ruby>聞<rt>き</rt></ruby>かれました。",
-          "zh": "受訪的學生中也有人表示「AI已經是日常生活的一部分了」。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "若者",
-          "reading": "わかもの",
-          "pos": "名詞",
-          "meaning": "年輕人"
-        },
-        {
-          "word": "生成AI",
-          "reading": "せいせいエーアイ",
-          "pos": "名詞",
-          "meaning": "生成式人工智慧"
-        },
-        {
-          "word": "利用率",
-          "reading": "りようりつ",
-          "pos": "名詞",
-          "meaning": "使用率"
-        },
-        {
-          "word": "上昇",
-          "reading": "じょうしょう",
-          "pos": "名詞 / 動詞",
-          "meaning": "上升"
-        },
-        {
-          "word": "普及",
-          "reading": "ふきゅう",
-          "pos": "名詞 / 動詞",
-          "meaning": "普及"
-        },
-        {
-          "word": "日常",
-          "reading": "にちじょう",
-          "pos": "名詞",
-          "meaning": "日常生活"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜によると",
-          "connection": "名詞 + によると",
-          "meaning": "根據……（消息來源）",
-          "explanation": "用於表示資訊的來源，中文常譯為「根據……」。",
-          "example": "天気予報によると、明日は雨が降るそうです。"
-        },
-        {
-          "pattern": "〜に達する",
-          "connection": "名詞 + に達する",
-          "meaning": "達到……（數量、程度）",
-          "explanation": "表示數量、規模或程度到了某個特定的界線或水準。",
-          "example": "今年の来場者数は10万人に達した。"
-        },
-        {
-          "pattern": "〜という声が聞かれる",
-          "connection": "句子（普通形）+ という声が聞かれる",
-          "meaning": "聽到……的聲音／有……的說法",
-          "explanation": "用於表達社會上或某群體中出現了某種意見或反應。",
-          "example": "新しい商品について、便利だという声が聞かれる。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "文章中提到，年輕人的生成式AI利用率有什麼變化？",
-          "options": [
-            "從8成下降到3成",
-            "從2024年的3成上升到8成",
-            "維持在3成沒有改變",
-            "完全沒有人使用"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第二段指出「これは2024年の3割から大幅に上昇したもので」，顯示利用率從2024年的3成上升到了8成。"
-        },
-        {
-          "question": "根據文章，學生們對於AI有什麼樣的看法？",
-          "options": [
-            "認為AI很危險應該禁止",
-            "覺得AI已經是日常生活的一部分",
-            "完全不了解AI的用途",
-            "認為AI只適合用來寫作業"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第三段提到學生表示「AIはすでに日常の一部だ（AI已經是日常生活的一部分了）」。"
-        },
-        {
-          "question": "文中的「上昇」最接近下列哪一個詞的意思？",
-          "options": [
-            "下がる",
-            "減る",
-            "上がる",
-            "消える"
-          ],
-          "correctIndex": 2,
-          "explanation": "「上昇（じょうしょう）」指的是上升、增加的意思，與「上がる」同義。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261212-TVE_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tS2NiNmpObW02NVV0X0RCaThWVnBlT2YxbFFoM2RkbVVITGVwNDBBTDZSNm1feVJiMzBxTFdQUm4yckJXS250eW1BM200X0g3UXVFMQ?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-12",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>明日<rt>あした</rt></ruby>は<ruby>西<rt>にし</rt></ruby>から<ruby>天気<rt>てんき</rt></ruby>が<ruby>下<rt>くだ</rt></ruby>り<ruby>坂<rt>ざか</rt></ruby>、<ruby>関東<rt>かんとう</rt></ruby>でも<ruby>夜<rt>よる</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>",
-      "titleZh": "明天從西日本開始天氣轉壞，關東地區夜晚也會下雨",
-      "summaryZh": "根據氣象預報，12月13日週日起天氣將自西日本開始轉差，太平洋側恐有大雨。週初關東甲信地區的山區可能降雪，關東平地也可能迎來初雪，提醒民眾外出記得攜帶雨具並注意保暖。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>明日<rt>あした</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>は、<ruby>西日本<rt>にしにほん</rt></ruby>から<ruby>天気<rt>てんき</rt></ruby>が<ruby>下<rt>くだ</rt></ruby>り<ruby>坂<rt>ざか</rt></ruby>となります。<ruby>太平洋<rt>たいへいよう</rt></ruby><ruby>側<rt>がわ</rt></ruby>を中心に<ruby>大雨<rt>おおあめ</rt></ruby>になる<ruby>恐<rt>おそ</rt></ruby>れがあります。",
-          "zh": "明天12月13日的天氣，將從西日本開始轉壞。以太平洋側為中心，有發生大雨的可能。"
-        },
-        {
-          "jp": "<ruby>関東<rt>かんとう</rt></ruby><ruby>地方<rt>ちほう</rt></ruby>でも<ruby>夜<rt>よる</rt></ruby>には<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>し、<ruby>週明<rt>しゅうま</rt></ruby>けには<ruby>山地<rt>さんち</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るところもありそうです。<ruby>関東<rt>かんとう</rt></ruby>で<ruby>初雪<rt>はつゆき</rt></ruby>になる<ruby>可能性<rt>かのうせい</rt></ruby>もあります。",
-          "zh": "關東地區夜晚也將開始下雨，週初時山區似乎也會下雪。關東地區也有可能迎來初雪。"
-        },
-        {
-          "jp": "<今季一番<rt>こんきいちばん</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さとなるため、<ruby>広範囲<rt>こうはんい</rt></ruby>で<ruby>傘<rt>かさ</rt></ruby>が<ruby>活躍<rt>かつやく</rt></ruby>するでしょう。<ruby>温<rt>あたた</rt></ruby>かい<ruby>服装<rt>ふくそう</rt></ruby>でお<ruby>出<rt>で</rt></ruby>かけください。",
-          "zh": "因為將迎來本季最強寒流，範圍廣泛地區雨傘將會派上用場。請穿著保暖衣物出門。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "下り坂",
-          "reading": "くだりざか",
-          "pos": "名詞",
-          "meaning": "（情況、天氣等）走下坡、轉壞"
-        },
-        {
-          "word": "恐れ",
-          "reading": "おそれ",
-          "pos": "名詞",
-          "meaning": "恐懼、有…的可能（負面）"
-        },
-        {
-          "word": "週明け",
-          "reading": "しゅうまけ",
-          "pos": "名詞",
-          "meaning": "週初、星期一或星期二剛開始的時候"
-        },
-        {
-          "word": "初雪",
-          "reading": "はつゆき",
-          "pos": "名詞",
-          "meaning": "初雪"
-        },
-        {
-          "word": "広範囲",
-          "reading": "こうはんい",
-          "pos": "名詞",
-          "meaning": "範圍廣泛"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜から〜にかけて",
-          "connection": "名詞 + から + 名詞 + にかけて",
-          "meaning": "從…到…（連接時間或空間的範圍）",
-          "explanation": "用於表示某個動作或現象持續的時間或空間範圍。",
-          "example": "明日から週明けにかけて、雨が降るでしょう。"
-        },
-        {
-          "pattern": "〜恐れがある",
-          "connection": "動詞辭書形 / 名詞の + おそれがある",
-          "meaning": "有…的危險、有可能發生（不好的事）",
-          "explanation": "用於預測未來可能發生不良的狀況或災害。",
-          "example": "太平洋側で大雨になる恐れがあります。"
-        },
-        {
-          "pattern": "〜に入る / 〜になる",
-          "connection": "名詞 + になる",
-          "meaning": "變成、轉變成…",
-          "explanation": "用於表示狀態的變化或轉折。",
-          "example": "明日は西から天気は下り坂になります。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "明日は日本のどこから天気が下り坂になりますか。",
-          "options": [
-            "東日本",
-            "西日本",
-            "北海道",
-            "沖縄"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文第一段「西日本から天気は下り坂となります」，可知是從西日本開始轉壞。"
-        },
-        {
-          "question": "關東地區在明天的什麼時候會開始下雨？",
-          "options": [
-            "明天的早晨",
-            "明天的中午",
-            "明天的夜晚",
-            "明天的深夜"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文第二段「関東地方でも夜には雨が降り出し」，可知關東地區是夜晚開始下雨。"
-        },
-        {
-          "question": "週初時，關東甲信地區的山區可能會有什麼天氣現象？",
-          "options": [
-            "大雪",
-            "雪",
-            "颱風",
-            "大晴天"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據摘要與內文，週初在關東甲信的「山地で雪が降る」中有提到會下雪。"
         }
       ]
     }
