@@ -53,6 +53,18 @@
     .font-size-sm .jp-text { font-size: 0.98rem; line-height: 2.1; }
     .font-size-md .jp-text { font-size: 1.125rem; line-height: 2.3; }
     .font-size-lg .jp-text { font-size: 1.3rem; line-height: 2.45; }
+    .tts-speaking-block {
+      background-color: rgba(244, 114, 182, 0.08);
+      border-radius: 0.75rem;
+      padding: 0.5rem 0.75rem;
+      margin-left: -0.75rem;
+      margin-right: -0.75rem;
+      box-shadow: inset 3px 0 0 #EC4899;
+      transition: background-color 0.2s ease;
+    }
+    html.dark .tts-speaking-block {
+      background-color: rgba(244, 114, 182, 0.14);
+    }
 
     /* Custom subtle scrollbar */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
@@ -75,19 +87,26 @@
         </div>
       </button>
 
-      <div class="flex items-center gap-2 sm:gap-2.5">
-        <!-- Progress Pill -->
-        <div class="hidden lg:flex items-center gap-3 px-3 py-1.5 rounded-full bg-stone-100 dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300">
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <!-- Daily Goal Progress Pill -->
+        <div id="dailyGoalPill" class="hidden lg:flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-stone-100 dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300" title="每日閱讀進度會在跨日後自動歸零重新計算">
           <span class="flex items-center gap-1">
             <i data-lucide="book-open-check" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i>
-            已讀 <strong id="statReadCount" class="text-slate-900 dark:text-white">0</strong>/<span id="statTotalCount">6</span> 篇
+            今日 <strong id="statReadCount" class="text-slate-900 dark:text-white">0</strong>/<span id="statTotalCount">3</span> 篇
           </span>
+          <span id="dailyGoalBadge" class="hidden px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold">達標</span>
           <span class="text-stone-300 dark:text-slate-600">|</span>
           <span class="flex items-center gap-1">
             <i data-lucide="award" class="w-3.5 h-3.5 text-amber-600 dark:text-amber-400"></i>
-            測驗答對率 <strong id="statAccuracy" class="text-slate-900 dark:text-white">-</strong>
+            答對率 <strong id="statAccuracy" class="text-slate-900 dark:text-white">-</strong>
           </span>
         </div>
+
+        <!-- Account / Cross-Device Sync Button -->
+        <button id="openAccountModalBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:hover:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 text-xs sm:text-sm font-medium transition-colors border border-emerald-200/80 dark:border-emerald-800" title="登入帳號與跨裝置同步學習進度">
+          <i data-lucide="user-circle-2" class="w-4 h-4"></i>
+          <span id="accountBtnLabel" class="hidden sm:inline max-w-[96px] truncate">登入同步</span>
+        </button>
 
         <!-- Dark Mode Toggle -->
         <button id="themeToggleBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-medium transition-colors border border-stone-200 dark:border-slate-700" title="切換深色／淺色模式">
@@ -147,6 +166,25 @@
             <div id="categoryFilters" class="flex flex-wrap gap-1.5">
               <!-- Rendered by JS -->
             </div>
+          </div>
+
+          <!-- Date Filter -->
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider w-16 shrink-0">新聞日期</span>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <div id="dateFilters" class="flex flex-wrap gap-1.5"></div>
+              <input id="datePickerInput" type="date" aria-label="選擇特定新聞日期" class="px-2.5 py-1 rounded-full text-xs font-medium bg-stone-50 dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-pink-400/40" />
+            </div>
+          </div>
+
+          <!-- Compact Daily Goal Bar (visible on mobile/tablet where header pill is hidden) -->
+          <div class="flex lg:hidden items-center justify-between gap-3 pt-2 border-t border-stone-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300">
+            <span class="flex items-center gap-1.5">
+              <i data-lucide="target" class="w-3.5 h-3.5 text-pink-500"></i>
+              今日閱讀目標：<strong id="mobileDailyReadCount" class="text-slate-900 dark:text-white">0</strong> / 3 篇
+              <span id="mobileDailyGoalBadge" class="hidden px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold">已達標</span>
+            </span>
+            <span id="mobileTodayDate" class="text-[11px] text-slate-400"></span>
           </div>
         </div>
       </div>
@@ -237,11 +275,26 @@
               <strong id="translationStateText">顯示</strong>
             </button>
 
-            <!-- Audio TTS Button -->
-            <button id="ttsBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border border-stone-200 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 hover:bg-stone-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
-              <i id="ttsIcon" data-lucide="volume-2" class="w-3.5 h-3.5 text-pink-600 dark:text-pink-400"></i>
-              <span id="ttsText">朗讀全文</span>
-            </button>
+            <!-- Audio TTS Controls -->
+            <div class="inline-flex flex-wrap items-center gap-1.5 px-2 py-1 rounded-lg border border-stone-200 dark:border-slate-700 bg-stone-50 dark:bg-slate-800">
+              <select id="ttsStartSelect" aria-label="選擇起始朗讀段落" class="bg-transparent text-xs font-medium text-slate-700 dark:text-slate-200 focus:outline-none max-w-[105px]">
+                <option value="0">從標題開始</option>
+              </select>
+              <select id="ttsRateSelect" aria-label="選擇朗讀速度" class="bg-transparent text-xs font-medium text-slate-700 dark:text-slate-200 border-l border-stone-200 dark:border-slate-700 pl-1.5 focus:outline-none">
+                <option value="0.7">0.7x 慢</option>
+                <option value="0.85">0.85x 稍慢</option>
+                <option value="1.0" selected>1.0x 正常</option>
+                <option value="1.15">1.15x 稍快</option>
+                <option value="1.3">1.3x 快</option>
+              </select>
+              <select id="ttsVoiceSelect" aria-label="選擇朗讀聲線" class="bg-transparent text-xs font-medium text-slate-700 dark:text-slate-200 border-l border-stone-200 dark:border-slate-700 pl-1.5 focus:outline-none max-w-[135px]">
+                <option value="">預設日語聲線</option>
+              </select>
+              <button id="ttsBtn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-semibold bg-pink-500 hover:bg-pink-600 text-white transition-colors">
+                <i id="ttsIcon" data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                <span id="ttsText">開始朗讀</span>
+              </button>
+            </div>
           </div>
 
           <!-- Font Size Controls -->
@@ -254,13 +307,37 @@
 
         <!-- Article Title & Body -->
         <div id="readerBodyContainer" class="p-5 sm:p-8 space-y-6 font-size-md">
-          <div class="space-y-2 pb-4 border-b border-stone-100 dark:border-slate-800">
-            <h2 id="readerTitleJp" class="jp-text text-xl sm:text-2xl font-bold text-slate-900 dark:text-slate-100 leading-relaxed"></h2>
+          <div id="ttsBlock0" class="space-y-2 pb-4 border-b border-stone-100 dark:border-slate-800">
+            <div class="flex items-start justify-between gap-3">
+              <h2 id="readerTitleJp" class="jp-text text-xl sm:text-2xl font-bold text-slate-900 dark:text-slate-100 leading-relaxed flex-1"></h2>
+              <button type="button" id="playTitleBtn" class="shrink-0 mt-1 inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-medium border border-stone-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:text-pink-600 dark:hover:text-pink-300 hover:border-pink-300 transition-colors" title="從標題開始朗讀">
+                <i data-lucide="play" class="w-3 h-3"></i>
+                <span>朗讀</span>
+              </button>
+            </div>
             <p id="readerTitleZh" class="text-sm sm:text-base text-slate-500 dark:text-slate-400 font-medium"></p>
           </div>
 
+          <!-- Representative News Image (shown when article has imageUrl) -->
+          <figure id="readerImageFigure" class="hidden overflow-hidden rounded-2xl border border-stone-200/80 dark:border-slate-700 bg-stone-100 dark:bg-slate-800">
+            <img id="readerImage" src="" alt="" class="w-full max-h-80 object-cover" loading="lazy" referrerpolicy="no-referrer" />
+            <figcaption id="readerImageCaption" class="hidden px-4 py-2 text-xs text-slate-500 dark:text-slate-400 bg-stone-50 dark:bg-slate-800/80 border-t border-stone-200/60 dark:border-slate-700"></figcaption>
+          </figure>
+
           <div id="readerParagraphs" class="space-y-6">
             <!-- Paragraphs rendered by JS -->
+          </div>
+
+          <!-- Article Footer: Original Source URL -->
+          <div id="readerSourceFooter" class="hidden pt-4 border-t border-stone-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+            <div class="min-w-0">
+              <span class="font-semibold text-slate-700 dark:text-slate-200">原文網址出處：</span>
+              <a id="readerSourceFooterUrl" href="#" target="_blank" rel="noopener noreferrer" class="text-pink-600 dark:text-pink-400 hover:underline break-all"></a>
+            </div>
+            <a id="readerSourceFooterBtn" href="#" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-pink-50 dark:bg-pink-950/60 border border-pink-200 dark:border-pink-800 text-pink-700 dark:text-pink-300 font-semibold hover:bg-pink-100 dark:hover:bg-pink-900/60 transition-colors">
+              <span>前往原文</span>
+              <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
           </div>
         </div>
       </article>
@@ -334,6 +411,71 @@
         </div>
       </div>
       <div id="savedGrammarList" class="p-5 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Account & Cross-Device Sync Modal -->
+  <div id="accountModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-xl max-w-lg w-full max-h-[88vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-stone-200 dark:border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="user-circle-2" class="w-5 h-5 text-emerald-600 dark:text-emerald-400"></i>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">帳號登入與跨裝置同步</h3>
+        </div>
+        <button id="closeAccountModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-800 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-5 flex-1 text-sm">
+        <!-- Current Status Banner -->
+        <div id="accountStatusBox" class="p-3.5 rounded-xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 space-y-1">
+          <p class="text-xs text-slate-500 dark:text-slate-400">目前使用帳號</p>
+          <div class="flex items-center justify-between gap-2">
+            <strong id="activeAccountDisplay" class="text-slate-900 dark:text-white">訪客（本機自動儲存）</strong>
+            <button id="logoutAccountBtn" type="button" class="hidden text-xs text-rose-600 dark:text-rose-400 font-medium hover:underline">登出切換</button>
+          </div>
+          <p id="cloudSyncStatusText" class="text-[11px] text-slate-500 dark:text-slate-400">登入後會將單字本、文法本、每日已讀與測驗紀錄依帳號獨立保存。</p>
+        </div>
+
+        <!-- Login / Register Form -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">1. 登入或建立學習帳號</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <input id="accountUsernameInput" type="text" placeholder="帳號名稱（例：edward）" class="px-3 py-2 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/70 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400/40" />
+            <input id="accountPasscodeInput" type="password" placeholder="簡易密碼（選填）" class="px-3 py-2 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/70 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400/40" />
+          </div>
+          <button id="loginAccountBtn" type="button" class="w-full py-2.5 rounded-xl bg-pink-500 hover:bg-pink-600 text-white text-sm font-semibold shadow-xs transition-colors">
+            登入 / 建立並合併目前進度
+          </button>
+        </div>
+
+        <!-- Cloud Sync via GitHub Gist (Mobile <-> PC Automatic Sync) -->
+        <div class="pt-4 border-t border-stone-200 dark:border-slate-800 space-y-2.5">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">2. 手機與電腦雲端自動同步（GitHub Gist）</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+            在手機與電腦填入同一組 GitHub Token（僅需勾選 <code class="px-1 rounded bg-stone-100 dark:bg-slate-800">gist</code> 權限），每次收藏單字、文法或已讀文章都會自動同步到你的私密雲端。
+          </p>
+          <input id="gistTokenInput" type="password" placeholder="貼上 GitHub Token（ghp_...）" class="w-full px-3 py-2 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/70 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-400/40" />
+          <input id="gistIdInput" type="text" placeholder="Gist 同步 ID（首次可留空，系統會自動建立）" class="w-full px-3 py-2 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/70 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-400/40" />
+          <button id="syncCloudNowBtn" type="button" class="w-full py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors">
+            立即雙向同步雲端進度
+          </button>
+        </div>
+
+        <!-- Zero-Setup Sync Code (Copy/Paste between Phone & PC) -->
+        <div class="pt-4 border-t border-stone-200 dark:border-slate-800 space-y-2.5">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">3. 免設定快速同步碼（複製貼上即可搬移進度）</h4>
+          <textarea id="syncCodeTextarea" rows="2" placeholder="點擊「產生同步碼」後傳到手機或電腦貼上..." class="w-full px-3 py-2 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/70 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-xs font-mono focus:outline-none"></textarea>
+          <div class="flex items-center gap-2">
+            <button id="exportSyncCodeBtn" type="button" class="flex-1 py-2 rounded-xl bg-stone-100 dark:bg-slate-800 hover:bg-stone-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold transition-colors">
+              產生並複製同步碼
+            </button>
+            <button id="importSyncCodeBtn" type="button" class="flex-1 py-2 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 text-xs font-semibold transition-colors">
+              匯入並合併同步碼
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -1734,51 +1876,276 @@
     };
 
     // =========================================================================
-    // 2. APPLICATION STATE (with safe localStorage persistence)
+    // 2. APPLICATION STATE, ACCOUNT PROFILES & DAILY PROGRESS TRACKING
     // =========================================================================
     const STORAGE_KEY = 'nihongo_news_lab_v2';
+    const ACCOUNT_META_KEY = 'nihongo_news_active_account_v1';
+    const DAILY_GOAL = 3;
 
-    function loadPersistedState() {
+    function getTodayKey() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function safeGetStorage(key) {
+      try { return localStorage.getItem(key); } catch (e) { return null; }
+    }
+    function safeSetStorage(key, val) {
+      try { localStorage.setItem(key, val); } catch (e) { /* ignore */ }
+    }
+
+    function loadAccountMeta() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        const raw = safeGetStorage(ACCOUNT_META_KEY);
         if (raw) return JSON.parse(raw);
-      } catch (e) { /* ignore sandbox storage restrictions */ }
+      } catch (e) { /* ignore */ }
+      return { username: '', gistToken: '', gistId: '' };
+    }
+
+    function saveAccountMeta() {
+      safeSetStorage(ACCOUNT_META_KEY, JSON.stringify({
+        username: state.account.username,
+        gistToken: state.account.gistToken,
+        gistId: state.account.gistId
+      }));
+    }
+
+    function getProfileStorageKey(username) {
+      const clean = (username || '').trim().toLowerCase();
+      return clean ? `nihongo_news_user_${clean}` : STORAGE_KEY;
+    }
+
+    function normalizeReadByDate(data) {
+      const map = {};
+      if (data && data.readByDate && typeof data.readByDate === 'object') {
+        Object.entries(data.readByDate).forEach(([k, arr]) => {
+          if (Array.isArray(arr)) map[k] = Array.from(new Set(arr));
+        });
+      }
+      // Migrate legacy flat readIds into today's bucket once
+      if (data && Array.isArray(data.readIds) && data.readIds.length > 0 && Object.keys(map).length === 0) {
+        map[getTodayKey()] = Array.from(new Set(data.readIds));
+      }
+      return map;
+    }
+
+    function loadProfileData(username) {
+      try {
+        const raw = safeGetStorage(getProfileStorageKey(username));
+        if (raw) return JSON.parse(raw);
+      } catch (e) { /* ignore */ }
       return {};
     }
 
-    function savePersistedState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          readIds: Array.from(state.readIds),
-          savedVocab: state.savedVocab,
-          savedGrammar: state.savedGrammar,
-          quizResults: state.quizResults,
-          darkMode: state.darkMode,
-          showTranslation: state.showTranslation
-        }));
-      } catch (e) { /* ignore */ }
-    }
-
-    const persisted = loadPersistedState();
+    const initialMeta = loadAccountMeta();
+    const persisted = loadProfileData(initialMeta.username);
 
     const state = {
+      account: {
+        username: initialMeta.username || '',
+        gistToken: initialMeta.gistToken || '',
+        gistId: initialMeta.gistId || ''
+      },
       selectedLevels: new Set(),
       selectedCategory: '全部',
+      selectedDate: '全部',
       searchQuery: '',
       currentArticleId: null,
       showFurigana: true,
       showTranslation: typeof persisted.showTranslation === 'boolean' ? persisted.showTranslation : false,
-      fontSize: 'md',
+      fontSize: persisted.fontSize || 'md',
       activeTab: 'vocab',
       darkMode: Boolean(persisted.darkMode),
-      readIds: new Set(persisted.readIds || []),
-      savedVocab: persisted.savedVocab || [],
-      savedGrammar: persisted.savedGrammar || [],
-      quizResults: persisted.quizResults || {},
+      readByDate: normalizeReadByDate(persisted),
+      savedVocab: Array.isArray(persisted.savedVocab) ? persisted.savedVocab : [],
+      savedGrammar: Array.isArray(persisted.savedGrammar) ? persisted.savedGrammar : [],
+      quizResults: persisted.quizResults && typeof persisted.quizResults === 'object' ? persisted.quizResults : {},
+      passcodeHash: persisted.passcodeHash || '',
       maskVocabMeaning: false,
       maskGrammarMeaning: false,
-      isSpeaking: false
+      ttsVoiceURI: persisted.ttsVoiceURI || '',
+      ttsRate: Number(persisted.ttsRate) || 1.0,
+      isSpeaking: false,
+      ttsQueue: [],
+      ttsQueueIndex: 0
     };
+
+    function getTodayReadSet() {
+      const today = getTodayKey();
+      if (!Array.isArray(state.readByDate[today])) state.readByDate[today] = [];
+      return new Set(state.readByDate[today]);
+    }
+
+    function isArticleReadToday(artId) {
+      return getTodayReadSet().has(artId);
+    }
+
+    function isArticleReadEver(artId) {
+      return Object.values(state.readByDate).some(arr => Array.isArray(arr) && arr.includes(artId));
+    }
+
+    function setArticleReadToday(artId, shouldRead) {
+      const today = getTodayKey();
+      const set = getTodayReadSet();
+      if (shouldRead) {
+        set.add(artId);
+      } else {
+        set.delete(artId);
+      }
+      state.readByDate[today] = Array.from(set);
+    }
+
+    function serializeProgress() {
+      return {
+        updatedAt: new Date().toISOString(),
+        username: state.account.username,
+        passcodeHash: state.passcodeHash,
+        readByDate: state.readByDate,
+        savedVocab: state.savedVocab,
+        savedGrammar: state.savedGrammar,
+        quizResults: state.quizResults,
+        darkMode: state.darkMode,
+        showTranslation: state.showTranslation,
+        fontSize: state.fontSize,
+        ttsVoiceURI: state.ttsVoiceURI,
+        ttsRate: state.ttsRate
+      };
+    }
+
+    function mergeProgressData(remote) {
+      if (!remote || typeof remote !== 'object') return;
+      // Union vocab by word
+      const vocabMap = new Map();
+      [...(remote.savedVocab || []), ...state.savedVocab].forEach(v => {
+        if (v && v.word) vocabMap.set(v.word, v);
+      });
+      state.savedVocab = Array.from(vocabMap.values());
+
+      // Union grammar by pattern
+      const gramMap = new Map();
+      [...(remote.savedGrammar || []), ...state.savedGrammar].forEach(g => {
+        if (g && g.pattern) gramMap.set(g.pattern, g);
+      });
+      state.savedGrammar = Array.from(gramMap.values());
+
+      // Union daily read lists per date
+      const remoteDates = normalizeReadByDate(remote);
+      Object.entries(remoteDates).forEach(([dateKey, arr]) => {
+        const mergedSet = new Set([...(state.readByDate[dateKey] || []), ...arr]);
+        state.readByDate[dateKey] = Array.from(mergedSet);
+      });
+
+      // Merge quiz results (prefer submitted)
+      if (remote.quizResults && typeof remote.quizResults === 'object') {
+        Object.entries(remote.quizResults).forEach(([artId, rRes]) => {
+          const localRes = state.quizResults[artId];
+          if (!localRes || (rRes && rRes.submitted && !localRes.submitted)) {
+            state.quizResults[artId] = rRes;
+          }
+        });
+      }
+    }
+
+    let _cloudSyncTimer = null;
+    function savePersistedState(skipCloudPush = false) {
+      const payload = serializeProgress();
+      safeSetStorage(getProfileStorageKey(state.account.username), JSON.stringify(payload));
+      if (!skipCloudPush && state.account.gistToken && state.account.gistId) {
+        clearTimeout(_cloudSyncTimer);
+        _cloudSyncTimer = setTimeout(() => {
+          syncWithGitHubGist(true);
+        }, 1200);
+      }
+    }
+
+    async function hashPasscode(str) {
+      if (!str) return '';
+      try {
+        const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('nihongo_' + str));
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+      } catch (e) {
+        return btoa(unescape(encodeURIComponent(str)));
+      }
+    }
+
+    async function syncWithGitHubGist(silent = false) {
+      const token = state.account.gistToken.trim();
+      const statusEl = document.getElementById('cloudSyncStatusText');
+      if (!token) {
+        if (!silent) showToast('請先填入 GitHub Token（需勾選 gist 權限）');
+        return;
+      }
+      const headers = {
+        'Authorization': `Bearer ${token}`,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      };
+      const fileName = `nihongo-news-${(state.account.username || 'default').replace(/[^a-zA-Z0-9_-]/g, '_')}.json`;
+      try {
+        if (statusEl) statusEl.textContent = '正在同步雲端進度...';
+        let gistId = state.account.gistId.trim();
+
+        // Auto-discover existing sync gist if gistId wasn't pasted yet
+        if (!gistId) {
+          const listResp = await fetch('https://api.github.com/gists', { headers });
+          if (listResp.ok) {
+            const gists = await listResp.json();
+            const found = Array.isArray(gists) && gists.find(g => g.files && g.files[fileName]);
+            if (found) gistId = found.id;
+          }
+        }
+
+        if (gistId) {
+          const getResp = await fetch(`https://api.github.com/gists/${gistId}`, { headers });
+          if (getResp.ok) {
+            const gist = await getResp.json();
+            const fileObj = gist.files && (gist.files[fileName] || Object.values(gist.files)[0]);
+            if (fileObj && fileObj.content) {
+              try { mergeProgressData(JSON.parse(fileObj.content)); } catch (e) { /* ignore */ }
+            }
+          }
+          const patchResp = await fetch(`https://api.github.com/gists/${gistId}`, {
+            method: 'PATCH',
+            headers,
+            body: JSON.stringify({
+              description: '日本每日新聞閱讀 - 跨裝置學習進度同步',
+              files: { [fileName]: { content: JSON.stringify(serializeProgress(), null, 2) } }
+            })
+          });
+          if (!patchResp.ok) throw new Error(`HTTP ${patchResp.status}`);
+        } else {
+          const createResp = await fetch('https://api.github.com/gists', {
+            method: 'POST',
+            headers,
+            body: JSON.stringify({
+              description: '日本每日新聞閱讀 - 跨裝置學習進度同步',
+              public: false,
+              files: { [fileName]: { content: JSON.stringify(serializeProgress(), null, 2) } }
+            })
+          });
+          if (!createResp.ok) throw new Error(`HTTP ${createResp.status}`);
+          const created = await createResp.json();
+          gistId = created.id;
+        }
+
+        state.account.gistId = gistId;
+        const idInput = document.getElementById('gistIdInput');
+        if (idInput) idInput.value = gistId;
+        saveAccountMeta();
+        savePersistedState(true);
+        updateStats();
+        renderArticleList();
+        const nowStr = new Date().toLocaleTimeString('zh-TW', { hour: '2-digit', minute: '2-digit' });
+        if (statusEl) statusEl.textContent = `雲端同步完成（${nowStr}），Gist ID：${gistId}`;
+        if (!silent) showToast('雲端學習進度已雙向同步完成！');
+      } catch (err) {
+        if (statusEl) statusEl.textContent = '雲端同步失敗，請確認 Token 是否有效且勾選 gist 權限。';
+        if (!silent) showToast('雲端同步失敗，請檢查 Token 或改用下方同步碼');
+      }
+    }
 
     // =========================================================================
     // 3. DOM REFERENCES
@@ -1834,27 +2201,98 @@
       return tmp.textContent || tmp.innerText || '';
     }
 
+    function populateJapaneseVoices() {
+      const sel = document.getElementById('ttsVoiceSelect');
+      if (!sel || !('speechSynthesis' in window)) return;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const jaVoices = voices.filter(v => (v.lang || '').toLowerCase().startsWith('ja'));
+      const current = state.ttsVoiceURI;
+      if (jaVoices.length === 0) {
+        sel.innerHTML = '<option value="">預設日語聲線</option>';
+        return;
+      }
+      sel.innerHTML = jaVoices.map(v => {
+        const label = v.name.replace(/Microsoft |Google /g, '').slice(0, 22);
+        return `<option value="${v.voiceURI}">${label}</option>`;
+      }).join('');
+      if (current && jaVoices.some(v => v.voiceURI === current)) {
+        sel.value = current;
+      } else {
+        state.ttsVoiceURI = jaVoices[0].voiceURI;
+        sel.value = state.ttsVoiceURI;
+      }
+    }
+    if ('speechSynthesis' in window && typeof window.speechSynthesis.addEventListener === 'function') {
+      window.speechSynthesis.addEventListener('voiceschanged', populateJapaneseVoices);
+    }
+
+    function clearTtsHighlights() {
+      document.querySelectorAll('.tts-speaking-block').forEach(el => el.classList.remove('tts-speaking-block'));
+    }
+
     function stopSpeech() {
       if ('speechSynthesis' in window) {
         window.speechSynthesis.cancel();
       }
       state.isSpeaking = false;
+      state.ttsQueue = [];
+      clearTtsHighlights();
       updateTtsButton();
     }
 
-    function speakText(text) {
+    function buildArticleSegments(art) {
+      const segs = [{ blockId: 'ttsBlock0', label: '標題', text: stripHtml(art.titleJp) }];
+      art.paragraphs.forEach((p, idx) => {
+        segs.push({ blockId: `ttsBlock${idx + 1}`, label: `第 ${idx + 1} 段`, text: stripHtml(p.jp) });
+      });
+      return segs;
+    }
+
+    function playSegmentsFrom(art, startIndex = 0, singleOnly = false) {
       if (!('speechSynthesis' in window)) {
         showToast('此瀏覽器不支援語音朗讀功能');
         return;
       }
       stopSpeech();
-      const utter = new SpeechSynthesisUtterance(text);
-      utter.lang = 'ja-JP';
-      utter.rate = 0.9;
-      utter.onend = () => { state.isSpeaking = false; updateTtsButton(); };
-      utter.onerror = () => { state.isSpeaking = false; updateTtsButton(); };
+      const segs = buildArticleSegments(art);
+      const slice = singleOnly ? segs.slice(startIndex, startIndex + 1) : segs.slice(startIndex);
+      if (slice.length === 0) return;
+
+      const startSel = document.getElementById('ttsStartSelect');
+      if (startSel && startIndex < segs.length) startSel.value = String(startIndex);
+
+      state.ttsQueue = slice;
+      state.ttsQueueIndex = 0;
       state.isSpeaking = true;
       updateTtsButton();
+      speakNextInQueue();
+    }
+
+    function speakNextInQueue() {
+      if (!state.isSpeaking || state.ttsQueueIndex >= state.ttsQueue.length) {
+        stopSpeech();
+        return;
+      }
+      const item = state.ttsQueue[state.ttsQueueIndex];
+      clearTtsHighlights();
+      const el = document.getElementById(item.blockId);
+      if (el) el.classList.add('tts-speaking-block');
+
+      const utter = new SpeechSynthesisUtterance(item.text);
+      utter.lang = 'ja-JP';
+      utter.rate = state.ttsRate || 1.0;
+      if (state.ttsVoiceURI) {
+        const matched = (window.speechSynthesis.getVoices() || []).find(v => v.voiceURI === state.ttsVoiceURI);
+        if (matched) utter.voice = matched;
+      }
+      utter.onend = () => {
+        if (!state.isSpeaking) return;
+        state.ttsQueueIndex++;
+        speakNextInQueue();
+      };
+      utter.onerror = () => {
+        stopSpeech();
+      };
       window.speechSynthesis.speak(utter);
     }
 
@@ -1863,19 +2301,49 @@
       const text = document.getElementById('ttsText');
       if (!btn || !text) return;
       if (state.isSpeaking) {
-        text.textContent = '停止朗讀';
-        btn.classList.add('bg-indigo-50', 'border-indigo-300', 'text-indigo-700', 'dark:bg-indigo-950', 'dark:border-indigo-700', 'dark:text-indigo-300');
+        text.textContent = '停止';
+        btn.classList.remove('bg-pink-500', 'hover:bg-pink-600');
+        btn.classList.add('bg-slate-800', 'hover:bg-slate-900');
       } else {
-        text.textContent = '朗讀全文';
-        btn.classList.remove('bg-indigo-50', 'border-indigo-300', 'text-indigo-700', 'dark:bg-indigo-950', 'dark:border-indigo-700', 'dark:text-indigo-300');
+        text.textContent = '開始朗讀';
+        btn.classList.remove('bg-slate-800', 'hover:bg-slate-900');
+        btn.classList.add('bg-pink-500', 'hover:bg-pink-600');
+      }
+    }
+
+    function updateAccountUI() {
+      const label = document.getElementById('accountBtnLabel');
+      const display = document.getElementById('activeAccountDisplay');
+      const logoutBtn = document.getElementById('logoutAccountBtn');
+      if (state.account.username) {
+        if (label) label.textContent = state.account.username;
+        if (display) display.textContent = `${state.account.username}（已登入）`;
+        if (logoutBtn) logoutBtn.classList.remove('hidden');
+      } else {
+        if (label) label.textContent = '登入同步';
+        if (display) display.textContent = '訪客（本機自動儲存）';
+        if (logoutBtn) logoutBtn.classList.add('hidden');
       }
     }
 
     function updateStats() {
-      document.getElementById('statReadCount').textContent = state.readIds.size;
-      document.getElementById('statTotalCount').textContent = ARTICLES.length;
+      const todayCount = getTodayReadSet().size;
+      const reached = todayCount >= DAILY_GOAL;
+      document.getElementById('statReadCount').textContent = todayCount;
+      document.getElementById('statTotalCount').textContent = DAILY_GOAL;
+      const goalBadge = document.getElementById('dailyGoalBadge');
+      if (goalBadge) goalBadge.classList.toggle('hidden', !reached);
+
+      const mCount = document.getElementById('mobileDailyReadCount');
+      const mBadge = document.getElementById('mobileDailyGoalBadge');
+      const mDate = document.getElementById('mobileTodayDate');
+      if (mCount) mCount.textContent = todayCount;
+      if (mBadge) mBadge.classList.toggle('hidden', !reached);
+      if (mDate) mDate.textContent = getTodayKey();
+
       document.getElementById('savedVocabBadge').textContent = state.savedVocab.length;
       document.getElementById('savedGrammarBadge').textContent = state.savedGrammar.length;
+      updateAccountUI();
 
       let totalQ = 0;
       let totalCorrect = 0;
@@ -1952,6 +2420,34 @@
           renderArticleList();
         });
       });
+
+      const dateFiltersEl = document.getElementById('dateFilters');
+      if (dateFiltersEl) {
+        const uniqueDates = Array.from(new Set(ARTICLES.map(a => a.date).filter(Boolean)))
+          .sort((a, b) => b.localeCompare(a))
+          .slice(0, 5);
+        const dateOptions = ['全部', ...uniqueDates];
+        dateFiltersEl.innerHTML = dateOptions.map(d => {
+          const active = state.selectedDate === d;
+          const label = d === '全部' ? '全部日期' : d.slice(5);
+          return `
+            <button type="button" data-date="${d}" class="px-3 py-1.5 rounded-full text-xs font-medium border transition-all ${
+              active
+                ? 'bg-emerald-600 text-white border-emerald-600 shadow-xs'
+                : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-700'
+            }">${label}</button>
+          `;
+        }).join('');
+        dateFiltersEl.querySelectorAll('button').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.selectedDate = btn.dataset.date;
+            const picker = document.getElementById('datePickerInput');
+            if (picker) picker.value = state.selectedDate === '全部' ? '' : state.selectedDate;
+            renderFilters();
+            renderArticleList();
+          });
+        });
+      }
     }
 
     function getFilteredArticles() {
@@ -1960,12 +2456,13 @@
         .filter(art => {
           const matchLevel = state.selectedLevels.size === 0 || state.selectedLevels.has(art.level);
           const matchCat = state.selectedCategory === '全部' || art.category === state.selectedCategory;
+          const matchDate = state.selectedDate === '全部' || art.date === state.selectedDate;
           const matchQuery = !q ||
             stripHtml(art.titleJp).toLowerCase().includes(q) ||
             art.titleZh.toLowerCase().includes(q) ||
             art.summaryZh.toLowerCase().includes(q) ||
             art.vocab.some(v => v.word.toLowerCase().includes(q) || v.meaning.toLowerCase().includes(q));
-          return matchLevel && matchCat && matchQuery;
+          return matchLevel && matchCat && matchDate && matchQuery;
         })
         .sort((a, b) => b.date.localeCompare(a.date));
     }
@@ -1974,7 +2471,7 @@
       const filtered = getFilteredArticles();
       visibleArticleCount.textContent = filtered.length;
 
-      const hasActiveFilter = state.selectedLevels.size > 0 || state.selectedCategory !== '全部' || state.searchQuery.trim() !== '';
+      const hasActiveFilter = state.selectedLevels.size > 0 || state.selectedCategory !== '全部' || state.selectedDate !== '全部' || state.searchQuery.trim() !== '';
       resetFiltersBtn.classList.toggle('hidden', !hasActiveFilter);
       resetFiltersBtn.classList.toggle('inline-flex', hasActiveFilter);
 
@@ -1987,7 +2484,7 @@
 
       emptyState.classList.add('hidden');
       articleGrid.innerHTML = filtered.map(art => {
-        const isRead = state.readIds.has(art.id);
+        const isRead = isArticleReadToday(art.id);
         const quizRes = state.quizResults[art.id];
         let quizBadge = '';
         if (quizRes && quizRes.submitted) {
@@ -2003,7 +2500,7 @@
                   <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${LEVEL_BADGE_STYLES[art.level]}">${art.level}</span>
                   <span class="px-2 py-0.5 rounded-full text-xs font-medium bg-stone-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${art.category}</span>
                 </div>
-                ${isRead ? '<span class="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>已讀</span>' : ''}
+                ${isRead ? '<span class="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>今日已讀</span>' : (isArticleReadEver(art.id) ? '<span class="text-[11px] text-slate-400">先前讀過</span>' : '')}
               </div>
 
               <div class="space-y-1.5">
@@ -2071,6 +2568,50 @@
       document.getElementById('readerTitleJp').innerHTML = art.titleJp;
       document.getElementById('readerTitleZh').textContent = art.titleZh;
 
+      // Representative news image (only when valid URL is present)
+      const fig = document.getElementById('readerImageFigure');
+      const imgEl = document.getElementById('readerImage');
+      const capEl = document.getElementById('readerImageCaption');
+      if (art.imageUrl && /^https?:\/\//i.test(art.imageUrl)) {
+        imgEl.src = art.imageUrl;
+        imgEl.alt = art.titleZh || '新聞配圖';
+        fig.classList.remove('hidden');
+        imgEl.onerror = () => fig.classList.add('hidden');
+        if (art.imageCaption) {
+          capEl.textContent = art.imageCaption;
+          capEl.classList.remove('hidden');
+        } else {
+          capEl.classList.add('hidden');
+        }
+      } else {
+        imgEl.removeAttribute('src');
+        fig.classList.add('hidden');
+      }
+
+      // Bottom original source URL footer
+      const srcFooter = document.getElementById('readerSourceFooter');
+      const srcFooterUrl = document.getElementById('readerSourceFooterUrl');
+      const srcFooterBtn = document.getElementById('readerSourceFooterBtn');
+      if (art.sourceUrl) {
+        srcFooterUrl.href = art.sourceUrl;
+        srcFooterUrl.textContent = art.sourceUrl;
+        srcFooterBtn.href = art.sourceUrl;
+        srcFooter.classList.remove('hidden');
+      } else {
+        srcFooter.classList.add('hidden');
+      }
+
+      // Populate TTS starting section dropdown & voice options
+      const startSel = document.getElementById('ttsStartSelect');
+      if (startSel) {
+        const segs = buildArticleSegments(art);
+        startSel.innerHTML = segs.map((s, i) => `<option value="${i}">從${s.label}</option>`).join('');
+        startSel.value = '0';
+      }
+      populateJapaneseVoices();
+      const rateSel = document.getElementById('ttsRateSelect');
+      if (rateSel) rateSel.value = String(state.ttsRate);
+
       renderReaderParagraphs(art);
       updateReaderControlsUI();
 
@@ -2087,20 +2628,40 @@
     function renderReaderParagraphs(art) {
       const container = document.getElementById('readerParagraphs');
       container.innerHTML = art.paragraphs.map((p, idx) => `
-        <div class="space-y-2 pb-4 ${idx < art.paragraphs.length - 1 ? 'border-b border-stone-100 dark:border-slate-800' : ''}">
-          <p class="jp-text text-slate-900 dark:text-slate-100">${p.jp}</p>
+        <div id="ttsBlock${idx + 1}" class="space-y-2 pb-4 ${idx < art.paragraphs.length - 1 ? 'border-b border-stone-100 dark:border-slate-800' : ''}">
+          <div class="flex items-start justify-between gap-2.5">
+            <p class="jp-text text-slate-900 dark:text-slate-100 flex-1">${p.jp}</p>
+            <div class="shrink-0 mt-1.5 flex flex-col gap-1">
+              <button type="button" data-seg="${idx + 1}" data-mode="single" class="para-tts-btn inline-flex items-center justify-center gap-1 px-2 py-1 rounded-lg text-[11px] font-medium border border-stone-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:text-pink-600 dark:hover:text-pink-300 hover:border-pink-300 transition-colors" title="只朗讀這一段">
+                <i data-lucide="volume-2" class="w-3 h-3"></i>
+                <span>此段</span>
+              </button>
+              <button type="button" data-seg="${idx + 1}" data-mode="from" class="para-tts-btn inline-flex items-center justify-center gap-1 px-2 py-1 rounded-lg text-[11px] font-medium border border-stone-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-300 hover:border-emerald-300 transition-colors" title="從這一段往後連播">
+                <i data-lucide="play" class="w-3 h-3"></i>
+                <span>從這</span>
+              </button>
+            </div>
+          </div>
           <p class="zh-translation text-sm sm:text-base text-slate-600 dark:text-slate-300 bg-stone-50/90 dark:bg-slate-800/70 border-l-2 border-pink-400 pl-3 py-1.5 rounded-r-lg leading-relaxed ${
             state.showTranslation ? '' : 'hidden'
           }">${p.zh}</p>
         </div>
       `).join('');
+
+      container.querySelectorAll('.para-tts-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const segIdx = Number(btn.dataset.seg);
+          const single = btn.dataset.mode === 'single';
+          playSegmentsFrom(art, segIdx, single);
+        });
+      });
     }
 
     function updateReaderControlsUI() {
       const art = ARTICLES.find(a => a.id === state.currentArticleId);
       if (!art) return;
 
-      const isRead = state.readIds.has(art.id);
+      const isRead = isArticleReadToday(art.id);
       const readBtn = document.getElementById('toggleReadBtn');
       const readText = document.getElementById('toggleReadText');
       if (isRead) {
@@ -2343,7 +2904,7 @@
             return;
           }
           res.submitted = true;
-          state.readIds.add(art.id);
+          setArticleReadToday(art.id, true);
           savePersistedState();
           updateStats();
           updateReaderControlsUI();
@@ -2509,10 +3070,21 @@
     function resetAllFilters() {
       state.selectedLevels.clear();
       state.selectedCategory = '全部';
+      state.selectedDate = '全部';
       state.searchQuery = '';
       searchInput.value = '';
+      const picker = document.getElementById('datePickerInput');
+      if (picker) picker.value = '';
       renderFilters();
       renderArticleList();
+    }
+    const datePickerEl = document.getElementById('datePickerInput');
+    if (datePickerEl) {
+      datePickerEl.addEventListener('change', (e) => {
+        state.selectedDate = e.target.value || '全部';
+        renderFilters();
+        renderArticleList();
+      });
     }
     resetFiltersBtn.addEventListener('click', resetAllFilters);
     document.getElementById('emptyResetBtn').addEventListener('click', resetAllFilters);
@@ -2520,14 +3092,15 @@
     document.getElementById('toggleReadBtn').addEventListener('click', () => {
       const id = state.currentArticleId;
       if (!id) return;
-      if (state.readIds.has(id)) {
-        state.readIds.delete(id);
-      } else {
-        state.readIds.add(id);
-      }
+      const nowRead = !isArticleReadToday(id);
+      setArticleReadToday(id, nowRead);
       savePersistedState();
       updateStats();
       updateReaderControlsUI();
+      if (nowRead) {
+        const cnt = getTodayReadSet().size;
+        showToast(cnt === DAILY_GOAL ? '太棒了！你已達成今日 3 篇閱讀目標！' : `今日已讀 ${cnt} / ${DAILY_GOAL} 篇`);
+      }
     });
 
     document.getElementById('toggleFuriganaBtn').addEventListener('click', () => {
@@ -2559,8 +3132,115 @@
       }
       const art = ARTICLES.find(a => a.id === state.currentArticleId);
       if (!art) return;
-      const fullText = [stripHtml(art.titleJp), ...art.paragraphs.map(p => stripHtml(p.jp))].join('。');
-      speakText(fullText);
+      const startSel = document.getElementById('ttsStartSelect');
+      const startIdx = startSel ? Number(startSel.value) || 0 : 0;
+      playSegmentsFrom(art, startIdx, false);
+    });
+    document.getElementById('playTitleBtn').addEventListener('click', () => {
+      const art = ARTICLES.find(a => a.id === state.currentArticleId);
+      if (art) playSegmentsFrom(art, 0, false);
+    });
+    document.getElementById('ttsRateSelect').addEventListener('change', (e) => {
+      state.ttsRate = Number(e.target.value) || 1.0;
+      savePersistedState();
+    });
+    document.getElementById('ttsVoiceSelect').addEventListener('change', (e) => {
+      state.ttsVoiceURI = e.target.value;
+      savePersistedState();
+    });
+
+    // Account & Sync Modal Handlers
+    const accountModal = document.getElementById('accountModal');
+    document.getElementById('openAccountModalBtn').addEventListener('click', () => {
+      document.getElementById('accountUsernameInput').value = state.account.username || '';
+      document.getElementById('gistTokenInput').value = state.account.gistToken || '';
+      document.getElementById('gistIdInput').value = state.account.gistId || '';
+      updateAccountUI();
+      accountModal.classList.remove('hidden');
+      accountModal.classList.add('flex');
+    });
+    document.getElementById('closeAccountModalBtn').addEventListener('click', () => {
+      accountModal.classList.add('hidden');
+      accountModal.classList.remove('flex');
+    });
+    accountModal.addEventListener('click', (e) => {
+      if (e.target === accountModal) {
+        accountModal.classList.add('hidden');
+        accountModal.classList.remove('flex');
+      }
+    });
+    document.getElementById('loginAccountBtn').addEventListener('click', async () => {
+      const uname = document.getElementById('accountUsernameInput').value.trim();
+      const pass = document.getElementById('accountPasscodeInput').value;
+      if (!uname) {
+        showToast('請先輸入帳號名稱');
+        return;
+      }
+      const existingProfile = loadProfileData(uname);
+      const inputHash = await hashPasscode(pass);
+      if (existingProfile.passcodeHash && inputHash && existingProfile.passcodeHash !== inputHash) {
+        showToast('此帳號密碼不正確，請重新確認');
+        return;
+      }
+      state.account.username = uname;
+      state.passcodeHash = existingProfile.passcodeHash || inputHash || '';
+      mergeProgressData(existingProfile);
+      saveAccountMeta();
+      savePersistedState();
+      updateStats();
+      renderArticleList();
+      showToast(`已登入帳號「${uname}」並合併學習進度`);
+    });
+    document.getElementById('logoutAccountBtn').addEventListener('click', () => {
+      state.account.username = '';
+      state.passcodeHash = '';
+      saveAccountMeta();
+      updateAccountUI();
+      showToast('已登出帳號，目前為本機訪客模式');
+    });
+    document.getElementById('syncCloudNowBtn').addEventListener('click', () => {
+      state.account.gistToken = document.getElementById('gistTokenInput').value.trim();
+      state.account.gistId = document.getElementById('gistIdInput').value.trim();
+      saveAccountMeta();
+      syncWithGitHubGist(false);
+    });
+    document.getElementById('exportSyncCodeBtn').addEventListener('click', () => {
+      try {
+        const jsonStr = JSON.stringify(serializeProgress());
+        const code = btoa(unescape(encodeURIComponent(jsonStr)));
+        const area = document.getElementById('syncCodeTextarea');
+        area.value = code;
+        area.select();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code).catch(() => document.execCommand('copy'));
+        } else {
+          document.execCommand('copy');
+        }
+        showToast('已產生並複製同步碼，貼到手機或電腦即可同步！');
+      } catch (e) {
+        showToast('產生同步碼失敗');
+      }
+    });
+    document.getElementById('importSyncCodeBtn').addEventListener('click', () => {
+      const code = document.getElementById('syncCodeTextarea').value.trim();
+      if (!code) {
+        showToast('請先貼上同步碼');
+        return;
+      }
+      try {
+        const decoded = JSON.parse(decodeURIComponent(escape(atob(code))));
+        mergeProgressData(decoded);
+        if (decoded.username && !state.account.username) {
+          state.account.username = decoded.username;
+          saveAccountMeta();
+        }
+        savePersistedState();
+        updateStats();
+        renderArticleList();
+        showToast('同步碼匯入成功，所有單字、文法與已讀進度已合併！');
+      } catch (e) {
+        showToast('同步碼格式有誤，請確認完整複製');
+      }
     });
 
     const vocabModal = document.getElementById('vocabModal');
@@ -2617,6 +3297,7 @@
           const existingIds = new Set(data.articles.map(a => a.id));
           const merged = [...data.articles, ...ARTICLES.filter(a => !existingIds.has(a.id))];
           ARTICLES = merged;
+          renderFilters();
           renderArticleList();
           updateStats();
           if (data.updatedAt) {
