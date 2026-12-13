@@ -2578,6 +2578,48 @@
       ['日本中', 'にほんじゅう']
     ];
 
+    function insertJapaneseBreathMarks(text) {
+      // Insert native intra-utterance Japanese breath commas (、) AFTER grammatical clause boundaries
+      // (never BEFORE an attached particle like が/は/を) whenever an unbroken run gets long (>= 15 chars)
+      // and at least 9 chars remain before the next punctuation. Because the whole sentence stays inside
+      // ONE SpeechSynthesisUtterance, the voice inserts a natural ~200ms breath instead of a 1-2s stall.
+      const boundaries = [
+        'について', 'にとって', 'によって', 'として', 'ながら', 'ために', 'ため', 'ので', 'から',
+        'は', 'が', 'を', 'に', 'で'
+      ];
+      return text.split(/([。！？!?、])/).map((chunk, idx, arr) => {
+        if (/[。！？!?、]/.test(chunk) || chunk.length < 22) return chunk;
+        let out = '';
+        let runLen = 0;
+        let i = 0;
+        while (i < chunk.length) {
+          let matched = '';
+          if (runLen >= 12 && (chunk.length - i) >= 9) {
+            for (const b of boundaries) {
+              if (chunk.startsWith(b, i)) {
+                // Avoid splitting inside verb stems or before another particle/punctuation
+                const nextCh = chunk[i + b.length] || '';
+                if (nextCh && !/[はがをにでともやの、。！？!?っゃゅょー]/.test(nextCh)) {
+                  matched = b;
+                  break;
+                }
+              }
+            }
+          }
+          if (matched) {
+            out += matched + '、';
+            i += matched.length;
+            runLen = 0;
+          } else {
+            out += chunk[i];
+            i += 1;
+            runLen += 1;
+          }
+        }
+        return out;
+      }).join('');
+    }
+
     function normalizeJapaneseForSpeech(rawHtml) {
       const tmp = document.createElement('div');
       tmp.innerHTML = rawHtml || '';
@@ -2597,8 +2639,6 @@
       for (const [kanji, kana] of FALLBACK_KANJI_READINGS) {
         txt = txt.split(kanji).join(kana);
       }
-      // Remove spaces between Japanese characters & attached particles (e.g. 豊臣兄弟 が -> とよとみきょうだいが)
-      // and strip quotation marks WITHOUT inserting commas so particles never detach from nouns.
       txt = txt
         .replace(/[「」『』]/g, '')
         .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF])/g, '$1$2')
@@ -2607,7 +2647,7 @@
         .replace(/^、+|、+$/g, '')
         .replace(/\s+/g, ' ')
         .trim();
-      return txt;
+      return insertJapaneseBreathMarks(txt);
     }
 
     function stripHtml(rawHtml) {
