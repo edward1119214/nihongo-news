@@ -2564,18 +2564,45 @@
     let activeAudioEl = null;
     let ttsPauseTimer = null;
 
+    const FALLBACK_KANJI_READINGS = [
+      ['大勢', 'おおぜい'],
+      ['豊臣兄弟', 'とよとみきょうだい'],
+      ['豊臣秀長', 'とよとみひでなが'],
+      ['仲野太賀', 'なかのたいが'],
+      ['大河ドラマ', 'たいがどらま'],
+      ['最終回', 'さいしゅうかい'],
+      ['視聴者', 'しちょうしゃ'],
+      ['一日中', 'いちにちじゅう'],
+      ['今年中', 'ことしじゅう'],
+      ['世界中', 'せかいじゅう'],
+      ['日本中', 'にほんじゅう']
+    ];
+
     function normalizeJapaneseForSpeech(rawHtml) {
       const tmp = document.createElement('div');
       tmp.innerHTML = rawHtml || '';
+      // Replace every <ruby>BASE<rt>READING</rt></ruby> with its exact contextual kana reading
+      // so TTS never misreads kanji homographs (e.g. 大勢 -> おおぜい instead of たいせい).
+      tmp.querySelectorAll('ruby').forEach(ruby => {
+        const rt = ruby.querySelector('rt');
+        const reading = rt ? (rt.textContent || '').trim() : '';
+        const clone = ruby.cloneNode(true);
+        clone.querySelectorAll('rt, rp').forEach(el => el.remove());
+        const baseText = (clone.textContent || '').trim();
+        const chosen = reading || baseText;
+        ruby.replaceWith(document.createTextNode(chosen));
+      });
       tmp.querySelectorAll('rt, rp').forEach(el => el.remove());
       let txt = tmp.textContent || tmp.innerText || '';
-      // Remove unnatural ASCII/full-width spaces inserted between Japanese characters around <ruby> tags,
-      // which otherwise cause Japanese TTS engines to break pitch accent phrases on every word.
+      for (const [kanji, kana] of FALLBACK_KANJI_READINGS) {
+        txt = txt.split(kanji).join(kana);
+      }
+      // Remove spaces between Japanese characters & attached particles (e.g. 豊臣兄弟 が -> とよとみきょうだいが)
+      // and strip quotation marks WITHOUT inserting commas so particles never detach from nouns.
       txt = txt
+        .replace(/[「」『』]/g, '')
         .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF])/g, '$1$2')
         .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF])/g, '$1$2')
-        .replace(/[「『]/g, '、')
-        .replace(/[」』]/g, '、')
         .replace(/、{2,}/g, '、')
         .replace(/^、+|、+$/g, '')
         .replace(/\s+/g, ' ')
@@ -2584,47 +2611,29 @@
     }
 
     function stripHtml(rawHtml) {
-      return normalizeJapaneseForSpeech(rawHtml);
+      const tmp = document.createElement('div');
+      tmp.innerHTML = rawHtml || '';
+      tmp.querySelectorAll('rt, rp').forEach(el => el.remove());
+      return (tmp.textContent || tmp.innerText || '')
+        .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF])/g, '$1$2')
+        .replace(/\s+/g, ' ')
+        .trim();
     }
 
     function splitJapaneseProsodyClauses(text, isTitle = false) {
+      // Keep full sentences intact (never split mid-sentence at commas or between noun and particle が/を/は),
+      // avoiding engine buffer stalls while preserving natural sentence-level intonation.
       const sentences = text
         .split(/(?<=[。！？!?])/)
         .map(s => s.trim())
         .filter(Boolean);
-      const clauses = [];
-      for (const sent of sentences) {
+      return (sentences.length ? sentences : [text]).map((sent) => {
         const isQuestion = /[？?]$|か[。！？]?$|でしょうか[。！？]?$/.test(sent);
-        const parts = sent.length > 26
-          ? sent.split(/(?<=、)/).map(p => p.trim()).filter(Boolean)
-          : [sent];
-        parts.forEach((part, idx) => {
-          const isFirst = idx === 0;
-          const isLast = idx === parts.length - 1;
-          let pauseAfterMs = 130;
-          if (isLast) {
-            pauseAfterMs = /[！？!?]$/.test(part) ? 380 : 330;
-          }
-          // Calibrated Japanese prosody contour: gentle opening lift, natural declarative settlement, rising question end
-          let pitch = 1.02;
-          let rateMult = 1.0;
-          if (isTitle) {
-            pitch = isLast ? 0.99 : 1.04;
-            rateMult = 0.96;
-          } else if (isQuestion && isLast) {
-            pitch = 1.09;
-            rateMult = 0.95;
-          } else if (isFirst && !isLast) {
-            pitch = 1.04;
-            rateMult = 1.0;
-          } else if (isLast) {
-            pitch = 0.97;
-            rateMult = 0.94;
-          }
-          clauses.push({ text: part, pauseAfterMs, pitch, rateMult });
-        });
-      }
-      return clauses.length ? clauses : [{ text, pauseAfterMs: 260, pitch: 1.0, rateMult: 1.0 }];
+        const pauseAfterMs = /[！？!?]$/.test(sent) ? 220 : 170;
+        const pitch = isTitle ? 1.02 : (isQuestion ? 1.06 : 1.0);
+        const rateMult = isTitle ? 0.97 : 1.0;
+        return { text: sent, pauseAfterMs, pitch, rateMult };
+      });
     }
 
     function scoreJapaneseVoice(v) {
