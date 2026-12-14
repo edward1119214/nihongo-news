@@ -592,6 +592,183 @@
     // =========================================================================
     let ARTICLES = [
       {
+        id: 'art-20261214-ai-translation',
+        sourceUrl: 'https://news.google.com/search?q=%E6%97%A5%E6%9C%AC+%E9%89%84%E9%81%93+AI+%E5%A4%9A%E8%A8%80%E8%AA%9E+%E6%A1%88%E5%86%85&hl=ja&gl=JP&ceid=JP:ja',
+        level: 'N3',
+        levelLabel: 'JLPT N3・中級',
+        category: '科技',
+        date: '2026-12-14',
+        readTime: '約 3 分鐘',
+        titleJp: '<ruby>首都圏<rt>しゅとけん</rt></ruby>の<ruby>主要<rt>しゅよう</rt></ruby><ruby>駅<rt>えき</rt></ruby>でAIを<ruby>活用<rt>かつよう</rt></ruby>した<ruby>多言語<rt>たげんご</rt></ruby><ruby>案内<rt>あんない</rt></ruby>システムが<ruby>本格<rt>ほんかく</rt></ruby><ruby>稼働<rt>かどう</rt></ruby>',
+        titleZh: '首都圈主要車站正式啟用 AI 多語導覽系統',
+        summaryZh: '因應年底訪日外國旅客增加，東京圈主要轉乘站全面上線即時語音翻譯螢幕，支援繁體中文、英語與韓語查詢乘車路線。',
+        paragraphs: [
+          {
+            jp: '<ruby>訪日<rt>ほうにち</rt></ruby><ruby>客<rt>きゃく</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>い、<ruby>首都圏<rt>しゅとけん</rt></ruby>の<ruby>主要<rt>しゅよう</rt></ruby><ruby>駅<rt>えき</rt></ruby>で14<ruby>日<rt>にち</rt></ruby>、AIを<ruby>活用<rt>かつよう</rt></ruby>した<ruby>多言語<rt>たげんご</rt></ruby><ruby>案内<rt>あんない</rt></ruby>システムが<ruby>本格<rt>ほんかく</rt></ruby><ruby>稼働<rt>かどう</rt></ruby>しました。',
+            zh: '隨著訪日旅客增加，首都圈主要車站於 14 日正式啟用結合 AI 的多語導覽系統。'
+          },
+          {
+            jp: '<ruby>乗客<rt>じょうきゃく</rt></ruby>が<ruby>画面<rt>がめん</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>話<rt>はな</rt></ruby>しかけると、<ruby>乗り換<rt>のりか</rt></ruby>えホームや<ruby>遅延<rt>ちえん</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>が<ruby>即座<rt>そくざ</rt></ruby>に<ruby>翻訳<rt>ほんやく</rt></ruby>されて<ruby>表示<rt>ひょうじ</rt></ruby>されます。',
+            zh: '乘客只要對著螢幕開口詢問，轉乘月台與誤點資訊就會即時翻譯並顯示在畫面上。'
+          },
+          {
+            jp: '<ruby>駅員<rt>えきいん</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby><ruby>軽減<rt>けいげん</rt></ruby>につながる<ruby>対策<rt>たいさく</rt></ruby>として、<ruby>来春<rt>らいしゅん</rt></ruby>までに<ruby>設置<rt>せっち</rt></ruby><ruby>箇所<rt>かしょ</rt></ruby>をさらに<ruby>拡大<rt>かくだい</rt></ruby>する<ruby>方針<rt>ほうしん</rt></ruby>です。',
+            zh: '作為減輕站務人員負擔的對策，方針計畫在明年春季前進一步擴大設置地點。'
+          }
+        ],
+        vocab: [
+          { word: '首都圏', reading: 'しゅとけん', pos: '名詞', meaning: '首都圈（以東京為中心的都會區）', level: 'N2' },
+          { word: '活用', reading: 'かつよう', pos: '名詞・他動詞', meaning: '靈活運用、善用', level: 'N3' },
+          { word: '稼働', reading: 'かどう', pos: '名詞・自動詞', meaning: '運轉、啟用運作', level: 'N1' },
+          { word: '即座', reading: 'そくざ', pos: '副詞・名詞', meaning: '立即、當場', level: 'N1' },
+          { word: '負担', reading: 'ふたん', pos: '名詞・他動詞', meaning: '負擔、負荷', level: 'N3' },
+          { word: '軽減', reading: 'けいげん', pos: '名詞・他動詞', meaning: '減輕、緩和', level: 'N2' },
+          { word: '設置', reading: 'せっち', pos: '名詞・他動詞', meaning: '設置、安裝', level: 'N2' },
+          { word: '遅延', reading: 'ちえん', pos: '名詞・自動詞', meaning: '延誤、誤點', level: 'N2' }
+        ],
+        grammar: [
+          { pattern: '〜に伴い', level: 'N2', connection: '名詞＋に伴い', meaning: '伴隨著⋯⋯', explanation: '書面語，表示隨著某項趨勢同步推進另一項措施。', example: '訪日客の増加に伴い、首都圏の主要駅で14日、AIを活用した多言語案内システムが本格稼働しました。' },
+          { pattern: '〜に向かって', level: 'N3', connection: '名詞＋に向かって', meaning: '朝向⋯⋯、對著⋯⋯', explanation: '表示動作所面對的方向或對象。', example: '乗客が画面に向かって話しかけると、乗り換えホームや遅延情報が即座に翻訳されて表示されます。' },
+          { pattern: '〜として', level: 'N3', connection: '名詞＋として', meaning: '作為⋯⋯', explanation: '說明政策或措施的定位與目的。', example: '駅員の負担軽減につながる対策として、来春までに設置箇所をさらに拡大する方針です。' }
+        ],
+        quiz: [
+          { question: '首都圏の主要駅で14日に本格稼働したシステムは何ですか。', options: ['AIを活用した多言語案内システム', '自動運転の貨物列車', '紙の時刻表の印刷機', '駅弁の無人工場'], correctIndex: 0, explanation: '第一段明確提到 14 日正式啟用 AI 多語導覽系統。' },
+          { question: '乗客が画面に話しかけると何が即座に表示されますか。', options: ['天気予報だけ', '乗り換えホームや遅延情報', 'ホテルの請求書', '映画の予告編'], correctIndex: 1, explanation: '第二段指出會即時翻譯並顯示轉乘月台與誤點資訊。' },
+          { question: '来春までに予定されていることは何ですか。', options: ['システムの撤去', '設置箇所の拡大', '運賃の倍増', '改札口の閉鎖'], correctIndex: 1, explanation: '第三段說明計畫於明年春季前擴大設置地點。' }
+        ]
+      },
+      {
+        id: 'art-20261214-winter-energy',
+        sourceUrl: 'https://news.google.com/search?q=%E6%97%A5%E6%9C%AC+%E5%86%AC+%E7%AF%80%E9%9B%BB+%E9%9B%BB%E5%8A%9B+%E9%9C%80%E8%A6%81&hl=ja&gl=JP&ceid=JP:ja',
+        level: 'N2',
+        levelLabel: 'JLPT N2・中高級',
+        category: '經濟',
+        date: '2026-12-14',
+        readTime: '約 3 分鐘',
+        titleJp: '<ruby>厳冬<rt>げんとう</rt></ruby>の<ruby>電力<rt>でんりょく</rt></ruby><ruby>需要<rt>じゅよう</rt></ruby>に<ruby>備<rt>そな</rt></ruby>え、<ruby>蓄電池<rt>ちくでんち</rt></ruby>の<ruby>導入<rt>どうにゅう</rt></ruby><ruby>支援<rt>しえん</rt></ruby>を<ruby>拡充<rt>かくじゅう</rt></ruby>',
+        titleZh: '因應嚴冬用電需求，日本擴大儲能電池導入補助',
+        summaryZh: '為確保寒流期間電網穩定並兼顧減碳目標，經濟主管機關擴大企業與家庭設置大型蓄電池的補助範圍。',
+        paragraphs: [
+          {
+            jp: '<ruby>真冬<rt>まふゆ</rt></ruby>の<ruby>電力<rt>でんりょく</rt></ruby><ruby>需要<rt>じゅよう</rt></ruby>の<ruby>急増<rt>きゅうぞう</rt></ruby>を<ruby>見据<rt>みす</rt></ruby>え、<ruby>政府<rt>せいふ</rt></ruby>は<ruby>再生<rt>さいせい</rt></ruby><ruby>可能<rt>かのう</rt></ruby>エネルギーと<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わせる<ruby>蓄電池<rt>ちくでんち</rt></ruby>の<ruby>導入<rt>どうにゅう</rt></ruby><ruby>支援<rt>しえん</rt></ruby>を<ruby>拡充<rt>かくじゅう</rt></ruby>しました。',
+            zh: '著眼於隆冬用電需求急增，政府擴大了搭配再生能源使用的儲能電池導入支援。'
+          },
+          {
+            jp: '<ruby>昼間<rt>ひるま</rt></ruby>の<ruby>太陽光<rt>たいようこう</rt></ruby><ruby>発電<rt>はつでん</rt></ruby>で<ruby>余<rt>あま</rt></ruby>った<ruby>電力<rt>でんりょく</rt></ruby>を<ruby>貯蔵<rt>ちょぞう</rt></ruby>し、<ruby>暖房<rt>だんぼう</rt></ruby>の<ruby>利用<rt>りよう</rt></ruby>が<ruby>集中<rt>しゅうちゅう</rt></ruby>する<ruby>夕方<rt>ゆうがた</rt></ruby>に<ruby>供給<rt>きょうきゅう</rt></ruby>する<ruby>仕組<rt>しく</rt></ruby>みです。',
+            zh: '這套機制能將白天太陽能發電的剩餘電力儲存起來，並在暖氣使用集中的傍晚時段釋出供應。'
+          },
+          {
+            jp: '<ruby>初期<rt>しょき</rt></ruby><ruby>費用<rt>ひよう</rt></ruby>の<ruby>高<rt>たか</rt></ruby>さが<ruby>課題<rt>かだい</rt></ruby>とされてきたものの、<ruby>補助<rt>ほじょ</rt></ruby>の<ruby>強化<rt>きょうか</rt></ruby>によって<ruby>普及<rt>ふきゅう</rt></ruby>が<ruby>加速<rt>かそく</rt></ruby>すると<ruby>期待<rt>きたい</rt></ruby>されています。',
+            zh: '儘管初期建置成本偏高向來是一大課題，但隨著補助力道強化，外界期待普及速度將隨之加快。'
+          }
+        ],
+        vocab: [
+          { word: '急増', reading: 'きゅうぞう', pos: '名詞・自動詞', meaning: '急遽增加、暴增', level: 'N2' },
+          { word: '見据える', reading: 'みすえる', pos: '他動詞', meaning: '著眼於、放眼預見', level: 'N1' },
+          { word: '拡充', reading: 'かくじゅう', pos: '名詞・他動詞', meaning: '擴充、擴大充實', level: 'N1' },
+          { word: '貯蔵', reading: 'ちょぞう', pos: '名詞・他動詞', meaning: '儲存、貯藏', level: 'N2' },
+          { word: '初期費用', reading: 'しょきひよう', pos: '名詞', meaning: '初期建置成本', level: 'N2' },
+          { word: '普及', reading: 'ふきゅう', pos: '名詞・自動詞', meaning: '普及、推廣', level: 'N2' },
+          { word: '加速', reading: 'かそく', pos: '名詞・自動詞', meaning: '加速', level: 'N2' }
+        ],
+        grammar: [
+          { pattern: '〜を見据え', level: 'N1', connection: '名詞＋を見据えて', meaning: '著眼於⋯⋯、預見未來⋯⋯', explanation: '常見於新聞社論與政策報導，表示提前因應長期趨勢。', example: '真冬の電力需要の急増を見据え、政府は再生可能エネルギーと組み合わせる蓄電池の導入支援を拡充しました。' },
+          { pattern: '〜ものの', level: 'N1', connection: '普通形＋ものの', meaning: '雖然⋯⋯但是⋯⋯', explanation: '書面轉折句型，先承認課題再帶出後續期待。', example: '初期費用の高さが課題とされてきたものの、補助の強化によって普及が加速すると期待されています。' }
+        ],
+        quiz: [
+          { question: '政府が導入支援を拡充した設備は何ですか。', options: ['大型蓄電池', '石炭ストーブ', 'ガソリン発電機', '街灯の電球'], correctIndex: 0, explanation: '第一段指出擴充支援的設備為蓄電池。' },
+          { question: '蓄電池にためた電力は主にいつ供給されますか。', options: ['深夜の2時だけ', '暖房の利用が集中する夕方', '真夏の正午だけ', '休日の早朝のみ'], correctIndex: 1, explanation: '第二段提到在暖氣需求集中的傍晚供電。' },
+          { question: 'これまで課題とされてきた点は何ですか。', options: ['初期費用の高さ', '電池の色の少なさ', '設置場所の寒さ', '充電速度の速さ'], correctIndex: 0, explanation: '第三段指出「初期費用の高さ」一直是普及門檻。' }
+        ]
+      },
+      {
+        id: 'art-20261213-taiga-finale',
+        sourceUrl: 'https://news.google.com/search?q=NHK+%E5%A4%A7%E6%B2%B3%E3%83%89%E3%83%A9%E3%83%9E+%E8%B1%8A%E8%87%A3%E5%85%84%E5%BC%9F&hl=ja&gl=JP&ceid=JP:ja',
+        level: 'N3',
+        levelLabel: 'JLPT N3・中級',
+        category: '娛樂',
+        date: '2026-12-13',
+        readTime: '約 3 分鐘',
+        titleJp: 'NHK<ruby>大河<rt>たいが</rt></ruby>ドラマ「<ruby>豊臣兄弟<rt>とよとみきょうだい</rt></ruby>」が<ruby>最終回<rt>さいしゅうかい</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>え、<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>の<ruby>役作<rt>やくづく</rt></ruby>りが<ruby>話題<rt>わだい</rt></ruby>',
+        titleZh: 'NHK 大河劇「豐臣兄弟」迎來最終回，演員為角色的身材改造引發話題',
+        summaryZh: '播出長達一年的大河劇正式完結，主角群敬業增減體重並投入拍攝的幕後故事獲得大批觀眾讚賞。',
+        paragraphs: [
+          {
+            jp: 'NHKの<ruby>人気<rt>にんき</rt></ruby><ruby>大河<rt>たいが</rt></ruby>ドラマ「<ruby>豊臣兄弟<rt>とよとみきょうだい</rt></ruby>」が<ruby>最終回<rt>さいしゅうかい</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>え、<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>視聴者<rt>しちょうしゃ</rt></ruby>の<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。<ruby>作<rt>つく</rt></ruby>り<ruby>込<rt>こ</rt></ruby>まれたストーリーや<ruby>斬新<rt>ざんしん</rt></ruby>な<ruby>演出<rt>えんしゅつ</rt></ruby>がインターネット<ruby>上<rt>じょう</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>となりました。',
+            zh: 'NHK 人氣大河劇「豐臣兄弟」迎來完結篇，吸引大批觀眾關注，細膩劇本與新穎演出在網路上引發熱議。'
+          },
+          {
+            jp: '「<ruby>豊臣秀長<rt>とよとみひでなが</rt></ruby>」を<ruby>演<rt>えん</rt></ruby>じた<ruby>仲野太賀<rt>なかのたいが</rt></ruby>さんは、<ruby>役作<rt>やくづく</rt></ruby>りのために<ruby>体重<rt>たいじゅう</rt></ruby>を15キロも<ruby>増減<rt>ぞうげん</rt></ruby>させたことを<ruby>明<rt>あ</rt></ruby>かしました。<ruby>最後<rt>さいご</rt></ruby>のシーンでは「<ruby>水<rt>みず</rt></ruby>だけ」にするほど<ruby>徹底<rt>てってい</rt></ruby>して<ruby>役<rt>やく</rt></ruby>に<ruby>向<rt>む</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ったそうです。',
+            zh: '飾演「豐臣秀長」的仲野太賀透露，為了塑造角色讓體重增減達 15 公斤，最後一場戲甚至只喝水徹底投入角色。'
+          },
+          {
+            jp: '<ruby>長<rt>なが</rt></ruby>い<ruby>撮影<rt>さつえい</rt></ruby>を<ruby>終<rt>お</rt></ruby>えた<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>たちに、<ruby>視聴者<rt>しちょうしゃ</rt></ruby>からは「お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした」という<ruby>感謝<rt>かんしゃ</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>がたくさん<ruby>寄<rt>よ</rt></ruby>せられています。',
+            zh: '面對結束漫長拍攝的演員群，觀眾紛紛送上「辛苦了」等感謝留言。'
+          }
+        ],
+        vocab: [
+          { word: '大勢', reading: 'おおぜい', pos: '名詞・副詞', meaning: '許多、大批（人）', level: 'N3' },
+          { word: '視聴者', reading: 'しちょうしゃ', pos: '名詞', meaning: '觀眾、收視戶', level: 'N2' },
+          { word: '斬新', reading: 'ざんしん', pos: 'な形容詞', meaning: '新穎、別出心裁', level: 'N1' },
+          { word: '演出', reading: 'えんしゅつ', pos: '名詞・他動詞', meaning: '演出設計、執導呈現', level: 'N2' },
+          { word: '増減', reading: 'ぞうげん', pos: '名詞・自他動詞', meaning: '增減變化', level: 'N2' },
+          { word: '徹底', reading: 'てってい', pos: '名詞・自動詞', meaning: '徹底、貫徹到底', level: 'N2' },
+          { word: '撮影', reading: 'さつえい', pos: '名詞・他動詞', meaning: '拍攝、攝影', level: 'N3' }
+        ],
+        grammar: [
+          { pattern: '〜ために', level: 'N3', connection: '名詞＋のために／動詞辞書形＋ために', meaning: '為了⋯⋯', explanation: '表示為了達成某個目的而採取行動。', example: '「豊臣秀長」を演じた仲野太賀さんは、役作りのために体重を15キロも増減させたことを明かしました。' },
+          { pattern: '〜ほど', level: 'N3', connection: '動詞辞書形＋ほど', meaning: '到達⋯⋯的程度', explanation: '強調動作或狀態的極端程度。', example: '最後のシーンでは「水だけ」にするほど徹底して役に向き合ったそうです。' }
+        ],
+        quiz: [
+          { question: '仲野太賀さんは役作りのためにどのような努力をしましたか。', options: ['体重を15キロも増減させた', '1年間海外に住み続けた', '毎日馬に乗って通勤した', 'セリフをすべて即興にした'], correctIndex: 0, explanation: '第二段明確寫出他為了角色讓體重增減了 15 公斤。' },
+          { question: '最終回がインターネット上で話題になった理由は何ですか。', options: ['放送時間が短縮されたから', '作り込まれたストーリーや斬新な演出', '字幕がすべて英語だったから', '再放送のみだったから'], correctIndex: 1, explanation: '第一段指出細膩劇情與新穎演出在網路上引發高度討論。' },
+          { question: '長い撮影を終えた出演者たちに視聴者から何が寄せられていますか。', options: ['厳しい苦情', '感謝の声', '放送中止の署名', '続編の否定意見'], correctIndex: 1, explanation: '第三段提到觀眾紛紛傳達「辛苦了」等感謝心意。' }
+        ]
+      },
+      {
+        id: 'art-20261212-museum-night',
+        sourceUrl: 'https://news.google.com/search?q=%E6%9D%B1%E4%BA%AC+%E7%BE%8E%E8%A1%93%E9%A4%A8+%E5%A4%9C%E9%96%93+%E9%96%8B%E9%A4%A8&hl=ja&gl=JP&ceid=JP:ja',
+        level: 'N3',
+        levelLabel: 'JLPT N3・中級',
+        category: '文化',
+        date: '2026-12-12',
+        readTime: '約 3 分鐘',
+        titleJp: '<ruby>都内<rt>とない</rt></ruby>の<ruby>美術館<rt>びじゅつかん</rt></ruby>が<ruby>週末<rt>しゅうまつ</rt></ruby>の<ruby>夜間<rt>やかん</rt></ruby><ruby>開館<rt>かいかん</rt></ruby>を<ruby>延長<rt>えんちょう</rt></ruby>、<ruby>仕事帰<rt>しごとがえ</rt></ruby>りの<ruby>来場者<rt>らいじょうしゃ</rt></ruby>が増加',
+        titleZh: '東京都內美術館延長週末夜間開館，下班後看展人潮成長',
+        summaryZh: '多座美術館將週五與週六閉館時間延後至晚間 9 點，吸引上班族與年輕族群在靜謐氛圍中欣賞特展。',
+        paragraphs: [
+          {
+            jp: '<ruby>東京都内<rt>とうきょうとない</rt></ruby>の<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>美術館<rt>びじゅつかん</rt></ruby>が、<ruby>週末<rt>しゅうまつ</rt></ruby>の<ruby>夜間<rt>やかん</rt></ruby><ruby>開館<rt>かいかん</rt></ruby>を<ruby>夜<rt>よる</rt></ruby>9<ruby>時<rt>じ</rt></ruby>まで<ruby>延長<rt>えんちょう</rt></ruby>し、<ruby>仕事帰<rt>しごとがえ</rt></ruby>りに<ruby>立<rt>た</rt></ruby>ち<ruby>寄<rt>よ</rt></ruby>る<ruby>来場者<rt>らいじょうしゃ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。',
+            zh: '東京都內多座美術館將週末夜間開放時間延長至晚間 9 點，下班後順道造訪的觀眾持續增加。'
+          },
+          {
+            jp: '<ruby>日中<rt>にっちゅう</rt></ruby>に<ruby>比<rt>くら</rt></ruby>べて<ruby>館内<rt>かんない</rt></ruby>が<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いているため、<ruby>作品<rt>さくひん</rt></ruby>をじっくり<ruby>鑑賞<rt>かんしょう</rt></ruby>できる<ruby>点<rt>てん</rt></ruby>が<ruby>評価<rt>ひょうか</rt></ruby>されています。',
+            zh: '相較白天館內氣氛更加沉靜，能細細欣賞作品這一點獲得高度評價。'
+          },
+          {
+            jp: '<ruby>併設<rt>へいせつ</rt></ruby>のカフェでも<ruby>限定<rt>げんてい</rt></ruby>メニューを<ruby>提供<rt>ていきょう</rt></ruby>しており、<ruby>文化<rt>ぶんか</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>たな<ruby>楽<rt>たの</rt></ruby>しみ<ruby>方<rt>かた</rt></ruby>として<ruby>定着<rt>ていちゃく</rt></ruby>しつつあります。',
+            zh: '館內附設咖啡廳也推出限定餐點，正逐漸成為享受文化設施的新方式。'
+          }
+        ],
+        vocab: [
+          { word: '複数', reading: 'ふくすう', pos: '名詞', meaning: '多個、複數', level: 'N3' },
+          { word: '延長', reading: 'えんちょう', pos: '名詞・他動詞', meaning: '延長、展延', level: 'N3' },
+          { word: '来場者', reading: 'らいじょうしゃ', pos: '名詞', meaning: '入場觀眾、訪客', level: 'N2' },
+          { word: '鑑賞', reading: 'かんしょう', pos: '名詞・他動詞', meaning: '鑑賞、欣賞藝術作品', level: 'N2' },
+          { word: '併設', reading: 'へいせつ', pos: '名詞・他動詞', meaning: '附設、併設', level: 'N1' },
+          { word: '定着', reading: 'ていちゃく', pos: '名詞・自動詞', meaning: '普及定型、深植習慣', level: 'N2' }
+        ],
+        grammar: [
+          { pattern: '〜に比べて', level: 'N3', connection: '名詞＋に比べて', meaning: '與⋯⋯相比', explanation: '用於比較兩種時段或對象的差異。', example: '日中に比べて館内が落ち着いているため、作品をじっくり鑑賞できる点が評価されています。' },
+          { pattern: '〜つつある', level: 'N2', connection: '動詞ます形去ます＋つつある', meaning: '正在逐漸⋯⋯', explanation: '書面語，表示趨勢正持續演進。', example: '併設のカフェでも限定メニューを提供しており、文化施設の新たな楽しみ方として定着しつつあります。' }
+        ],
+        quiz: [
+          { question: '週末の夜間開館は何時まで延長されましたか。', options: ['夜9時まで', '夕方5時まで', '深夜2時まで', '朝6時まで'], correctIndex: 0, explanation: '第一段指出延長至晚間 9 點。' },
+          { question: '夜間開館が高く評価されている理由は何ですか。', options: ['入場がいつも無料だから', '日中に比べて落ち着いて鑑賞できるから', '写真撮影が禁止だから', '音声ガイドがないから'], correctIndex: 1, explanation: '第二段說明相較白天更安靜，可細細欣賞作品。' },
+          { question: '併設のカフェでは何を提供していますか。', options: ['限定メニュー', '鉄道の定期券', '中古パソコン', '旅行保険'], correctIndex: 0, explanation: '第三段提到附設咖啡廳供應限定菜單。' }
+        ]
+      },
+      {
         id: 'art-20261211-shinkansen',
         sourceUrl: 'https://news.google.com/search?q=%E6%96%B0%E5%B9%B9%E7%B7%9A+%E5%86%AC+%E9%9B%AA+%E5%AF%BE%E7%AD%96&hl=ja&gl=JP&ceid=JP:ja',
         level: 'N3',
@@ -3351,6 +3528,7 @@
                     <span class="text-base font-bold text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${v.word}</span>
                     <span class="text-xs text-indigo-700 dark:text-indigo-400 font-medium">(${v.reading})</span>
                     <span class="text-[11px] px-1.5 py-0.5 rounded bg-stone-200/80 dark:bg-slate-700 text-slate-600 dark:text-slate-300">${v.pos}</span>
+                    <span class="text-[10px] px-1.5 py-0.5 rounded border font-bold ${jlptBadgeClass(v.level)}">${v.level}</span>
                   </div>
                   <p class="text-sm text-slate-700 dark:text-slate-300 font-medium">${v.meaning}</p>
                 </div>
@@ -3400,18 +3578,126 @@
       return list;
     }
 
+    const JLPT_RANK = { N5: 1, N4: 2, N3: 3, N2: 4, N1: 5 };
+
+    function normalizeJlptLevel(val, fallback = 'N3') {
+      const m = String(val || '').toUpperCase().match(/N[1-5]/);
+      return m ? m[0] : fallback;
+    }
+
+    function jlptBadgeClass(lv) {
+      const map = {
+        N1: 'bg-rose-500/15 text-rose-600 dark:text-rose-300 border-rose-300/60 dark:border-rose-700/60',
+        N2: 'bg-orange-500/15 text-orange-600 dark:text-orange-300 border-orange-300/60 dark:border-orange-700/60',
+        N3: 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-300/60 dark:border-amber-700/60',
+        N4: 'bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-300/60 dark:border-sky-700/60',
+        N5: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-300/60 dark:border-emerald-700/60'
+      };
+      return map[normalizeJlptLevel(lv, 'N3')] || map.N3;
+    }
+
+    const NEWS_VOCAB_LEXICON = {
+      '列島': { reading: 'れっとう', pos: '名詞', meaning: '列島、群島', level: 'N2' },
+      '沿線': { reading: 'えんせん', pos: '名詞', meaning: '鐵路沿線', level: 'N2' },
+      '設備': { reading: 'せつび', pos: '名詞', meaning: '設備、設施', level: 'N3' },
+      '線路': { reading: 'せんろ', pos: '名詞', meaning: '鐵軌、軌道', level: 'N3' },
+      '作動': { reading: 'さどう', pos: '名詞・自動詞', meaning: '運轉、作動', level: 'N1' },
+      '乗客': { reading: 'じょうきゃく', pos: '名詞', meaning: '乘客', level: 'N3' },
+      '最優先': { reading: 'さいゆうせん', pos: '名詞', meaning: '最優先考量', level: 'N2' },
+      '運行': { reading: 'うんこう', pos: '名詞・自動詞', meaning: '行駛、營運（列車或航班）', level: 'N2' },
+      '担当者': { reading: 'たんとうしゃ', pos: '名詞', meaning: '負責人、承辦人', level: 'N3' },
+      '次世代': { reading: 'じせだい', pos: '名詞', meaning: '次世代、下一代', level: 'N2' },
+      '専門': { reading: 'せんもん', pos: '名詞', meaning: '專業、專門領域', level: 'N3' },
+      '人材': { reading: 'じんざい', pos: '名詞', meaning: '人才', level: 'N2' },
+      '育成': { reading: 'いくせい', pos: '名詞・他動詞', meaning: '培育、養成', level: 'N1' },
+      '回路': { reading: 'かいろ', pos: '名詞', meaning: '電路、迴路', level: 'N1' },
+      '設計': { reading: 'せっけい', pos: '名詞・他動詞', meaning: '設計、規劃', level: 'N3' },
+      '製造': { reading: 'せいぞう', pos: '名詞・他動詞', meaning: '製造、生產', level: 'N3' },
+      '環境': { reading: 'かんきょう', pos: '名詞', meaning: '環境', level: 'N3' },
+      '実習': { reading: 'じっしゅう', pos: '名詞・他動詞', meaning: '實習、實務操作', level: 'N2' },
+      '規模': { reading: 'きぼ', pos: '名詞', meaning: '規模', level: 'N2' },
+      '技術者': { reading: 'ぎじゅつしゃ', pos: '名詞', meaning: '工程師、技術人員', level: 'N2' },
+      '個人消費': { reading: 'こじんしょうひ', pos: '名詞', meaning: '個人消費', level: 'N2' },
+      '商店街': { reading: 'しょうてんがい', pos: '名詞', meaning: '商店街', level: 'N3' },
+      '飲食店': { reading: 'いんしょくてん', pos: '名詞', meaning: '餐飲店', level: 'N3' },
+      '気温': { reading: 'きおん', pos: '名詞', meaning: '氣溫', level: 'N3' },
+      '開催': { reading: 'かいさい', pos: '名詞・他動詞', meaning: '舉辦、舉行', level: 'N2' },
+      '各地': { reading: 'かくち', pos: '名詞', meaning: '各地', level: 'N3' },
+      '株価': { reading: 'かぶか', pos: '名詞', meaning: '股價', level: 'N2' },
+      '大幅': { reading: 'おおはば', pos: '名詞・な形容詞', meaning: '大幅度、顯著', level: 'N2' },
+      '上昇': { reading: 'じょうしょう', pos: '名詞・自動詞', meaning: '上升、上漲', level: 'N3' },
+      '下落': { reading: 'げらく', pos: '名詞・自動詞', meaning: '下跌、下滑', level: 'N2' },
+      '急落': { reading: 'きゅうらく', pos: '名詞・自動詞', meaning: '暴跌、驟降', level: 'N1' },
+      '反発': { reading: 'はんぱつ', pos: '名詞・自動詞', meaning: '反彈、回升；反對', level: 'N2' },
+      '続伸': { reading: 'ぞくしん', pos: '名詞・自動詞', meaning: '連續上漲', level: 'N1' },
+      '日経': { reading: 'にっけい', pos: '名詞', meaning: '日經（日本經濟新聞／日經指數簡稱）', level: 'N2' },
+      '平均': { reading: 'へいきん', pos: '名詞・他動詞', meaning: '平均、均值', level: 'N3' },
+      '半導体': { reading: 'はんどうたい', pos: '名詞', meaning: '半導體', level: 'N2' },
+      '可決': { reading: 'かけつ', pos: '名詞・他動詞', meaning: '表決通過（法案、議案等）', level: 'N1' },
+      '好感': { reading: 'こうかん', pos: '名詞', meaning: '好感、正面看待', level: 'N2' },
+      '投資家': { reading: 'とうしか', pos: '名詞', meaning: '投資人、投資者', level: 'N2' },
+      '動向': { reading: 'どうこう', pos: '名詞', meaning: '動向、趨勢', level: 'N2' },
+      '懸念': { reading: 'けねん', pos: '名詞・他動詞', meaning: '憂慮、擔憂', level: 'N1' },
+      '背景': { reading: 'はいけい', pos: '名詞', meaning: '背景、成因', level: 'N2' },
+      '方針': { reading: 'ほうしん', pos: '名詞', meaning: '方針、政策方向', level: 'N2' },
+      '拡大': { reading: 'かくだい', pos: '名詞・自他動詞', meaning: '擴大、擴張', level: 'N3' },
+      '縮小': { reading: 'しゅくしょう', pos: '名詞・自他動詞', meaning: '縮小、縮減', level: 'N2' },
+      '影響': { reading: 'えいきょう', pos: '名詞・自動詞', meaning: '影響', level: 'N3' },
+      '確認': { reading: 'かくにん', pos: '名詞・他動詞', meaning: '確認、核實', level: 'N3' },
+      '検討': { reading: 'けんとう', pos: '名詞・他動詞', meaning: '研議、檢討評估', level: 'N2' },
+      '実施': { reading: 'じっし', pos: '名詞・他動詞', meaning: '實施、執行', level: 'N2' },
+      '支援': { reading: 'しえん', pos: '名詞・他動詞', meaning: '支援、協助', level: 'N2' },
+      '連携': { reading: 'れんけい', pos: '名詞・自動詞', meaning: '合作、連動配合', level: 'N1' },
+      '需要': { reading: 'じゅよう', pos: '名詞', meaning: '需求', level: 'N2' },
+      '供給': { reading: 'きょうきゅう', pos: '名詞・他動詞', meaning: '供給、供應', level: 'N2' },
+      '課題': { reading: 'かだい', pos: '名詞', meaning: '課題、待解決的問題', level: 'N3' },
+      '対策': { reading: 'たいさく', pos: '名詞', meaning: '對策、因應措施', level: 'N2' },
+      '更新': { reading: 'こうしん', pos: '名詞・他動詞', meaning: '刷新紀錄、更新', level: 'N3' },
+      '決済': { reading: 'けっさい', pos: '名詞・他動詞', meaning: '結算、付款', level: 'N1' },
+      '比率': { reading: 'ひりつ', pos: '名詞', meaning: '比率、比例', level: 'N2' },
+      '解消': { reading: 'かいしょう', pos: '名詞・自他動詞', meaning: '消除、緩解', level: 'N2' },
+      '通夜': { reading: 'つや', pos: '名詞', meaning: '守靈夜', level: 'N1' },
+      '漫才師': { reading: 'まんざいし', pos: '名詞', meaning: '漫才師（日本雙人喜劇演員）', level: 'N2' },
+      '参列': { reading: 'さんれつ', pos: '名詞・自動詞', meaning: '列席、出席（典禮或葬禮）', level: 'N1' },
+      '惜しむ': { reading: 'おしむ', pos: '他動詞', meaning: '惋惜、捨不得', level: 'N2' },
+      '関係者': { reading: 'かんけいしゃ', pos: '名詞', meaning: '相關人士、工作人員', level: 'N3' },
+      '存在': { reading: 'そんざい', pos: '名詞・自動詞', meaning: '存在', level: 'N3' },
+      '愛情': { reading: 'あいじょう', pos: '名詞', meaning: '愛情、關愛', level: 'N3' },
+      '最終回': { reading: 'さいしゅうかい', pos: '名詞', meaning: '完結篇、最終回', level: 'N3' },
+      '視聴者': { reading: 'しちょうしゃ', pos: '名詞', meaning: '觀眾、收視戶', level: 'N2' },
+      '注目': { reading: 'ちゅうもく', pos: '名詞・自動詞', meaning: '矚目、關注', level: 'N3' },
+      '斬新': { reading: 'ざんしん', pos: 'な形容詞', meaning: '新穎、別出心裁', level: 'N1' },
+      '演出': { reading: 'えんしゅつ', pos: '名詞・他動詞', meaning: '執導、舞台與戲劇呈現', level: 'N2' },
+      '増減': { reading: 'ぞうげん', pos: '名詞・自他動詞', meaning: '增減變化', level: 'N2' },
+      '徹底': { reading: 'てってい', pos: '名詞・自動詞', meaning: '徹底、貫徹到底', level: 'N2' },
+      '撮影': { reading: 'さつえい', pos: '名詞・他動詞', meaning: '拍攝、攝影', level: 'N3' },
+      '感謝': { reading: 'かんしゃ', pos: '名詞・自動詞', meaning: '感謝', level: 'N3' },
+      '大勢': { reading: 'おおぜい', pos: '名詞・副詞', meaning: '許多、大批（人）', level: 'N3' },
+      '東京': { reading: 'とうきょう', pos: '名詞', meaning: '東京（地名）', level: 'N5' },
+      '日本': { reading: 'にほん', pos: '名詞', meaning: '日本', level: 'N5' },
+      '今日': { reading: 'きょう', pos: '名詞', meaning: '今天', level: 'N5' },
+      '今年': { reading: 'ことし', pos: '名詞', meaning: '今年', level: 'N5' },
+      '会場': { reading: 'かいじょう', pos: '名詞', meaning: '會場', level: 'N4' },
+      '夫婦': { reading: 'ふうふ', pos: '名詞', meaning: '夫妻', level: 'N4' },
+      '有名': { reading: 'ゆうめい', pos: 'な形容詞', meaning: '有名的', level: 'N5' },
+      '人気': { reading: 'にんき', pos: '名詞', meaning: '人氣、受歡迎', level: 'N4' },
+      '体重': { reading: 'たいじゅう', pos: '名詞', meaning: '體重', level: 'N4' }
+    };
+
     const EXTRA_GRAMMAR_PATTERNS = [
-      { stem: 'には', pattern: '〜には', connection: '名詞（場所・対象）＋には', meaning: '在⋯⋯（場所／方面）', explanation: '強調場所或特定對象，常用於新聞句首帶出焦點。' },
-      { stem: 'によって', pattern: '〜によって', connection: '名詞＋によって', meaning: '由於⋯⋯、透過⋯⋯', explanation: '表示原因、手段或行為主體。' },
-      { stem: 'について', pattern: '〜について', connection: '名詞＋について', meaning: '關於⋯⋯', explanation: '標示說明、討論或報導的主題。' },
-      { stem: 'として', pattern: '〜として', connection: '名詞＋として', meaning: '作為⋯⋯、以⋯⋯身分', explanation: '表示立場、資格或定位。' },
-      { stem: 'ために', pattern: '〜ために', connection: '名詞の／動詞辞書形＋ために', meaning: '為了⋯⋯', explanation: '說明採取某項行動的目的或原因。' },
-      { stem: 'ながら', pattern: '〜ながら', connection: '動詞ます形去ます＋ながら', meaning: '一邊⋯⋯一邊⋯⋯', explanation: '表示兩個動作同時進行。' },
-      { stem: 'への', pattern: '〜への', connection: '名詞＋への＋名詞', meaning: '對⋯⋯的、朝向⋯⋯的', explanation: '表示情感、行動或評價所指向的對象。' },
-      { stem: 'と語り', pattern: '〜と語る', connection: '引用句＋と語る', meaning: '談到⋯⋯、表示⋯⋯', explanation: '新聞報導中引用當事人發言的書面語表達。' },
-      { stem: 'ている', pattern: '〜ている', connection: '動詞て形＋いる', meaning: '正在⋯⋯／處於⋯⋯狀態', explanation: '表示動作持續進行或結果狀態延續。' },
-      { stem: 'ていた', pattern: '〜ていた', connection: '動詞て形＋いた', meaning: '當時正⋯⋯／曾經⋯⋯', explanation: '描述過去持續中的動作或狀態。' },
-      { stem: 'ことが', pattern: '〜ことができる／〜ことが', connection: '動詞辞書形＋ことが', meaning: '能夠⋯⋯／⋯⋯這件事', explanation: '將動詞片語名詞化作為主語。' }
+      { stem: 'によって', pattern: '〜によって', level: 'N3', connection: '名詞＋によって', meaning: '由於⋯⋯、透過⋯⋯', explanation: '表示原因、手段或行為主體。' },
+      { stem: 'について', pattern: '〜について', level: 'N3', connection: '名詞＋について', meaning: '關於⋯⋯', explanation: '標示說明、討論或報導的主題。' },
+      { stem: 'として', pattern: '〜として', level: 'N3', connection: '名詞＋として', meaning: '作為⋯⋯、以⋯⋯身分', explanation: '表示立場、資格或定位。' },
+      { stem: 'ために', pattern: '〜ために', level: 'N3', connection: '名詞の／動詞辞書形＋ために', meaning: '為了⋯⋯', explanation: '說明採取某項行動的目的或原因。' },
+      { stem: 'には', pattern: '〜には', level: 'N3', connection: '名詞（場所・対象）＋には', meaning: '在⋯⋯（場所／方面）', explanation: '強調場所或特定對象，常用於新聞句首帶出焦點。' },
+      { stem: 'への', pattern: '〜への', level: 'N3', connection: '名詞＋への＋名詞', meaning: '對⋯⋯的、朝向⋯⋯的', explanation: '表示情感、行動或評價所指向的對象。' },
+      { stem: 'と語り', pattern: '〜と語る', level: 'N2', connection: '引用句＋と語る', meaning: '談到⋯⋯、表示⋯⋯', explanation: '新聞報導中引用當事人發言的書面語表達。' },
+      { stem: 'をめぐって', pattern: '〜をめぐって', level: 'N2', connection: '名詞＋をめぐって', meaning: '圍繞著⋯⋯', explanation: '表示多方針對同一議題展開討論或爭論。' },
+      { stem: 'に伴い', pattern: '〜に伴い', level: 'N2', connection: '名詞＋に伴い', meaning: '伴隨著⋯⋯', explanation: '書面語，表示隨著某項變化同步發生另一件事。' },
+      { stem: 'ものの', pattern: '〜ものの', level: 'N1', connection: '普通形＋ものの', meaning: '雖然⋯⋯但是⋯⋯', explanation: '書面轉折句型，承認前項事實但後項與預期不同。' },
+      { stem: 'ながら', pattern: '〜ながら', level: 'N4', connection: '動詞ます形去ます＋ながら', meaning: '一邊⋯⋯一邊⋯⋯', explanation: '表示兩個動作同時進行。' },
+      { stem: 'ている', pattern: '〜ている', level: 'N5', connection: '動詞て形＋いる', meaning: '正在⋯⋯／處於⋯⋯狀態', explanation: '表示動作持續進行或結果狀態延續。' },
+      { stem: 'ていた', pattern: '〜ていた', level: 'N5', connection: '動詞て形＋いた', meaning: '當時正⋯⋯／曾經⋯⋯', explanation: '描述過去持續中的動作或狀態。' }
     ];
 
     function buildStemCandidates(pattern) {
@@ -3426,7 +3712,6 @@
           if (cleaned.length >= 3 && /[るうくぐすつぬぶむ]$/.test(cleaned)) {
             out.push(cleaned.slice(0, -1));
           }
-          // Strip leading case particle (e.g. が行われ -> 行われ) to match flexible inflections
           if (cleaned.length >= 4 && /^[がをにはで]/.test(cleaned)) {
             out.push(cleaned.slice(1));
           }
@@ -3447,13 +3732,17 @@
       const matched = normSentences.find(s => stems.some(tok => s.norm.includes(tok)));
       if (matched) return { text: matched.raw, inArticle: true };
 
-      return { text: sentences[0] || g.example || '', inArticle: Boolean(sentences[0]) };
+      return { text: g.example || '', inArticle: false };
     }
 
     function getEnrichedGrammarList(art) {
+      const artLv = normalizeJlptLevel(art.level, 'N3');
+      const floorRank = JLPT_RANK[artLv] || 3;
       const base = (Array.isArray(art.grammar) ? art.grammar : []).map(g => {
         const res = resolveVerbatimGrammarExample(art, g);
-        return { ...g, example: res.text, _inArticle: res.inArticle };
+        const matchedExtra = EXTRA_GRAMMAR_PATTERNS.find(e => String(g.pattern || '').includes(e.stem));
+        const lv = normalizeJlptLevel(g.level || (matchedExtra ? matchedExtra.level : artLv), artLv);
+        return { ...g, level: lv, example: res.text, _inArticle: res.inArticle };
       });
       const existingPatterns = new Set(base.map(g => String(g.pattern || '').replace(/（[^）]*）|\([^)]*\)/g, '').trim()));
       const sentences = extractArticlePlainSentences(art);
@@ -3463,6 +3752,7 @@
         if (found) {
           base.push({
             pattern: extra.pattern,
+            level: extra.level,
             connection: extra.connection,
             meaning: extra.meaning,
             explanation: extra.explanation,
@@ -3472,33 +3762,52 @@
           existingPatterns.add(extra.pattern);
         }
       }
-      return base;
+      const filtered = base.filter(g => (JLPT_RANK[g.level] || 3) >= floorRank);
+      return filtered.length > 0 ? filtered : base;
     }
 
     function getEnrichedVocabList(art) {
-      const base = Array.isArray(art.vocab) ? [...art.vocab] : [];
-      const seenWords = new Set(base.map(v => String(v.word || '').trim()));
-      const tmp = document.createElement('div');
-      tmp.innerHTML = cleanJapaneseDisplayHtml(
-        [art.titleJp || '', ...(art.paragraphs || []).map(p => p.jp || '')].join(' ')
-      );
-      tmp.querySelectorAll('ruby').forEach(ruby => {
-        const rt = ruby.querySelector('rt');
-        const reading = rt ? (rt.textContent || '').trim() : '';
-        const clone = ruby.cloneNode(true);
-        clone.querySelectorAll('rt, rp').forEach(el => el.remove());
-        const word = (clone.textContent || '').trim();
-        if (word && reading && word.length >= 2 && !seenWords.has(word) && !/^[0-9０-９一二三四五六七八九十百千万]+$/.test(word)) {
+      const artLv = normalizeJlptLevel(art.level, 'N3');
+      const floorRank = JLPT_RANK[artLv] || 3;
+      const result = [];
+      const seenWords = new Set();
+
+      for (const v of (Array.isArray(art.vocab) ? art.vocab : [])) {
+        if (!v || !v.word) continue;
+        const w = String(v.word).trim();
+        if (!w || seenWords.has(w)) continue;
+        const lex = NEWS_VOCAB_LEXICON[w];
+        const lv = normalizeJlptLevel(v.level || (lex ? lex.level : artLv), artLv);
+        seenWords.add(w);
+        result.push({
+          word: w,
+          reading: v.reading || (lex ? lex.reading : ''),
+          pos: v.pos || (lex ? lex.pos : '名詞'),
+          meaning: v.meaning || (lex ? lex.meaning : ''),
+          level: lv
+        });
+      }
+
+      const plainArticle = [
+        stripHtml(art.titleJp || ''),
+        ...(art.paragraphs || []).map(p => stripHtml(p.jp || ''))
+      ].join(' ');
+      for (const [word, info] of Object.entries(NEWS_VOCAB_LEXICON)) {
+        if (seenWords.has(word)) continue;
+        if (plainArticle.includes(word)) {
           seenWords.add(word);
-          base.push({
+          result.push({
             word,
-            reading,
-            pos: `${art.level || 'N3'} 本文語彙`,
-            meaning: '本文登場語彙（可點右側書籤加入單字本複習）'
+            reading: info.reading,
+            pos: info.pos,
+            meaning: info.meaning,
+            level: info.level
           });
         }
-      });
-      return base;
+      }
+
+      const filtered = result.filter(v => (JLPT_RANK[v.level] || 3) >= floorRank);
+      return filtered.length > 0 ? filtered : result;
     }
 
     function ensureJapaneseQuizList(art) {
@@ -3549,13 +3858,14 @@
     function renderGrammarPanel(art) {
       const panel = document.getElementById('panelGrammar');
       const enrichedGrammar = getEnrichedGrammarList(art);
-      panel.innerHTML = `<div class="text-xs text-slate-500 dark:text-slate-400 pb-1">共收錄 <strong class="text-slate-800 dark:text-slate-100">${enrichedGrammar.length}</strong> 個符合 <strong>${art.level}</strong> 程度的重點文法（例句全部取自本文原句）</div>` + enrichedGrammar.map(g => {
+      panel.innerHTML = `<div class="text-xs text-slate-500 dark:text-slate-400 pb-1">共收錄 <strong class="text-slate-800 dark:text-slate-100">${enrichedGrammar.length}</strong> 個難度 <strong>≥ ${art.level}</strong> 的重點文法（附 JLPT 等級與本文原句）</div>` + enrichedGrammar.map(g => {
         const isSaved = state.savedGrammar.some(sg => sg.pattern === g.pattern);
         return `
           <div class="p-4 sm:p-5 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/40 dark:bg-slate-800/40 space-y-2.5">
             <div class="flex items-start justify-between gap-3">
               <div class="flex flex-wrap items-center gap-2">
                 <h4 class="text-base font-bold text-pink-700 dark:text-pink-300 font-['Noto_Sans_JP']">${g.pattern}</h4>
+                <span class="text-[10px] px-1.5 py-0.5 rounded border font-bold ${jlptBadgeClass(g.level)}">${g.level}</span>
                 <span class="text-xs px-2.5 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/70 text-pink-600 dark:text-pink-300 font-medium border border-indigo-100 dark:border-indigo-800">${g.meaning}</span>
               </div>
               <button type="button" data-pattern="${g.pattern}" class="save-grammar-btn shrink-0 p-2 rounded-lg border transition-colors ${

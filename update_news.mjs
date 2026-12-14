@@ -16,6 +16,25 @@ const FEEDS = [
   { url: 'https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '娛樂' }
 ];
 
+const JLPT_RANK = { N5: 1, N4: 2, N3: 3, N2: 4, N1: 5 };
+
+function normalizeJlptLevel(val, fallback = 'N3') {
+  const m = String(val || '').toUpperCase().match(/N[1-5]/);
+  return m ? m[0] : fallback;
+}
+
+function filterItemsByMinLevel(items = [], minLevel = 'N3') {
+  const floorRank = JLPT_RANK[normalizeJlptLevel(minLevel, 'N3')] || 3;
+  return (Array.isArray(items) ? items : []).filter(item => {
+    if (!item) return false;
+    const itemLv = normalizeJlptLevel(item.level, minLevel);
+    return (JLPT_RANK[itemLv] || 3) >= floorRank;
+  }).map(item => ({
+    ...item,
+    level: normalizeJlptLevel(item.level, minLevel)
+  }));
+}
+
 const jstFormatter = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Asia/Tokyo',
   year: 'numeric',
@@ -117,7 +136,8 @@ function articleNeedsQualityUpgrade(art) {
     const ne = normalizeForMatch(g?.example || '');
     return !ne || !sentences.some(s => s.includes(ne) || ne.includes(s));
   });
-  const vocabSparse = !Array.isArray(art.vocab) || art.vocab.length <= 6;
+  const missingItemLevels = !Array.isArray(art.vocab) || art.vocab.some(v => !v?.level) || !Array.isArray(art.grammar) || art.grammar.some(g => !g?.level);
+  const vocabSparse = missingItemLevels || art.vocab.length <= 6;
   return quizBad || grammarBad || vocabSparse;
 }
 
@@ -152,17 +172,17 @@ async function repairStudySectionsForArticle(art) {
 ${plainBody}
 
 嚴格規定（違反視為錯誤）：
-1. vocab（重點單字）：不要限制在 6 個！請完整收錄本文中所有符合「${art.level || 'N3'}」程度（或略高半級、對學習者有價值的單字），有多少收錄多少（通常 8～18 個，依文章長度決定），欄位：word, reading, pos, meaning（台灣繁體中文釋義）。
-2. grammar（重點文法）：不要限制在 3 個！請完整找出本文中「實際出現過」且符合「${art.level || 'N3'}」程度的文法句型（有多少列多少，通常 4～8 個）。每個文法的 example 欄位**必須一字不差直接複製上方【新聞本文】裡包含該文法的完整日文原句**，嚴禁自行編造不在本文裡的句子！
+1. vocab（重點單字）：不要限制數量！請完整收錄本文中所有難度**不低於「${art.level || 'N3'}」**的單字（例如 N3 文章只收錄 N3、N2、N1，嚴禁收錄 N4／N5 基礎字），每個單字都必須填寫真實詞性 (pos)、台灣繁體中文釋義 (meaning) 與該單字本身所屬的 JLPT 等級 (level: "N1"|"N2"|"N3"|"N4"|"N5")。
+2. grammar（重點文法）：不要限制數量！請完整找出本文中「實際出現過」且難度**不低於「${art.level || 'N3'}」**的文法句型（例如 N3 文章只收錄 N3、N2、N1，嚴禁收錄 N4／N5 基礎文法），每個文法都必須標註 level ("N1"|"N2"|"N3"|"N4"|"N5")，且 example 欄位**必須一字不差直接複製上方【新聞本文】裡包含該文法的完整日文原句**！
 3. quiz（閱讀理解測驗，共 3 題）：**question 與全部 4 個 options 必須 100% 使用自然日文撰寫（嚴禁出現中文題目或中文選項）**，符合 ${art.level || 'N3'} 程度；只有 explanation 欄位使用台灣繁體中文解析。
 
 回傳格式：
 {
   "vocab": [
-    { "word": "大勢", "reading": "おおぜい", "pos": "名詞・副詞", "meaning": "許多、大批（人）" }
+    { "word": "大勢", "reading": "おおぜい", "pos": "名詞・副詞", "meaning": "許多、大批（人）", "level": "N3" }
   ],
   "grammar": [
-    { "pattern": "〜ために", "connection": "名詞＋のために／動詞辞書形＋ために", "meaning": "為了⋯⋯", "explanation": "表示採取行動的目的。", "example": "（直接複製上方本文中含有該文法的完整原句）" }
+    { "pattern": "〜ために", "level": "N3", "connection": "名詞＋のために／動詞辞書形＋ために", "meaning": "為了⋯⋯", "explanation": "表示採取行動的目的。", "example": "（直接複製上方本文中含有該文法的完整原句）" }
   ],
   "quiz": [
     { "question": "この記事の内容に合っているものはどれですか。", "options": ["選択肢1（日文）", "選択肢2（日文）", "選択肢3（日文）", "選択肢4（日文）"], "correctIndex": 0, "explanation": "繁體中文解析" }
@@ -173,8 +193,8 @@ ${plainBody}
   const validGrammar = filterAndBindGrammarToArticle(fixed.grammar || art.grammar, art.paragraphs);
   return {
     ...art,
-    vocab: Array.isArray(fixed.vocab) && fixed.vocab.length > 0 ? fixed.vocab : art.vocab,
-    grammar: validGrammar,
+    vocab: filterItemsByMinLevel(Array.isArray(fixed.vocab) && fixed.vocab.length > 0 ? fixed.vocab : art.vocab, art.level || 'N3'),
+    grammar: filterItemsByMinLevel(validGrammar, art.level || 'N3'),
     quiz: Array.isArray(fixed.quiz) && fixed.quiz.length > 0 ? fixed.quiz : art.quiz
   };
 }
@@ -325,7 +345,10 @@ async function generateLessonFromNews(item) {
       jp: cleanJapaneseRubySpacing(p.jp || '')
     }));
   }
-  parsed.grammar = filterAndBindGrammarToArticle(parsed.grammar || [], parsed.paragraphs || []);
+  const artLv = normalizeJlptLevel(parsed.level, 'N3');
+  parsed.level = artLv;
+  parsed.vocab = filterItemsByMinLevel(parsed.vocab || [], artLv);
+  parsed.grammar = filterItemsByMinLevel(filterAndBindGrammarToArticle(parsed.grammar || [], parsed.paragraphs || []), artLv);
 
   let imageUrl = item.imageUrl || '';
   if (!imageUrl && item.link) {
