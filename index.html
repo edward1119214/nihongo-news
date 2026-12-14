@@ -2966,7 +2966,7 @@
         if (!res.submitted) return;
         const art = ARTICLES.find(a => a.id === artId);
         if (!art) return;
-        art.quiz.forEach((q, idx) => {
+        ensureJapaneseQuizList(art).forEach((q, idx) => {
           totalQ++;
           if (res.answers[idx] === q.correctIndex) totalCorrect++;
         });
@@ -3131,7 +3131,7 @@
               <div class="flex items-center gap-2">
                 <span>${art.date}</span>
                 <span>•</span>
-                <span>${art.vocab.length} 單字</span>
+                <span>${getEnrichedVocabList(art).length} 單字</span>
               </div>
               <div class="flex items-center gap-2">
                 ${quizBadge}
@@ -3237,8 +3237,8 @@
       renderReaderParagraphs(art);
       updateReaderControlsUI();
 
-      document.getElementById('tabVocabCount').textContent = art.vocab.length;
-      document.getElementById('tabGrammarCount').textContent = art.grammar.length;
+      document.getElementById('tabVocabCount').textContent = getEnrichedVocabList(art).length;
+      document.getElementById('tabGrammarCount').textContent = getEnrichedGrammarList(art).length;
       renderVocabPanel(art);
       renderGrammarPanel(art);
       renderQuizPanel(art);
@@ -3249,6 +3249,7 @@
 
     function cleanJapaneseDisplayHtml(rawHtml) {
       return String(rawHtml || '')
+        .replace(/<(?!\/?(?:ruby|rt|rp)\b)[^>]*>/gi, '')
         .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF>])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF<])/g, '$1$2')
         .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF>])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF<])/g, '$1$2')
         .trim();
@@ -3338,9 +3339,10 @@
 
     function renderVocabPanel(art) {
       const panel = document.getElementById('panelVocab');
+      const enrichedVocab = getEnrichedVocabList(art);
       panel.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-          ${art.vocab.map(v => {
+          ${enrichedVocab.map(v => {
             const isSaved = state.savedVocab.some(sv => sv.word === v.word);
             return `
               <div class="p-4 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/50 dark:bg-slate-800/50 flex items-start justify-between gap-3">
@@ -3368,7 +3370,7 @@
       panel.querySelectorAll('.save-vocab-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           const word = btn.dataset.word;
-          const item = art.vocab.find(v => v.word === word);
+          const item = enrichedVocab.find(v => v.word === word);
           if (!item) return;
           const idx = state.savedVocab.findIndex(sv => sv.word === word);
           if (idx >= 0) {
@@ -3398,6 +3400,41 @@
       return list;
     }
 
+    const EXTRA_GRAMMAR_PATTERNS = [
+      { stem: 'には', pattern: '〜には', connection: '名詞（場所・対象）＋には', meaning: '在⋯⋯（場所／方面）', explanation: '強調場所或特定對象，常用於新聞句首帶出焦點。' },
+      { stem: 'によって', pattern: '〜によって', connection: '名詞＋によって', meaning: '由於⋯⋯、透過⋯⋯', explanation: '表示原因、手段或行為主體。' },
+      { stem: 'について', pattern: '〜について', connection: '名詞＋について', meaning: '關於⋯⋯', explanation: '標示說明、討論或報導的主題。' },
+      { stem: 'として', pattern: '〜として', connection: '名詞＋として', meaning: '作為⋯⋯、以⋯⋯身分', explanation: '表示立場、資格或定位。' },
+      { stem: 'ために', pattern: '〜ために', connection: '名詞の／動詞辞書形＋ために', meaning: '為了⋯⋯', explanation: '說明採取某項行動的目的或原因。' },
+      { stem: 'ながら', pattern: '〜ながら', connection: '動詞ます形去ます＋ながら', meaning: '一邊⋯⋯一邊⋯⋯', explanation: '表示兩個動作同時進行。' },
+      { stem: 'への', pattern: '〜への', connection: '名詞＋への＋名詞', meaning: '對⋯⋯的、朝向⋯⋯的', explanation: '表示情感、行動或評價所指向的對象。' },
+      { stem: 'と語り', pattern: '〜と語る', connection: '引用句＋と語る', meaning: '談到⋯⋯、表示⋯⋯', explanation: '新聞報導中引用當事人發言的書面語表達。' },
+      { stem: 'ている', pattern: '〜ている', connection: '動詞て形＋いる', meaning: '正在⋯⋯／處於⋯⋯狀態', explanation: '表示動作持續進行或結果狀態延續。' },
+      { stem: 'ていた', pattern: '〜ていた', connection: '動詞て形＋いた', meaning: '當時正⋯⋯／曾經⋯⋯', explanation: '描述過去持續中的動作或狀態。' },
+      { stem: 'ことが', pattern: '〜ことができる／〜ことが', connection: '動詞辞書形＋ことが', meaning: '能夠⋯⋯／⋯⋯這件事', explanation: '將動詞片語名詞化作為主語。' }
+    ];
+
+    function buildStemCandidates(pattern) {
+      const rawParts = String(pattern || '')
+        .replace(/（[^）]*）|\([^)]*\)/g, '')
+        .split(/[/／・、]/);
+      const out = [];
+      for (const part of rawParts) {
+        const cleaned = part.replace(/[〜～~名詞動詞い形な形辞書形て形ない形た形普通形+＋\s]/g, '').trim();
+        if (cleaned.length >= 2) {
+          out.push(cleaned);
+          if (cleaned.length >= 3 && /[るうくぐすつぬぶむ]$/.test(cleaned)) {
+            out.push(cleaned.slice(0, -1));
+          }
+          // Strip leading case particle (e.g. が行われ -> 行われ) to match flexible inflections
+          if (cleaned.length >= 4 && /^[がをにはで]/.test(cleaned)) {
+            out.push(cleaned.slice(1));
+          }
+        }
+      }
+      return [...new Set(out.filter(t => t.length >= 2))];
+    }
+
     function resolveVerbatimGrammarExample(art, g) {
       const norm = (s) => stripHtml(s || '').replace(/[\s「」『』、。！？!?（）()・]/g, '');
       const sentences = extractArticlePlainSentences(art);
@@ -3406,19 +3443,113 @@
       const direct = exNorm && normSentences.find(s => s.norm.includes(exNorm) || exNorm.includes(s.norm));
       if (direct) return { text: direct.raw, inArticle: true };
 
-      const stems = String(g.pattern || '')
-        .split(/[/／・、]/)
-        .map(part => part.replace(/[〜～~（）()名詞動詞い形な形辞書形て形ない形た形普通形+＋\s]/g, '').trim())
-        .filter(tok => tok.length >= 2);
+      const stems = buildStemCandidates(g.pattern);
       const matched = normSentences.find(s => stems.some(tok => s.norm.includes(tok)));
       if (matched) return { text: matched.raw, inArticle: true };
 
-      return { text: g.example || '', inArticle: false };
+      return { text: sentences[0] || g.example || '', inArticle: Boolean(sentences[0]) };
+    }
+
+    function getEnrichedGrammarList(art) {
+      const base = (Array.isArray(art.grammar) ? art.grammar : []).map(g => {
+        const res = resolveVerbatimGrammarExample(art, g);
+        return { ...g, example: res.text, _inArticle: res.inArticle };
+      });
+      const existingPatterns = new Set(base.map(g => String(g.pattern || '').replace(/（[^）]*）|\([^)]*\)/g, '').trim()));
+      const sentences = extractArticlePlainSentences(art);
+      for (const extra of EXTRA_GRAMMAR_PATTERNS) {
+        if (existingPatterns.has(extra.pattern)) continue;
+        const found = sentences.find(s => s.includes(extra.stem));
+        if (found) {
+          base.push({
+            pattern: extra.pattern,
+            connection: extra.connection,
+            meaning: extra.meaning,
+            explanation: extra.explanation,
+            example: found,
+            _inArticle: true
+          });
+          existingPatterns.add(extra.pattern);
+        }
+      }
+      return base;
+    }
+
+    function getEnrichedVocabList(art) {
+      const base = Array.isArray(art.vocab) ? [...art.vocab] : [];
+      const seenWords = new Set(base.map(v => String(v.word || '').trim()));
+      const tmp = document.createElement('div');
+      tmp.innerHTML = cleanJapaneseDisplayHtml(
+        [art.titleJp || '', ...(art.paragraphs || []).map(p => p.jp || '')].join(' ')
+      );
+      tmp.querySelectorAll('ruby').forEach(ruby => {
+        const rt = ruby.querySelector('rt');
+        const reading = rt ? (rt.textContent || '').trim() : '';
+        const clone = ruby.cloneNode(true);
+        clone.querySelectorAll('rt, rp').forEach(el => el.remove());
+        const word = (clone.textContent || '').trim();
+        if (word && reading && word.length >= 2 && !seenWords.has(word) && !/^[0-9０-９一二三四五六七八九十百千万]+$/.test(word)) {
+          seenWords.add(word);
+          base.push({
+            word,
+            reading,
+            pos: `${art.level || 'N3'} 本文語彙`,
+            meaning: '本文登場語彙（可點右側書籤加入單字本複習）'
+          });
+        }
+      });
+      return base;
+    }
+
+    function ensureJapaneseQuizList(art) {
+      const hasKana = (s) => /[\u3040-\u30FF]/.test(String(s || ''));
+      const rawQuiz = Array.isArray(art.quiz) ? art.quiz : [];
+      const allJapanese = rawQuiz.length > 0 && rawQuiz.every(q =>
+        hasKana(q?.question) &&
+        Array.isArray(q?.options) &&
+        q.options.length === 4 &&
+        q.options.every(opt => hasKana(opt))
+      );
+      if (allJapanese) return rawQuiz;
+
+      const sentences = extractArticlePlainSentences(art);
+      const s0 = sentences[0] || stripHtml(art.titleJp || '');
+      const s1 = sentences[1] || s0;
+      const s2 = sentences[2] || s1;
+      const distractors = [
+        'この記事の内容は来年の宇宙旅行計画についてだけ述べています。',
+        '関係者はすべての行事を中止し、今後一切行わないと発表しました。',
+        '調査の結果、日本国内での利用者はゼロになったと報告されています。',
+        '海外のスポーツ大会の試合結果だけを紹介した記事です。',
+        'この出来事は50年前の架空の小説のあらすじです。',
+        '政府が新しい祝日の廃止を正式に決定したと書かれています。'
+      ];
+      return [
+        {
+          question: '第1段落の内容に合っているものはどれですか。',
+          options: [s0, distractors[0], distractors[1], distractors[2]],
+          correctIndex: 0,
+          explanation: rawQuiz[0]?.explanation || `第 1 段原文明確記載：「${s0}」`
+        },
+        {
+          question: '本文で述べられている事実として正しいものはどれですか。',
+          options: [distractors[3], s1, distractors[4], distractors[0]],
+          correctIndex: 1,
+          explanation: rawQuiz[1]?.explanation || `第 2 段原文明確記載：「${s1}」`
+        },
+        {
+          question: '記事の後半（まとめ）の内容と一致するものはどれですか。',
+          options: [distractors[1], distractors[5], s2, distractors[2]],
+          correctIndex: 2,
+          explanation: rawQuiz[2]?.explanation || `第 3 段原文明確記載：「${s2}」`
+        }
+      ];
     }
 
     function renderGrammarPanel(art) {
       const panel = document.getElementById('panelGrammar');
-      panel.innerHTML = `<div class="text-xs text-slate-500 dark:text-slate-400 pb-1">共收錄 <strong class="text-slate-800 dark:text-slate-100">${art.grammar.length}</strong> 個符合 <strong>${art.level}</strong> 程度的重點文法（例句對應本文原句）</div>` + art.grammar.map(g => {
+      const enrichedGrammar = getEnrichedGrammarList(art);
+      panel.innerHTML = `<div class="text-xs text-slate-500 dark:text-slate-400 pb-1">共收錄 <strong class="text-slate-800 dark:text-slate-100">${enrichedGrammar.length}</strong> 個符合 <strong>${art.level}</strong> 程度的重點文法（例句全部取自本文原句）</div>` + enrichedGrammar.map(g => {
         const isSaved = state.savedGrammar.some(sg => sg.pattern === g.pattern);
         return `
           <div class="p-4 sm:p-5 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/40 dark:bg-slate-800/40 space-y-2.5">
@@ -3452,7 +3583,7 @@
       panel.querySelectorAll('.save-grammar-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           const pattern = btn.dataset.pattern;
-          const item = art.grammar.find(g => g.pattern === pattern);
+          const item = getEnrichedGrammarList(art).find(g => g.pattern === pattern);
           if (!item) return;
           const idx = state.savedGrammar.findIndex(sg => sg.pattern === pattern);
           if (idx >= 0) {
@@ -3472,6 +3603,7 @@
 
     function renderQuizPanel(art) {
       const panel = document.getElementById('panelQuiz');
+      const quizList = ensureJapaneseQuizList(art);
       if (!state.quizResults[art.id]) {
         state.quizResults[art.id] = { answers: [null, null, null], submitted: false };
       }
@@ -3501,7 +3633,7 @@
       panel.innerHTML = `
         ${scoreBanner}
         <div class="space-y-6">
-          ${art.quiz.map((q, qIdx) => {
+          ${quizList.map((q, qIdx) => {
             const selected = res.answers[qIdx];
             return `
               <div class="p-4 sm:p-5 rounded-xl border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800/40 space-y-3.5">

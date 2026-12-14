@@ -46,6 +46,7 @@ function decodeXmlEntities(str = '') {
 
 function cleanJapaneseRubySpacing(html = '') {
   return String(html)
+    .replace(/<(?!\/?(?:ruby|rt|rp)\b)[^>]*>/gi, '')
     .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF>])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF<])/g, '$1$2')
     .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF>])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF<])/g, '$1$2')
     .trim();
@@ -93,6 +94,7 @@ function filterAndBindGrammarToArticle(grammarList = [], paragraphs = []) {
     const candidates = String(g.pattern)
       .split(/[/／・、]/)
       .map(part => part.replace(/[〜～~（）()名詞動詞い形な形辞書形て形ない形た形普通形+＋\s]/g, '').trim())
+      .flatMap(tok => tok.length >= 3 && /[るうくぐすつぬぶむ]$/.test(tok) ? [tok, tok.slice(0, -1)] : [tok])
       .filter(tok => tok.length >= 2);
     const stemMatch = normalizedSentences.find(s => candidates.some(tok => s.norm.includes(tok)));
     if (stemMatch) {
@@ -377,7 +379,7 @@ async function main() {
 
   // Auto-upgrade up to 4 existing articles per run that have Chinese quiz items, off-article grammar examples, or capped <=6 vocab
   let repairedCount = 0;
-  for (let i = 0; i < existingArticles.length && repairedCount < 4; i++) {
+  for (let i = 0; i < existingArticles.length && repairedCount < 25; i++) {
     if (articleNeedsQualityUpgrade(existingArticles[i])) {
       try {
         console.log(`Upgrading quiz/grammar/vocab for existing article: ${existingArticles[i].titleZh || existingArticles[i].id}`);
