@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-12-14T13:54:52.722Z",
+  "updatedAt": "2026-12-14T19:25:20.173Z",
   "articles": [
+    {
+      "id": "nhk-20261214-TTA_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xalV5dXZacVdmR2R1RUc4eUJPVkx4Nk1ldWNWSDBmRXd5YW5rd0tvb2t4T0F6UjN3dGVWUzdObkdlZXZMVFZWQ0U4b2drbDM0?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-14",
+      "readTime": "約 3 分鐘",
+      "titleJp": "ドラマ『<ruby>人気<rt>にんき</rt></ruby>』の<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>が<ruby>舞台<rt>ぶたい</rt></ruby>あいさつで<ruby>話題<rt>話題</rt></ruby>に、<ruby>映画<rt>えいが</rt></ruby>も<ruby>大<rt>だい</rt></ruby><ruby>好評<rt>こうひょう</rt></ruby>",
+      "titleZh": "人氣劇集演員在舞台問候中成為話題，電影也獲得大好評",
+      "summaryZh": "熱門作品相關的舞台問候活動吸引了眾多目光，演員們的精彩表現與電影的票房佳績引發了熱烈討論。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>人気<rt>にんき</rt></ruby>ドラマ『VIVANT』に出演した<ruby>富栄<rt>とみえい</rt></ruby>ドラムさんが、スマートフォンなしで<ruby>舞台<rt>ぶたい</rt></ruby>あいさつを<ruby>無事<rt>ぶじ</rt></ruby>にやり<ruby>遂<rt>と遂</rt></ruby>げました。",
+          "zh": "出演人氣電視劇《VIVANT》的富榮Dorumu（富栄ドラム），在沒有智慧型手機的情況下順利完成了舞台問候。"
+        },
+        {
+          "jp": "<ruby>会場<rt>かいじょう</rt></ruby>では、お<ruby>餅<rt>もち</rt></ruby>の美味しさを<ruby>全身<rt>ぜんしん</rt></ruby>で<ruby>表現<rt>ひょうげん</rt></ruby>するなど、<ruby>会場<rt>かいじょう</rt></ruby>を大いに<ruby>楽<rt>たの</rt></ruby>しませました。",
+          "zh": "在會場中，他用全身表現出年糕的美味等，讓現場氣氛非常歡樂。"
+        },
+        {
+          "jp": "また、<ruby>映画<rt>えいが</rt></ruby>も<ruby>短期間<rt>たんきかん</rt></ruby>で<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>多<rt>おお</rt></ruby>くの<ruby>興行収入<rt>こうぎょうしゅうにゅう</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>し、<ruby>大勢<rt>おおぜい</rt></ruby>のファンから<ruby>注目<rt>ちゅうもく</rt></ruby>を集めています。",
+          "zh": "此外，電影也在短期間內創下了相當高的票房收入，吸引了大批粉絲的關注。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "出演者",
+          "reading": "しゅつえんしゃ",
+          "pos": "名詞",
+          "meaning": "演員、演出者"
+        },
+        {
+          "word": "舞台あいさつ",
+          "reading": "ぶたいあいさつ",
+          "pos": "名詞",
+          "meaning": "舞台問候、登台見面會"
+        },
+        {
+          "word": "無事",
+          "reading": "ぶじ",
+          "pos": "形容動詞",
+          "meaning": "平安、無事、順利"
+        },
+        {
+          "word": "全身",
+          "reading": "ぜんしん",
+          "pos": "名詞",
+          "meaning": "全身"
+        },
+        {
+          "word": "注目",
+          "reading": "ちゅうもく",
+          "pos": "名詞/動詞",
+          "meaning": "注目、關注"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜なしで",
+          "connection": "名詞 + なしで",
+          "meaning": "沒有...、不憑藉...",
+          "explanation": "表示在沒有某個事物或狀態的情況下進行某個動作。",
+          "example": "スマートフォンなしで出かける。"
+        },
+        {
+          "pattern": "〜てやり遂げる",
+          "connection": "動詞て形 + やり遂げる",
+          "meaning": "順利完成、堅持到底做到",
+          "explanation": "表示克服困難將某事徹底完成。",
+          "example": "最後まで仕事をやり遂げた。"
+        },
+        {
+          "pattern": "〜など",
+          "connection": "名詞 + など",
+          "meaning": "等等、例如",
+          "explanation": "列舉數個例子中的其中一部分。",
+          "example": "りんごやバナナなどを買った。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "富栄ドラムさんは舞台あいさつをどうやって乗り切りましたか？",
+          "options": [
+            "スマホを使いながら",
+            "スマホなしで",
+            "パソコンを使って",
+            "手紙を読みながら"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「スマートフォンなしで舞台あいさつを無事にやり遂げました」，可知他是「沒有智慧型手機（スマホなしで）」的情況下完成的。"
+        },
+        {
+          "question": "富栄ドラムさんは会場で何を全身で表現しましたか？",
+          "options": [
+            "映画のストーリー",
+            "お餅の美味しさ",
+            "スマートフォンの使い方",
+            "ドラマの撮影秘話"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文提到「お餅の美味しさを全身で表現するなど」，因此答案是年糕的美味。"
+        },
+        {
+          "question": "這篇文章主要報導的主題是什麼？",
+          "options": [
+            "新智慧型手機的發售情報",
+            "熱門劇集與電影相關的活動及票房話題",
+            "日本傳統年糕的製作方法",
+            "演員們的日常生活習慣"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章主要圍繞著《VIVANT》的演員舞台問候以及電影獲得大好評的相關話題。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261214-bWM_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QNnc4R2otcVZzRFpKRnp0dC12NGhINHRidmRWdVE1akdzNzZUWkRLT0hIclNyQ0tSTjFyVlRGSzJ6OXpsR2VpMnJ3bDVRTjRPU0ZaOXJDRmNzSW5HUHhlbmhOR0JjY2lNa1NxYTNTR3d6MDlNUFVhY2IxQTlzUmc?oc=5",
@@ -4664,128 +4780,6 @@
           ],
           "correctIndex": 0,
           "explanation": "文章第三段提到「その付近では新政権を支持する人たちによる集会も開かれました」，即新政權支持派的集會。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261213-ZHc_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTRweUo5MDdaT3kybXA1M3Q1c0V1WUNiVm9menE4QUZqM2kwR2tNSEFZRmlvWm02V21mc0o0dXc2YVBDQkZDcnlEWmozbWREdVd4cHZLN0V0aTMyQ0g1TnlpMk5wcGJMZHpkWkxZOUNXM0h0RzF5N1IwUi1YX3p3aFFJNmlQN3BQNFNhdjBnQjBsdw?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-13",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>卓球<rt>たっきゅう</rt></ruby>の<ruby>年間<rt>ねんかん</rt></ruby><ruby>王者<rt>おうじゃ</rt></ruby><ruby>決<rt>けっ</rt></ruby>定<ruby>戦<rt>せん</rt></ruby>で<ruby>日本<rt>にほん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>たちが<ruby>大活躍<rt>だいかつやく</rt></ruby>",
-      "titleZh": "桌球年終總決賽：日本選手表現亮眼",
-      "summaryZh": "本文報導了桌球WTT年終總決賽香港站的最新戰況，日本選手早田ひな（早田希娜）擊敗世界第一的中國選手，戶上隼輔晉級決賽，張本美和也展現了精湛的球技，引發關注。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>香港<rt>ほんこん</rt></ruby>で<ruby>開催<rt>かいさい</rt></ruby>された<ruby>卓球<rt>たっきゅう</rt></ruby>の「WTTファイナルズ」で、<ruby>日本<rt>にほん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>たちが<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>試合<rt>しあい</rt></ruby>を<ruby>見<rt>み</rt></ruby>せました。<ruby>年間<rt>ねんかん</rt></ruby>の<ruby>王者<rt>おうじゃ</rt></ruby>を<ruby>決<rt>けっ</rt></ruby>めるこの<ruby>大会<rt>たいかい</rt></ruby>には、<ruby>張本<rt>はりもと</rt></ruby><ruby>兄妹<rt>きょうだい</rt></ruby>や<ruby>早田<rt>はやた</rt></ruby>ひなさんなど、トップ<ruby>選手<rt>せんしゅ</rt></ruby>が出場しました。",
-          "zh": "在香港舉辦的桌球「WTT總決賽」中，日本選手們展現了精采的比賽。這場決定年度王者的賽事，吸引了張本兄妹、早田希娜等頂尖選手參賽。"
-        },
-        {
-          "jp": "<ruby>男子<rt>だんし</rt></ruby>シングルスでは、<ruby>戸上<rt>とがみ</rt></ruby><ruby>隼輔<rt>しゅんすけ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>準決勝<rt>じゅんけっしょう</rt></ruby>で<ruby>強豪<rt>きょうごう</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>り、<ruby>決勝<rt>けっしょう</rt></ruby>へ<ruby>進<rt>すす</rt></ruby>みました。<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>女子<rt>じょし</rt></ruby>では<ruby>早田<rt>はやた</rt></ruby>ひな<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>世界<rt>せかい</rt></ruby>ランキング1<ruby>位<rt>い</rt></ruby>の<ruby>中国<rt>ちゅうごく</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>逆転<rt>ぎゃくてん</rt></ruby>で<ruby>破<rt>やぶ</rt></ruby>り、<ruby>大金星<rt>だいきんぼし</rt></ruby>を<ruby>挙<rt>あげ</rt></ruby>ました。",
-          "zh": "在男子單打方面，戶上隼輔選手在準決賽中擊敗強敵，晉級決賽。另一方面，女子方面早田希娜選手逆轉擊敗了世界排名第一的中國選手，爆出大冷門。"
-        },
-        {
-          "jp": "<ruby>張本<rt>はりもと</rt></ruby><ruby>美和<rt>みわ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>も<ruby>健闘<rt>けんとう</rt></ruby>しましたが、<ruby>惜<rt>おし</rt></ruby>しくも<ruby>決勝<rt>けっしょう</rt></ruby>を<ruby>逃<rt>のが</rt></ruby>しました。<ruby>しかし<rt>しかし</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby><ruby>勢<rt>ぜい</rt></ruby>の<ruby>熱<rt>あつ</rt></ruby>い<ruby>戦<rt>たたか</rt></ruby>いは<ruby>多<rt>おお</rt></ruby>くのファンを<ruby>魅了<rt>みりょう</rt></ruby>しました。",
-          "zh": "張本美和選手也奮力作戰，但可惜未能晉級決賽。不過，日本代表隊的精彩對決吸引了許多球迷。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "王者",
-          "reading": "おうじゃ",
-          "pos": "名詞",
-          "meaning": "王者、冠軍"
-        },
-        {
-          "word": "選手",
-          "reading": "せんしゅ",
-          "pos": "名詞",
-          "meaning": "選手、運動員"
-        },
-        {
-          "word": "破る",
-          "reading": "やぶる",
-          "pos": "動詞",
-          "meaning": "擊敗、打敗"
-        },
-        {
-          "word": "逆転",
-          "reading": "ぎゃくてん",
-          "pos": "名詞、動詞",
-          "meaning": "逆轉"
-        },
-        {
-          "word": "健闘",
-          "reading": "けんとう",
-          "pos": "名詞、動詞",
-          "meaning": "奮戰、努力作戰"
-        },
-        {
-          "word": "魅力",
-          "reading": "みりょう",
-          "pos": "動詞",
-          "meaning": "著迷、吸引"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~をめぐって / ~をめぐる",
-          "connection": "名詞 + をめぐって",
-          "meaning": "圍繞著...",
-          "explanation": "表示以某個話題或競爭對象為中心展開爭奪或討論。",
-          "example": "年間王者をめぐって、熱い戦いが繰り広げられる。"
-        },
-        {
-          "pattern": "~をはじめ",
-          "connection": "名詞 + をはじめ",
-          "meaning": "以...為首、包括...在內",
-          "explanation": "用於舉出最具代表性的例子，後面通常接其他同類的群體。",
-          "example": "張本兄妹をはじめ、多くの選手が出場した。"
-        },
-        {
-          "pattern": "~ように / ような",
-          "connection": "名詞 + のような / 動詞基本形 + ように",
-          "meaning": "像...一樣",
-          "explanation": "用於舉例或比喻。",
-          "example": "早田選手のような強い選手になりたい。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "文章中提到誰擊敗了世界排名第一的中國選手？",
-          "options": [
-            "張本美和",
-            "戶上隼輔",
-            "早田ひな",
-            "張本智和"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文第二段所述：「女子では早田ひな選手が世界ランキング1位の中国選手を逆転で破り、大金星を挙げました。」可知是早田ひな。"
-        },
-        {
-          "question": "戶上隼輔選手在男子單打比賽中取得了什麼成果？",
-          "options": [
-            "止步於初賽",
-            "晉級決賽",
-            "因傷退賽",
-            "獲得第三名"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文第二段所述：「戸上隼輔選手が準決勝で強豪を破り、決勝へ進みました。」可知他晉級了決賽。"
-        },
-        {
-          "question": "關於張本美和選手的表現，文章是如何描述的？",
-          "options": [
-            "順利贏得冠軍",
-            "沒有參加這次比賽",
-            "健闘したが、惜しくも決勝を逃した",
-            "在決賽中打敗了中國選手"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文第三段所述：「張本美和選手も健闘しましたが、惜しくも決勝を逃しました。」可知她奮戰了但可惜未能進入決賽。"
         }
       ]
     }
