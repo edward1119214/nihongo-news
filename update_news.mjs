@@ -51,6 +51,132 @@ function cleanJapaneseRubySpacing(html = '') {
     .trim();
 }
 
+function stripRubyToPlainJp(html = '') {
+  return cleanJapaneseRubySpacing(String(html || '').replace(/<rt>[\s\S]*?<\/rt>/gi, '').replace(/<[^>]+>/g, ''));
+}
+
+function hasJapaneseKana(str = '') {
+  return /[\u3040-\u30FF]/.test(String(str || ''));
+}
+
+function normalizeForMatch(str = '') {
+  return stripRubyToPlainJp(str).replace(/[\s「」『』、。！？!?（）()・]/g, '');
+}
+
+function extractPlainSentences(paragraphs = []) {
+  const sentences = [];
+  for (const p of paragraphs) {
+    const plain = stripRubyToPlainJp(p?.jp || '');
+    for (const s of plain.split(/(?<=[。！？!?])/)) {
+      const trimmed = s.trim();
+      if (trimmed) sentences.push(trimmed);
+    }
+  }
+  return sentences;
+}
+
+function filterAndBindGrammarToArticle(grammarList = [], paragraphs = []) {
+  const sentences = extractPlainSentences(paragraphs);
+  if (!sentences.length) return grammarList;
+  const normalizedSentences = sentences.map(s => ({ raw: s, norm: normalizeForMatch(s) }));
+  const kept = [];
+
+  for (const g of Array.isArray(grammarList) ? grammarList : []) {
+    if (!g || !g.pattern) continue;
+    const normEx = normalizeForMatch(g.example || '');
+    const exactMatch = normEx && normalizedSentences.find(s => s.norm.includes(normEx) || normEx.includes(s.norm));
+    if (exactMatch) {
+      kept.push({ ...g, example: exactMatch.raw });
+      continue;
+    }
+    // Fallback: extract core kana/kanji stem from pattern (e.g. "〜のために" -> "のために") and match verbatim article sentence
+    const candidates = String(g.pattern)
+      .split(/[/／・、]/)
+      .map(part => part.replace(/[〜～~（）()名詞動詞い形な形辞書形て形ない形た形普通形+＋\s]/g, '').trim())
+      .filter(tok => tok.length >= 2);
+    const stemMatch = normalizedSentences.find(s => candidates.some(tok => s.norm.includes(tok)));
+    if (stemMatch) {
+      kept.push({ ...g, example: stemMatch.raw });
+    }
+  }
+  return kept.length > 0 ? kept : grammarList;
+}
+
+function articleNeedsQualityUpgrade(art) {
+  if (!art || !Array.isArray(art.paragraphs) || art.paragraphs.length === 0) return false;
+  const quizBad = !Array.isArray(art.quiz) || art.quiz.some(q =>
+    !hasJapaneseKana(q?.question) ||
+    !Array.isArray(q?.options) ||
+    q.options.length !== 4 ||
+    q.options.some(opt => !hasJapaneseKana(opt))
+  );
+  const sentences = extractPlainSentences(art.paragraphs).map(normalizeForMatch);
+  const grammarBad = !Array.isArray(art.grammar) || art.grammar.some(g => {
+    const ne = normalizeForMatch(g?.example || '');
+    return !ne || !sentences.some(s => s.includes(ne) || ne.includes(s));
+  });
+  const vocabSparse = !Array.isArray(art.vocab) || art.vocab.length <= 6;
+  return quizBad || grammarBad || vocabSparse;
+}
+
+async function callGeminiJson(prompt) {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`;
+  const resp = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: {
+        responseMimeType: 'application/json',
+        temperature: 0.25
+      }
+    })
+  });
+  if (!resp.ok) {
+    const errText = await resp.text();
+    throw new Error(`Gemini API error ${resp.status}: ${errText}`);
+  }
+  const data = await resp.json();
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!rawText) throw new Error('Empty Gemini response');
+  return JSON.parse(rawText);
+}
+
+async function repairStudySectionsForArticle(art) {
+  const plainBody = extractPlainSentences(art.paragraphs).join('\n');
+  const prompt = `請針對以下「${art.levelLabel || art.level}」日文新聞本文，重新產生高品質的研習資料，並嚴格以 JSON 回傳：
+
+【新聞本文（每一句皆為原文）】
+${plainBody}
+
+嚴格規定（違反視為錯誤）：
+1. vocab（重點單字）：不要限制在 6 個！請完整收錄本文中所有符合「${art.level || 'N3'}」程度（或略高半級、對學習者有價值的單字），有多少收錄多少（通常 8～18 個，依文章長度決定），欄位：word, reading, pos, meaning（台灣繁體中文釋義）。
+2. grammar（重點文法）：不要限制在 3 個！請完整找出本文中「實際出現過」且符合「${art.level || 'N3'}」程度的文法句型（有多少列多少，通常 4～8 個）。每個文法的 example 欄位**必須一字不差直接複製上方【新聞本文】裡包含該文法的完整日文原句**，嚴禁自行編造不在本文裡的句子！
+3. quiz（閱讀理解測驗，共 3 題）：**question 與全部 4 個 options 必須 100% 使用自然日文撰寫（嚴禁出現中文題目或中文選項）**，符合 ${art.level || 'N3'} 程度；只有 explanation 欄位使用台灣繁體中文解析。
+
+回傳格式：
+{
+  "vocab": [
+    { "word": "大勢", "reading": "おおぜい", "pos": "名詞・副詞", "meaning": "許多、大批（人）" }
+  ],
+  "grammar": [
+    { "pattern": "〜ために", "connection": "名詞＋のために／動詞辞書形＋ために", "meaning": "為了⋯⋯", "explanation": "表示採取行動的目的。", "example": "（直接複製上方本文中含有該文法的完整原句）" }
+  ],
+  "quiz": [
+    { "question": "この記事の内容に合っているものはどれですか。", "options": ["選択肢1（日文）", "選択肢2（日文）", "選択肢3（日文）", "選択肢4（日文）"], "correctIndex": 0, "explanation": "繁體中文解析" }
+  ]
+}`;
+
+  const fixed = await callGeminiJson(prompt);
+  const validGrammar = filterAndBindGrammarToArticle(fixed.grammar || art.grammar, art.paragraphs);
+  return {
+    ...art,
+    vocab: Array.isArray(fixed.vocab) && fixed.vocab.length > 0 ? fixed.vocab : art.vocab,
+    grammar: validGrammar,
+    quiz: Array.isArray(fixed.quiz) && fixed.quiz.length > 0 ? fixed.quiz : art.quiz
+  };
+}
+
 function parseRssItems(xml, defaultCategory, forcedDate = null) {
   const items = [];
   const itemRegex = /<item>([\s\S]*?)<\/item>/g;
@@ -118,7 +244,6 @@ async function fetchBackfillItemsForMissingDates(existingArticles) {
   const todayJst = toJstDateString(new Date());
   const backfill = [];
 
-  // Check past 5 calendar days (excluding today which main feeds cover) and fill any gap day
   for (let offset = 1; offset <= 5; offset++) {
     const targetDate = addDaysToIso(todayJst, -offset);
     if ((countByDate.get(targetDate) || 0) >= 2) continue;
@@ -156,14 +281,15 @@ async function generateLessonFromNews(item) {
 發布日期：${isoDate}
 建議分類：${item.defaultCategory}
 
-請遵守以下要求：
-1. 判斷這則新聞最適合的 JLPT 難度（"N5" | "N4" | "N3" | "N2" | "N1"），並依該難度撰寫 3 段簡潔自然的日文新聞摘要。
-2. 所有日文標題 (titleJp) 與內文 (paragraphs[].jp) 中的漢字，務必使用 HTML <ruby>漢字<rt>かんじ</rt></ruby> 標註假名；請勿在日文單字或助詞之間插入半形空白（例如寫「が<ruby>最終回<rt>さいしゅうかい</rt></ruby>を」，不要寫「が <ruby>最終回<rt>さいしゅうかい</rt></ruby> を」），以確保語音朗讀抑揚頓挫自然。
+請嚴格遵守以下全部要求：
+1. 判斷最適合的 JLPT 難度（"N5" | "N4" | "N3" | "N2" | "N1"），撰寫 3 段簡潔自然的日文新聞摘要。
+2. 所有日文標題 (titleJp) 與內文 (paragraphs[].jp) 中的漢字，務必使用 HTML <ruby>漢字<rt>かんじ</rt></ruby> 標註符合上下文的正確讀音（例如「大勢の人」標註為 <ruby>大勢<rt>おおぜい</rt></ruby>）；請勿在日文字詞與助詞之間插入半形空白。
 3. 提供流暢的台灣繁體中文對照翻譯 (titleZh, summaryZh, paragraphs[].zh)。
-4. 挑選 5-6 個重點單字 (vocab: word, reading, pos, meaning) 與 3 個重點文法 (grammar: pattern, connection, meaning, explanation, example)。
-5. 設計 3 題 JLPT 風格的日文閱讀理解單選題 (quiz: question, options[4個], correctIndex[0-3], explanation[繁體中文解析])。
-6. category 請從以下擇一："社會"、"科技"、"文化"、"經濟"、"生活"、"國際"、"體育"、"娛樂"。
-7. levelLabel 格式範例："JLPT N3・中級"。
+4. vocab（重點單字）：**不要限制只能挑 6 個**！只要是本文中出現、且符合該篇 JLPT 等級（或略高半級、有助學習）的單字，請盡可能完整收錄（通常 8～18 個，依文章實際單字量決定）。
+5. grammar（重點文法）：**不要限制只能挑 3 個**！只要是本文中**實際使用到**、且符合該篇 JLPT 等級的文法句型，請完整收錄（通常 4～8 個）。**每個文法的 example 欄位必須一字不差直接複製上方 paragraphs[].jp 中包含該文法的完整日文原句（去除 HTML 標籤即可），嚴禁自行編造不在本文裡的句子！**
+6. quiz（閱讀理解測驗，共 3 題）：**question 與全部 4 個 options 必須 100% 使用自然日文撰寫（嚴禁使用中文出題或中文選項！）**，符合該篇 JLPT 難度；僅 explanation 欄位使用台灣繁體中文解析。
+7. category 請從以下擇一："社會"、"科技"、"文化"、"經濟"、"生活"、"國際"、"體育"、"娛樂"。
+8. levelLabel 格式範例："JLPT N3・中級"。
 
 請回傳符合以下結構的單一 JSON 物件：
 {
@@ -182,36 +308,14 @@ async function generateLessonFromNews(item) {
     { "word": "...", "reading": "...", "pos": "名詞", "meaning": "..." }
   ],
   "grammar": [
-    { "pattern": "...", "connection": "...", "meaning": "...", "explanation": "...", "example": "..." }
+    { "pattern": "...", "connection": "...", "meaning": "...", "explanation": "...", "example": "直接複製自 paragraphs 的完整日文原句" }
   ],
   "quiz": [
-    { "question": "...", "options": ["...", "...", "...", "..."], "correctIndex": 0, "explanation": "..." }
+    { "question": "この記事によると、何が話題になっていますか。", "options": ["日文選項1", "日文選項2", "日文選項3", "日文選項4"], "correctIndex": 0, "explanation": "繁體中文解析" }
   ]
 }`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`;
-  const resp = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        responseMimeType: 'application/json',
-        temperature: 0.3
-      }
-    })
-  });
-
-  if (!resp.ok) {
-    const errText = await resp.text();
-    throw new Error(`Gemini API error ${resp.status}: ${errText}`);
-  }
-
-  const data = await resp.json();
-  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!rawText) throw new Error('Empty Gemini response');
-
-  const parsed = JSON.parse(rawText);
+  const parsed = await callGeminiJson(prompt);
   if (parsed.titleJp) parsed.titleJp = cleanJapaneseRubySpacing(parsed.titleJp);
   if (Array.isArray(parsed.paragraphs)) {
     parsed.paragraphs = parsed.paragraphs.map(p => ({
@@ -219,6 +323,7 @@ async function generateLessonFromNews(item) {
       jp: cleanJapaneseRubySpacing(p.jp || '')
     }));
   }
+  parsed.grammar = filterAndBindGrammarToArticle(parsed.grammar || [], parsed.paragraphs || []);
 
   let imageUrl = item.imageUrl || '';
   if (!imageUrl && item.link) {
@@ -242,13 +347,20 @@ async function generateLessonFromNews(item) {
     } catch { /* ignore image fetch failures */ }
   }
   const slug = Buffer.from(item.link).toString('base64url').slice(-10);
-  return {
+  let lesson = {
     id: `nhk-${isoDate.replace(/-/g, '')}-${slug}`,
     sourceUrl: item.link,
     ...(imageUrl ? { imageUrl } : {}),
     ...parsed,
     date: isoDate
   };
+
+  if (articleNeedsQualityUpgrade(lesson)) {
+    try {
+      lesson = await repairStudySectionsForArticle(lesson);
+    } catch { /* keep initial lesson if repair fails */ }
+  }
+  return lesson;
 }
 
 async function main() {
@@ -261,6 +373,23 @@ async function main() {
     } catch { /* ignore */ }
   }
 
+  const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+
+  // Auto-upgrade up to 4 existing articles per run that have Chinese quiz items, off-article grammar examples, or capped <=6 vocab
+  let repairedCount = 0;
+  for (let i = 0; i < existingArticles.length && repairedCount < 4; i++) {
+    if (articleNeedsQualityUpgrade(existingArticles[i])) {
+      try {
+        console.log(`Upgrading quiz/grammar/vocab for existing article: ${existingArticles[i].titleZh || existingArticles[i].id}`);
+        existingArticles[i] = await repairStudySectionsForArticle(existingArticles[i]);
+        repairedCount++;
+        await sleep(3000);
+      } catch (err) {
+        console.warn(`Repair skipped for ${existingArticles[i].id}:`, err.message);
+      }
+    }
+  }
+
   const existingIds = new Set(existingArticles.map(a => a.id));
   const existingUrls = new Set(existingArticles.map(a => a.sourceUrl).filter(Boolean));
 
@@ -269,7 +398,6 @@ async function main() {
   const combinedQueue = [...latestItems, ...backfillItems];
   console.log(`Queued ${latestItems.length} latest + ${backfillItems.length} backfill RSS items.`);
 
-  const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   const newLessons = [];
   for (const item of combinedQueue) {
     if (existingUrls.has(item.link)) {
@@ -309,7 +437,7 @@ async function main() {
   };
 
   fs.writeFileSync(newsJsonPath, JSON.stringify(output, null, 2), 'utf-8');
-  console.log(`Saved ${merged.length} articles to news.json (${newLessons.length} newly added).`);
+  console.log(`Saved ${merged.length} articles to news.json (${newLessons.length} newly added, ${repairedCount} upgraded).`);
 }
 
 main().catch(err => {

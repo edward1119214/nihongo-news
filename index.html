@@ -3386,9 +3386,39 @@
       });
     }
 
+    function extractArticlePlainSentences(art) {
+      const list = [];
+      for (const p of (art.paragraphs || [])) {
+        const plain = stripHtml(p.jp || '');
+        for (const s of plain.split(/(?<=[。！？!?])/)) {
+          const t = s.trim();
+          if (t) list.push(t);
+        }
+      }
+      return list;
+    }
+
+    function resolveVerbatimGrammarExample(art, g) {
+      const norm = (s) => stripHtml(s || '').replace(/[\s「」『』、。！？!?（）()・]/g, '');
+      const sentences = extractArticlePlainSentences(art);
+      const normSentences = sentences.map(s => ({ raw: s, norm: norm(s) }));
+      const exNorm = norm(g.example || '');
+      const direct = exNorm && normSentences.find(s => s.norm.includes(exNorm) || exNorm.includes(s.norm));
+      if (direct) return { text: direct.raw, inArticle: true };
+
+      const stems = String(g.pattern || '')
+        .split(/[/／・、]/)
+        .map(part => part.replace(/[〜～~（）()名詞動詞い形な形辞書形て形ない形た形普通形+＋\s]/g, '').trim())
+        .filter(tok => tok.length >= 2);
+      const matched = normSentences.find(s => stems.some(tok => s.norm.includes(tok)));
+      if (matched) return { text: matched.raw, inArticle: true };
+
+      return { text: g.example || '', inArticle: false };
+    }
+
     function renderGrammarPanel(art) {
       const panel = document.getElementById('panelGrammar');
-      panel.innerHTML = art.grammar.map(g => {
+      panel.innerHTML = `<div class="text-xs text-slate-500 dark:text-slate-400 pb-1">共收錄 <strong class="text-slate-800 dark:text-slate-100">${art.grammar.length}</strong> 個符合 <strong>${art.level}</strong> 程度的重點文法（例句對應本文原句）</div>` + art.grammar.map(g => {
         const isSaved = state.savedGrammar.some(sg => sg.pattern === g.pattern);
         return `
           <div class="p-4 sm:p-5 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/40 dark:bg-slate-800/40 space-y-2.5">
@@ -3408,8 +3438,12 @@
             <p class="text-xs text-slate-500 dark:text-slate-400"><strong class="text-slate-700 dark:text-slate-200">接續方式：</strong>${g.connection}</p>
             <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${g.explanation}</p>
             <div class="pt-2 border-t border-stone-200/70 dark:border-slate-700">
-              <p class="text-xs text-slate-500 dark:text-slate-400 mb-0.5">文中例句：</p>
-              <p class="text-sm font-medium text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${g.example}</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mb-0.5 flex flex-wrap items-center gap-1.5"><span>文中例句：</span>${
+                resolveVerbatimGrammarExample(art, g).inArticle
+                  ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 text-[10px] font-semibold">原文例句 ✓</span>'
+                  : '<span class="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-600 dark:text-amber-300 text-[10px] font-semibold">補充例句（舊稿非原文，排程將自動替換）</span>'
+              }</p>
+              <p class="text-sm font-medium text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${resolveVerbatimGrammarExample(art, g).text}</p>
             </div>
           </div>
         `;
