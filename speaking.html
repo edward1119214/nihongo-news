@@ -83,16 +83,12 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-6 gap-1.5 w-full md:w-auto md:flex md:items-center md:gap-2 min-w-0">
+      <div class="grid grid-cols-5 gap-1.5 w-full md:w-auto md:flex md:items-center md:gap-2 min-w-0">
         <button id="toggleFuriganaBtn" type="button" class="inline-flex items-center justify-center gap-1 px-1.5 md:px-3 py-1.5 md:py-2 rounded-xl text-[11px] md:text-xs font-medium bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800 min-w-0">
           <i data-lucide="languages" class="w-3.5 h-3.5 shrink-0"></i>
           <span id="furiganaBtnText" class="whitespace-nowrap truncate">假名開</span>
         </button>
         <button id="openPhrasebookBtn" type="button" class="px-2.5 py-2 rounded-xl bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-800 text-xs font-semibold text-amber-700 dark:text-amber-300 flex items-center justify-center gap-1"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i><span>句型本 <span id="phraseCountBadge">0</span></span></button>
-        <button id="openAiCoachBtn" type="button" class="inline-flex items-center justify-center gap-1 px-1.5 md:px-3 py-1.5 md:py-2 rounded-xl text-[11px] md:text-xs font-medium bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800 min-w-0">
-          <i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i>
-          <span class="whitespace-nowrap truncate">AI 教練</span>
-        </button>
         <button id="openInstallBtn" type="button" class="inline-flex items-center justify-center gap-1 px-1.5 md:px-3 py-1.5 md:py-2 rounded-xl text-[11px] md:text-xs font-medium bg-fuchsia-50 dark:bg-fuchsia-950/60 text-fuchsia-700 dark:text-fuchsia-300 border border-fuchsia-200/70 dark:border-fuchsia-800 min-w-0">
           <i data-lucide="smartphone" class="w-3.5 h-3.5 shrink-0"></i>
           <span class="whitespace-nowrap truncate">安裝</span>
@@ -387,7 +383,6 @@
 
   <script>
     const STATS_KEY = 'nihongo_speaking_stats_v1';
-    const AI_KEY_STORAGE = 'nihongo_speaking_gemini_key_v1';
 
     function safeGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
     function safeSet(k, v) { try { localStorage.setItem(k, v); } catch {} }
@@ -494,48 +489,6 @@
         .trim();
     }
 
-    function pcmToWavBlob(b64, sampleRate = 24000) {
-      const bin = atob(b64);
-      const pcmLen = bin.length;
-      const buf = new ArrayBuffer(44 + pcmLen);
-      const view = new DataView(buf);
-      const writeStr = (off, s) => { for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i)); };
-      writeStr(0, 'RIFF');
-      view.setUint32(4, 36 + pcmLen, true);
-      writeStr(8, 'WAVE');
-      writeStr(12, 'fmt ');
-      view.setUint32(16, 16, true);
-      view.setUint16(20, 1, true);
-      view.setUint16(22, 1, true);
-      view.setUint32(24, sampleRate, true);
-      view.setUint32(28, sampleRate * 2, true);
-      view.setUint16(32, 2, true);
-      view.setUint16(34, 16, true);
-      writeStr(36, 'data');
-      view.setUint32(40, pcmLen, true);
-      for (let i = 0; i < pcmLen; i++) view.setUint8(44 + i, bin.charCodeAt(i));
-      return new Blob([buf], { type: 'audio/wav' });
-    }
-
-    const spAudioCache = new Map();
-    const spSharedAudio = typeof Audio !== 'undefined' ? new Audio() : null;
-    let spSpeakToken = 0;
-
-    function base64AudioPartToUrl(inlineData) {
-      const b64 = inlineData?.data;
-      if (!b64) return null;
-      const mime = (inlineData?.mimeType || '').toLowerCase();
-      if (mime.includes('wav') || mime.includes('mpeg') || mime.includes('mp3') || mime.includes('ogg') || mime.includes('webm')) {
-        const bin = atob(b64);
-        const bytes = new Uint8Array(bin.length);
-        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-        return URL.createObjectURL(new Blob([bytes], { type: mime || 'audio/wav' }));
-      }
-      const rateMatch = mime.match(/rate=(\d+)/);
-      const rate = rateMatch ? Number(rateMatch[1]) : 24000;
-      return URL.createObjectURL(pcmToWavBlob(b64, rate));
-    }
-
     function speakWithBrowserTts(text, onDone) {
       if (!('speechSynthesis' in window)) {
         showToast('此環境不支援語音播放');
@@ -558,62 +511,10 @@
       setTimeout(() => { try { window.speechSynthesis.speak(utter); } catch {} }, wasBusy ? 140 : 30);
     }
 
-    async function speakJa(html, onDone) {
-      const token = ++spSpeakToken;
-      if (spSharedAudio) {
-        try { spSharedAudio.pause(); spSharedAudio.currentTime = 0; } catch {}
-      }
-      try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch {}
-
-      const geminiKey = (safeGet(AI_KEY_STORAGE) || safeGet('nihongo_news_gemini_tts_key_v1') || '').trim();
+    function speakJa(html, onDone) {
       const kanjiText = htmlToKanjiSpeech(html);
-      if (geminiKey && kanjiText) {
-        try {
-          let url = spAudioCache.get(kanjiText);
-          if (!url) {
-            const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(geminiKey)}`, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
-                contents: [{ parts: [{ text: `日本のNHKアナウンサーのように、自然な東京アクセントと聞き取りやすい抑揚で読み上げてください：${kanjiText}` }] }],
-                generationConfig: {
-                  responseModalities: ['AUDIO'],
-                  speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Kore' } } }
-                }
-              })
-            });
-            if (!resp.ok) {
-              throw new Error(`HTTP ${resp.status}`);
-            }
-            const data = await resp.json();
-            const parts = data?.candidates?.[0]?.content?.parts || [];
-            const audioPart = parts.find(p => p?.inlineData?.data && (!p.inlineData.mimeType || p.inlineData.mimeType.startsWith('audio/')));
-            url = base64AudioPartToUrl(audioPart?.inlineData);
-            if (!url) throw new Error('NO_AUDIO');
-            spAudioCache.set(kanjiText, url);
-          }
-          if (token !== spSpeakToken) return;
-          if (spSharedAudio) {
-            spSharedAudio.src = url;
-            spSharedAudio.playbackRate = state.ttsRate || 1.0;
-            spSharedAudio.onended = () => { if (token === spSpeakToken && onDone) onDone(); };
-            spSharedAudio.onerror = () => {
-              if (token === spSpeakToken) {
-                showToast('AI 語音播放失敗，已自動切換為瀏覽器日語聲線');
-                speakWithBrowserTts(insertBreathCommas(kanjiText) || htmlToExactKana(html), onDone);
-              }
-            };
-            await spSharedAudio.play();
-            return;
-          }
-        } catch (err) {
-          if (token !== spSpeakToken) return;
-          showToast(`AI 主播暫時無法播放（${err?.message || '網路/金鑰錯誤'}），已切換為內建語音`);
-        }
-      }
-
-      if (token !== spSpeakToken) return;
-      speakWithBrowserTts(insertBreathCommas(kanjiText) || htmlToExactKana(html), onDone);
+      const text = insertBreathCommas(kanjiText) || htmlToExactKana(html);
+      speakWithBrowserTts(text, onDone);
     }
 
     // Single-shot push-to-talk SpeechRecognition helper (iOS Safari PWA friendly)
@@ -654,26 +555,6 @@
       } catch {
         activeRec = null;
         onState(false);
-      }
-    }
-
-    async function callOptionalGeminiCoach(systemInstruction, userText) {
-      const key = (safeGet(AI_KEY_STORAGE) || '').trim();
-      if (!key) return null;
-      try {
-        const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(key)}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: `${systemInstruction}\n\n學習者說的日文：${userText}` }] }],
-            generationConfig: { temperature: 0.3 }
-          })
-        });
-        if (!resp.ok) return null;
-        const data = await resp.json();
-        return data?.candidates?.[0]?.content?.parts?.[0]?.text || null;
-      } catch {
-        return null;
       }
     }
 
@@ -1174,12 +1055,7 @@
       addPracticeSeconds(45);
       const box = document.getElementById('rpFeedbackBox');
       box.classList.remove('hidden');
-      const aiReply = said
-        ? await callOptionalGeminiCoach('你是溫柔但精準的日本職場口說教練，請用繁體中文簡短修正學習者助詞與敬語，再給「丁寧體」與「同輩口語」各一句自然日文。', said)
-        : null;
-      box.innerHTML = aiReply
-        ? `<div class="whitespace-pre-wrap leading-relaxed text-slate-800 dark:text-slate-100">${escapeHtml(aiReply)}</div>`
-        : `
+      box.innerHTML = `
           <p class="text-xs font-semibold text-emerald-600 dark:text-emerald-300">已完成本題口說練習（已計入今日練習時間）</p>
           ${said ? `<p class="text-xs text-slate-500 dark:text-slate-400">你的回答：<span class="text-slate-800 dark:text-slate-100">${escapeHtml(said)}</span></p>` : ''}
           <div class="flex items-start justify-between gap-2">
@@ -1232,9 +1108,7 @@
       addPracticeSeconds(60);
       const box = document.getElementById('retellFeedbackBox');
       box.classList.remove('hidden');
-      const ai = txt
-        ? await callOptionalGeminiCoach(`請檢查學習者是否自然運用「${words}」，並輸出文法修正＋丁寧體與同事口語兩種自然改寫。`, txt)
-        : null;
+
       const wRuby = (item, fbWord, fbRead) => {
         const w = escapeHtml((item && item.word) || fbWord);
         const r = escapeHtml((item && item.reading) || fbRead);
@@ -1245,9 +1119,7 @@
       const t2 = wRuby(state.retellTargets[2], '普及', 'ふきゅう');
       const politeSample = `<ruby>最近<rt>さいきん</rt></ruby>のニュースによると、${t0}の<ruby>動<rt>うご</rt></ruby>きが<ruby>注目<rt>ちゅうもく</rt></ruby>されており、<ruby>現場<rt>げんば</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby>を${t1}する<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みが${t2}しつつあるそうです。`;
       const casualSample = `さっき<ruby>見<rt>み</rt></ruby>たニュースなんだけど、${t0}の<ruby>話<rt>はなし</rt></ruby>がけっこう<ruby>話題<rt>わだい</rt></ruby>になってて、これからどんどん${t2}していきそうだよ。`;
-      box.innerHTML = ai
-        ? `<div class="whitespace-pre-wrap leading-relaxed text-slate-800 dark:text-slate-100">${escapeHtml(ai)}</div>`
-        : `
+      box.innerHTML = `
           <div class="flex items-start justify-between gap-2">
             <p class="jp-text"><strong class="text-pink-600 dark:text-pink-300">丁寧體示範：</strong>${politeSample}</p>
             <button id="retellPlayPoliteBtn" type="button" class="shrink-0 px-2.5 py-1 rounded-lg bg-pink-500 text-white text-xs font-semibold">🔊 聽語音</button>
@@ -1352,24 +1224,6 @@
     });
 
     // Modals & PWA install
-    document.getElementById('openAiCoachBtn').addEventListener('click', () => {
-      document.getElementById('aiCoachKeyInput').value = safeGet(AI_KEY_STORAGE) || '';
-      document.getElementById('aiCoachModal').classList.remove('hidden');
-    });
-    document.getElementById('closeAiCoachBtn').addEventListener('click', () => {
-      document.getElementById('aiCoachModal').classList.add('hidden');
-    });
-    document.getElementById('saveAiCoachKeyBtn').addEventListener('click', () => {
-      const val = document.getElementById('aiCoachKeyInput').value.trim();
-      if (val) safeSet(AI_KEY_STORAGE, val);
-      document.getElementById('aiCoachModal').classList.add('hidden');
-      showToast('已儲存 AI 教練金鑰');
-    });
-    document.getElementById('clearAiCoachKeyBtn').addEventListener('click', () => {
-      try { localStorage.removeItem(AI_KEY_STORAGE); } catch {}
-      document.getElementById('aiCoachModal').classList.add('hidden');
-      showToast('已清除金鑰並切回內建批改');
-    });
 
     document.getElementById('retellImportBtn').addEventListener('click', () => {
       document.getElementById('importSyncModal').classList.remove('hidden');
@@ -1420,7 +1274,7 @@
       });
     }
 
-    ['phrasebookModal', 'aiCoachModal', 'importSyncModal', 'installAppModal'].forEach(id => {
+    ['phrasebookModal', 'importSyncModal', 'installAppModal'].forEach(id => {
       const modal = document.getElementById(id);
       if (modal) {
         modal.addEventListener('click', (e) => {
@@ -1430,7 +1284,7 @@
     });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        ['phrasebookModal', 'aiCoachModal', 'importSyncModal', 'installAppModal'].forEach(id => {
+        ['phrasebookModal', 'importSyncModal', 'installAppModal'].forEach(id => {
           const modal = document.getElementById(id);
           if (modal) modal.classList.add('hidden');
         });
