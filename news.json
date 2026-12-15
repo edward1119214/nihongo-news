@@ -1,6 +1,488 @@
 {
-  "updatedAt": "2026-12-15T07:53:05.664Z",
+  "updatedAt": "2026-12-15T13:35:40.620Z",
   "articles": [
+    {
+      "id": "nhk-20261215-cE8_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IbF9PaWRJSzBST09HWVBxZ3E1cG1pWG9OLWJGX2dCRTNBcVlnMnU0Ny1zSUFqQ1k1MVdnVDdBSHhtS0UycUZXQTFNXzh0RGpO?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>阪神<rt>はんしん</rt></ruby>が<ruby>優勝<rt>ゆうしょう</rt></ruby><ruby>旅行<rt>りょこう</rt></ruby>へ <ruby>佐藤<rt>さとう</rt></ruby><ruby>輝明<rt>てるあき</rt></ruby>も<ruby>参加<rt>さんか</rt></ruby>",
+      "titleZh": "阪神虎隊出發前往優勝旅行 佐藤輝明也一同參加",
+      "summaryZh": "日本職棒阪神虎隊為了慶祝奪冠，於15日出發前往夏威夷進行優勝旅行。包含選手、教練團與家屬等總計約400人參加，其中包含球星佐藤輝明，藤川監督表示希望能度過一個最棒的旅程。",
+      "paragraphs": [
+        {
+          "jp": "プロ野球<ruby>阪神<rt>はんしん</rt></ruby>タイガースは<ruby>１５<rt>じゅうご</rt></ruby><ruby>日<rt>にち</rt></ruby>、<ruby>優勝<rt>ゆうしょう</rt></ruby><ruby>旅行<rt>りょこう</rt></ruby>ののためハワイへ<ruby>出発<rt>しゅっぱつ</rt></ruby>しました。",
+          "zh": "日本職棒阪神虎隊在15日出發，前往夏威夷進行優勝旅行。"
+        },
+        {
+          "jp": "<ruby>選手<rt>せんしゅ</rt></ruby>やスタッフ、その<ruby>家族<rt>かぞく</rt></ruby>など<ruby>総勢<rt>そうぜい</rt></ruby>約<ruby>４００<rt>よんひゃく</rt></ruby><ruby>人<rt>にん</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>し、<ruby>佐藤<rt>さとう</rt></ruby><ruby>輝明<rt>てるあき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>もチャーター<ruby>便<rt>びん</rt></ruby>で<ruby>現地<rt>げんち</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かいました。",
+          "zh": "包含選手、工作人員及其家屬等總計約400人參加，佐藤輝明選手也搭乘包機前往當地。"
+        },
+        {
+          "jp": "<ruby>藤川<rt>ふじかわ</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は「<ruby>最高<rt>さいこう</rt></ruby>の<ruby>旅<rt>たび</rt></ruby>にしたい」と<ruby>語<rt>かた</rt></ruby>り、<ruby>選手<rt>せんしゅ</rt></ruby>たちは<ruby>束<rt>つか</rt></ruby>の<ruby>間<rt>ま</rt></ruby>の<ruby>休息<rt>きゅうそく</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみます。",
+          "zh": "藤川監督表示「希望能成為最棒的旅程」，選手們也將好好享受這短暫的休息時光。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "優勝旅行",
+          "reading": "ゆうしょうりょこう",
+          "pos": "名詞",
+          "meaning": "奪冠旅行、優勝慶功旅遊"
+        },
+        {
+          "word": "出発",
+          "reading": "しゅっぱつ",
+          "pos": "名詞・動詞",
+          "meaning": "出發"
+        },
+        {
+          "word": "総勢",
+          "reading": "そうぜい",
+          "pos": "名詞",
+          "meaning": "總人數、總共"
+        },
+        {
+          "word": "監督",
+          "reading": "かんとく",
+          "pos": "名詞",
+          "meaning": "總教練、監督"
+        },
+        {
+          "word": "家族",
+          "reading": "かぞく",
+          "pos": "名詞",
+          "meaning": "家屬、家人"
+        },
+        {
+          "word": "休息",
+          "reading": "きゅうそく",
+          "pos": "名詞・動詞",
+          "meaning": "休息"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜など",
+          "connection": "名詞 ＋ など",
+          "meaning": "……等等（列舉其中一部分）",
+          "explanation": "用於列舉多個例子中的代表性事物，或在句尾表示「等等」。",
+          "example": "選手やスタッフ、その家族などが参加しました。"
+        },
+        {
+          "pattern": "〜たい",
+          "connection": "動詞ます形 ＋ たい",
+          "meaning": "想要……",
+          "explanation": "表示說話者自身的願望或想做的事。",
+          "example": "藤川監督は「最高の旅にしたい」と語った。"
+        },
+        {
+          "pattern": "〜てから",
+          "connection": "動詞て形 ＋ から",
+          "meaning": "在……之後",
+          "explanation": "表示一個動作完成後，接著進行下一個動作。",
+          "example": "出発してから、飛行機でハワイへ向かいました。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "阪神タイガースの今回の優勝旅行の目的地はどこですか。",
+          "options": [
+            "アメリカ本土",
+            "ハワイ",
+            "沖縄",
+            "オーストラリア"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「ハワイへ出発しました」，目的地是夏威夷。"
+        },
+        {
+          "question": "這次優勝旅行大約有多少人參加？",
+          "options": [
+            "約 100 人",
+            "約 200 人",
+            "約 400 人",
+            "約 1000 人"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文「総勢約４００人が参加し」，參加人數約有400人。"
+        },
+        {
+          "question": "藤川監督對於這次旅行有什麼表示？",
+          "options": [
+            "希望大家要注意安全訓練",
+            "希望能成為最棒的旅程",
+            "希望能好好練習球技",
+            "希望大家提早回國"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文，藤川監督說：「最高の旅にしたい」（希望能成為最棒的旅程）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261215-ZaaD9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yUjZlVG9rdm1BRmpfUVVSUXNYSWxMZ2ZvVzUwemRTSHFBUWJHQVN2M0FveUMxM3BxdVdaNEZGTzl0RHZWYVB3STZPTjJDT3RTX203YjB4V0ZQM2dDbE5kNGRIMGZXaVZh?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>陸上自衛隊員<rt>りくじょうじえいたいん</rt></ruby>の<ruby>暴行死事件<rt>ぼうこうしじけん</rt></ruby>、<ruby>政治家<rt>せいじか</rt></ruby>の<ruby>対応<rt>たいおう</rt></ruby>に<ruby>疑問<rt>ぎもん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>",
+      "titleZh": "陸上自衛隊員暴行死亡事件 政治家應對引發質疑聲浪",
+      "summaryZh": "陸上自衛隊員因私下訓練不幸身亡事件持續發酵，防衛大臣小泉的危機處理與發言遭到外界與媒體的質疑，事件真相與組織內部的報告真實性成為焦點。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>陸上自衛隊<rt>りくじょうじえいたいん</rt></ruby>の<ruby>隊員<rt>たいいん</rt></ruby>が「<ruby>私的訓練<rt>していくんれん</rt></ruby>」と<ruby>称<rt>しょう</rt></ruby>する<ruby>行為<rt>こうい</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>暴行<rt>ぼうこう</rt></ruby>を<ruby>受<rt>う</rt></ruby>け、<ruby>死亡<rt>しぼう</rt></ruby>する<ruby>事件<rt>じけん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きた。<ruby>警察<rt>けいさつ</rt></ruby>はこの<ruby>事件<rt>じけん</rt></ruby>を<ruby>病院<rt>びょういん</rt></ruby>からの<ruby>連絡<rt>れんらく</rt></ruby>で<ruby>把握<rt>はあく</rt></ruby>したとされ、<ruby>組織<rt>そしき</rt></ruby>の<ruby>隠蔽<rt>いんぺい</rt></ruby>が<ruby>疑<rt>うたが</rt></ruby>われている。",
+          "zh": "陸上自衛隊隊員在被稱為「私下訓練」的行為中遭受暴力對待而死亡。據悉警方是透過醫院的聯繫才掌握此事件，引發組織隱瞞真相的疑慮。"
+        },
+        {
+          "jp": "<ruby>小泉防衛大臣<rt>こいずみぼうえいだいじん</rt></ruby>は<ruby>緊急会見<rt>きんきゅうかいけん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>ったが、<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>自衛隊側<rt>じえいたいがわ</rt></ruby>からの<ruby>報告<rt>ほうこく</rt></ruby>をそのまま<ruby>信<rt>しん</rt></ruby>じ込み、<ruby>対応<rt>たいおう</rt></ruby>が<ruby>後手<rt>ごて</rt></ruby>に<ruby>回<rt>まわ</rt></ruby>ったと<ruby>批判<rt>ひはん</rt></ruby>されている。「もし<ruby>虚偽<rt>きょぎ</rt></ruby><ruby>報告<rt>ほうこく</rt></ruby>であれば<ruby>大臣<rt>だいじん</rt></ruby>の<ruby>首<rt>くび</rt></ruby>が<ruby>飛<rt>と</rt></ruby>ぶ」という<ruby>発言<rt>はつげん</rt></ruby>もあり、その<ruby>姿勢<rt>しせい</rt></ruby>に<ruby>疑問<rt>ぎもん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっている。",
+          "zh": "小泉防衛大臣舉行了緊急記者會，但最初因盲目相信自衛隊方面的報告而遭到批評，應對措施慢半拍。會中甚至出現「若為虛偽報告，大臣職位不保」的發言，其態度引發了各界質疑。"
+        },
+        {
+          "jp": "SNSやニュース<ruby>番組<rt>ばんぐみ</rt></ruby>では、「<ruby>自衛隊<rt>じえいたい</rt></ruby>のイメージが<ruby>悪<rt>わる</rt></ruby>くなることを<ruby>心配<rt>しんぱい</rt></ruby>するより、<ruby>人<rt>ひと</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなった<ruby>事件<rt>じけん</rt></ruby>の<ruby>実態<rt>じったい</rt></ruby>をしっかり<ruby>解明<rt>かいめい</rt></ruby>すべきだ」という<ruby>意見<rt>いけん</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く<ruby>寄<rt>よ</rt></ruby>せられている。",
+          "zh": "在社群媒體與新聞節目中，許多人紛紛表示意見，認為與其擔心自衛隊形象受損，更應該徹底查明這起人命案件的真相。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "暴行死",
+          "reading": "ぼうこうし",
+          "pos": "名詞",
+          "meaning": "遭受暴力攻擊而死亡"
+        },
+        {
+          "word": "虚偽",
+          "reading": "きょぎ",
+          "pos": "名詞",
+          "meaning": "虛偽、假造"
+        },
+        {
+          "word": "鵜呑みにする",
+          "reading": "うのみにする",
+          "pos": "動詞",
+          "meaning": "輕信、盲目接受（不加懷疑）"
+        },
+        {
+          "word": "後手に回る",
+          "reading": "ごてにまわる",
+          "pos": "慣用句",
+          "meaning": "居於被動、反應慢半拍"
+        },
+        {
+          "word": "解明",
+          "reading": "かいめい",
+          "pos": "名詞・動詞",
+          "meaning": "闡明、查明"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜なら",
+          "connection": "名詞 / 形容詞 / 動詞普通形 ＋ なら",
+          "meaning": "如果……的話（假設條件）",
+          "explanation": "根據前項的假設，提出後項的判斷、意見或要求。",
+          "example": "もし<ruby>虚偽<rt>きょぎ</rt></ruby><ruby>報告<rt>ほうこく</rt></ruby>なら、<ruby>大臣<rt>だいじん</rt></ruby>の<ruby>責任<rt>せきにん</rt></ruby>が<ruby>問<rt>と</rt></ruby>われます。"
+        },
+        {
+          "pattern": "〜をはじめ / はじめとする",
+          "connection": "名詞 ＋ をはじめ / はじめとする ＋ 名詞",
+          "meaning": "以……為首、包含……在內（舉例）",
+          "explanation": "用於列舉出最具代表性的例子，後面通常接同類的事物。",
+          "example": "<ruby>小泉防衛大臣<rt>こいずみぼうえいだいじん</rt></ruby>をはじめ、<>多<rt>おお</rt></ruby>くの<ruby>政治家<rt>せいじか</rt></ruby>がこの<ruby>事件<rt>じけん</rt></ruby>についてコメントした。"
+        },
+        {
+          "pattern": "〜という",
+          "connection": "句子普通形 ＋ という",
+          "meaning": "據說…… / 稱為……",
+          "explanation": "用於傳達傳聞，或是對前面的內容做進一步的解釋說明。",
+          "example": "<ruby>警察<rt>けいさつ</rt></ruby>は<ruby>病院<rt>びょういん</rt></ruby>からの<ruby>連絡<rt>れんらく</rt></ruby>で<ruby>把握<rt>はあく</rt></ruby>したという。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このニュースで、小泉防衛大臣の対応はどのように批判されましたか。",
+          "options": [
+            "最初から厳しく自衛隊を処罰したこと",
+            "自衛隊からの報告を鵜呑みにし、対応が後手に回ったこと",
+            "事件を完全に隠蔽しようとしたこと",
+            "記者会見を拒否し続けたこと"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章中提到「陸自報告を鵜呑み、後手に回った小泉氏」，指出大臣最初輕信報告導致應對被動。"
+        },
+        {
+          "question": "警察はこの事件をどのようにして把握しましたか。",
+          "options": [
+            "自衛隊からの自発的な通報",
+            "防衛省からの極秘連絡",
+            "病院からの検視（連絡）依頼",
+            "一般市民からの密告"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第一段「警察は病院の検視依頼で把握か」可知，警方是透過醫院的聯繫才得知此事的。"
+        },
+        {
+          "question": "SNSや番組でコメンテーターが主張した内容として正しいものはどれですか。",
+          "options": [
+            "自衛隊のイメージを守ることが最優先だ",
+            "私的訓練は問題ない行為である",
+            "事件の実態をしっかり解明すべきだ",
+            "政治家の責任を追及する必要はない"
+          ],
+          "correctIndex": 2,
+          "explanation": "第三段提到「人がなくなった事件だぞ」「実態をしっかり解明すべきだ」等意見，強調應以查明人命事件真相為重。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261215-V2M_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9veC1BTlBxV3YwY3VITnp3aGRhVjZOeXhaNFNQWWxXZ0p5UjlSUDhnNmdUSHd3d1l2MDRzamkzcjNxWW45NVQ4VmZockZRVmx2bzVURVQ3dzJfa3VMOFdCRmpNNFlUbWc0NHA0OFo2UXoycDB6bzR5RHgxeHJXbWc?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "經濟",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>新潟<rt>にいがた</rt></ruby>の<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>「トキエア」が<ruby>民事再生法<rt>みんじさいせいほう</rt></ruby>を<ruby>申請<rt>しんせい</rt></ruby>、<ruby>負債<rt>ふさい</rt></ruby>93<ruby>億円<rt>おくえん</rt></ruby>",
+      "titleZh": "新潟航空公司「TOKI AIR」聲請民事再生法，負債 93 日圓",
+      "summaryZh": "以新潟為據點的航空公司「TOKI AIR」因經營困難，正式聲請民事再生法。社長坦言未能有效提高飛機稼動率，且固定成本沉重，未來存續面臨重大考驗。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>新潟<rt>にいがた</rt></ruby>を<ruby>拠点<rt>きょてん</rt></ruby>とする<ruby>地域<rt>ちいき</rt></ruby>の<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>「トキエア」が、<ruby>裁判所<rt>さいばんしょ</rt></ruby>に<ruby>民事再生法<rt>みんじさいせいほう</rt></ruby>の<ruby>適用<rt>てきよう</rt></ruby>を<ruby>申請<rt>しんせい</rt></ruby>しました。<ruby>負債<rt>ふさい</rt></ruby>は93<ruby>億円<rt>おくえん</rt></ruby>にのぼります。",
+          "zh": "以新潟為據點的地方航空公司「TOKI AIR」已向法院聲請適用民事再生法，負債高達 93 億日圓。"
+        },
+        {
+          "jp": "<ruby>長谷川<rt>はせがわ</rt></ruby><ruby>社長<rt>しゃちょう</rt></ruby>は<ruby>記者会見<rt>きしゃかいけん</rt></ruby>で、「<ruby>保有機<rt>ほゆうき</rt></ruby>の<ruby>稼働率<rt>かどうりつ</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げることができず、<ruby>経営能力<rt>けいえいのうりょく</rt></ruby>が<ruby>欠<rt>か</rt></ruby>けていた」と<ruby>陳謝<rt>ちんしゃ</rt></ruby>しました。<ruby>固定費用<rt>こていひよう</rt></ruby>の<ruby>重荷<rt>おもに</rt></ruby>が<ruby>経営<rt>けいえい</rt></ruby>を<ruby>圧迫<rt>あっぱく</rt></ruby>したとのことです。",
+          "zh": "長谷川社長在記者會上道歉表示：「無法提高持有飛機的稼動率，是自己缺乏經營能力。」並指出固定成本的沉重負擔壓迫了經營狀況。"
+        },
+        {
+          "jp": "「<ruby>地域<rt>ちいき</rt></ruby>の<ruby>翼<rt>つばさ</rt></ruby>」として<ruby>期待<rt>きたい</rt></ruby>されてきた<ruby>同社<rt>どうしゃ</rt></ruby>ですが、<ruby>今後<rt>こんご</rt></ruby>の<ruby>存続<rt>そんぞく</rt></ruby>にむけて<ruby>大<rt>おお</rt></ruby>きな<ruby>岐路<rt>きろ</rt></ruby>に<ruby>立<rt>た</rt></ruby>たされています。",
+          "zh": "被期許成為「地區之翼」的該公司，目前為了今後的存續正站在重大的十字路口上。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "民事再生法",
+          "reading": "みんじさいせいほう",
+          "pos": "名詞",
+          "meaning": "民事再生法（企業倒產重整的法律程序）"
+        },
+        {
+          "word": "負債",
+          "reading": "ふさい",
+          "pos": "名詞",
+          "meaning": "負債、債務"
+        },
+        {
+          "word": "稼働率",
+          "reading": "かどうりつ",
+          "pos": "名詞",
+          "meaning": "稼動率、運作率"
+        },
+        {
+          "word": "経営",
+          "reading": "けいえい",
+          "pos": "名詞・動詞",
+          "meaning": "經營"
+        },
+        {
+          "word": "存続",
+          "reading": "そんぞく",
+          "pos": "名詞・動詞",
+          "meaning": "存續、持續存在"
+        },
+        {
+          "word": "岐路",
+          "reading": "きろ",
+          "pos": "名詞",
+          "meaning": "歧路、十字路口（比喻面臨重大抉擇的關鍵時刻）"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜にのぼる",
+          "connection": "名詞（數量）＋にのぼる",
+          "meaning": "高達、達到（某個數量）",
+          "explanation": "用於表示金額、人數等數量非常大。",
+          "example": "被害額は1億円にのぼる。"
+        },
+        {
+          "pattern": "〜ず / 〜ずに",
+          "connection": "動詞未然形（る形改為ら形）＋ず（サ変動詞為せず）",
+          "meaning": "不〜而（做某事）",
+          "explanation": "表示否定某個動作的同時進行另一件事，或沒有做該動作就結束了。相當於「ないで」。",
+          "example": "朝ごはんを食べずに出かけた。"
+        },
+        {
+          "pattern": "〜にむけて",
+          "connection": "名詞＋にむけて",
+          "meaning": "為了朝向……、朝著……",
+          "explanation": "表示為了達成某個目標或準備面對未來的某個時間點而採取行動。",
+          "example": "試験合格に向けて、毎日勉強している。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "トキエアが申請したのは何ですか。",
+          "options": [
+            "民事再生法",
+            "破産法",
+            "会社法",
+            "航空法"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據內文「裁判所に民事再生法の適用を申請しました」，可知是民事再生法。"
+        },
+        {
+          "question": "長谷川社長が記者会見で語った経営悪化の主な原因の一つは何ですか。",
+          "options": [
+            "利用客が多すぎて対応できなかった",
+            "保有機の稼働率を上げることができなかった",
+            "新しい飛行機を買いすぎた",
+            "社員の給料が高すぎた"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文中社長提到：「保有機の稼働率を上げることができず、経営能力が欠けていた」，因此是無法提高保有機的稼働率。"
+        },
+        {
+          "question": "「トキエア」の負債額はいくらですか。",
+          "options": [
+            "93億円",
+            "93万円",
+            "9億円",
+            "930億円"
+          ],
+          "correctIndex": 0,
+          "explanation": "內文第一段明確指出「負債は93億円にのぼります」。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261215-VVE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFbG1oc1JoX0pOTms2MzZWZnh0bkFnREhzTXY1WldJLU5EdGFaS2JzN1FLYTZMRFF5Y3gweUFYR3lyMGJBUkRxdUFOVFVGQTJGajBDaHY2eWo4aDVXQy1fUtIBZkFVX3lxTE1nYk5pYnViMW4tWDFKWEtfSG5kYmVzVk4wM2JUVTIwcVZ3V0U2YVVQUE4zaGV3b0dRcUc5UnF5cVlkbDNLMGxaWW9wOXNsNS1JakVsR0JlLW1ka1hzSGdlZFhqTi1QUQ?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "國際",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>トランプ<rt>とらんぷ</rt></ruby><ruby>氏<rt>し</rt></ruby>、G20でプーチン<ruby>氏<rt>し</rt></ruby><ruby>批判<rt>ひはん</rt></ruby>に<ruby>反論<rt>はんろん</rt></ruby>「<ruby>戦争<rt>せんそう</rt></ruby><ruby>終結<rt>しゅうけつ</rt></ruby>には2<ruby>人<rt>にん</rt></ruby><ruby>必要<rt>ひつよう</rt></ruby>」",
+      "titleZh": "川普反駁G20對普丁的批評，稱結束戰爭「需要兩個人」",
+      "summaryZh": "在G20峰會上，俄羅斯總統普丁遭到歐洲各國領袖的批評。對此，美國總統川普反駁了這些批評，並強調要結束烏克蘭戰爭需要雙方的參與。",
+      "paragraphs": [
+        {
+          "jp": "20<ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>で<ruby>開催<rt>かいさい</rt></ruby>されたG20<ruby>サミット<rt>さみっと</rt></ruby>では、ウクライナ<ruby>問題<rt>もんだい</rt></ruby>をめぐって<ruby>激<rt>はげ</rt></ruby>しい<ruby>議論<rt>ぎろん</rt></ruby>が<ruby>交<rt>かわ</rt></ruby>わされました。<ruby>画面<rt>がめん</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して<ruby>参加<rt>さんか</rt></ruby>したロシアのプーチン<ruby>氏<rt>し</rt></ruby>は、<ruby>欧州<rt>おうしゅう</rt></ruby><ruby>首脳<rt>しゅのう</rt></ruby>たちから<ruby>強<rt>つよ</rt></ruby>い<ruby>非難<rt>ひなん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>を<ruby>浴<rt>あび</rt></ruby>びました。",
+          "zh": "在為期兩天的G20峰會上，圍繞烏克蘭問題展開了激烈的討論。透過視訊畫面參加的俄羅斯總統普丁，受到了歐洲領袖們嚴厲的批評。"
+        },
+        {
+          "jp": "これに対し、アメリカのトランプ<ruby>氏<rt>し</rt></ruby>はプーチン<ruby>氏<rt>し</rt></ruby>に<ruby>対<rt>たい</rt></ruby>する<ruby>批判<rt>ひはん</rt></ruby>に<ruby>反論<rt>はんろん</rt></ruby>しました。トランプ<ruby>氏<rt>し</rt></ruby>は、<ruby>戦争<rt>せんそう</rt></ruby>を<ruby>終結<rt>しゅうけつ</rt></ruby>させるためには、ロシアだけでなく、もう1<ruby>方<rt>ほう</rt></ruby>の<ruby>当事者<rt>とうじしゃ</rt></ruby>も含めて「2<ruby>人<rt>にん</rt></ruby><ruby>必要<rt>ひつよう</rt></ruby>だ」と<ruby>主張<rt>しゅちょう</rt></ruby>しました。",
+          "zh": "對此，美國總統川普反駁了對普丁的批評。川普主張，為了結束戰爭，不僅需要俄羅斯，還需要包含另一方當事人在內「兩個人（雙方）共同努力」才行。"
+        },
+        {
+          "jp": "今回のサミットでは、「トランプ<ruby>流<rt>りゅう</rt></ruby>」の<ruby>運営<rt>うんえい</rt></ruby>が<ruby>目立<rt>めだ</rt></ruby>ち、<ruby>首脳<rt>しゅのう</rt></ruby>らが<ruby>夕食会<rt>ゆうしょくかい</rt></ruby>のために<ruby>大移動<rt>だいいどう</rt></ruby>するなど、<ruby>多<rt>おお</rt></ruby>くの<ruby>注目<rt>ちゅうもく</rt></ruby>を集めました。",
+          "zh": "在這次的峰會中，「川普流」的營運方式十分引人注目，領袖們為了晚宴而進行大規模移動等，吸引了許多的關注。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "反論",
+          "reading": "はんろん",
+          "pos": "名詞/動詞",
+          "meaning": "反駁、提出不同意見"
+        },
+        {
+          "word": "終結",
+          "reading": "しゅうけつ",
+          "pos": "名詞/動詞",
+          "meaning": "終結、結束"
+        },
+        {
+          "word": "議論",
+          "reading": "ぎろん",
+          "pos": "名詞/動詞",
+          "meaning": "討論、議論"
+        },
+        {
+          "word": "非難",
+          "reading": "ひはん",
+          "pos": "名詞/動詞",
+          "meaning": "非難、責備"
+        },
+        {
+          "word": "主張",
+          "reading": "しゅちょう",
+          "pos": "名詞/動詞",
+          "meaning": "主張、堅持"
+        },
+        {
+          "word": "当事者",
+          "reading": "とうじしゃ",
+          "pos": "名詞",
+          "meaning": "當事人"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜をめぐって",
+          "connection": "名詞 + をめぐって",
+          "meaning": "圍繞著……、針對……",
+          "explanation": "表示以某個問題或話題為中心，有多方展開討論或爭論。",
+          "example": "ウクライナ問題<ruby>経済<rt>けいざい</rt></ruby>をめぐって、<ruby>各国<rt>かっこく</rt></ruby>が<ruby>議論<rt>ぎろん</rt></ruby>した。"
+        },
+        {
+          "pattern": "〜に対して",
+          "connection": "名詞 + に対して",
+          "meaning": "對於……、向著……",
+          "explanation": "表示動作或態度的對象。",
+          "example": "プーチン<ruby>氏<rt>し</rt></ruby>の<ruby>発言<rt>はつげん</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、<ruby>欧州<rt>おうしゅう</rt></ruby>が<ruby>反発<rt>はんぱつ</rt></ruby>した。"
+        },
+        {
+          "pattern": "〜させる",
+          "connection": "動詞使役態（Ⅰ類：書く→書かせる、Ⅱ類：食べる→食べさせる）",
+          "meaning": "讓……、使……",
+          "explanation": "使役動詞，表示強制或允許某人去做某事。",
+          "example": "<ruby>戦争<rt>せんそう</rt></ruby>を<ruby>終結<rt>しゅうけつ</rt></ruby>させる。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "G20サミットでプーチン氏はどのように参加しましたか？",
+          "options": [
+            "直接飛到現場參加晚宴",
+            "透過畫面（監視器）參加",
+            "沒有參加這次的會議",
+            "以視訊電話拒絕開會"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「画面を通して参加したロシアのプーチン氏（透過畫面參加的俄羅斯普丁總統）」，可知他是透過視訊或螢幕參與的。"
+        },
+        {
+          "question": "トランプ氏は戦争終結について何が必要だと言っていますか？",
+          "options": [
+            "只有俄羅斯單方面停止行動",
+            "歐洲國家的全面經濟制裁",
+            "「2人（雙方）」的必要參與",
+            "聯合國的強制介入"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文「戦争を終結させるためには…『2人必要だ』と主張しました」，川普認為結束戰爭需要雙方（兩個人）的必要配合。"
+        },
+        {
+          "question": "本文中提到歐洲首腦對普丁氏採取了什麼態度？",
+          "options": [
+            "給予高度的讚賞與支持",
+            "強烈的非難與批評",
+            "保持完全的中立態度",
+            "邀請他參加當地晚宴"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「欧州首脳たちから強い非難の声を浴びました」，可知歐洲領袖們對他發出了強烈的非難聲音。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261215-RWs_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tMmhkQ1MzOFdPMzl1NF9qSU1pbHZLVkhMdUVGd1oxMVNpWnlFemhxZ3ZndjgzQ0RIWnVNU1ZXcmoxdGNoNkVsbVBXRDJJM0t1TDRUTl9XN1ljTEw1MnpyS0d2ZFFtbTBHV1ljNzEzdXFvMmFtRE0tdFdRa3BnUEk?oc=5",
@@ -4326,488 +4808,6 @@
           ],
           "correctIndex": 2,
           "explanation": "文章第三段指出，發表後網路上出現了各種感想，成為話題。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-RUU_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IS2hrel9vZ1o5b1ZpUkhuRjE5S3NMdDZXNDloQzUzRm9lVWZkSlhoWWdhR3RIeEtfbEtrZHo0NGduZlMyOV8wTEh4TGY3RGFhMHFJYThTR0Y1d0YxTVJwUkdCSGJfNzFTY1dVUFVfT0l4OU9aY29ScHlhUUplaEE?oc=5",
-      "level": "N2",
-      "levelLabel": "JLPT N2・中上級",
-      "category": "國際",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>英国<rt>えいこく</rt></ruby>の<ruby>軍<rt>ぐん</rt></ruby>トップ：<ruby>ロシア<rt>ろしあ</rt></ruby>が<ruby>2027年<rt>にせんにはなねん</rt></ruby>に<ruby>NATO<rt>なと</rt></ruby><ruby>加盟国<rt>かめいこく</rt></ruby>へのサイバー<ruby>攻撃<rt>こうげき</rt></ruby>などを<ruby>強化<rt>きょうか</rt></ruby>するおそれ",
-      "titleZh": "英國軍方高層：俄羅斯恐在2027年加強對北大西洋公約組織（NATO）成員國的網路攻擊等混合攻擊",
-      "summaryZh": "英國軍方高層指出，俄羅斯可能在2027年針對NATO成員國強化混合攻擊與網路攻擊。此外，英國也針對涉嫌發動網路攻擊的俄羅斯聯安局（FSB）實施了相關制裁。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>英国<rt>えいこく</rt></ruby>の<ruby>軍<rt>ぐん</rt></ruby>のトップは、<ruby>ロシア<rt>ろしあ</rt></ruby>が<ruby>2027年<rt>にせんにななねん</rt></ruby>までに<ruby>NATO<rt>なと</rt></ruby>（<ruby>北大西洋条約機構<rt>きたたいせいようじょうやくきこう</rt></ruby>）の<ruby>加盟国<rt>かめいこく</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>などのハイブリッド<ruby>攻撃<rt>こうげき</rt></ruby>をさらに<ruby>強化<rt>きょうか</rt></ruby>する<ruby>可能性<rt>かのうせい</rt></ruby>があると<ruby>警告<rt>けいこく</rt></ruby>しました。",
-          "zh": "英國軍方高層警告稱，俄羅斯可能在2027年之前，進一步對NATO（北大西洋公約組織）成員國加強網路攻擊等混合攻擊。"
-        },
-        {
-          "jp": "これに<ruby>関連<rt>かんれん</rt></ruby>して、<ruby>英国<rt>えいこく</rt></ruby><ruby>政府<rt>せいふ</rt></ruby>は<ruby>重要<rt>じゅうよう</rt></ruby>なインフラなどを<ruby>狙<rt>ねら</rt></ruby>ったサイバー<ruby>攻撃<rt>こうげき</rt></ruby>の<ruby>責任<rt>せきにん</rt></ruby>を<ruby>問<rt>と</rt></ruby>い、<ruby>ロシア<rt>ろしあ</rt></ruby>に<ruby>対<rt>たい</rt></ruby>する<ruby>制裁<rt>せいさい</rt></ruby>を<ruby>発動<rt>はつどう</rt></ruby>しました。",
-          "zh": "與此同時，英國政府為了追究針對重要基礎設施等發動網路攻擊的責任，對俄羅斯發動了制裁。"
-        },
-        {
-          "jp": "<ruby>英側<rt>えいかわ</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>では、ロシアの<ruby>連邦保安庁<rt>れんぽうほあんちょう</rt></ruby>（FSB）がこうしたサイバー<ruby>攻撃<rt>こうげき</rt></ruby>に<ruby>関与<rt>かんよ</rt></ruby>していることが「ほぼ<ruby>確実<rt>かくじつ</rt></ruby>である」と<ruby>判断<rt>はんだん</rt></ruby>されています。",
-          "zh": "英方的調查判斷，俄羅斯聯邦保安廳（FSB）參與此類網路攻擊的「可能性幾乎是確定的」。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "加盟国",
-          "reading": "かめいこく",
-          "pos": "名詞",
-          "meaning": "加盟國"
-        },
-        {
-          "word": "攻撃",
-          "reading": "こうげき",
-          "pos": "名詞・動詞",
-          "meaning": "攻擊"
-        },
-        {
-          "word": "強化",
-          "reading": "きょうか",
-          "pos": "名詞・動詞",
-          "meaning": "強化"
-        },
-        {
-          "word": "制裁",
-          "reading": "せいさい",
-          "pos": "名詞",
-          "meaning": "制裁"
-        },
-        {
-          "word": "関与",
-          "reading": "かんよ",
-          "pos": "名詞・動詞",
-          "meaning": "參與、干預"
-        },
-        {
-          "word": "確実",
-          "reading": "かくじつ",
-          "pos": "形容動詞",
-          "meaning": "確實、確切"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "～に対して",
-          "connection": "名詞 ＋ に対して",
-          "meaning": "對於、向著",
-          "explanation": "表示動作或態度的對象。",
-          "example": "NATO加盟国に対して攻撃を強化する。"
-        },
-        {
-          "pattern": "～にともなって / これに関連して",
-          "connection": "名詞 ＋ にともなって / 句子 ＋ に関連して",
-          "meaning": "伴隨著…… / 與此相關地",
-          "explanation": "用於說明伴隨某個情況而發生的事情或相關的事態。",
-          "example": "これに関連して、イギリス政府は制裁を発動した。"
-        },
-        {
-          "pattern": "～のおそれがある",
-          "connection": "動詞辭書形 / 名詞の ＋ おそれがある",
-          "meaning": "有……的恐懼、可能會……",
-          "explanation": "表示可能會發生不好的事情。",
-          "example": "ロシアがハイブリッド攻撃を強化するおそれがある。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "イギリス軍のトップによると、ロシアはいつ頃NATO加盟国への攻撃を強化するおそれがあると言っていますか。",
-          "options": [
-            "2025年",
-            "2026年",
-            "2027年",
-            "2030年"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文「ロシアが2027年にNATO加盟国へのハイブリッド攻撃強化か」，指出俄羅斯可能在2027年強化攻擊。"
-        },
-        {
-          "question": "イギリスがロシアに対して制裁を発動した理由は何ですか。",
-          "options": [
-            "貿易赤字が拡大したため",
-            "サイバー攻撃に関与したため",
-            "領海を侵犯したため",
-            "外交官を追放したため"
-          ],
-          "correctIndex": 1,
-          "explanation": "內文提到英國因為俄羅斯涉嫌對重要基礎設施進行サイバー攻撃（網路攻擊）而發動制裁。"
-        },
-        {
-          "question": "文章中提到俄羅斯的哪個機構被認為「幾乎確定」參與了網路攻擊？",
-          "options": [
-            "外務省",
-            "連邦保安庁（FSB）",
-            "国防省",
-            "中央銀行"
-          ],
-          "correctIndex": 1,
-          "explanation": "內文最後段落指出「ロシアの連邦保安庁（FSB）がこうしたサイバー攻撃に関与している…ほぼ確実である」。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-M00_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSy0xal81U2ZSODNtMFdPUzlxc3l2MVltZU5XUWlzNWo5eEx1TUwxOENFRm1ubHpSMzczX2hscTY4MkFDZUpOeXROU0FBSlpTcl9LMVM3VC1YRURyMi1qZTVhcVFwOE01cDFYTmVMNVcxYURZLWNTbENRdDZtYlBCZFBHUFlIN3M?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "經濟",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>日経<rt>にっけい</rt></ruby><ruby>平均<rt>へいきん</rt></ruby>が<ruby>反発<rt>はんぱつ</rt></ruby>、<ruby>株価<rt>かぶか</rt></ruby>が<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>上昇<rt>じょうしょう</rt></ruby>",
-      "titleZh": "日經平均指數反彈，股價大幅上漲",
-      "summaryZh": "14日東京股市迎來反彈，受美國股市表現良好以及預算案通過等因素影響，日經平均指數一度大幅上漲超過1200日圓。",
-      "paragraphs": [
-        {
-          "jp": "14<ruby>日<rt>にち</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby><ruby>株式<rt>かぶしき</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>で、<ruby>日経<rt>にっけい</rt></ruby><ruby>平均<rt>へいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>は<ruby>先週末<rt>せん週末</rt></ruby>から<ruby>反発<rt>はんぱつ</rt></ruby>しました。<ruby>半導体<rt>はんどうたい</rt></ruby><ruby>関連<rt>かんれん</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>や<ruby>防衛<rt>ぼうえい</rt></ruby><ruby>株<rt>かぶ</rt></ruby>が<ruby>買<rt>か</rt></ruby>われ、<ruby>上<rt>あ</rt></ruby>げ<ruby>幅<rt>はば</rt></ruby>は<ruby>一時<rt>いちじ</rt></ruby>1200<ruby>円<rt>えん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
-          "zh": "在14日的東京股市中，日經平均股價自上週末起反彈。半導體相關股票與防衛股遭到買進，漲幅一度超過1200日圓。"
-        },
-        {
-          "jp": "アメリカのつなぎ<ruby>予算<rt>よさん</rt></ruby>が<ruby>可決<rt>かけつ</rt></ruby>されたことによる<ruby>安心感<rt>あんしんかん</rt></ruby>や、アメリカのハイテク<ruby>株<rt>かぶ</rt></ruby>が<ruby>上昇<rt>じょうしょう</rt></ruby>したことが<ruby>好感<rt>こうかん</rt></ruby>されました。<ruby>市場<rt>しじょう</rt></ruby>では<ruby>投資家<rt>とうしか</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちが<ruby>前向き<rt>まえむき</rt></ruby>になっています。",
-          "zh": "美國臨時預算案獲得通過帶來的安心感，以及美國高科技股的上漲受到了市場的好評。市場上投資人的情緒轉趨積極。"
-        },
-        {
-          "jp": "<ruby>専門家<rt>せんもんか</rt></ruby>は、<今週<rt>こんしゅう</rt></ruby>の<ruby>日経<rt>にっけい</rt></ruby><ruby>平均<rt>へいきん</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>レンジを5万7000<ruby>円<rt>えん</rt></ruby>から6万1000<ruby>円<rt>えん</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>と<ruby>予想<rt>よそう</rt></ruby>しています。<ruby>今後<rt>こんご</rt></ruby>の<ruby>動向<rt>どうこう</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
-          "zh": "專家預測本週日經平均指數的預測區間在5萬7000日圓至6萬1000日圓之間。今後的動向備受關注。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "反発",
-          "reading": "はんぱつ",
-          "pos": "名詞 / 動詞",
-          "meaning": "反彈、回升"
-        },
-        {
-          "word": "半導体",
-          "reading": "はんどうたい",
-          "pos": "名詞",
-          "meaning": "半導體"
-        },
-        {
-          "word": "可決",
-          "reading": "かけつ",
-          "pos": "名詞 / 動詞",
-          "meaning": "可決、通過（議案等）"
-        },
-        {
-          "word": "好感",
-          "reading": "こうかん",
-          "pos": "名詞 / 動詞",
-          "meaning": "好感、受歡迎、受青睞"
-        },
-        {
-          "word": "投資家",
-          "reading": "とうしか",
-          "pos": "名詞",
-          "meaning": "投資人"
-        },
-        {
-          "word": "動向",
-          "reading": "どうこう",
-          "pos": "名詞",
-          "meaning": "動向、趨勢"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜によって",
-          "connection": "名詞 + によって",
-          "meaning": "由於〜、因〜而",
-          "explanation": "表示原因或理由，常用於新聞或正式場合。",
-          "example": "アメリカのつなぎ予算が可決されたことによって、安心感が広がった。"
-        },
-        {
-          "pattern": "〜を好感する",
-          "connection": "名詞 + を好感する",
-          "meaning": "對〜感到滿意、對〜給予正面評價",
-          "explanation": "在經濟新聞中常用，指市場對某項好消息做出正面反應。",
-          "example": "米ハイテク株上昇を好感して、買い注文が増えた。"
-        },
-        {
-          "pattern": "一時",
-          "connection": "副詞",
-          "meaning": "一度、暫時",
-          "explanation": "表示某個情況在過程中短暫達到某個程度或狀態。",
-          "example": "上げ幅は一時1200円を超えた。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "14日の東京株式市場で、日経平均株価はどうなりましたか？",
-          "options": [
-            "大きく下がった",
-            "先週末から反発した",
-            "取引が行われなかった",
-            "全く変化がなかった"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段「先週末から反発しました」，可知14日的日經平均股價自上週末起反彈。"
-        },
-        {
-          "question": "日経平均株価が上昇した原因の一つとして、何が挙げられていますか？",
-          "options": [
-            "アメリカのつなぎ予算が可決されたこと",
-            "新しい税金が導入されたこと",
-            "主要企業の社長が交代したこと",
-            "円の価値が急激に下がったこと"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據文章第二段「アメリカのつなぎ予算が可決されたことによる安心感」，美國臨時預算案通過帶來了安心感是原因之一。"
-        },
-        {
-          "question": "記事によると、今週の日経平均の予想レンジはいくらからいくらの間ですか？",
-          "options": [
-            "3万7000円から4万1000円",
-            "4万7000円から5万1000円",
-            "5万7000円から6万1000円",
-            "6万7000円から7万1000円"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據文章第三段「5万7000円から6万1000円の間と予想しています」，可知預測範圍為5萬7000日圓至6萬1000日圓。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-RWs_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLVzU2RTRPMUwxWmpTaUQ2bF9weHUwZGNKNk92akdNTE4wRnh4OVdtb0FqVWIzOGZKVW1lTTBtbTVMdkE4aUNXVXlLSWhCY2NBZjdRZ0RmZF9yT0stQzJwZGJsTlV2TnVaOUdEVjd1dHdNMkkxeGVlUHpQM29DbEk?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "國際",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>英<rt>えい</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>、<ruby>G20<rt>ジートゥエンティ</rt></ruby><ruby>参加<rt>さんか</rt></ruby>ならプーチン<ruby>氏<rt>し</rt></ruby>を<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>非難<rt>ひなん</rt></ruby>へ",
-      "titleZh": "英國首相表示：若普丁參與 G20，將直接提出譴責",
-      "summaryZh": "英國首相指出，若俄羅斯總統普丁透過線上方式參與 G20 峰會，英國將會在會中直接對其入侵烏克蘭的行為進行譴責。此消息引發國際社會高度關注。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>報道<rt>ほうどう</rt></ruby>によると、<ruby>英国<rt>えいこく</rt></ruby>の<ruby>首相<rt>しゅしょう</rt></ruby>は、ロシアのプーチン<ruby>大統領<rt>だいとうりょう</rt></ruby>が<ruby>今年<rt>ことし</rt></ruby>の<ruby>主要<rt>しゅよう</rt></ruby>20カ<ruby>国<rt>こく</rt></ruby>・<ruby>地域<rt>ちいき</rt></ruby>（<ruby>G20<rt>ジートゥエンティ</rt></ruby>）サミットにオンラインで<ruby>参加<rt>さんか</rt></ruby>した<ruby>場合<rt>ばあい</rt></ruby>、ウクライナへの<ruby>侵攻<rt>しんこう</rt></ruby>について<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>非難<rt>ひなん</rt></ruby>する<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>しました。",
-          "zh": "根據報導，英國首相表示，如果俄羅斯總統普丁以線上方式參與今年的 G20 峰會，英國將會針對入侵烏克蘭一事採取直接譴責的方針。"
-        },
-        {
-          "jp": "プーチン<ruby>氏<rt>し</rt></ruby>の<ruby>参加<rt>さんか</rt></ruby><ruby>方法<rt>ほうほう</rt></ruby>をめぐっては、<ruby>各国<rt>かっこく</rt></ruby>の<ruby>首脳<rt>しゅしょう</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>でさまざまな<ruby>意見<rt>いけん</rt></ruby>や<ruby>懸念<rt>けねん</rt></ruby>が<ruby>交錯<rt>こうさく</rt></ruby>しています。<ruby>特<rt>とく</rt></ruby>に「トランプ<ruby>後<rt>ご</rt></ruby>の<ruby>米国<rt>べいこく</rt></ruby>」の<ruby>動向<rt>どうこう</rt></ruby>に<ruby>対<rt>たい</rt></ruby>する<ruby>見極<rt>みきわ</rt></ruby>めが<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
-          "zh": "關於普丁的參與方式，各國首腦之間交織著各種意見與擔憂。特別是對於「川普之後的美國」動向之評估備受關注。"
-        },
-        {
-          "jp": "<ruby>国際社会<rt>こくさいしゃかい</rt></ruby>は、この<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>通<rt>つう</rt></ruby>じてロシアへの<ruby>圧力<rt>あつりょく</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けるとともに、<ruby>今後<rt>こんご</rt></ruby>の<ruby>外交<rt>がいこう</rt></ruby>の<ruby>行方<rt>ゆくえ</rt></ruby>を<ruby>慎重<rt>しんちょう</rt></ruby>に<ruby>見守<rt>みまも</rt></ruby>っていくことになります。",
-          "zh": "國際社會將透過這次會議持續對俄羅斯施壓，並審慎關注未來外交的走向。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "首相",
-          "reading": "しゅしょう",
-          "pos": "名詞",
-          "meaning": "首相、總理"
-        },
-        {
-          "word": "侵攻",
-          "reading": "しんこう",
-          "pos": "名詞・サ変動詞",
-          "meaning": "侵略、進攻"
-        },
-        {
-          "word": "非難",
-          "reading": "ひなん",
-          "pos": "名詞・サ変動詞",
-          "meaning": "非難、責備"
-        },
-        {
-          "word": "懸念",
-          "reading": "けねん",
-          "pos": "名詞・サ変動詞",
-          "meaning": "擔憂、掛念"
-        },
-        {
-          "word": "動向",
-          "reading": "どうこう",
-          "pos": "名詞",
-          "meaning": "動向、趨勢"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜なら",
-          "connection": "名詞 / 形容詞・動詞普通形 ＋ なら",
-          "meaning": "如果……的話（假設條件）",
-          "explanation": "用於根據對方的說題或假設的情況，提出自己的意見或判斷。",
-          "example": "プーチン氏がオンラインで参加なら、直接非難する方針だ。"
-        },
-        {
-          "pattern": "〜について / についての",
-          "connection": "名詞 ＋ について",
-          "meaning": "關於……",
-          "explanation": "用於指出說話或文章的主題、對象。",
-          "example": "ウクライナへの侵攻について話し合います。"
-        },
-        {
-          "pattern": "〜を通じて / を通して",
-          "connection": "名詞 ＋ を通じて",
-          "meaning": "透過……、藉由……",
-          "explanation": "表示透過某個媒介、手段或期間來達成某個動作或狀態。",
-          "example": "国際社会は会議を通じてロシアに圧力をかける。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "英首相は、プーチン氏がどのように参加した場合に直接非難すると述べていますか。",
-          "options": [
-            "直接現地を訪問した場合",
-            "オンラインで参加した場合",
-            "文書で意見を提出した場合",
-            "参加を拒否した場合"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文「プーチン大統領が今年の主要20カ国・地域サミットにオンラインで参加した場合...直接非難する方針を示しました」，可知是透過線上（オンライン）參加的情況。"
-        },
-        {
-          "question": "文章中提到各國首腦在關注什麼動向？",
-          "options": [
-            "「トランプ後の米国」の動向",
-            "「プーチン後のロシア」の動向",
-            "「EU離脱後」の英国の動向",
-            "「経済危機後」の世界の動向"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據內文第二段「特に『トランプ後の米国』の動向に対する見極めが注目されています」，可知大家在關注「川普之後的美國」之動向。"
-        },
-        {
-          "question": "「非難」的正確讀音為何？",
-          "options": [
-            "ひがん",
-            "ひなん",
-            "ひらん",
-            "ひたん"
-          ],
-          "correctIndex": 1,
-          "explanation": "「非難」的日文讀音為「ひなん（hinan）」。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-M2M_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6QzZHTDMycjBqbGsyaTZEWHNLdFdJT3d4UVh1WlkwTlhOX1pmUDZmbXd6dFpJX1NUV1J4YWZvaUgxNjFNTUhWcFlaSlAzU0Q3YkdEdVRXbEdrRlF6ZVNieHZRV2xZanBQbG56VjZMUVVId1hkLUdRYzV5bHU3M3c?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>今季<rt>こんき</rt></ruby><ruby>初<rt>はつ</rt></ruby>の<ruby>無<rt>む</rt></ruby><ruby>失点<rt>しってん</rt></ruby>！GK<ruby>鈴木<rt>すずき</rt></ruby><ruby>彩艶<rt>ざいおん</rt></ruby>が<ruby>安定<rt>あんてい</rt></ruby>したプレーで<ruby>高<rt>こう</rt></ruby><ruby>評価<rt>ひょうか</rt></ruby>を<ruby>獲得<rt>かくとく</rt></ruby>",
-      "titleZh": "本季首次無失分！門將鈴木彩艶以穩定表現獲得高度評價",
-      "summaryZh": "效力於英超的日本門將鈴木彩艶在比賽中展現穩定表現，達成本季第四次無失分（Clean sheet），在與同鄉球員的對決中取得勝利，賽後獲得高度讚賞。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>日本代表<rt>にほんだいひょう</rt></ruby>のGK<ruby>鈴木<rt>すずき</rt></ruby><ruby>彩艶<rt>ざいおん</rt></ruby>が、<ruby>所属<rt>しょぞく</rt></ruby>するチームの<ruby>試合<rt>しあい</rt></ruby>で<ruby>大活躍<rt>だいかつやく</rt></ruby>しました。<ruby>相手<rt>あいて</rt></ruby>の<ruby>攻撃<rt>こうげき</rt></ruby>をしっかり<ruby>防<rt>ふせ</rt></ruby>ぎ、今季<ruby>4度目<rt>よんどめ</rt></ruby>となる<ruby>無<rt>む</rt></ruby><ruby>失点<rt>しってん</rt></ruby>を<ruby>達成<rt>たっせい</rt></ruby>しました。",
-          "zh": "日本國家隊門將鈴木彩艶在所屬球隊的比賽中表現活躍。他成功防守對手的攻擊，達成本季第四次的無失分紀錄。"
-        },
-        {
-          "jp": "この<ruby>試合<rt>しあい</rt></ruby>は<ruby>日本人<rt>にほんじん</rt></ruby><ruby>対決<rt>たいけつ</rt></ruby>としても<ruby>注目<rt>ちゅうもく</rt></ruby>されました。<ruby>鈴木<rt>すずき</rt></ruby>のいるチームは<ruby>終始<rt>しゅうし</rt></ruby><ruby>優勢<rt>ゆうせい</rt></ruby>に<ruby>試合<rt>しあい</rt></ruby>を<ruby>進<rt>すす</rt></ruby>め、<ruby>大勝<rt>たいしょう</rt></ruby>を<ruby>飾<rt>かざ</rt></ruby>りました。",
-          "zh": "這場比賽也作為日本球員對決而備受關注。鈴木所在的球隊自始至終佔據優勢，贏得了一場大勝。"
-        },
-        {
-          "jp": "<ruby>試合<rt>しあい</rt></ruby><ruby>後<rt>ご</rt></ruby>、<ruby>鈴木<rt>すずき</rt></ruby>の<ruby>安定<rt>あんてい</rt></ruby>したプレーは<ruby>専門家<rt>せんもんか</rt></ruby>やファンから「<ruby>世界最高峰<rt>せかいさいこうほう</rt></ruby>のGK」と<ruby>絶賛<rt>ぜっさん</rt></ruby>され、チームの<ruby>勝利<rt>しょうり</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きく<ruby>貢献<rt>こうけん</rt></ruby>しました。",
-          "zh": "賽後，鈴木穩定的表現被專家和球迷讚譽為「世界頂級門將」，為球隊的勝利做出了巨大貢獻。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "無失点",
-          "reading": "むしってん",
-          "pos": "名詞",
-          "meaning": "無失分、完封"
-        },
-        {
-          "word": "安定",
-          "reading": "あんてい",
-          "pos": "名詞/動詞",
-          "meaning": "穩定"
-        },
-        {
-          "word": "評価",
-          "reading": "ひょうか",
-          "pos": "名詞/動詞",
-          "meaning": "評價"
-        },
-        {
-          "word": "対決",
-          "reading": "たいけつ",
-          "pos": "名詞/動詞",
-          "meaning": "對決"
-        },
-        {
-          "word": "貢献",
-          "reading": "こうけん",
-          "pos": "名詞/動詞",
-          "meaning": "貢獻"
-        },
-        {
-          "word": "絶賛",
-          "reading": "ぜっさん",
-          "pos": "名詞/動詞",
-          "meaning": "極力讚賞、絕讚"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜として",
-          "connection": "名詞 ＋ として",
-          "meaning": "作為……、以……身分",
-          "explanation": "表示人或事物的資格、地位或身分。",
-          "example": "この<ruby>試合<rt>しあい</rt></ruby>は<ruby>日本人<rt>にほんじん</rt></ruby><ruby>対決<rt>たいけつ</rt></ruby>としても<ruby>注目<rt>ちゅうもく</rt></ruby>されました。"
-        },
-        {
-          "pattern": "〜て（連用形連接）",
-          "connection": "動詞て形 ＋ 動詞",
-          "meaning": "表連續動作或社會狀態",
-          "explanation": "用於連接多個連續的動作或事件。",
-          "example": "<ruby>相手<rt>あいて</rt></ruby>の<ruby>攻撃<rt>こうげき</rt></ruby>をしっかり<ruby>防<rt>ふせ</rt></ruby>ぎ、今季<ruby>4度目<rt>よんどめ</rt></ruby>となる<ruby>無<rt>む</rt></ruby><ruby>失点<rt>しってん</rt></ruby>を<ruby>達成<rt>たっせい</rt></ruby>しました。"
-        },
-        {
-          "pattern": "〜に大きく貢献する",
-          "connection": "名詞 ＋ に ＋ 大きく ＋ 貢献する",
-          "meaning": "對……做出巨大貢獻",
-          "explanation": "用於表達某人或某事對某個結果（通常是正面的）帶來了很大的幫助。",
-          "example": "チームの<ruby>勝利<rt>しょうり</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きく<ruby>貢献<rt>こうけん</rt></ruby>しました。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "鈴木彩艶在這場比賽中達成了什麼紀錄？",
-          "options": [
-            "本季首次得分",
-            "本季第四次無失分",
-            "本季最多紅牌",
-            "本季首次被換下場"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第一段明確指出「今季4度目となる無失点を達成しました」（達成本季第四次無失分），因此選項 2 正確。"
-        },
-        {
-          "question": "這場比賽除了球隊勝利外，還有什麼特別之處？",
-          "options": [
-            "是鈴木的退休賽",
-            "是跟隊友的吵架對決",
-            "是備受關注的日本人對決",
-            "是沒有觀眾的比賽"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章第二段提到「この試合は日本人対決としても注目されました」（這場比賽也作為日本球員對決而備受關注），故選 3。"
-        },
-        {
-          "question": "賽後專家和球迷對鈴木的評價是什麼？",
-          "options": [
-            "世界最高峰的GK",
-            "需要再加強訓練",
-            "表現普通",
-            "應該轉隊"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章第三段提及被讚譽為「世界最高峰のGK」（世界頂級門將），故選項 1 正確。"
         }
       ]
     }
