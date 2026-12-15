@@ -1,6 +1,366 @@
 {
-  "updatedAt": "2026-12-15T13:35:40.620Z",
+  "updatedAt": "2026-12-15T19:20:45.689Z",
   "articles": [
+    {
+      "id": "nhk-20261215-aG4_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTl8yNHJlREtBeXdTUzZqRTRYa09maXBmT0Z4THB3OFhfaHZRME8yMXQ3dTd3Y0RMQk9mb2ZYTWY5ZllZdzRtVkpVVnhNakwtS0JUVzl5dEpmU1FOaEtRSkVvc2ZkRnVpTk5DOFZIRWlHdWtEWTNLTy1kcXhfWEE0M1hSeWoydDk4UjE3dDN5czg3aUhsMVlzWXc4TTUyREhn?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>日本女子<rt>にほんじょし</rt></ruby>プロゴルフ<ruby>協会<rt>きょうかい</rt></ruby>が「<ruby>JLPGA<rt>ジェイエルピージーエー</rt></ruby>アワード2026」を<ruby>開催<rt>かいさい</rt></ruby>、<ruby>桑木<rt>くわき</rt></ruby><ruby>志帆<rt>しほ</rt></ruby>が4<ruby>冠<rt>かん</rt></ruby>を<ruby>達成<rt>たっせい</rt></ruby>",
+      "titleZh": "日本女子職業高爾夫協會舉辦「JLPGA Awards 2026」，桑木志帆達成四冠王",
+      "summaryZh": "日本女子職業高爾夫協會舉辦了年度頒獎典禮「JLPGA Awards 2026」。今年表現優異的選手桑木志帆獲得四冠王殊榮，現場共有59名選手身著華麗的和服與禮服出席，場面盛大。",
+      "paragraphs": [
+        {
+          "jp": "12<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>、<ruby>日本女子<rt>にほんじょし</rt></ruby>プロゴルフ<ruby>協会<rt>きょうかい</rt></ruby>は2026<ruby>年<rt>ねん</rt></ruby>の<ruby>活躍<rt>かつやく</rt></ruby>を<ruby>称<rt>たた</rt></ruby>える「JLPGAアワード2026」を<ruby>開催<rt>かいさい</rt></ruby>しました。<ruby>今年<rt>ことし</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>で<ruby>大活躍<rt>だいかつやく</rt></ruby>した<ruby>選手<rt>せんしゅ</rt></ruby>たちが<ruby>会場<rt>かいじょう</rt></ruby>に<ruby>集<rt>あつ</rt></ruby>まりました。",
+          "zh": "12月15日，日本女子職業高爾夫協會舉辦了表彰2026年優異表現的「JLPGA Awards 2026」。今年在賽事中活躍的選手們齊聚一堂。"
+        },
+        {
+          "jp": "その<ruby>中<rt>なか</rt></ruby>で、<ruby>全英<rt>ぜんえい</rt></ruby><ruby>覇者<rt>はしゃ</rt></ruby>であり<ruby>今季<rt>こんき</rt></ruby>の<ruby>女王<rt>じょおう</rt></ruby>でもある<ruby>桑木<rt>くわき</rt></ruby><ruby>志帆<rt>しほ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が「4<ruby>冠<rt>かん</rt></ruby>」を<ruby>達成<rt>たっせい</rt></ruby>し、<ruby>最優秀<rt>さいゆうしゅう</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>に<ruby>選<rt>えら</rt></ruby>ばれました。<ruby>彼女<rt>かのじょ</rt></ruby>は「<ruby>次<rt>つぎ</rt></ruby>は<ruby>世界一<rt>せかいいち</rt></ruby>」と<ruby>力強<rt>ちからづよ</rt></ruby>く<ruby>抱負<rt>ほうふ</rt></ruby>を<ruby>語<rt>かた</rt></ruby>りました。",
+          "zh": "其中，全英賽冠軍兼本季女王桑木志帆選手達成「四冠」紀錄，並獲選為年度最優秀選手。她充滿自信地發表抱負說：「接下來的目標是世界第一。」"
+        },
+        {
+          "jp": "また、<ruby>米<rt>べい</rt></ruby>ツアーの<ruby>組<rt>くみ</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>め、59<ruby>名<rt>めい</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>豪華<rt>ごうか</rt></ruby><ruby>絢爛<rt>けんらん</rt></ruby>な<ruby>和装<rt>わそう</rt></ruby>やドレスに<ruby>身<rt>み</rt></ruby>を<ruby>包<rt>つつ</rt></ruby>んで<ruby>出席<rt>しゅっせき</rt></ruby>し、<ruby>華<rt>はな</rt></ruby>やかな<ruby>雰囲気<rt>ふんいき</rt></ruby>で<ruby>今年<rt>ことし</rt></ruby>の<ruby>フィナーレを<rt>ふぃなーれを</rt></ruby><ruby>飾<rt>かざ</rt></ruby>りました。",
+          "zh": "此外，包含美國巡迴賽組別在內，共有59名選手身著豪華絢爛的和服與禮服出席，在華麗的氣氛中為今年劃下句點。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "開催",
+          "reading": "かいさい",
+          "pos": "名詞・サ行動詞",
+          "meaning": "舉辦、開辦"
+        },
+        {
+          "word": "達成",
+          "reading": "たっせい",
+          "pos": "名詞・サ行動詞",
+          "meaning": "達成、完成"
+        },
+        {
+          "word": "優秀",
+          "reading": "ゆうしゅう",
+          "pos": "形容動詞",
+          "meaning": "優秀、傑出"
+        },
+        {
+          "word": "豪華絢爛",
+          "reading": "ごうかけんらん",
+          "pos": "形容動詞",
+          "meaning": "豪華絢爛、富麗堂皇"
+        },
+        {
+          "word": "抱負",
+          "reading": "ほうふ",
+          "pos": "名詞",
+          "meaning": "抱負、理想"
+        },
+        {
+          "word": "出席",
+          "reading": "しゅっせき",
+          "pos": "名詞・サ行動詞",
+          "meaning": "出席、參加"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を含む / を含めて",
+          "connection": "名詞 ＋ をふくむ / をふくめて",
+          "meaning": "包含……在內",
+          "explanation": "用於列舉時，表示將某個範圍或對象包含在整體之中。",
+          "example": "米ツアー組を含む59名の選手が出席しました。"
+        },
+        {
+          "pattern": "〜に身を包む",
+          "connection": "名詞 ＋ にみをつつむ",
+          "meaning": "身著……、披著……",
+          "explanation": "常用於文學或正式報導中，形容穿著某種服裝。",
+          "example": "選手たちは豪華な和装やドレスに身を包んで出席した。"
+        },
+        {
+          "pattern": "〜を飾る",
+          "connection": "名詞 ＋ をかざる",
+          "meaning": "裝飾、為……增色（常引申為圓滿結束、寫下句點）",
+          "explanation": "除了實際裝飾物品之外，也常用於「華やかにフィナーレを飾る」（華麗地劃下句點）等表現。",
+          "example": "華やかな雰囲気で今年の一年を締めくくった。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ニュースによると、桑木志帆選手はこのアワードで何冠を達成しましたか。",
+          "options": [
+            "2冠",
+            "3冠",
+            "4冠",
+            "5冠"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文「桑木志帆選手が『4冠』を達成し」，可知她達成了四冠。"
+        },
+        {
+          "question": "選手たちはどのような格好で出席しましたか。",
+          "options": [
+            "普段着のスポーツウェア",
+            "豪華絢爛な和装やドレス",
+            "ビジネススーツ",
+            "学校の制服"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「59名が豪華絢爛な和装やドレスで出席し」，可知選手們身著豪華絢爛的和服與禮服出席。"
+        },
+        {
+          "question": "桑木選手は受賞後にどのような抱負を語りましたか。",
+          "options": [
+            "次は世界一になりたい",
+            "今年はもう休みます",
+            "来年は引退します",
+            "アメリカツアーをやめます"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據內文「彼女は『次は世界一』と力強く抱負を語りました」，可知她的下個目標是世界第一。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261215-ekE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sbVl5MFVZaTFBMW1PRU1QLW0yXzVHamlLRnZuM3YyTlJNdlNQYmlNdzhuWFhwYVFEekgyNkxEcHE1LVNfVE85WFpJR2Y2TkxqNUxjY253aHc5LWFKYk1iUTBLNDZpTndPRjJaZl9DNHBjbkd1M05DTXdHVzVKNzA?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "科技",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>生成<rt>せいせい</rt></ruby>AIに<ruby>新<rt>しん</rt></ruby><ruby>機能<rt>きのう</rt></ruby>、<ruby>話<rt>はな</rt></ruby>しかけるだけで<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>可能<rt>かのう</rt></ruby>に",
+      "titleZh": "生成式AI推出新功能，開口說話就能完成工作",
+      "summaryZh": "本文介紹了人工智慧聊天工具加入了全新的語音互動功能。使用者只要對著電腦說話，就能自動幫忙寫信或編輯資料，但同時也伴隨著個人或公司資訊可能不小心外洩的隱憂。",
+      "paragraphs": [
+        {
+          "jp": "「チャット<ruby>GPT<rt>じーぴーでぃー</rt></ruby>」に、パソコンに<ruby>話<rt>はな</rt></ruby>しかけるだけで<ruby>操作<rt>そうさ</rt></ruby>できる<ruby>新<rt>しん</rt></ruby><ruby>機能<rt>きのう</rt></ruby>が<ruby>追加<rt>ついか</rt></ruby>されました。<ruby>音声<rt>おんせい</rt></ruby>で<ruby>指示<rt>しじ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>すことで、<ruby>自動的<rt>じどうてき</rt></ruby>にメールの<ruby>作成<rt>さくせい</rt></ruby>や<ruby>資料<rt>しりょう</rt></ruby>の<ruby>編集<rt>へんしゅう</rt></ruby>ができるようになります。",
+          "zh": "「ChatGPT」新增了一項只要對著電腦說話就能進行操作的新功能。透過語音發出指令，就能自動完成郵件建立或資料編輯。"
+        },
+        {
+          "jp": "この<ruby>機能<rt>きのう</rt></ruby>により、キーボードを<ruby>使<rt>つか</rt></ruby>わずに<ruby>効率<rt>こうりつ</rt></ruby>よく<ruby>仕事<rt>しごと</rt></ruby>が<ruby>進<rt>すす</rt></ruby>められるようになると<ruby>期待<rt>きたい</rt></ruby>されています。<ruby>複雑<rt>ふくざつ</rt></ruby>な<ruby>操作<rt>そうさ</rt></ruby>が<ruby>苦手<rt>にがて</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>にとっても、より<ruby>利用<rt>りよう</rt></ruby>しやすくなりました。",
+          "zh": "這項功能讓人們不需使用鍵盤就能高效率地推進工作，因而備受期待。對於不擅長複雜操作的人來說，也變得更容易使用了。"
+        },
+        {
+          "jp": "しかし、<ruby>便利<rt>べんり</rt></ruby>になる<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>意図<rt>いと</rt></ruby>せず<ruby>秘密<rt>ひみつ</rt></ruby>の<ruby>情報<rt>じほう</rt></ruby>が<ruby>他<rt>ほか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>わってしまう<ruby>恐<rt>おそ</rt></ruby>れも<ruby>指摘<rt>してき</rt></ruby>されています。<ruby>利用<rt>りよう</rt></ruby>する<ruby>際<rt>さい</rt></ruby>には、プライバシーの<ruby>管理<rt>かんり</rt></ruby>に<ruby>十分<rt>じゅうぶん</rt></ruby><ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+          "zh": "然而，在變得便利的同時，也有人指出可能會不小心將機密資訊傳遞給其他人的隱憂。在使用時，必須對隱私管理保持充分的注意。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "新機能",
+          "reading": "しんきのう",
+          "pos": "名詞",
+          "meaning": "新功能"
+        },
+        {
+          "word": "話しかける",
+          "reading": "はなしかける",
+          "pos": "動詞",
+          "meaning": "開口說話、搭話"
+        },
+        {
+          "word": "作成",
+          "reading": "さくせい",
+          "pos": "名詞/動詞",
+          "meaning": "製作、編寫"
+        },
+        {
+          "word": "効率",
+          "reading": "こうりつ",
+          "pos": "名詞",
+          "meaning": "效率"
+        },
+        {
+          "word": "意図せず",
+          "reading": "いとせず",
+          "pos": "副詞",
+          "meaning": "非故意、無意中"
+        },
+        {
+          "word": "恐れ",
+          "reading": "おそれ",
+          "pos": "名詞",
+          "meaning": "恐懼、有...的可能/之虞"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜だけで",
+          "connection": "動詞辭書形/名詞 + だけで",
+          "meaning": "光是...；只要...就...",
+          "explanation": "表示不需要做其他繁複的動作，只要達成前項條件就能夠實現後項。",
+          "example": "パソコンに話しかけるだけで、作業ができる。"
+        },
+        {
+          "pattern": "〜ようになる",
+          "connection": "動詞辭書形/可能形 + ようになる",
+          "meaning": "變得能夠...",
+          "explanation": "表示能力或狀態的改變，指過去不會或不能的事，現在變得會或能做了。",
+          "example": "自動的にメールの作成ができるようになる。"
+        },
+        {
+          "pattern": "〜一方（で）",
+          "connection": "動詞/形容詞普通形 + 一方、名詞 + である一方",
+          "meaning": "一方面...另一方面...",
+          "explanation": "用於對比兩種不同的情況、性質或優缺點。",
+          "example": "便利になる一方、情報が伝わる恐れもある。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "チャットGPTの新機能を使うと、何ができるようになりますか。",
+          "options": [
+            "自動的に絵を描くことだけができる",
+            "パソコンに話しかけてメール作成や資料編集ができる",
+            "キーボードを使わないと操作できない",
+            "誰にも知られずに秘密の会話ができる"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段，「パソコンに話しかけるだけで操作できる新機能が追加されました。…自動的にメールの作成や資料編集ができるようになります」，可知新功能讓使用者能透過對電腦說話來製作郵件與編輯資料。"
+        },
+        {
+          "question": "文章中提到這項新功能有什麼潛在的風險？",
+          "options": [
+            "電腦會突然壞掉",
+            "操作變得非常複雜",
+            "意圖之外的資訊可能會傳出去",
+            "鍵盤會無法使用"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第三段，「意図せず秘密の情報が他の人に伝わってしまう恐れも指摘されています」，指出有不小心外洩資訊的隱憂。"
+        },
+        {
+          "question": "文法「〜ようになる」的正確理解為何？",
+          "options": [
+            "表示過去一直持續的習慣",
+            "表示命令別人去做某事",
+            "表示狀態或能力的改變，變得能夠做某事",
+            "表示請求對方協助"
+          ],
+          "correctIndex": 2,
+          "explanation": "「〜ようになる」用來表示原本不會或不能的事情，由於某種轉變而「變得能夠」做到。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261215-0wZz9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGTk1yOHZYWnNTU1M4VVplZy1NV0JTWWdEM0FtXzd2d3ZPNjU2dFh4cEkwbk54VmRmTjk3S2ZnLWdPMmNIT052QkQxNDNyckJfZEVWTkdVM0g?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>高校<rt>こうこう</rt></ruby><ruby>球児<rt>きゅうじ</rt></ruby>の<ruby>織田<rt>おだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>をめぐり、<ruby>巨人<rt>きょじん</rt></ruby><ruby>入団<rt>にゅうだん</rt></ruby>への<ruby>交渉<rt>こうしょう</rt></ruby>が<ruby>大詰め<rt>おおづめ</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えている",
+      "titleZh": "關於高中球兒織田選手，加入巨人隊的談判進入最後關頭",
+      "summaryZh": "本文報導了備受矚目的高中棒球選手織田翔希面對巨人隊入団邀請的最新動態。巨人隊由監督親自出馬說明背號與誠意，讓織田選手深受感動。這項決定面臨時間限制，也引發了各界的廣泛討論。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>横浜<rt>よこはま</rt></ruby>の<ruby>織田<rt>おだ</rt></ruby><ruby>翔希<rt>しょうき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>巨人<rt>きょじん</rt></ruby><ruby>入団<rt>にゅうだん</rt></ruby>をめぐり、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>時期<rt>じき</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っています。",
+          "zh": "關於橫濱的織田翔希選手加入巨人隊一事，目前正進入重要的時期。"
+        },
+        {
+          "jp": "<ruby>松井<rt>まつい</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>が<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>出馬<rt>しゅつば</rt></ruby>し、<ruby>背番号<rt>せばんごう</rt></ruby>「55」を<ruby>提示<rt>ていじ</rt></ruby>する<ruby>理由<rt>りゆう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>しました。",
+          "zh": "松井監督親自出馬，說明了提供背號「55」的理由。"
+        },
+        {
+          "jp": "<ruby>織田<rt>おだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は「<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>心<rt>こころ</rt></ruby>からうれしい」と<ruby>語<rt>かた</rt></ruby>り、その<ruby>熱意<rt>ねつい</rt></ruby>に<ruby>心<rt>こころ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かされたと<ruby>報<rt>ほう</rt></ruby>じられています。",
+          "zh": "據報導，織田選手表示「打從心底感到高興」，並被這份熱情所打動。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "入団",
+          "reading": "にゅうだん",
+          "pos": "名詞・サ行動詞",
+          "meaning": "加入體育團體或球隊"
+        },
+        {
+          "word": "監督",
+          "reading": "かんとく",
+          "pos": "名詞",
+          "meaning": "總教練、監督"
+        },
+        {
+          "word": "直接",
+          "reading": "ちょくせつ",
+          "pos": "副詞・形容動詞",
+          "meaning": "直接"
+        },
+        {
+          "word": "提示",
+          "reading": "ていじ",
+          "pos": "名詞・サ行動詞",
+          "meaning": "出示、提出"
+        },
+        {
+          "word": "感動",
+          "reading": "かんどう",
+          "pos": "名詞・サ行動詞",
+          "meaning": "感動"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "をめぐり / をめぐって",
+          "connection": "名詞 + をめぐり",
+          "meaning": "圍繞著……、關於……",
+          "explanation": "表示以某個問題或事件為中心，展開議論、爭論或產生某些動態。",
+          "example": "その<ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>移籍<rt>いせき</rt></ruby>をめぐり、<ruby>多<rt>おお</rt></ruby>くのニュースが<ruby>流<rt>なが</rt></ruby>れている。"
+        },
+        {
+          "pattern": "〜ていく / 〜てくる",
+          "connection": "動詞て形 + いく / くる",
+          "meaning": "表示動作的持續、發展或趨勢",
+          "explanation": "「いく」表示朝遠離說話者的方向或未來發展，「くる」表示朝接近說話者的方向或過去到現在的發展。",
+          "example": "これからの<ruby>交渉<rt>こうしょう</rt></ruby>はさらに<ruby>厳<rt>きび</rt></ruby>しくなっていくだろう。"
+        },
+        {
+          "pattern": "〜させる",
+          "connection": "使役動詞（一段動詞去る加saseru，五段動詞詞尾改為亞段加seru）",
+          "meaning": "使……、讓……（使役態）",
+          "explanation": "表示強制或允許某人做某事，也常用於表達某事「讓人產生某種情感」（如：心を発動かされた）。",
+          "example": "コーチはその<ruby>言葉<rt>ことば</rt></ruby>で<ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>納得<rt>なっきょく</rt></ruby>させた。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章中提到松井監督做了什麼事讓織田選手很感動？",
+          "options": [
+            "送了一支昂貴的球棒給他",
+            "直接出馬說明提供背號55的理由",
+            "答應讓他擔任球隊隊長",
+            "宣佈要幫他舉辦引退儀式"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「松井監督が直接出馬し、背番号『55』を提示する理由を説明しました」，可知監督是親自出馬說明背號55的理由而感動了選手。"
+        },
+        {
+          "question": "織田選手對於巨人隊的邀請有什麼反應？",
+          "options": [
+            "覺得非常高興且心被動搖了",
+            "認為時間太多而感到猶豫",
+            "完全沒有興趣並拒絕了",
+            "希望能夠轉去其他球隊"
+          ],
+          "correctIndex": 0,
+          "explanation": "內文提到織田選手說「本当にそこはすごく心からうれしいなっていうか、動かされました」，表示非常高興且心受感動。"
+        },
+        {
+          "question": "文法「をめぐり」的正確意思為何？",
+          "options": [
+            "繞著操場跑步",
+            "圍繞著某個主題或問題",
+            "在某個地方散步",
+            "超越某個目標"
+          ],
+          "correctIndex": 1,
+          "explanation": "「〜をめぐり」表示圍繞著某個話題、爭議或事件展開相關的動作或討論。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261215-cE8_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IbF9PaWRJSzBST09HWVBxZ3E1cG1pWG9OLWJGX2dCRTNBcVlnMnU0Ny1zSUFqQ1k1MVdnVDdBSHhtS0UycUZXQTFNXzh0RGpO?oc=5",
@@ -4447,367 +4807,6 @@
           ],
           "correctIndex": 1,
           "explanation": "第三段明確指出「防衛大臣は11日に亡くなった隊員の遺族と面会する予定で...」。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-MFU_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wUlY0OTBDN2lFNk51ZnRzZUlCamYxakNleWY1SFkzd0Jsa1MxVHJWc2RURWRDa2g1V2F1Y3p1UTZ2YnJzMGN3bld6bDJQeG1vVjZYOXk2X3dTZEh0WnJSa1NjVmw5c3poS3Y1NllBTEhlQ3hweHA3cXhkTmdfc0U?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>国内<rt>こくない</rt></ruby><ruby>女子<rt>じょし</rt></ruby>ゴルフ、<ruby>来季<rt>らいき</rt></ruby>からシード<ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>規定<rt>きてい</rt></ruby>を<ruby>一部<rt>いちぶ</rt></ruby><ruby>変更<rt>へんこう</rt></ruby>",
-      "titleZh": "日本女子高爾夫球：明年起部分修改種子選手規定",
-      "summaryZh": "日本女子職業高爾夫協會（JLPGA）宣布將從下個賽季開始修改種子選手的部分規定，旨在防止國內努力打球的選手遭到排擠。同時，擔任16年會長的小林浩美也宣布卸任，並公布了總獎金高達53億日圓的創紀錄賽程。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>日本<rt>にほん</rt></ruby><ruby>女子<rt>じょし</rt></ruby>プロゴルフ<ruby>協会<rt>きょうかい</rt></ruby>は、<ruby>来季<rt>らいき</rt></ruby>からシード<ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>規定<rt>きてい</rt></ruby>を<ruby>一部<rt>いちぶ</rt></ruby><ruby>変更<rt>へんこう</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>した。<ruby>国内<rt>こくない</rt></ruby>で<ruby>頑張<rt>がんば</rt></ruby>っている<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>外<rt>はず</rt></ruby>されてしまうことを<ruby>防<rt>ふせ</rt></ruby>ぐのが<ruby>目的<rt>もくてき</rt></ruby>である。",
-          "zh": "日本女子職業高爾夫協會宣布，將從下個賽季開始部分修改種子選手的規定。其目的是防止在國內努力的選手被排擠在外。"
-        },
-        {
-          "jp": "また、８<ruby>期<rt>き</rt></ruby>１６<ruby>年<rt>ねん</rt></ruby>にわたって<ruby>会長<rt>かいちょう</rt></ruby>を<ruby>務<rt>つと</rt></ruby>めた<ruby>小林<rt>こばやし</rt></ruby><ruby>浩美<rt>ひろみ</rt></ruby><ruby>会長<rt>かいちょう</rt></ruby>が<ruby>退任<rt>たいにん</rt></ruby>を<ruby>表<rt>ひょう</rt></ruby>めいし、「<ruby>一区切り<rt>いちくぎり</rt></ruby>がついて<ruby>役割<rt>やくわり</rt></ruby>を<ruby>終<rt>お</rt></ruby>えた」と<ruby>語<rt>かた</rt></ruby>った。",
-          "zh": "此外，擔任長達8屆16年會長的林浩美會長表明卸任，並表示「告一段落且完成了任務」。"
-        },
-        {
-          "jp": "<ruby>来年<rt>らいねん</rt></ruby>のツアーは<ruby>賞金<rt>しょうきん</rt></ruby><ruby>総額<rt>そうがく</rt></ruby>が<ruby>史上<rt>しじょう</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>の５３<ruby>億円<rt>おくえん</rt></ruby>に<ruby>達<rt>たっ</rt></ruby>し、３７<ruby>大会<rt>たいかい</rt></ruby>が<ruby>開催<rt>かいさい</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>である。",
-          "zh": "明年的巡回賽總獎金將達到史上最高的53億日圓，預計將舉辦37場大賽。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "規定",
-          "reading": "きてい",
-          "pos": "名詞",
-          "meaning": "規定、規則"
-        },
-        {
-          "word": "変更",
-          "reading": "へんこう",
-          "pos": "名詞・動詞",
-          "meaning": "變更、修改"
-        },
-        {
-          "word": "防ぐ",
-          "reading": "ふせぐ",
-          "pos": "動詞",
-          "meaning": "防止、防範"
-        },
-        {
-          "word": "退任",
-          "reading": "たいにん",
-          "pos": "名詞・動詞",
-          "meaning": "卸任、退職"
-        },
-        {
-          "word": "総額",
-          "reading": "そうがく",
-          "pos": "名詞",
-          "meaning": "總額"
-        },
-        {
-          "word": "開催",
-          "reading": "かいさい",
-          "pos": "名詞・動詞",
-          "meaning": "舉辦、開會"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜から",
-          "connection": "名詞 / 動詞て形 / 理由・起点",
-          "meaning": "從……開始 / 因為……",
-          "explanation": "表示時間、空間的起點，或原因、理由。",
-          "example": "来季からシード選手の規定を変更する。"
-        },
-        {
-          "pattern": "〜ようにする / 〜ないようにする",
-          "connection": "動詞辞書形 / 動詞ない形 ＋ ようにする",
-          "meaning": "努力做到…… / 努力不……",
-          "explanation": "表示為了達成某個目標而努力養成或避免某種習慣、狀況。",
-          "example": "国内で頑張っている選手が押し出されてしまうことを防ぐようにする。"
-        },
-        {
-          "pattern": "〜にわたって",
-          "connection": "名詞 ＋ にわたって",
-          "meaning": "長達……、涵蓋……範圍",
-          "explanation": "表示時間持續一段期間，或空間範圍廣泛。",
-          "example": "8期16年にわたって会長を務めた。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "日本女子プロゴルフ協会が来季からシード選手の規定を変更する主な目的は何ですか？",
-          "options": [
-            "海外の選手を増やすため",
-            "国内で頑張っている選手が押し出されてしまうことを防ぐため",
-            "賞金総額を減らすため",
-            "大会の数を減らすため"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章中提到：「国内で頑張っている選手が押し出されてしまうことを防ぐのが目的である」，因此目的是防止國內努力的選手被排擠。"
-        },
-        {
-          "question": "小林浩美会長は約何年間、会長を務めましたか？",
-          "options": [
-            "6年間",
-            "10年間",
-            "16年間",
-            "20年間"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章中明確記載：「８期１６年にわたって会長を務めた」，因此是16年。"
-        },
-        {
-          "question": "来年のツアーの賞金総額はいくらですか？",
-          "options": [
-            "史上最高の53億円",
-            "史上最高の37億円",
-            "史上最高の16億円",
-            "史上最高の8億円"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章最後提到：「来年のツアーは賞金総額が史上最高の５３億円に達し」，所以是53億日圓。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-UlE_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hLVlBelFSNVNyb3JiVFZEem5VM2Q3RHBQTm4zUms2OHlUdE5fWUpiWW1QY1J2M1ZIOWdZTEJfdlJOcjRMQ1FyblBHX3d5bXRQ?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "巨人の<ruby>松井<rt>まつい</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>が<ruby>横浜<rt>よこはま</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>の<ruby>織田<rt>おだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>と<ruby>面談<rt>めんだん</rt></ruby>",
-      "titleZh": "讀賣巨人隊松井監督與橫濱高中織田選手進行會談",
-      "summaryZh": "讀賣巨人隊的新任監督松井秀喜親自拜訪了橫濱高中的潛力選手織田翔希，並進行了重要會談。此舉在棒球界引起了不小的騷動與關注。",
-      "paragraphs": [
-        {
-          "jp": "プロ<ruby>野球<rt>やきゅう</rt></ruby>・<ruby>巨人<rt>きょじん</rt></ruby>の<ruby>松井<rt>まつい</rt></ruby><ruby>秀喜<rt>ひでき</rt></ruby><ruby>新<rt>しん</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>が、<ruby>横浜<rt>よこはま</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>の<ruby>織田<rt>おだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>と<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>面談<rt>めんだん</rt></ruby>しました。",
-          "zh": "日本職棒讀賣巨人隊的新任監督松井秀喜，與橫濱高中的織田選手進行了直接會談。"
-        },
-        {
-          "jp": "<ruby>松井<rt>まつい</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は<ruby>織田<rt>おだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>目<rt>め</rt></ruby>の<ruby>力強<rt>ちからづよ</rt></ruby>さを<ruby>褒<rt>ほ</rt></ruby>め、<ruby>背番号<rt>せばんごう</rt></ruby>「５５」に<ruby>込<rt>こ</rt></ruby>めた<ruby>自身<rt>じしん</rt></ruby>の<ruby>想<rt>おも</rt></ruby>いを<ruby>伝<rt>つた</rt></ruby>えました。",
-          "zh": "松井監督稱讚了織田選手堅定的眼神，並傳達了他對背號「55」自身的期許與想法。"
-        },
-        {
-          "jp": "この<ruby>突然<rt>とつぜん</rt></ruby>の<ruby>訪問<rt>ほうもん</rt></ruby>は<ruby>野球<rt>やきゅう</rt></ruby><ruby>界<rt>かい</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>となり、<ruby>現場<rt>げんば</rt></ruby>は<ruby>騒然<rt>そうぜん</rt></ruby>となりました。",
-          "zh": "這次突如其來的訪問在棒球界成為了熱門話題，現場也因此一陣騷動。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "監督",
-          "reading": "かんとく",
-          "pos": "名詞",
-          "meaning": "總教練、監督"
-        },
-        {
-          "word": "面談",
-          "reading": "めんだん",
-          "pos": "名詞、動詞",
-          "meaning": "面談、會談"
-        },
-        {
-          "word": "直接",
-          "reading": "ちょくせつ",
-          "pos": "副詞、形容動詞",
-          "meaning": "直接"
-        },
-        {
-          "word": "突然",
-          "reading": "とつぜん",
-          "pos": "副詞、形容動詞",
-          "meaning": "突然、突然地"
-        },
-        {
-          "word": "訪問",
-          "reading": "ほうもん",
-          "pos": "名詞、動詞",
-          "meaning": "訪問、拜訪"
-        },
-        {
-          "word": "騒然",
-          "reading": "そうぜん",
-          "pos": "形容動詞",
-          "meaning": "騷動的、喧鬧的"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜と（面談する・話す）",
-          "connection": "名詞 + と",
-          "meaning": "與……（面談／交談）",
-          "explanation": "表示進行對話或會談的對象。",
-          "example": "監督は選手と面談しました。"
-        },
-        {
-          "pattern": "〜に込める",
-          "connection": "名詞 + に + 込める",
-          "meaning": "寄託於……、傾注於……",
-          "explanation": "表示將情感、心意等寄託在某個事物當中。",
-          "example": "背番号に自分の思いを込める。"
-        },
-        {
-          "pattern": "〜となる",
-          "connection": "名詞／形容動詞語幹 + となる",
-          "meaning": "成為……、變成……",
-          "explanation": "表示狀態的變化或結果（「なる」的書面語或較正式說法）。",
-          "example": "大きな話題となりました。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "文章中提到誰和織田選手進行了面談？",
-          "options": [
-            "讀賣巨人隊的松井新監督",
-            "橫濱高中的校長",
-            "西脇律師",
-            "日本職棒聯盟會長"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據內文第一段「プロ野球・巨人の松井秀喜新監督が、横浜高校の織田選手と直接面談しました。」可知，是巨人隊的松井新監督。"
-        },
-        {
-          "question": "松井監督對織田選手留下什麼印象？",
-          "options": [
-            "覺得他球速不夠快",
-            "稱讚他眼睛很有力量（目光堅定）",
-            "認為他應該放棄棒球",
-            "覺得他笑得太少"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據第二段「松井監督は織田選手の目の力強さを褒め」可知，監督稱讚他眼神很有力量。"
-        },
-        {
-          "question": "這次訪問對棒球界造成了什麼影響？",
-          "options": [
-            "大家都不關心",
-            "造成現場一片平靜",
-            "成為了大話題，現場一陣騷動",
-            "導致比賽延期舉行"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據第三段「この突然の訪問は野球界で大きな話題となり、現場は騒然となりました。」可知，引起了極大的話題與騷動。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-VGUj9vYz01",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TUlduVXpobmJweXJ1WDVENlo1ZFhuUXhPS0xwcE1SUU0xMFRvcm1FOUpJVm9vZE1iQlkzN1lZQW1Rd1d4TEprNmppa1ZuSTRocjZHbzJvNHhLMHBOcUFR?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "文化",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>漢字<rt>かんじ</rt></ruby>は「<ruby>嵐<rt>あらし</rt></ruby>」<ruby>京都<rt>きょうと</rt></ruby>・<ruby>清水寺<rt>きよみずでら</rt></ruby>で<ruby>発表<rt>はっぴょう</rt></ruby>",
-      "titleZh": "今年的漢字為「嵐」 於京都清水寺發表",
-      "summaryZh": "日本每年年末公布象徵該年社會現象的「今年的漢字」，2026年由代表天災與人氣偶像團體動向的「嵐」字當選，引發網路上的熱烈討論。",
-      "paragraphs": [
-        {
-          "jp": "14<ruby>日<rt>にち</rt></ruby>、<ruby>京都<rt>きょうと</rt></ruby>の<ruby>清水寺<rt>きよみずでら</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby>の<ruby>世相<rt>せそう</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>す「今年の漢字」が<ruby>発表<rt>はっぴょう</rt></ruby>されました。<ruby>今年<rt>ことし</rt></ruby>は「<ruby>嵐<rt>あらし</rt></ruby>」という<ruby>漢字<rt>かんじ</rt></ruby>が<ruby>選<rt>えら</rt></ruby>ばれました。",
-          "zh": "14日，在京都清水寺發表了象徵今年社會樣貌的「今年的漢字」。今年選出的漢字是「嵐」。"
-        },
-        {
-          "jp": "この<ruby>漢字<rt>かんじ</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby><ruby>多<rt>おお</rt></ruby>く<ruby>発生<rt>はっせい</rt></ruby>した<ruby>台風<rt>たいふう</rt></ruby>や<ruby>豪雨<rt>ごうう</rt></ruby>などの<ruby>自然災害<rt>しぜんさいがい</rt></ruby>だけでなく、<ruby>人気<rt>にんき</rt></ruby>アイドルグループの<ruby>活動終了<rt>かつどうしゅうりょう</rt></ruby>など、さまざまな<ruby>出来事<rt>できごと</rt></ruby>を<ruby>反映<rt>はんえい</rt></ruby>しています。",
-          "zh": "這個漢字不僅反映了今年頻繁發生的颱風與豪雨等自然災害，也反映了人氣偶像團體活動結束等各種事件。"
-        },
-        {
-          "jp": "<ruby>発表<rt>はっぴょう</rt></ruby><ruby>後<rt>ご</rt></ruby>、ネット<ruby>上<rt>じょう</rt></ruby>では「やっぱり」という<ruby>声<rt>こえ</rt></ruby>や、「ちょっと<ruby>予想外<rt>よそうがい</rt></ruby>だった」という<ruby>意見<rt>いけん</rt></ruby>など、いろいろな<ruby>感想<rt>かんそう</rt></ruby>が<ruby>出<rt>で</rt></ruby>て話題<ruby>標<rt>ひょう</rt></ruby>になっています。",
-          "zh": "發表後，網路上出現了「果然如此」的聲音，以及「有點出乎意料」等意見，各種感想引發了熱烈討論。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "世相",
-          "reading": "せそう",
-          "pos": "名詞",
-          "meaning": "社會樣貌、社會風氣"
-        },
-        {
-          "word": "選ばれる",
-          "reading": "えらばれる",
-          "pos": "動詞",
-          "ru": "被選中、當選",
-          "meaning": "被選中"
-        },
-        {
-          "word": "自然災害",
-          "reading": "しぜんさいがい",
-          "pos": "名詞",
-          "meaning": "自然災害"
-        },
-        {
-          "word": "反映",
-          "reading": "はんえい",
-          "pos": "名詞・動詞",
-          "meaning": "反映"
-        },
-        {
-          "word": "予想外",
-          "reading": "よそうがい",
-          "pos": "形容動詞",
-          "meaning": "出乎意料"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~を表す",
-          "connection": "名詞 + を + 表す",
-          "meaning": "表示、表現出",
-          "explanation": "用來表達某個事物具體表現出、象徵或代表了某種意義或狀態。",
-          "example": "この漢字は今年の世相を表しています。"
-        },
-        {
-          "pattern": "~だけでなく、~も",
-          "connection": "名詞/動詞連體形 + だけでなく、~も",
-          "meaning": "不僅……而且……",
-          "explanation": "用於連接兩個以上的並列事項，表示除了前項之外，後項也同樣成立。",
-          "example": "台風だけでなく、豪雨の被害も大きかった。"
-        },
-        {
-          "pattern": "~という",
-          "connection": "名詞/句子 + という + 名詞",
-          "meaning": "稱為……的 / 叫做……的",
-          "explanation": "用於對前面的名詞或內容進行具體說明或定義。",
-          "example": "「嵐」という漢字が選ばれました。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "2026年京都清水寺發表「今年的漢字」是什麼？",
-          "options": [
-            "雨",
-            "嵐",
-            "災",
-            "幸"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段，今年選出的漢字是「嵐」。"
-        },
-        {
-          "question": "「嵐」這個字被選中的原因之一是什麼？",
-          "options": [
-            "經濟大幅成長",
-            "奧運選手獲得金牌",
-            "颱風與豪雨等自然災害",
-            "新新人類的誕生"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章第二段提到，這個漢字反映了今年多發的颱風與豪雨等自然災害。"
-        },
-        {
-          "question": "漢字發表後，網路上的反應如何？",
-          "options": [
-            "大家意見一致，都覺得非常高興",
-            "完全沒有人關注這個話題",
-            "出現了各種不同的感想與討論",
-            "政府禁止民眾在網路上討論"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章第三段指出，發表後網路上出現了各種感想，成為話題。"
         }
       ]
     }
