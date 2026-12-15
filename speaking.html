@@ -518,11 +518,50 @@
     }
 
     const spAudioCache = new Map();
-    let spActiveAudio = null;
+    const spSharedAudio = typeof Audio !== 'undefined' ? new Audio() : null;
+    let spSpeakToken = 0;
+
+    function base64AudioPartToUrl(inlineData) {
+      const b64 = inlineData?.data;
+      if (!b64) return null;
+      const mime = (inlineData?.mimeType || '').toLowerCase();
+      if (mime.includes('wav') || mime.includes('mpeg') || mime.includes('mp3') || mime.includes('ogg') || mime.includes('webm')) {
+        const bin = atob(b64);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return URL.createObjectURL(new Blob([bytes], { type: mime || 'audio/wav' }));
+      }
+      const rateMatch = mime.match(/rate=(\d+)/);
+      const rate = rateMatch ? Number(rateMatch[1]) : 24000;
+      return URL.createObjectURL(pcmToWavBlob(b64, rate));
+    }
+
+    function speakWithBrowserTts(text, onDone) {
+      if (!('speechSynthesis' in window)) {
+        showToast('此環境不支援語音播放');
+        if (onDone) onDone();
+        return;
+      }
+      const wasBusy = window.speechSynthesis.speaking || window.speechSynthesis.pending;
+      try { window.speechSynthesis.cancel(); } catch {}
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'ja-JP';
+      utter.rate = state.ttsRate || 1.0;
+      const voices = (window.speechSynthesis.getVoices() || []).filter(v => (v.lang || '').toLowerCase().startsWith('ja'));
+      voices.sort((a, b) => {
+        const score = v => (/natural|neural/i.test(v.name) ? 100 : 0) + (/online/i.test(v.name) ? 40 : 0) + (/nanami|keita|google/i.test(v.name) ? 30 : 0);
+        return score(b) - score(a);
+      });
+      if (voices[0]) utter.voice = voices[0];
+      utter.onend = () => { if (onDone) onDone(); };
+      utter.onerror = () => { if (onDone) onDone(); };
+      setTimeout(() => { try { window.speechSynthesis.speak(utter); } catch {} }, wasBusy ? 140 : 30);
+    }
 
     async function speakJa(html, onDone) {
-      if (spActiveAudio) {
-        try { spActiveAudio.pause(); spActiveAudio = null; } catch {}
+      const token = ++spSpeakToken;
+      if (spSharedAudio) {
+        try { spSharedAudio.pause(); spSharedAudio.currentTime = 0; } catch {}
       }
       try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch {}
 
@@ -530,8 +569,7 @@
       const kanjiText = htmlToKanjiSpeech(html);
       if (geminiKey && kanjiText) {
         try {
-          const cacheKey = `${state.ttsRate}:${kanjiText}`;
-          let url = spAudioCache.get(cacheKey);
+          let url = spAudioCache.get(kanjiText);
           if (!url) {
             const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(geminiKey)}`, {
               method: 'POST',
@@ -544,45 +582,38 @@
                 }
               })
             });
-            if (resp.ok) {
-              const data = await resp.json();
-              const b64 = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
-              if (b64) {
-                url = URL.createObjectURL(pcmToWavBlob(b64, 24000));
-                spAudioCache.set(cacheKey, url);
-              }
+            if (!resp.ok) {
+              throw new Error(`HTTP ${resp.status}`);
             }
+            const data = await resp.json();
+            const parts = data?.candidates?.[0]?.content?.parts || [];
+            const audioPart = parts.find(p => p?.inlineData?.data && (!p.inlineData.mimeType || p.inlineData.mimeType.startsWith('audio/')));
+            url = base64AudioPartToUrl(audioPart?.inlineData);
+            if (!url) throw new Error('NO_AUDIO');
+            spAudioCache.set(kanjiText, url);
           }
-          if (url) {
-            const audio = new Audio(url);
-            audio.playbackRate = state.ttsRate || 1.0;
-            spActiveAudio = audio;
-            audio.onended = () => { spActiveAudio = null; if (onDone) onDone(); };
-            audio.onerror = () => { spActiveAudio = null; if (onDone) onDone(); };
-            await audio.play();
+          if (token !== spSpeakToken) return;
+          if (spSharedAudio) {
+            spSharedAudio.src = url;
+            spSharedAudio.playbackRate = state.ttsRate || 1.0;
+            spSharedAudio.onended = () => { if (token === spSpeakToken && onDone) onDone(); };
+            spSharedAudio.onerror = () => {
+              if (token === spSpeakToken) {
+                showToast('AI 語音播放失敗，已自動切換為瀏覽器日語聲線');
+                speakWithBrowserTts(insertBreathCommas(kanjiText) || htmlToExactKana(html), onDone);
+              }
+            };
+            await spSharedAudio.play();
             return;
           }
-        } catch {}
+        } catch (err) {
+          if (token !== spSpeakToken) return;
+          showToast(`AI 主播暫時無法播放（${err?.message || '網路/金鑰錯誤'}），已切換為內建語音`);
+        }
       }
 
-      if (!('speechSynthesis' in window)) {
-        showToast('此環境不支援語音播放');
-        if (onDone) onDone();
-        return;
-      }
-      const text = insertBreathCommas(kanjiText) || htmlToExactKana(html);
-      const utter = new SpeechSynthesisUtterance(text);
-      utter.lang = 'ja-JP';
-      utter.rate = state.ttsRate || 1.0;
-      const voices = (window.speechSynthesis.getVoices() || []).filter(v => (v.lang || '').toLowerCase().startsWith('ja'));
-      voices.sort((a, b) => {
-        const score = v => (/natural|neural/i.test(v.name) ? 100 : 0) + (/online/i.test(v.name) ? 40 : 0) + (/nanami|keita|google/i.test(v.name) ? 30 : 0);
-        return score(b) - score(a);
-      });
-      if (voices[0]) utter.voice = voices[0];
-      utter.onend = () => { if (onDone) onDone(); };
-      utter.onerror = () => { if (onDone) onDone(); };
-      setTimeout(() => { try { window.speechSynthesis.speak(utter); } catch {} }, 60);
+      if (token !== spSpeakToken) return;
+      speakWithBrowserTts(insertBreathCommas(kanjiText) || htmlToExactKana(html), onDone);
     }
 
     // Single-shot push-to-talk SpeechRecognition helper (iOS Safari PWA friendly)
