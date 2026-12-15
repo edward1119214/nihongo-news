@@ -1,7 +1,7 @@
 {
-  "name": "日本每日新聞閱讀",
-  "short_name": "日語新聞",
-  "description": "JLPT N5–N1 分級日本新聞閱讀、漢字假名標註、日語韻律朗讀、單字文法本與每日 3 篇進度追蹤",
+  "name": "日本新聞與口說",
+  "short_name": "新聞口說",
+  "description": "JLPT N5–N1 分級日本新聞閱讀、單字文法本、實境生存對話、新聞 60 秒轉述、語氣接話與跟讀長音診斷",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -1,7 +1,8 @@
-const CACHE_NAME = 'nihongo-news-app-v3';
+const CACHE_NAME = 'nihongo-news-app-v4';
 const APP_SHELL = [
   './',
   './index.html',
+  './speaking.html',
   './manifest.webmanifest',
   './icon-192.png',
   './icon-512.png',
