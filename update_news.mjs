@@ -141,6 +141,32 @@ function articleNeedsQualityUpgrade(art) {
   return quizBad || grammarBad || vocabSparse;
 }
 
+
+const COMMON_RUBY_FIXES = [
+  ['建物', 'たてもの'],
+  ['甘粛省', 'かんしゅくしょう'],
+  ['大勢', 'おおぜい'],
+  ['一日中', 'いちにちじゅう'],
+  ['今年中', 'ことしじゅう'],
+  ['世界中', 'せかいじゅう'],
+  ['日本中', 'にほんじゅう'],
+  ['市場', 'しじょう'],
+  ['十分', 'じゅうぶん'],
+  ['今日', 'きょう'],
+  ['明日', 'あした'],
+  ['昨日', 'きのう'],
+  ['今年', 'ことし']
+];
+
+function fixCommonRubyMistakes(html) {
+  let out = String(html || '');
+  for (const [kanji, reading] of COMMON_RUBY_FIXES) {
+    const re = new RegExp(`<ruby>${kanji}<rt>[^<]*</rt></ruby>`, 'g');
+    out = out.replace(re, `<ruby>${kanji}<rt>${reading}</rt></ruby>`);
+  }
+  return out;
+}
+
 async function callGeminiJson(prompt) {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`;
   const resp = await fetch(endpoint, {
@@ -342,7 +368,7 @@ async function generateLessonFromNews(item) {
   if (Array.isArray(parsed.paragraphs)) {
     parsed.paragraphs = parsed.paragraphs.map(p => ({
       ...p,
-      jp: cleanJapaneseRubySpacing(p.jp || '')
+      jp: cleanJapaneseRubySpacing(fixCommonRubyMistakes(p.jp) || '')
     }));
   }
   const artLv = normalizeJlptLevel(parsed.level, 'N3');

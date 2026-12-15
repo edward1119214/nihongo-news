@@ -83,11 +83,12 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-4 gap-1.5 w-full md:w-auto md:flex md:items-center md:gap-2 min-w-0">
+      <div class="grid grid-cols-6 gap-1.5 w-full md:w-auto md:flex md:items-center md:gap-2 min-w-0">
         <button id="toggleFuriganaBtn" type="button" class="inline-flex items-center justify-center gap-1 px-1.5 md:px-3 py-1.5 md:py-2 rounded-xl text-[11px] md:text-xs font-medium bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800 min-w-0">
           <i data-lucide="languages" class="w-3.5 h-3.5 shrink-0"></i>
           <span id="furiganaBtnText" class="whitespace-nowrap truncate">假名開</span>
         </button>
+        <button id="openPhrasebookBtn" type="button" class="px-2.5 py-2 rounded-xl bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-800 text-xs font-semibold text-amber-700 dark:text-amber-300 flex items-center justify-center gap-1"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i><span>句型本 <span id="phraseCountBadge">0</span></span></button>
         <button id="openAiCoachBtn" type="button" class="inline-flex items-center justify-center gap-1 px-1.5 md:px-3 py-1.5 md:py-2 rounded-xl text-[11px] md:text-xs font-medium bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800 min-w-0">
           <i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i>
           <span class="whitespace-nowrap truncate">AI 教練</span>
@@ -96,6 +97,7 @@
           <i data-lucide="smartphone" class="w-3.5 h-3.5 shrink-0"></i>
           <span class="whitespace-nowrap truncate">安裝</span>
         </button>
+        <button id="toggleSpeedBtn" type="button" class="px-2.5 py-2 rounded-xl bg-stone-100 dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 flex items-center justify-center gap-1" title="切換語音朗讀速度"><i data-lucide="gauge" class="w-3.5 h-3.5"></i><span id="speedBtnText">1.0x</span></button>
         <button id="toggleThemeBtn" type="button" class="inline-flex items-center justify-center gap-1 px-1.5 md:px-3 py-1.5 md:py-2 rounded-xl text-[11px] md:text-xs font-medium bg-stone-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-stone-200 dark:border-slate-700 min-w-0">
           <i data-lucide="sun-moon" class="w-3.5 h-3.5 shrink-0"></i>
           <span id="themeBtnText" class="whitespace-nowrap truncate">淺色</span>
@@ -308,6 +310,18 @@
   </main>
 
   <!-- Gemini AI Coach Key Modal -->
+    <!-- Phrasebook Modal -->
+  <div id="phrasebookModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-lg max-h-[85vh] flex flex-col rounded-2xl bg-white dark:bg-slate-900 border border-pink-200 dark:border-pink-900/50 p-5 space-y-4 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-bold">我的口說句型本</h3>
+        <button id="closePhrasebookBtn" type="button" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400">把還不夠順的實戰句型存進這裡，通勤或睡前點一下語音反覆跟讀。</p>
+      <div id="phrasebookList" class="flex-1 overflow-y-auto space-y-2.5 pr-1"></div>
+    </div>
+  </div>
+
   <div id="aiCoachModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="w-full max-w-md rounded-2xl bg-white dark:bg-slate-900 border border-pink-200 dark:border-slate-700 p-5 space-y-3.5 shadow-2xl">
       <div class="flex items-center justify-between">
@@ -470,16 +484,96 @@
       return insertBreathCommas(cleaned);
     }
 
-    function speakJa(html, onDone) {
+    function htmlToKanjiSpeech(html) {
+      const tmp = document.createElement('div');
+      tmp.innerHTML = html || '';
+      tmp.querySelectorAll('rt, rp').forEach(el => el.remove());
+      return (tmp.textContent || '')
+        .replace(/[「」『』]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function pcmToWavBlob(b64, sampleRate = 24000) {
+      const bin = atob(b64);
+      const pcmLen = bin.length;
+      const buf = new ArrayBuffer(44 + pcmLen);
+      const view = new DataView(buf);
+      const writeStr = (off, s) => { for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i)); };
+      writeStr(0, 'RIFF');
+      view.setUint32(4, 36 + pcmLen, true);
+      writeStr(8, 'WAVE');
+      writeStr(12, 'fmt ');
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 1, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, 'data');
+      view.setUint32(40, pcmLen, true);
+      for (let i = 0; i < pcmLen; i++) view.setUint8(44 + i, bin.charCodeAt(i));
+      return new Blob([buf], { type: 'audio/wav' });
+    }
+
+    const spAudioCache = new Map();
+    let spActiveAudio = null;
+
+    async function speakJa(html, onDone) {
+      if (spActiveAudio) {
+        try { spActiveAudio.pause(); spActiveAudio = null; } catch {}
+      }
+      try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch {}
+
+      const geminiKey = (safeGet(AI_KEY_STORAGE) || safeGet('nihongo_news_gemini_tts_key_v1') || '').trim();
+      const kanjiText = htmlToKanjiSpeech(html);
+      if (geminiKey && kanjiText) {
+        try {
+          const cacheKey = `${state.ttsRate}:${kanjiText}`;
+          let url = spAudioCache.get(cacheKey);
+          if (!url) {
+            const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(geminiKey)}`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                contents: [{ parts: [{ text: `日本のNHKアナウンサーのように、自然な東京アクセントと聞き取りやすい抑揚で読み上げてください：${kanjiText}` }] }],
+                generationConfig: {
+                  responseModalities: ['AUDIO'],
+                  speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Kore' } } }
+                }
+              })
+            });
+            if (resp.ok) {
+              const data = await resp.json();
+              const b64 = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
+              if (b64) {
+                url = URL.createObjectURL(pcmToWavBlob(b64, 24000));
+                spAudioCache.set(cacheKey, url);
+              }
+            }
+          }
+          if (url) {
+            const audio = new Audio(url);
+            audio.playbackRate = state.ttsRate || 1.0;
+            spActiveAudio = audio;
+            audio.onended = () => { spActiveAudio = null; if (onDone) onDone(); };
+            audio.onerror = () => { spActiveAudio = null; if (onDone) onDone(); };
+            await audio.play();
+            return;
+          }
+        } catch {}
+      }
+
       if (!('speechSynthesis' in window)) {
         showToast('此環境不支援語音播放');
         if (onDone) onDone();
         return;
       }
-      window.speechSynthesis.cancel();
-      const text = htmlToExactKana(html);
+      const text = insertBreathCommas(kanjiText) || htmlToExactKana(html);
       const utter = new SpeechSynthesisUtterance(text);
       utter.lang = 'ja-JP';
+      utter.rate = state.ttsRate || 1.0;
       const voices = (window.speechSynthesis.getVoices() || []).filter(v => (v.lang || '').toLowerCase().startsWith('ja'));
       voices.sort((a, b) => {
         const score = v => (/natural|neural/i.test(v.name) ? 100 : 0) + (/online/i.test(v.name) ? 40 : 0) + (/nanami|keita|google/i.test(v.name) ? 30 : 0);
@@ -488,7 +582,7 @@
       if (voices[0]) utter.voice = voices[0];
       utter.onend = () => { if (onDone) onDone(); };
       utter.onerror = () => { if (onDone) onDone(); };
-      window.speechSynthesis.speak(utter);
+      setTimeout(() => { try { window.speechSynthesis.speak(utter); } catch {} }, 60);
     }
 
     // Single-shot push-to-talk SpeechRecognition helper (iOS Safari PWA friendly)
@@ -552,26 +646,34 @@
       }
     }
 
-    // Grounded scenario bank ordered from Feb arrival to long-term work in Japan
+    // Grounded scenario bank with full <ruby> furigana on every prompt, hint, and model answer
     const ROLEPLAY_SCENARIOS = [
       {
         stage: '機場入境',
         turns: [
           {
-            partner: '入国審査官',
+            partner: '入國審查官',
             promptJp: '<ruby>今回<rt>こんかい</rt></ruby>の<ruby>来日<rt>らいにち</rt></ruby>の<ruby>目的<rt>もくてき</rt></ruby>と、<ruby>滞在<rt>たいざい</rt></ruby><ruby>予定<rt>よてい</rt></ruby><ruby>期間<rt>きかん</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。',
             promptZh: '請說明這次來日本的目的與預計停留期間。',
-            hint: 'ワーキングホリデーで参りました。約1年間滞在する予定です。',
-            polite: 'ワーキングホリデーで参りました。日本の文化や仕事を経験しながら、約1年間滞在する予定です。',
-            casual: 'ワーホリで来たんだ。1年くらい日本に住んでみる予定だよ。'
+            hint: 'ワーキングホリデーで<ruby>参<rt>まい</rt></ruby>りました。<ruby>約<rt>やく</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby><ruby>滞在<rt>たいざい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。',
+            polite: 'ワーキングホリデーで<ruby>参<rt>まい</rt></ruby>りました。<ruby>日本<rt>にほん</rt></ruby>の<ruby>文化<rt>ぶんか</rt></ruby>や<ruby>仕事<rt>しごと</rt></ruby>を<ruby>経験<rt>けいけん</rt></ruby>しながら、<ruby>約<rt>やく</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby><ruby>滞在<rt>たいざい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。',
+            casual: 'ワーホリで<ruby>来<rt>き</rt></ruby>たんだ。1<ruby>年<rt>ねん</rt></ruby>くらい<ruby>日本<rt>にほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでみる<ruby>予定<rt>よてい</rt></ruby>だよ。'
           },
           {
-            partner: '入国審査官',
+            partner: '入國審查官',
             promptJp: '<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>住<rt>す</rt></ruby>む<ruby>場所<rt>ばしょ</rt></ruby>はもう<ruby>決<rt>き</rt></ruby>まっていますか。',
             promptZh: '一開始要住的地方已經決定好了嗎？',
-            hint: 'はい、最初の1か月は東京のシェアハウスに滞在します。',
-            polite: 'はい、最初の1か月は都内のシェアハウスを予約しており、その後長期の部屋を探す予定です。',
-            casual: 'うん、最初の1か月は東京のシェアハウスにして、落ち着いたら部屋を探すつもり。'
+            hint: 'はい、<ruby>最初<rt>さいしょ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>のシェアハウスに<ruby>滞在<rt>たいざい</rt></ruby>します。',
+            polite: 'はい、<ruby>最初<rt>さいしょ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>は<ruby>都内<rt>とない</rt></ruby>のシェアハウスを<ruby>予約<rt>よやく</rt></ruby>しており、その<ruby>後<rt>ご</rt></ruby><ruby>長期<rt>ちょうき</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>を<ruby>探<rt>さが</rt></ruby>す<ruby>予定<rt>よてい</rt></ruby>です。',
+            casual: 'うん、<ruby>最初<rt>さいしょ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>のシェアハウスにして、<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いたら<ruby>部屋<rt>へや</rt></ruby>を<ruby>探<rt>さが</rt></ruby>すつもり。'
+          },
+          {
+            partner: '入國審查官',
+            promptJp: '<ruby>在留<rt>ざいりゅう</rt></ruby>カードの<ruby>住所<rt>じゅうしょ</rt></ruby><ruby>登録<rt>とうろく</rt></ruby>は14<ruby>日<rt>にち</rt></ruby><ruby>以内<rt>いない</rt></ruby>にお<ruby>願<rt>ねが</rt></ruby>いしますね。',
+            promptZh: '在留卡的地址登記請在 14 天內完成喔。',
+            hint: 'かしこまりました。<ruby>今週中<rt>こんしゅうちゅう</rt></ruby>に<ruby>市役所<rt>しやくしょ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。',
+            polite: 'かしこまりました。<ruby>今週中<rt>こんしゅうちゅう</rt></ruby>に<ruby>住<rt>す</rt></ruby>む<ruby>地域<rt>ちいき</rt></ruby>の<ruby>役所<rt>やくしょ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って<ruby>手続<rt>てつづ</rt></ruby>きいたします。',
+            casual: 'わかりました！<ruby>今週中<rt>こんしゅうちゅう</rt></ruby>に<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>手続<rt>てつづ</rt></ruby>きしてくるよ。'
           }
         ]
       },
@@ -579,20 +681,28 @@
         stage: '市役所・銀行',
         turns: [
           {
-            partner: '市役所窓口',
-            promptJp: '<ruby>転入届<rt>てんにゅうとどけ</rt></ruby>と<ruby>国民健康保険<rt>こくみんけんこうほけん</rt></ruby>の<ruby>お手続<rt>てつづ</rt></ruby>きは<ruby>一緒<rt>いっしょ</rt></ruby>になさいますか。',
+            partner: '市役所窗口',
+            promptJp: '<ruby>転入届<rt>てんにゅうとどけ</rt></ruby>と<ruby>国民健康保険<rt>こくみんけんこうほけん</rt></ruby>のお<ruby>手続<rt>てつづ</rt></ruby>きは<ruby>一緒<rt>いっしょ</rt></ruby>になさいますか。',
             promptZh: '轉入申報和國民健康保險手續要一起辦理嗎？',
-            hint: 'はい、恐れ入りますが、両方まとめてお願いできますでしょうか。',
-            polite: 'はい、恐れ入りますが、両方まとめて手続きをお願いできますでしょうか。在留カードはこちらです。',
-            casual: 'うん、できれば両方いっぺんにお願いしたいな。'
+            hint: 'はい、<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>りますが、<ruby>両方<rt>りょうほう</rt></ruby>まとめてお<ruby>願<rt>ねが</rt></ruby>いできますでしょうか。',
+            polite: 'はい、<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>りますが、<ruby>両方<rt>りょうほう</rt></ruby>まとめて<ruby>手続<rt>てつづ</rt></ruby>きをお<ruby>願<rt>ねが</rt></ruby>いできますでしょうか。<ruby>在留<rt>ざいりゅう</rt></ruby>カードはこちらです。',
+            casual: 'うん、できれば<ruby>両方<rt>りょうほう</rt></ruby>いっぺんにお<ruby>願<rt>ねが</rt></ruby>いしたいな。'
           },
           {
-            partner: '銀行担当者',
+            partner: '市役所窗口',
+            promptJp: '<ruby>マイナンバー<rt>まいなんばー</rt></ruby><ruby>通知<rt>つうち</rt></ruby>などの<ruby>郵便物<rt>ゆうびんぶつ</rt></ruby>は、こちらの<ruby>住所<rt>じゅうしょ</rt></ruby>に<ruby>届<rt>とど</rt></ruby>けてよろしいですか。',
+            promptZh: 'My Number 通知等郵件可以寄到這個地址嗎？',
+            hint: 'はい、<ruby>ポスト<rt>ぽすと</rt></ruby>に<ruby>名前<rt>なまえ</rt></ruby>も<ruby>貼<rt>は</rt></ruby>ってありますのでお<ruby>願<rt>ねが</rt></ruby>いします。',
+            polite: 'はい、<ruby>問題<rt>もんだい</rt></ruby>ございません。<ruby>郵便<rt>ゆうびん</rt></ruby>受けにも<ruby>名前<rt>なまえ</rt></ruby>を<ruby>表示<rt>ひょうじ</rt></ruby>しておりますので、こちらへお<ruby>願<rt>ねが</rt></ruby>いいたします。',
+            casual: 'うん、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>！ポストにも<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてあるからそのまま<ruby>届<rt>とど</rt></ruby>くよ。'
+          },
+          {
+            partner: '銀行擔當者',
             promptJp: '<ruby>口座<rt>こうざ</rt></ruby><ruby>開設<rt>かいせつ</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>と、<ruby>連絡先<rt>れんらくさき</rt></ruby>の<ruby>電話番号<rt>でんわばんごう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>させてください。',
             promptZh: '請讓我確認開戶原因與聯絡電話號碼。',
-            hint: 'アルバイトの給与振込と家賃の引き落としに使います。',
-            polite: 'アルバイトの給与振込と家賃の支払いに利用する予定です。日本の携帯番号も取得済みです。',
-            casual: 'バイトの給料振込と家賃の引き落としで使いたくて。日本の番号ももう作ったよ。'
+            hint: 'アルバイトの<ruby>給与<rt>きゅうよ</rt></ruby><ruby>振込<rt>ふりこみ</rt></ruby>と<ruby>家賃<rt>やちん</rt></ruby>の<ruby>引<rt>ひ</rt></ruby>き<ruby>落<rt>お</rt></ruby>としに<ruby>使<rt>つか</rt></ruby>います。',
+            polite: 'アルバイトの<ruby>給与<rt>きゅうよ</rt></ruby><ruby>振込<rt>ふりこみ</rt></ruby>と<ruby>家賃<rt>やちん</rt></ruby>の<ruby>支払<rt>しはら</rt></ruby>いに<ruby>利用<rt>りよう</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。<ruby>日本<rt>にほん</rt></ruby>の<ruby>携帯<rt>けいたい</rt></ruby><ruby>番号<rt>ばんごう</rt></ruby>も<ruby>取得<rt>しゅとく</rt></ruby><ruby>済<rt>ず</rt></ruby>みです。',
+            casual: 'バイトの<ruby>給料<rt>きゅうりょう</rt></ruby><ruby>振込<rt>ふりこみ</rt></ruby>と<ruby>家賃<rt>やちん</rt></ruby>の<ruby>引<rt>ひ</rt></ruby>き<ruby>落<rt>お</rt></ruby>としで<ruby>使<rt>つか</rt></ruby>いたくて。<ruby>日本<rt>にほん</rt></ruby>の<ruby>番号<rt>ばんごう</rt></ruby>ももう<ruby>作<rt>つく</rt></ruby>ったよ。'
           }
         ]
       },
@@ -600,12 +710,28 @@
         stage: '租屋看房',
         turns: [
           {
-            partner: '不動産スタッフ',
+            partner: '不動產スタッフ',
             promptJp: 'お<ruby>部屋<rt>へや</rt></ruby><ruby>探<rt>さが</rt></ruby>しで<ruby>一番<rt>いちばん</rt></ruby><ruby>重視<rt>じゅうし</rt></ruby>されている<ruby>条件<rt>じょうけん</rt></ruby>は<ruby>何<rt>なに</rt></ruby>ですか。',
             promptZh: '找房子時您最重視哪個條件呢？',
-            hint: '通勤時間と治安を重視しており、駅から10分以内が希望です。',
-            polite: '駅からの距離と治安を重視しております。できれば徒歩10分以内で、外国人入居可能な物件を希望します。',
-            casual: '駅から近くて治安がいいところがいいな。歩いて10分以内が理想！'
+            hint: '<ruby>通勤<rt>つうきん</rt></ruby><ruby>時間<rt>じかん</rt></ruby>と<ruby>治安<rt>ちあん</rt></ruby>を<ruby>重視<rt>じゅうし</rt></ruby>しており、<ruby>駅<rt>えき</rt></ruby>から10<ruby>分<rt>ぷん</rt></ruby><ruby>以内<rt>いない</rt></ruby>が<ruby>希望<rt>きぼう</rt></ruby>です。',
+            polite: '<ruby>駅<rt>えき</rt></ruby>からの<ruby>距離<rt>きょり</rt></ruby>と<ruby>治安<rt>ちあん</rt></ruby>を<ruby>重視<rt>じゅうし</rt></ruby>しております。できれば<ruby>徒歩<rt>とほ</rt></ruby>10<ruby>分<rt>ぷん</rt></ruby><ruby>以内<rt>いない</rt></ruby>で、<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>入居<rt>にゅうきょ</rt></ruby><ruby>可能<rt>かのう</rt></ruby>な<ruby>物件<rt>ぶっけん</rt></ruby>を<ruby>希望<rt>きぼう</rt></ruby>します。',
+            casual: '<ruby>駅<rt>えき</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>くて<ruby>治安<rt>ちあん</rt></ruby>がいいところがいいな。<ruby>歩<rt>ある</rt></ruby>いて10<ruby>分<rt>ぷん</rt></ruby><ruby>以内<rt>いない</rt></ruby>が<ruby>理想<rt>りそう</rt></ruby>！'
+          },
+          {
+            partner: '不動產スタッフ',
+            promptJp: '<ruby>初期<rt>しょき</rt></ruby><ruby>費用<rt>ひよう</rt></ruby>や<ruby>保証<rt>ほしょう</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>について、ご<ruby>質問<rt>しつもん</rt></ruby>はございますか。',
+            promptZh: '關於初期費用或保證人公司，有什麼問題嗎？',
+            hint: '<ruby>敷金<rt>しききん</rt></ruby><ruby>礼金<rt>れいきん</rt></ruby>を含めた<ruby>見積<rt>みつも</rt></ruby>りをいただけますか。',
+            polite: '<ruby>敷金<rt>しききん</rt></ruby>・<ruby>礼金<rt>れいきん</rt></ruby>と<ruby>保証<rt>ほしょう</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>の<ruby>費用<rt>ひよう</rt></ruby>を含めた<ruby>初期<rt>しょき</rt></ruby><ruby>費用<rt>ひよう</rt></ruby>の<ruby>見積<rt>みつも</rt></ruby>りをお<ruby>願<rt>ねが</rt></ruby>いできますでしょうか。',
+            casual: '<ruby>敷金<rt>しききん</rt></ruby>とか<ruby>保証<rt>ほしょう</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>も<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>入<rt>はい</rt></ruby>った<ruby>見積<rt>みつも</rt></ruby>りをもらえるかな？'
+          },
+          {
+            partner: '不動產スタッフ',
+            promptJp: '<ruby>入居<rt>にゅうきょ</rt></ruby><ruby>審査<rt>しんさ</rt></ruby>には<ruby>緊急<rt>きんきゅう</rt></ruby><ruby>連絡先<rt>れんらくさき</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>になりますが、ご<ruby>用意<rt>ようい</rt></ruby>できますか。',
+            promptZh: '入住審查需要緊急聯絡人，您方便提供嗎？',
+            hint: 'はい、<ruby>日本<rt>にほん</rt></ruby>にいる<ruby>知人<rt>ちじん</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>んでおきます。',
+            polite: 'はい、<ruby>日本<rt>にほん</rt></ruby><ruby>国内<rt>こくない</rt></ruby>の<ruby>知人<rt>ちじん</rt></ruby>に<ruby>事前<rt>じぜん</rt></ruby>に<ruby>承諾<rt>しょうだく</rt></ruby>を<ruby>得<rt>え</rt></ruby>ておりますので、<ruby>連絡先<rt>れんらくさき</rt></ruby>を<ruby>記入<rt>きにゅう</rt></ruby>いたします。',
+            casual: 'うん、<ruby>日本<rt>にほん</rt></ruby>にいる<ruby>友達<rt>ともだち</rt></ruby>にお<ruby>願<rt>ねが</rt></ruby>いしてあるから<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ。'
           }
         ]
       },
@@ -616,9 +742,25 @@
             partner: '店長',
             promptJp: '<ruby>週<rt>しゅう</rt></ruby>にどのくらいシフトに<ruby>入<rt>はい</rt></ruby>れますか。<ruby>土日<rt>どにち</rt></ruby>も<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。',
             promptZh: '一週大概能排幾天班？週末也可以嗎？',
-            hint: '週4日から5日ほど入れます。土日も問題ございません。',
-            polite: '週4日から5日ほどシフトに入ることができます。土日や繁忙時間帯も柔軟に対応いたします。',
-            casual: '週4〜5日くらい入れるよ。土日もぜんぜん大丈夫！'
+            hint: '<ruby>週<rt>しゅう</rt></ruby>4<ruby>日<rt>か</rt></ruby>から5<ruby>日<rt>にち</rt></ruby>ほど<ruby>入<rt>はい</rt></ruby>れます。<ruby>土日<rt>どにち</rt></ruby>も<ruby>問題<rt>もんだい</rt></ruby>ございません。',
+            polite: '<ruby>週<rt>しゅう</rt></ruby>4<ruby>日<rt>か</rt></ruby>から5<ruby>日<rt>にち</rt></ruby>ほどシフトに<ruby>入<rt>はい</rt></ruby>ることができます。<ruby>土日<rt>どにち</rt></ruby>や<ruby>繁忙<rt>はんぼう</rt></ruby><ruby>時間帯<rt>じかんたい</rt></ruby>も<ruby>柔軟<rt>じゅうなん</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>いたします。',
+            casual: '<ruby>週<rt>しゅう</rt></ruby>4〜5<ruby>日<rt>にち</rt></ruby>くらい<ruby>入<rt>はい</rt></ruby>れるよ。<ruby>土日<rt>どにち</rt></ruby>もぜんぜん<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>！'
+          },
+          {
+            partner: '店長',
+            promptJp: 'これまでの<ruby>職務<rt>しょくむ</rt></ruby><ruby>経験<rt>けいけん</rt></ruby>や、<ruby>志望<rt>しぼう</rt></ruby><ruby>動機<rt>どうき</rt></ruby>を<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてください。',
+            promptZh: '請簡單分享過去的工作經驗與應徵動機。',
+            hint: '<ruby>台湾<rt>たいわん</rt></ruby>でITと<ruby>接客<rt>せっきゃく</rt></ruby>の<ruby>経験<rt>けいけん</rt></ruby>があり、<ruby>日本<rt>にほん</rt></ruby>でも<ruby>丁寧<rt>ていねい</rt></ruby>な<ruby>対応<rt>たいおう</rt></ruby>を<ruby>活<rt>い</rt></ruby>かしたいです。',
+            polite: '<ruby>台湾<rt>たいわん</rt></ruby>で<ruby>業務<rt>ぎょうむ</rt></ruby><ruby>改善<rt>かいぜん</rt></ruby>やチーム<ruby>連携<rt>れんけい</rt></ruby>の<ruby>経験<rt>けいけん</rt></ruby>があり、<ruby>正確<rt>せいかく</rt></ruby>さと<ruby>丁寧<rt>ていねい</rt></ruby>なコミュニケーションを<ruby>活<rt>い</rt></ruby>かして<ruby>貢献<rt>こうけん</rt></ruby>したいと<ruby>思<rt>おも</rt></ruby>っております。',
+            casual: '<ruby>台湾<rt>たいわん</rt></ruby>でもチームで<ruby>動<rt>うご</rt></ruby>く<ruby>仕事<rt>しごと</rt></ruby>をしていて、<ruby>日本<rt>にほん</rt></ruby>でもその<ruby>経験<rt>けいけん</rt></ruby>を<ruby>活<rt>い</rt></ruby>かして<ruby>働<rt>はたら</rt></ruby>きたいんだ。'
+          },
+          {
+            partner: '店長',
+            promptJp: '<ruby>採用<rt>さいよう</rt></ruby>になった<ruby>場合<rt>ばあい</rt></ruby>、いつから<ruby>勤務<rt>きんむ</rt></ruby><ruby>開始<rt>かいし</rt></ruby>できますか。',
+            promptZh: '如果錄取的話，最快什麼時候可以開始上班？',
+            hint: '<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>からいつでも<ruby>出勤<rt>しゅっきん</rt></ruby><ruby>可能<rt>かのう</rt></ruby>です。',
+            polite: '<ruby>在留<rt>ざいりゅう</rt></ruby><ruby>手続<rt>てつづ</rt></ruby>きも<ruby>済<rt>す</rt></ruby>んでおりますので、<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>からいつでも<ruby>勤務<rt>きんむ</rt></ruby><ruby>開始<rt>かいし</rt></ruby>できます。',
+            casual: '<ruby>手続<rt>てつづ</rt></ruby>きももう<ruby>終<rt>お</rt></ruby>わってるから、<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜<rt>げつよう</rt></ruby>からすぐ<ruby>入<rt>はい</rt></ruby>れるよ！'
           }
         ]
       },
@@ -629,9 +771,25 @@
             partner: '上司',
             promptJp: '<ruby>先<rt>さき</rt></ruby>ほどの<ruby>作業<rt>さぎょう</rt></ruby>、<ruby>進捗<rt>しんちょく</rt></ruby>はいかがですか。<ruby>困<rt>こま</rt></ruby>っていることはありますか。',
             promptZh: '剛才的工作進度如何？有遇到什麼困難嗎？',
-            hint: 'ご配慮ありがとうございます。8割ほど完了しており、1点だけ確認させてください。',
-            polite: 'お気遣いありがとうございます。現在8割ほど完了しておりますが、1点だけ手順を確認させていただけますでしょうか。',
-            casual: '声かけてくれてありがとう！今8割くらい終わってて、1か所だけ確認したいことがあるんだ。'
+            hint: 'ご<ruby>配慮<rt>はいりょ</rt></ruby>ありがとうございます。8<ruby>割<rt>わり</rt></ruby>ほど<ruby>完了<rt>かんりょう</rt></ruby>しており、1<ruby>点<rt>てん</rt></ruby>だけ<ruby>確認<rt>かくにん</rt></ruby>させてください。',
+            polite: 'お<ruby>気遣<rt>きづか</rt></ruby>いありがとうございます。<ruby>現在<rt>げんざい</rt></ruby>8<ruby>割<rt>わり</rt></ruby>ほど<ruby>完了<rt>かんりょう</rt></ruby>しておりますが、1<ruby>点<rt>てん</rt></ruby>だけ<ruby>手順<rt>てじゅん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>させていただけますでしょうか。',
+            casual: '<ruby>声<rt>こえ</rt></ruby>かけてくれてありがとう！<ruby>今<rt>いま</rt></ruby>8<ruby>割<rt>わり</rt></ruby>くらい<ruby>終<rt>お</rt></ruby>わってて、1か<ruby>所<rt>しょ</rt></ruby>だけ<ruby>確認<rt>かくにん</rt></ruby>したいことがあるんだ。'
+          },
+          {
+            partner: '上司',
+            promptJp: 'なるほど、その<ruby>部分<rt>ぶぶん</rt></ruby>は<ruby>仕様<rt>しよう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わったんですよ。<ruby>今日中<rt>きょうじゅう</rt></ruby>に<ruby>修正<rt>しゅうせい</rt></ruby>できそうですか。',
+            promptZh: '原來如此，那部分的規格改過喔。今天內來得及修改嗎？',
+            hint: 'ご<ruby>説明<rt>せつめい</rt></ruby>ありがとうございます。17<ruby>時<rt>じ</rt></ruby>までに<ruby>修正<rt>しゅうせい</rt></ruby>してご<ruby>報告<rt>ほうこく</rt></ruby>します。',
+            polite: 'ご<ruby>教示<rt>きょうじ</rt></ruby>ありがとうございます。<ruby>変更点<rt>へんこうてん</rt></ruby>を<ruby>把握<rt>はあく</rt></ruby>いたしましたので、17<ruby>時<rt>じ</rt></ruby>までに<ruby>修正<rt>しゅうせい</rt></ruby>してご<ruby>報告<rt>ほうこく</rt></ruby>いたします。',
+            casual: 'なるほど、<ruby>教<rt>おし</rt></ruby>えてくれてありがとう！5<ruby>時<rt>じ</rt></ruby>までに<ruby>直<rt>なお</rt></ruby>してすぐ<ruby>共有<rt>きょうゆう</rt></ruby>するね。'
+          },
+          {
+            partner: '上司',
+            promptJp: '<ruby>今日<rt>きょう</rt></ruby>の<ruby>引<rt>ひ</rt></ruby>き<ruby>継<rt>つ</rt></ruby>ぎはこれで<ruby>以上<rt>いじょう</rt></ruby>です。お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした。',
+            promptZh: '今天的交接就到這邊，辛苦了。',
+            hint: 'お<ruby>先<rt>さき</rt></ruby>に<ruby>失礼<rt>しつれい</rt></ruby>いたします。お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした。',
+            polite: 'お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でございました。<ruby>明日<rt>あした</rt></ruby>もよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。お<ruby>先<rt>さき</rt></ruby>に<ruby>失礼<rt>しつれい</rt></ruby>いたします。',
+            casual: 'お<ruby>疲<rt>つか</rt></ruby>れさま！また<ruby>明日<rt>あした</rt></ruby>よろしくね。'
           }
         ]
       }
@@ -653,57 +811,63 @@
       {
         promptJp: '<ruby>明日<rt>あした</rt></ruby>のシフト、<ruby>急<rt>きゅう</rt></ruby>で<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ないけど1<ruby>時間<rt>じかん</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>来<rt>こ</rt></ruby>られる？',
         promptZh: '不好意思臨時問你，明天的班能提早一小時來嗎？',
-        fillerPolite: '恐れ入りますが',
+        fillerPolite: '<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>りますが',
         fillerCasual: 'たしかに／あ、',
-        modelPolite: '恐れ入りますが、明日の午前は予定がありまして、元の時間からであれば確実に出勤できます。',
-        modelCasual: 'あ、ごめん！明日の朝ちょっと予定入ってて、いつもの時間からなら全然いけるよ。'
+        modelPolite: '<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>りますが、<ruby>明日<rt>あした</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>は<ruby>予定<rt>よてい</rt></ruby>がありまして、<ruby>元<rt>もと</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>からであれば<ruby>確実<rt>かくじつ</rt></ruby>に<ruby>出勤<rt>しゅっきん</rt></ruby>できます。',
+        modelCasual: 'あ、ごめん！<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>ちょっと<ruby>予定<rt>よてい</rt></ruby><ruby>入<rt>はい</rt></ruby>ってて、いつもの<ruby>時間<rt>じかん</rt></ruby>からなら<ruby>全然<rt>ぜんぜん</rt></ruby>いけるよ。'
       },
       {
         promptJp: 'この<ruby>資料<rt>しりょう</rt></ruby>の<ruby>数字<rt>すうじ</rt></ruby>、<ruby>前回<rt>ぜんかい</rt></ruby>と<ruby>少<rt>すこ</rt></ruby>し<ruby>違<rt>ちが</rt></ruby>う<ruby>気<rt>き</rt></ruby>がするんだけどどうかな。',
         promptZh: '這份資料的數字好像跟上次不太一樣，你覺得呢？',
-        fillerPolite: 'ご指摘ありがとうございます',
+        fillerPolite: 'ご<ruby>指摘<rt>してき</rt></ruby>ありがとうございます',
         fillerCasual: 'ほんとだ、ありがとう',
-        modelPolite: 'ご指摘ありがとうございます。念のため元データと照合したうえで、本日中に修正版を共有いたします。',
-        modelCasual: 'ほんとだ、気づいてくれてありがとう！すぐ元データ見直して今日中に直すね。'
+        modelPolite: 'ご<ruby>指摘<rt>してき</rt></ruby>ありがとうございます。<ruby>念<rt>ねん</rt></ruby>のため<ruby>元<rt>もと</rt></ruby>データと<ruby>照合<rt>しょうごう</rt></ruby>したうえで、<ruby>本日中<rt>ほんじつちゅう</rt></ruby>に<ruby>修正版<rt>しゅうせいばん</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>いたします。',
+        modelCasual: 'ほんとだ、<ruby>気<rt>き</rt></ruby>づいてくれてありがとう！すぐ<ruby>元<rt>もと</rt></ruby>データ<ruby>見直<rt>みなお</rt></ruby>して<ruby>今日中<rt>きょうじゅう</rt></ruby>に<ruby>直<rt>なお</rt></ruby>すね。'
       },
       {
         promptJp: '<ruby>日本<rt>にほん</rt></ruby>での<ruby>生活<rt>せいかつ</rt></ruby>にはもう<ruby>慣<rt>な</rt></ruby>れましたか。',
         promptZh: '已經習慣日本的生活了嗎？',
         fillerPolite: 'おかげさまで',
         fillerCasual: 'うん、おかげさまで',
-        modelPolite: 'おかげさまで少しずつ慣れてまいりました。職場の方々にも丁寧に教えていただき感謝しております。',
-        modelCasual: 'うん、おかげさまでだいぶ慣れてきたよ！みんな親切にしてくれて助かってる。'
+        modelPolite: 'おかげさまで<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>慣<rt>な</rt></ruby>れてまいりました。<ruby>職場<rt>しょくば</rt></ruby>の<ruby>方々<rt>かたがた</rt></ruby>にも<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えていただき<ruby>感謝<rt>かんしゃ</rt></ruby>しております。',
+        modelCasual: 'うん、おかげさまでだいぶ<ruby>慣<rt>な</rt></ruby>れてきたよ！みんな<ruby>親切<rt>しんせつ</rt></ruby>にしてくれて<ruby>助<rt>たす</rt></ruby>かってる。'
       }
     ];
 
     const SHADOW_ITEMS = [
       {
         focus: '長音辨識（おばさん vs おばあさん）',
+        targetHtml: 'おばあさんと<ruby>一緒<rt>いっしょ</rt></ruby>に、<ruby>近所<rt>きんじょ</rt></ruby>のスーパーへ<ruby>行<rt>い</rt></ruby>きました。',
         target: 'おばあさんと一緒に、近所のスーパーへ行きました。',
         note: '「ばあ」要拉足兩拍，避免縮成一拍變成「おばさん（阿姨）」。'
       },
       {
         focus: '促音停拍（きて vs きって）',
+        targetHtml: '<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>で<ruby>切手<rt>きって</rt></ruby>を<ruby>買<rt>か</rt></ruby>ってから、<ruby>駅<rt>えき</rt></ruby>に<ruby>来<rt>き</rt></ruby>てください。',
         target: '郵便局で切手を買ってから、駅に来てください。',
         note: '「きって」中間停頓一拍再吐出 て，「きて」則直接連唸。'
       },
       {
         focus: '長音與拗音（びょういん vs びよういん）',
+        targetHtml: '<ruby>午前中<rt>ごぜんちゅう</rt></ruby>に<ruby>病院<rt>びょういん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>き、<ruby>午後<rt>ごご</rt></ruby>は<ruby>美容院<rt>びよういん</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>しています。',
         target: '午前中に病院へ行き、午後は美容院を予約しています。',
         note: '病院（びょういん，醫院）是三拍合音；美容院（びよういん）要把 よ 分開唸清楚。'
       },
       {
         focus: '職場敬語連貫節奏',
+        targetHtml: '<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>りますが、こちらの<ruby>書類<rt>しょるい</rt></ruby>をご<ruby>確認<rt>かくにん</rt></ruby>いただけますでしょうか。',
         target: '恐れ入りますが、こちらの書類をご確認いただけますでしょうか。',
         note: '在「恐れ入りますが、」後面短暫換氣，整句後半部一口氣平穩收尾。'
       },
       {
         focus: '打工面試自然語調',
+        targetHtml: 'お<ruby>客様<rt>きゃくさま</rt></ruby>の<ruby>立場<rt>たちば</rt></ruby>に<ruby>立<rt>た</rt></ruby>って、<ruby>丁寧<rt>ていねい</rt></ruby>で<ruby>迅速<rt>じんそく</rt></ruby>な<ruby>対応<rt>たいおう</rt></ruby>を<ruby>心<rt>こころ</rt></ruby>がけています。',
         target: 'お客様の立場に立って、丁寧で迅速な対応を心がけています。',
         note: '「立って、」之後微停一拍，讓「丁寧で迅速な対応」聽起來更清晰自信。'
       },
       {
         focus: '電話預約清晰報時',
+        targetHtml: '<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>二時<rt>にじ</rt></ruby>に、<ruby>内見<rt>ないけん</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いできますでしょうか。',
         target: '今週の土曜日の午後二時に、内見をお願いできますでしょうか。',
         note: '日期與時間用清楚的節奏切開，日本人電話抄寫時最容易聽懂。'
       }
@@ -772,7 +936,8 @@
       retellSecLeft: 60,
       reflexIdx: 0,
       reflexReg: 'polite',
-      shadowIdx: 0
+      shadowIdx: 0,
+      ttsRate: 1.0
     };
 
     function loadSavedVocabFromNewsApp() {
@@ -853,7 +1018,7 @@
       document.getElementById('rpPartnerRole').textContent = `${turn.partner}：`;
       document.getElementById('rpPromptJp').innerHTML = turn.promptJp;
       document.getElementById('rpPromptZh').textContent = turn.promptZh;
-      document.getElementById('rpHintBox').textContent = `起手句型參考：${turn.hint}`;
+      document.getElementById('rpHintText').innerHTML = `起手句型參考：${turn.hint}`;
       document.getElementById('rpTurnCounter').textContent = `${state.turnIdx + 1} / ${sc.turns.length}`;
     }
 
@@ -909,7 +1074,7 @@
           active ? 'bg-pink-500 text-white border-pink-500' : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-stone-200 dark:border-slate-700'
         }`;
       });
-      document.getElementById('reflexFillerBadge').textContent = `指定起手緩衝詞：${state.reflexReg === 'polite' ? item.fillerPolite : item.fillerCasual}`;
+      document.getElementById('reflexFillerBadge').innerHTML = `指定起手緩衝詞：${state.reflexReg === 'polite' ? item.fillerPolite : item.fillerCasual}`;
       document.getElementById('reflexPromptJp').innerHTML = item.promptJp;
       document.getElementById('reflexPromptZh').textContent = item.promptZh;
     }
@@ -918,7 +1083,7 @@
       const item = SHADOW_ITEMS[state.shadowIdx];
       document.getElementById('shadowCounter').textContent = `${state.shadowIdx + 1} / ${SHADOW_ITEMS.length}`;
       document.getElementById('shadowFocusBadge').textContent = item.focus;
-      document.getElementById('shadowTargetJp').textContent = item.target;
+      document.getElementById('shadowTargetJp').innerHTML = item.targetHtml || item.target;
       document.getElementById('shadowNoteZh').textContent = item.note;
     }
 
@@ -930,6 +1095,10 @@
       state.showFurigana = !state.showFurigana;
       applyThemeAndFurigana();
     });
+    document.getElementById('toggleSpeedBtn').addEventListener('click', () => {
+      state.ttsRate = state.ttsRate === 1.0 ? 0.8 : 1.0;
+      document.getElementById('speedBtnText').textContent = state.ttsRate === 1.0 ? '1.0x' : '0.8x';
+    });
     document.getElementById('toggleThemeBtn').addEventListener('click', () => {
       state.darkMode = !state.darkMode;
       applyThemeAndFurigana();
@@ -939,6 +1108,10 @@
     document.getElementById('rpPlayPromptBtn').addEventListener('click', () => {
       const turn = ROLEPLAY_SCENARIOS[state.scenarioIdx].turns[state.turnIdx];
       speakJa(turn.promptJp, startThreeSecondCountdown);
+    });
+    document.getElementById('rpPlayHintBtn').addEventListener('click', () => {
+      const turn = ROLEPLAY_SCENARIOS[state.scenarioIdx].turns[state.turnIdx];
+      speakJa(turn.hint);
     });
     document.getElementById('rpToggleHintBtn').addEventListener('click', () => {
       document.getElementById('rpHintBox').classList.toggle('hidden');
@@ -978,9 +1151,19 @@
         : `
           <p class="text-xs font-semibold text-emerald-600 dark:text-emerald-300">已完成本題口說練習（已計入今日練習時間）</p>
           ${said ? `<p class="text-xs text-slate-500 dark:text-slate-400">你的回答：<span class="text-slate-800 dark:text-slate-100">${escapeHtml(said)}</span></p>` : ''}
-          <p><strong class="text-pink-600 dark:text-pink-300">自然丁寧體（職場／窗口）：</strong>${turn.polite}</p>
-          <p><strong class="text-amber-600 dark:text-amber-300">同輩口語（朋友／同事）：</strong>${turn.casual}</p>
+          <div class="flex items-start justify-between gap-2">
+            <p class="jp-text"><strong class="text-pink-600 dark:text-pink-300">自然丁寧體（職場／窗口）：</strong>${turn.polite}</p>
+            <button id="rpPlayPoliteBtn" type="button" class="shrink-0 px-2.5 py-1 rounded-lg bg-pink-500 text-white text-xs font-semibold">🔊 聽語音</button>
+          </div>
+          <div class="flex items-start justify-between gap-2">
+            <p class="jp-text"><strong class="text-amber-600 dark:text-amber-300">同輩口語（朋友／同事）：</strong>${turn.casual}</p>
+            <button id="rpPlayCasualBtn" type="button" class="shrink-0 px-2.5 py-1 rounded-lg bg-amber-500 text-white text-xs font-semibold">🔊 聽語音</button>
+          </div>
         `;
+      const pBtn = document.getElementById('rpPlayPoliteBtn');
+      const cBtn = document.getElementById('rpPlayCasualBtn');
+      if (pBtn) pBtn.addEventListener('click', () => speakJa(turn.polite));
+      if (cBtn) cBtn.addEventListener('click', () => speakJa(turn.casual));
     });
 
     // Retell controls
@@ -1021,15 +1204,32 @@
       const ai = txt
         ? await callOptionalGeminiCoach(`請檢查學習者是否自然運用「${words}」，並輸出文法修正＋丁寧體與同事口語兩種自然改寫。`, txt)
         : null;
-      const t0 = escapeHtml((state.retellTargets[0] && state.retellTargets[0].word) || '対応');
-      const t1 = escapeHtml((state.retellTargets[1] && state.retellTargets[1].word) || '軽減');
-      const t2 = escapeHtml((state.retellTargets[2] && state.retellTargets[2].word) || '普及');
+      const wRuby = (item, fbWord, fbRead) => {
+        const w = escapeHtml((item && item.word) || fbWord);
+        const r = escapeHtml((item && item.reading) || fbRead);
+        return r ? `<ruby>${w}<rt>${r}</rt></ruby>` : w;
+      };
+      const t0 = wRuby(state.retellTargets[0], '対応', 'たいおう');
+      const t1 = wRuby(state.retellTargets[1], '軽減', 'けいげん');
+      const t2 = wRuby(state.retellTargets[2], '普及', 'ふきゅう');
+      const politeSample = `<ruby>最近<rt>さいきん</rt></ruby>のニュースによると、${t0}の<ruby>動<rt>うご</rt></ruby>きが<ruby>注目<rt>ちゅうもく</rt></ruby>されており、<ruby>現場<rt>げんば</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby>を${t1}する<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みが${t2}しつつあるそうです。`;
+      const casualSample = `さっき<ruby>見<rt>み</rt></ruby>たニュースなんだけど、${t0}の<ruby>話<rt>はなし</rt></ruby>がけっこう<ruby>話題<rt>わだい</rt></ruby>になってて、これからどんどん${t2}していきそうだよ。`;
       box.innerHTML = ai
         ? `<div class="whitespace-pre-wrap leading-relaxed text-slate-800 dark:text-slate-100">${escapeHtml(ai)}</div>`
         : `
-          <p><strong class="text-pink-600 dark:text-pink-300">丁寧體示範：</strong>最近のニュースによると、${t0}の動きが注目されており、現場の負担を${t1}する取り組みが${t2}しつつあるそうです。</p>
-          <p><strong class="text-amber-600 dark:text-amber-300">同事口語示範：</strong>さっき見たニュースなんだけど、${t0}の話がけっこう話題になってて、これからどんどん${t2}していきそうだよ。</p>
+          <div class="flex items-start justify-between gap-2">
+            <p class="jp-text"><strong class="text-pink-600 dark:text-pink-300">丁寧體示範：</strong>${politeSample}</p>
+            <button id="retellPlayPoliteBtn" type="button" class="shrink-0 px-2.5 py-1 rounded-lg bg-pink-500 text-white text-xs font-semibold">🔊 聽語音</button>
+          </div>
+          <div class="flex items-start justify-between gap-2">
+            <p class="jp-text"><strong class="text-amber-600 dark:text-amber-300">同事口語示範：</strong>${casualSample}</p>
+            <button id="retellPlayCasualBtn" type="button" class="shrink-0 px-2.5 py-1 rounded-lg bg-amber-500 text-white text-xs font-semibold">🔊 聽語音</button>
+          </div>
         `;
+      const rpP = document.getElementById('retellPlayPoliteBtn');
+      const rpC = document.getElementById('retellPlayCasualBtn');
+      if (rpP) rpP.addEventListener('click', () => speakJa(politeSample));
+      if (rpC) rpC.addEventListener('click', () => speakJa(casualSample));
     });
 
     // Reflex controls
@@ -1057,7 +1257,13 @@
       const box = document.getElementById('reflexFeedbackBox');
       box.classList.remove('hidden');
       const model = state.reflexReg === 'polite' ? item.modelPolite : item.modelCasual;
-      box.innerHTML = `<p><strong class="text-pink-600 dark:text-pink-300">推薦自然回答：</strong>${model}</p>`;
+      box.innerHTML = `
+        <div class="flex items-start justify-between gap-2">
+          <p class="jp-text"><strong class="text-pink-600 dark:text-pink-300">推薦自然回答：</strong>${model}</p>
+          <button id="reflexPlayModelBtn" type="button" class="shrink-0 px-2.5 py-1 rounded-lg bg-pink-500 text-white text-xs font-semibold">🔊 聽語音</button>
+        </div>`;
+      const rBtn = document.getElementById('reflexPlayModelBtn');
+      if (rBtn) rBtn.addEventListener('click', () => speakJa(model));
     });
     document.getElementById('reflexNextBtn').addEventListener('click', () => {
       state.reflexIdx = (state.reflexIdx + 1) % REFLEX_DRILLS.length;
@@ -1239,6 +1445,86 @@
         }
       }
     })();
+
+    const PHRASEBOOK_KEY = 'nihongo_speaking_phrasebook_v1';
+
+    function loadPhrasebook() {
+      try {
+        const arr = JSON.parse(safeGet(PHRASEBOOK_KEY) || '[]');
+        return Array.isArray(arr) ? arr : [];
+      } catch { return []; }
+    }
+
+    function savePhrasebook(arr) {
+      safeSet(PHRASEBOOK_KEY, JSON.stringify(arr));
+      const b = document.getElementById('phraseCountBadge');
+      if (b) b.textContent = String(arr.length);
+    }
+
+    function addPhraseItem(item) {
+      const list = loadPhrasebook();
+      if (list.some(x => x.polite === item.polite)) {
+        showToast('這句已經在口說句型本裡囉');
+        return;
+      }
+      list.unshift(item);
+      savePhrasebook(list);
+      showToast('已收藏到我的口說句型本');
+    }
+
+    function renderPhrasebook() {
+      const list = loadPhrasebook();
+      const box = document.getElementById('phrasebookList');
+      if (!box) return;
+      if (list.length === 0) {
+        box.innerHTML = '<p class="text-sm text-slate-400 py-6 text-center">尚未收藏句型，在實境對話點「⭐ 收藏這句」就會出現在這裡。</p>';
+        return;
+      }
+      box.innerHTML = list.map((it, idx) => `
+        <div class="p-3 rounded-xl bg-stone-50 dark:bg-slate-800/80 border border-stone-200 dark:border-slate-700 space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-semibold text-pink-600 dark:text-pink-300">${escapeHtml(it.stage)}</span>
+            <div class="flex items-center gap-1.5">
+              <button type="button" data-pb-play="${idx}" class="px-2 py-0.5 rounded bg-pink-500 text-white text-[11px] font-semibold">🔊 聽語音</button>
+              <button type="button" data-pb-del="${idx}" class="px-2 py-0.5 rounded bg-stone-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-[11px]">刪除</button>
+            </div>
+          </div>
+          <p class="jp-text text-sm text-slate-900 dark:text-white">${it.polite}</p>
+          <p class="text-xs text-slate-500 dark:text-slate-400">${escapeHtml(it.zh || '')}</p>
+        </div>
+      `).join('');
+      box.querySelectorAll('[data-pb-play]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const it = loadPhrasebook()[Number(btn.dataset.pbPlay)];
+          if (it) speakJa(it.polite);
+        });
+      });
+      box.querySelectorAll('[data-pb-del]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const arr = loadPhrasebook();
+          arr.splice(Number(btn.dataset.pbDel), 1);
+          savePhrasebook(arr);
+          renderPhrasebook();
+        });
+      });
+    }
+
+    document.getElementById('rpSavePhraseBtn').addEventListener('click', () => {
+      const sc = ROLEPLAY_SCENARIOS[state.scenarioIdx];
+      const turn = sc.turns[state.turnIdx];
+      addPhraseItem({ stage: sc.stage, polite: turn.polite, zh: turn.promptZh });
+    });
+    document.getElementById('openPhrasebookBtn').addEventListener('click', () => {
+      renderPhrasebook();
+      document.getElementById('phrasebookModal').classList.remove('hidden');
+    });
+    document.getElementById('closePhrasebookBtn').addEventListener('click', () => {
+      document.getElementById('phrasebookModal').classList.add('hidden');
+    });
+    document.getElementById('phrasebookModal').addEventListener('click', (e) => {
+      if (e.target.id === 'phrasebookModal') document.getElementById('phrasebookModal').classList.add('hidden');
+    });
+    savePhrasebook(loadPhrasebook());
 
     // Boot
     applyThemeAndFurigana();
