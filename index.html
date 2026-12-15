@@ -2938,7 +2938,7 @@
             const currentIsLegacyFlat = current && /sayaka|haruka|ayumi|ichiro/i.test(current) && !/natural|online/i.test(current);
       const hasBetterNatural = jaVoices.length > 0 && scoreJapaneseVoice(jaVoices[0]) >= 30;
 
-      if (validAi || (validBrowser && !(currentIsLegacyFlat && hasBetterNatural))) {
+      if (validBrowser && !(currentIsLegacyFlat && hasBetterNatural)) {
         sel.value = current;
       } else if (jaVoices.length > 0) {
         state.ttsVoiceURI = jaVoices[0].voiceURI;
