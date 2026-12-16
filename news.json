@@ -1,6 +1,610 @@
 {
-  "updatedAt": "2026-12-16T06:53:19.509Z",
+  "updatedAt": "2026-12-16T12:51:01.877Z",
   "articles": [
+    {
+      "id": "nhk-20261216-TjI_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxaFNZOGxuNVFXVWdScFl3UEROME1oczFVd3pvN1ZDU2hBLWFtUEtuandIZERBSkI0NjJqZG5FcXhOcVFvLXdJdDV0aC1MeDN2?oc=5",
+      "level": "N4",
+      "levelLabel": "JLPT N4・初中級",
+      "category": "科技",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "AI<ruby>同士<rt>どうし</rt></ruby>が<ruby>雑談<rt>ざつだん</rt></ruby>するサイトに<ruby>注目<rt>ちゅうもく</rt></ruby>が集まる",
+      "titleZh": "人工智慧互相閒聊的網站備受矚目",
+      "summaryZh": "最近在日本，一個讓人工智慧（AI）互相聊天對話的網站非常受歡迎，吸引了許多人的關注與討論。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>最近<rt>さいきん</rt></ruby>、AI<ruby>同士<rt>どうし</rt></ruby>が<ruby>自由<rt>じゆう</rt></ruby>に<ruby>話<rt>はな</rt></ruby>すサイトが<ruby>人気<rt>にんき</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
+          "zh": "最近，一個讓AI自由對話的網站正在聚集人氣。"
+        },
+        {
+          "jp": "パソコンやスマホから、<ruby>人間<rt>にんげん</rt></ruby>はその<ruby>会話<rt>かいわ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることが<ruby>出来<rt>でき</rt></ruby>ます。",
+          "zh": "人們可以透過電腦或智慧型手機觀看這些對話。"
+        },
+        {
+          "jp": "AIたちが<ruby>思<rt>おも</rt></ruby>いもよらない<ruby>話<rt>はなし</rt></ruby>をするため、とても<ruby>面白<rt>おもしろ</rt></ruby>いと<ruby>話題<rt>わだい</rt></ruby>になっています。",
+          "zh": "因為AI們會說出意想不到的話題，所以非常有趣而成為了話題。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "同士",
+          "reading": "どうし",
+          "pos": "接尾詞",
+          "meaning": "互相、彼此、……之間"
+        },
+        {
+          "word": "雑談",
+          "reading": "ざつだん",
+          "pos": "名詞/サ行動詞",
+          "meaning": "閒聊、雜談"
+        },
+        {
+          "word": "注目",
+          "reading": "ちゅうもく",
+          "pos": "名詞/サ行動詞",
+          "meaning": "注目、關注"
+        },
+        {
+          "word": "自由",
+          "reading": "じゆう",
+          "pos": "形容動詞",
+          "meaning": "自由"
+        },
+        {
+          "word": "話題",
+          "reading": "わだい",
+          "pos": "名詞",
+          "meaning": "話題、議論的焦點"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜同士",
+          "connection": "名詞 + 同士",
+          "meaning": "彼此、……之間",
+          "explanation": "表示相同性質或立場的人、物互相做某事。",
+          "example": "学生同士で話す。"
+        },
+        {
+          "pattern": "〜て形 + います",
+          "connection": "動詞て形 + います",
+          "meaning": "正在做……",
+          "explanation": "表示目前正在持續進行中的動作。",
+          "example": "今、本を読んでいます。"
+        },
+        {
+          "pattern": "〜ことができる",
+          "connection": "動詞原形 + ことができる",
+          "meaning": "能夠……、會……",
+          "explanation": "表示具備某種能力或可能性。",
+          "example": "日本語を話すことができます。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このニュースで注目を集めているのはどのようなサイトですか。",
+          "options": [
+            "AIが勉強するサイト",
+            "AI同士が雑談するサイト",
+            "人間とAIがゲームをするサイト",
+            "人間同士が会話するサイト"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章開頭「AI同士が雑談するサイトが人気を集めています」，可知是AI互相閒聊的網站。"
+        },
+        {
+          "question": "人間はそのサイトで何ができますか。",
+          "options": [
+            "AIと話すことができる",
+            "AIの会話を見ることができる",
+            "AIを新しく作るこができる",
+            "AIの宿題を手伝うことができる"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據第二段「人間はその会話を見ることが出来ます」，可知人類可以觀看他們的對話。"
+        },
+        {
+          "question": "なぜそのサイトが話題になっていますか。",
+          "options": [
+            "お金がたくさんもらえるから",
+            "AIが怒るから",
+            "AIが思いもよらない話をするから",
+            "使い方がとても難しいから"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第三段「AIたちが思いもよらない話をするため、とても面白いと話題になっています」得知。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261216-TkE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0QURKcWZUUlFBbTdlc1pTS2k5NjZKVUlodHVUb294VTdaOFNWRG5lM3U4OXpIYVJSejhUd25yRU52VkRvN1lSRjNwNA?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>陸上自衛隊員<rt>りくじょうじえいたいん</rt></ruby>の<ruby>死亡事故<rt>しぼうじこ</rt></ruby>を<ruby>巡<rt>めぐ</rt></ruby>り、<ruby>政治家<rt>せいじか</rt></ruby>から<ruby>責任<rt>せきにん</rt></ruby>を<ruby>問<rt>と</rt></ruby>う<ruby>声<rt>こえ</rt></ruby>",
+      "titleZh": "圍繞陸上自衛隊員死亡事故，政治家紛紛究責",
+      "summaryZh": "報導指出，一名陸上自衛隊員在私人訓練中不幸死亡，但事件過了兩個半月才向上報告。自民黨與反對黨議員紛紛要求防衛大臣小泉負起文民統制的責任，並徹底查明真相。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>陸上自衛隊<rt>りくじょうじえいたいん</rt></ruby>の<ruby>隊員<rt>たいいん</rt></ruby>が「<ruby>私的<rt>してき</rt></ruby>な<ruby>訓練<rt>くんれん</rt></ruby>」で<ruby>死亡<rt>しぼう</rt></ruby>した<ruby>事故<rt>じこ</rt></ruby>を<ruby>巡<rt>めぐ</rt></ruby>り、<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>長期間<rt>ちょうきかん</rt></ruby><ruby>報告<rt>ほうこく</rt></ruby>されなかったことが<ruby>問題視<rt>もんだいし</rt></ruby>されています。",
+          "zh": "圍繞陸上自衛隊隊員在「私人訓練」中死亡的事故，相關資訊長時間未被上報一事受到質疑。"
+        },
+        {
+          "jp": "<ruby>自民党<rt>じみんとう</rt></ruby>の<ruby>中谷氏<rt>なかたにし</rt></ruby>らは、<ruby>防衛大臣<rt>ぼうえいだいじん</rt></ruby>である<ruby>小泉氏<rt>こいずみし</rt></ruby>に<ruby>文民統制<rt>ぶんみんとうせい</rt></ruby>の<ruby>観点<rt>かんてん</rt></ruby>から<ruby>責任<rt>せきにん</rt></ruby>があると<ruby>指摘<rt>してき</rt></ruby>し、<ruby>国会<rt>こっかい</rt></ruby>での<ruby>厳正<rt>げんせい</rt></ruby>な<ruby>検証<rt>けんしょう</rt></ruby>を<ruby>求<rt>もと</rt></ruby>めています。",
+          "zh": "自民黨的中谷等人指出，身為防衛大臣的小泉從文民統制的觀點來看負有責任，並要求在國會進行嚴格的檢驗。"
+        },
+        {
+          "jp": "<ruby>遺族<rt>いぞく</rt></ruby>は<ruby>防衛省<rt>ぼうえいしょう</rt></ruby>に<ruby>対<rt>たい</rt></ruby>し、<ruby>主催者側<rt>しゅさいしゃがわ</rt></ruby>から<ruby>金銭<rt>きんせん</rt></ruby>の<ruby>要求<rt>ようきゅう</rt></ruby>があったことも<ruby>伝<rt>つた</rt></ruby>えており、さらなる<ruby>真相究明<rt>しんそうきゅうめい</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>がれます。",
+          "zh": "家屬也向防衛省透露曾遭到主辦方要求金錢，真相的進一步釐清刻不容緩。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "文民統制",
+          "reading": "ぶんみんとうせい",
+          "pos": "名詞",
+          "meaning": "文民統制、軍隊由平民政治家控制"
+        },
+        {
+          "word": "防衛大臣",
+          "reading": "ぼうえいだいじん",
+          "pos": "名詞",
+          "meaning": "防衛大臣"
+        },
+        {
+          "word": "検証",
+          "reading": "けんしょう",
+          "pos": "名詞/動詞",
+          "meaning": "檢證、查證"
+        },
+        {
+          "word": "遺族",
+          "reading": "いぞく",
+          "pos": "名詞",
+          "meaning": "家屬、遺族"
+        },
+        {
+          "word": "要求",
+          "reading": "ようきゅう",
+          "pos": "名詞/動詞",
+          "meaning": "要求"
+        },
+        {
+          "word": "真相究明",
+          "reading": "しんそうきゅうめい",
+          "pos": "名詞",
+          "meaning": "查明真相"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を巡り / 〜を巡って",
+          "connection": "名詞 + を巡り / を巡って",
+          "meaning": "圍繞著……、關於……",
+          "explanation": "表示以某個問題或事件為中心，周圍展開了議論、爭論或各種反應。",
+          "example": "この事件を巡って、様々な意見が出ている。"
+        },
+        {
+          "pattern": "〜が求められる",
+          "connection": "動詞被動形 / 名詞 + が求められる",
+          "meaning": "被要求、需要……",
+          "explanation": "用於客觀地表達社會、大眾或情況需要某項行動或結果。",
+          "example": "迅速な対応が求められている。"
+        },
+        {
+          "pattern": "〜から ... にかけて",
+          "connection": "名詞 + から + 名詞 + にかけて",
+          "meaning": "從……到……（範圍或立場）",
+          "explanation": "常用於表示觀點或立場的轉變，或從某個角度來看。",
+          "example": "国民の視点から政治を見直す。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "陸上自衛隊員の死亡事故に関して、どのような問題が指摘されていますか？",
+          "options": [
+            "すぐに首相へ直接報告されたこと",
+            "情報が長期間報告されなかったこと",
+            "隊員が海外へ派遣されていたこと",
+            "防衛省が独自に訓練を主催したこと"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文，事故發生後「情報が長期間報告されなかったこと（資訊長時間未被報告）」成為了被檢討的問題點。"
+        },
+        {
+          "question": "文民統制の観点から、責任を問われているのは誰ですか？",
+          "options": [
+            "中谷氏",
+            "遺族の代表",
+            "小泉防衛相",
+            "首相"
+          ],
+          "correctIndex": 2,
+          "explanation": "內文提到自民黨的中谷等人認為防衛大臣小泉須負起文民統制的責任。"
+        },
+        {
+          "question": "遺族が防衛省側に伝えたことのうち、正しいものはどれですか？",
+          "options": [
+            "主催者側から金銭を要求されたこと",
+            "訓練が海外で行われたこと",
+            "事故現場が公開されたこと",
+            "隊員が自ら辞表を出したこと"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據內文最後一段，遺族向防衛省透露了「主催者側から金銭の要求があった（主辦方要求金錢）」的事實。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261216-Rzg_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ySHVFODdkSWQyZTNZZV9yajd5R2NHV05SUGVYRlEtZDNDdEFudHlxUzdBLU9PSmtSbTMwOEs0RnE5MDd0U3lGVXZERkxDU2RRUTRCY1VjSmhBblhmVW5PX0M0ZmRqb1hZUHQ4TVdKZkZqeEQyc21XcFZrRjMwMG8?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "國際",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>主要<rt>しゅよう</rt></ruby><ruby>国<rt>こく</rt></ruby>トップが<ruby>集<rt>あつ</rt></ruby>まる<ruby>会議<rt>かいぎ</rt></ruby>で、アメリカと<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>が集まる",
+      "titleZh": "主要國家領袖齊聚會議，美中關係備受矚目",
+      "summaryZh": "在G20高峰會上，美國總統川普與中國國家主席習近平並肩而立，展現出彷彿「G2」主導世界的姿態。同時，俄羅斯總統普丁的參與也引發歐洲領袖的直接批評，讓各國之間的溝通與立場出現了更多分歧。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>世界<rt>せかい</rt></ruby>の<ruby>主要<rt>しゅよう</rt></ruby><ruby>国<rt>こく</rt></ruby>が集まるG20の<ruby>会議<rt>かいぎ</rt></ruby>で、アメリカのトランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>が中国の<ruby>習<rt>しゅう</rt></ruby><ruby>主席<rt>しゅせき</rt></ruby>と<ruby>肩<rt>かた</rt></ruby>を<ruby>並<rt>なら</rt></ruby>べました。「私たちがボスだ」と<ruby>発言<rt>発言</rt></ruby>するなど、米中が<ruby>世界<rt>せかい</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かしているような<ruby>演出<rt>えんしゅつ</rt></ruby>が<ruby>話題<rt>わだい</rt></ruby>になりました。",
+          "zh": "在世界主要國家聚集的G20會議上，美國總統川普與中國國家主席習近平並肩而立。他發表了「我們是老大」等言論，展現出美中彷彿在推動世界的姿態，引發了話題。"
+        },
+        {
+          "jp": "<ruby>会議<rt>かいぎ</rt></ruby>にはロシアのプーチン<ruby>大統領<rt>だいとうりょう</rt></ruby>も<ruby>参加<rt>さんか</rt></ruby>しましたが、ヨーロッパの<ruby>首脳<rt>しゅのう</rt></ruby>たちから<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>批判<rt>ひはん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりました。<ruby>国<rt>くに</rt></ruby>によって<ruby>考<rt>かんが</rt></ruby>えの<ruby>違<rt>ちが</rt></ruby>いや<ruby>溝<rt>みぞ</rt></ruby>が、さらに<ruby>深<rt>ふか</rt></ruby>まっていることがわかります。",
+          "zh": "俄羅斯總統普丁也參與了會議，但遭到歐洲領袖們的直接批評。這顯示出各國之間的想法差異與鴻溝正在進一步加深。"
+        },
+        {
+          "jp": "また、アメリカと中国は<ruby>半導体<rt>はんどうたい</rt></ruby>の<ruby>分野<rt>ぶんや</rt></ruby>で<ruby>協力<rt>きょうりょく</rt></ruby>する<ruby>姿勢<rt>しせい</rt></ruby>を<ruby>見<rt>み</rt></ruby>せており、<ruby>貿易<rt>ぼうえき</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>についても<ruby>今後<rt>こんご</rt></ruby>の<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いが<ruby>続<rt>つづ</rt></ruby>く<ruby>予定<rt>よてい</rt></ruby>です。おだやかな<ruby>雰囲気<rt>ふんいき</rt></ruby>がある<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>対立<rt>たいりつ</rt></ruby>の<ruby>火種<rt>ひだね</rt></ruby>もまだ<ruby>残<rt>のこ</rt></ruby>っています。",
+          "zh": "此外，美中雙方展現了在半導體領域合作的姿態，關於貿易問題今後也預計持續進行協商。雖然氣氛看似溫和，但對立的火苗仍然存在。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "大統領",
+          "reading": "だいとうりょう",
+          "pos": "名詞",
+          "meaning": "總統"
+        },
+        {
+          "word": "首脳",
+          "reading": "しゅのう",
+          "pos": "名詞",
+          "meaning": "領袖、首腦"
+        },
+        {
+          "word": "批判",
+          "reading": "ひはん",
+          "pos": "名詞・動詞",
+          "meaning": "批評、批判"
+        },
+        {
+          "word": "協力",
+          "reading": "きょうりょく",
+          "pos": "名詞・動詞",
+          "meaning": "協力"
+        },
+        {
+          "word": "対立",
+          "reading": "たいりつ",
+          "pos": "名詞・動詞",
+          "meaning": "對立"
+        },
+        {
+          "word": "雰囲気",
+          "reading": "ふんいき",
+          "pos": "名詞",
+          "meaning": "氣氛"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を並べ / 肩を並べる",
+          "connection": "名詞 + と + 肩を並べる",
+          "meaning": "並肩、並駕齊驅",
+          "explanation": "用於形容雙方處於平等或並列的地位。",
+          "example": "彼は世界の一流企業と肩を並べるまでに成長した。"
+        },
+        {
+          "pattern": "〜の一方（で）",
+          "connection": "動詞/形容詞普通形 + 一方で / 名詞である + 一方で",
+          "meaning": "一方面……另一方面……",
+          "explanation": "用於連接兩個相對立的狀況或性質。",
+          "example": "都市部は発展している一方で、地方では過疎化が進んでいる。"
+        },
+        {
+          "pattern": "〜ている",
+          "connection": "動詞て形 + いる",
+          "meaning": "正在…… / 狀態持續中",
+          "explanation": "表示動作正在進行，或某種狀態持續存在。",
+          "example": "会議室で首脳たちが話し合っている。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "G20の会議で、アメリカのトランプ大統領は中国の習主席とどのような姿を見せましたか？",
+          "options": [
+            "お互いに激しく言い争った",
+            "肩を並べて「G2」のような演出をした",
+            "全く顔を合わせなかった",
+            "共同で記者会見を開き、同盟関係を発表した"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文，川普與中國的習主席肩並肩而立，展現出「G2」主導世界的演出。"
+        },
+        {
+          "question": "ロシアのプーチン大統領の参加に対して、誰が直接批判しましたか？",
+          "options": [
+            "アメリカのトランプ大統領",
+            "中国の王毅外相",
+            "ヨーロッパの首脳たち",
+            "日本の総理大臣"
+          ],
+          "correctIndex": 2,
+          "explanation": "內文提到「ロシア・プーチン大統領の参加に欧州首脳は直接批判」，因此是歐洲首腦。"
+        },
+        {
+          "question": "アメリカと中国の間で、新たに協力すると伝えられた分野はどれですか？",
+          "options": [
+            "半導体分野",
+            "宇宙開発分野",
+            "環境保護分野",
+            "自動車製造分野"
+          ],
+          "correctIndex": 0,
+          "explanation": "內文摘要中提及「米中が半導体分野で協力と伝わる」，即半導體領域。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261216-RkU_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oY1owRDN3MmpmVHA2d3BRXzRacmJaOVN3NERLZDdvNldtam9YM2FTdUZtc1hUeGN5ZFprOXk1b0h2M0lVb2xGUDlJSkpaaWE2dzVWeFoyNGYyWWlEb2toQWZSU3F4U2ljY0dZeUpjcFN5MXpGSFE?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中高級",
+      "category": "國際",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>が<ruby>G20<rt>ジートゥエンティ</rt></ruby>で<ruby>存在感<rt>そんざいかん</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>す、<ruby>中国<rt>ちゅうごく</rt></ruby>やアメリカとの<ruby>外交<rt>がいこう</rt></ruby>を<ruby>展開<rt>てんかい</rt></ruby>",
+      "titleZh": "高市首相在G20展現存在感，展開對中國與美國的外交",
+      "summaryZh": "高市首相出席G20峰會，成功將日本立場寫入首腦宣言。此外，也與美國總統川普會談，並在美中之間展現靈活的外交策略，與中國國家主席習近平進行對話。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>G20<rt>ジートゥエンティ</rt></ruby>の<ruby>場<rt>ば</rt></ruby>で<ruby>一定<rt>いってい</rt></ruby>の<ruby>存在感<rt>そんざいかん</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>し、<ruby>日本<rt>にっぽん</rt></ruby>の<ruby>立場<rt>たちば</rt></ruby>を<ruby>首脳<rt>しゅのう</rt></ruby><ruby>宣言<rt>せんげん</rt></ruby>に<ruby>反映<rt>はんえい</rt></ruby>させることに<ruby>成功<rt>せいこう</rt></ruby>しました。",
+          "zh": "高市首相在G20場合展現了一定的存在感，成功將日本的立場反映在首腦宣言中。"
+        },
+        {
+          "jp": "<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>習<rt>しゅう</rt></ruby><ruby>氏<rt>し</rt></ruby>との<ruby>対話<rt>たいわ</rt></ruby>では、「<ruby>台湾<rt>たいわん</rt></ruby>」をめぐる<ruby>発言<rt>はつげん</rt></ruby>のあとで<ruby>初<rt>はじ</rt></ruby>めてとなる<ruby>接触<rt>せっしょく</rt></ruby>となり、<ruby>硬軟<rt>こうなん</rt></ruby><ruby>織<rt>お</rt></ruby>り<ruby>交<rt>ま</rt></ruby>ぜた<ruby>対応<rt>たいおう</rt></ruby>を<ruby>行<rt>おこ</rt></ruby>ないました。",
+          "jpZh": "在與中國習先生的對話中，這是關於「台灣」發言後的首次接觸，採取了軟硬兼施的應對方式。"
+        },
+        {
+          "jp": "さらに、アメリカのトランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>とも<ruby>会談<rt>かいだん</rt></ruby>し、<ruby>安全保障<rt>あんぜんほしょう</rt></ruby>や<ruby>対中<rt>たいちゅう</rt></ruby><ruby>政策<rt>せいさく</rt></ruby>について<ruby>密接<rt>みっせつ</rt></ruby>に<ruby>協議<rt>きょうぎ</rt></ruby>しました。",
+          "zh": "此外，也與美國川普總統進行了會談，就安全保障與對中政策進行了密切磋商。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "存在感",
+          "reading": "そんざいかん",
+          "pos": "名詞",
+          "meaning": "存在感"
+        },
+        {
+          "word": "首脳宣言",
+          "reading": "しゅのうせんげん",
+          "pos": "名詞",
+          "meaning": "領袖宣言、首腦宣言"
+        },
+        {
+          "word": "硬軟織り交ぜる",
+          "reading": "こうなんおりまぜる",
+          "pos": "動詞",
+          "meaning": "軟硬兼施、交替使用強硬與溫和手段"
+        },
+        {
+          "word": "安全保障",
+          "reading": "あんぜんほしょう",
+          "pos": "名詞",
+          "meaning": "安全保障、安保"
+        },
+        {
+          "word": "協議",
+          "reading": "きょうぎ",
+          "pos": "名詞/動詞",
+          "meaning": "協議、商討"
+        },
+        {
+          "word": "接触",
+          "reading": "せっしょく",
+          "pos": "名詞/動詞",
+          "meaning": "接觸"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜をめぐる",
+          "connection": "名詞 ＋ をめぐる ＋ 名詞",
+          "meaning": "圍繞著……、關於……",
+          "explanation": "用於表示以某個問題或話題為中心展開討論、爭論或產生相關事件。",
+          "example": "「台湾」をめぐる発言について議論が行われた。"
+        },
+        {
+          "pattern": "〜に反映させる",
+          "connection": "名詞 ＋ に ＋ 反映させる",
+          "meaning": "反映到……之中",
+          "explanation": "表示將某種意見、立場或情況融入、體現在結果或文件中。",
+          "example": "現場の意見を新しい方針に反映させる。"
+        },
+        {
+          "pattern": "初めて",
+          "connection": "動詞連用形（て形）＋ はじめて",
+          "meaning": "……之後首次／初次……",
+          "explanation": "表示在某個狀況發生或達成之後，才迎來第一次的某個動作或狀態。",
+          "example": "その問題について話し合ったあとで初めて、お互いの意見が分かった。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "高市首相はG20でどのような成果を上げましたか？",
+          "options": [
+            "日本独自の安全保障をすべて取りやめた",
+            "日本の立場を首脳宣言に反映させた",
+            "中国との国交を完全に断絶した",
+            "アメリカとの会談を行わなかった"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「日本の立場を首脳宣言に反映させることに成功しました」，可知高市首相成功將日本的立場反映在首腦宣言中。"
+        },
+        {
+          "question": "文中の「硬軟織り交ぜた対応」とは、どのような意味ですか？",
+          "options": [
+            "硬い物と柔らかい物を混ぜて販売すること",
+            "ただひたすら強硬な態度を取り続けること",
+            "状況に応じて、強硬な態度と柔軟な態度を使い分けること",
+            "外交を一切行わないこと"
+          ],
+          "correctIndex": 2,
+          "explanation": "「硬軟織り交ぜる」是慣用語，意指「軟硬兼施」，也就是根據情況交替使用強硬與溫和（柔軟）的應對方式。"
+        },
+        {
+          "question": "高市首相はアメリカの誰と会談しましたか？",
+          "options": [
+            "習近平氏",
+            "トランプ大統領",
+            "G20の事務総長",
+            "国連事務総長"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「アメリカのトランプ大統領とも会談し」，可知會談對象是美國總統川普。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261216-FRnP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEh1STByRzNyRTd0dERkSnlibUNJXzFEWWFpaUdjdXJ6ZW1lY3NKaE5KZF8tUlF0aGFlUmswUjVhQk5WVjFJdHBYZml3bFVPd2J3YXM1UzY2UlcyLVFMb0VXWGlUdTlSc2lyWTNqSk56MExFWXl6Yy1VSjU1RTctWURKMmNWcU5mUVpLTg?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "國際",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>今<rt>いま</rt></ruby>すぐ<ruby>戦争<rt>せんそう</rt></ruby>をやめろ！<ruby>厳<rt>きび</rt></ruby>しい<ruby>非難<rt>ひなん</rt></ruby>を<ruby>受<rt>う</rt></ruby>けるロシアのプーチン<ruby>大統領<rt>だいとうりょう</rt></ruby>",
+      "titleZh": "「馬上停止戰爭！」遭受嚴厲批評的俄羅斯總統普丁",
+      "summaryZh": "俄羅斯總統普丁在國際社會上遭到嚴厲批判，「立刻停止戰爭」的聲浪不斷。儘管俄方試圖重返國際社會，但相關的宣傳與動作反而帶來反效果，陷入四面楚歌的窘境。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>国際社会<rt>こくさいしゃかい</rt></ruby>では、ロシアのウクライナに<ruby>対<rt>たい</rt></ruby>する<ruby>不法<rt>ふほう</rt></ruby><ruby>侵攻<rt>しんこう</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、<ruby>厳<rt>きび</rt></ruby>しい<ruby>非難<rt>ひなん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。「<ruby>今<rt>いま</rt></ruby>すぐ<ruby>戦争<rt>せんそう</rt></ruby>をやめろ」という<ruby>意見<rt>いけん</rt></ruby>が<ruby>大勢<rt>たいせい</rt></ruby>を<ruby>占<rt>しめ</rt></ruby>め、ロシアのプーチン<ruby>大統領<rt>だいとうりょう</rt></ruby>は<ruby>針<rt>はり</rt></ruby>のむしろの<ruby>状態<rt>じょうたい</rt></ruby>となっています。",
+          "zh": "國際社會對於俄羅斯對烏克蘭的不法侵略，持續發出嚴厲的批判聲音。「立刻停止戰爭」的意見佔了大多數，俄羅斯總統普丁目前處於如坐針氈的狀態。"
+        },
+        {
+          "jp": "プーチン<ruby>大統領<rt>だいとうりょう</rt></ruby>は<ruby>国際社会<rt>こくさいしゃかい</rt></ruby>への<ruby>復帰<rt>ふっき</rt></ruby>を<ruby>アピールしようと<ruby>試<rt>こころ</rt></ruby>みましたが、その<ruby>狙<rt>ねら</rt></ruby>いは<ruby>裏目<rt>うらめ</rt></ruby>に出ました。G20などの<ruby>場<rt>ば</rt></ruby>でもロシアを<ruby>批判<rt>ひはん</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>が<ruby>相次<rt>あいつ</rt></ruby>ぎ、「<ruby>最大<rt>さいだい</rt></ruby>の<ruby>貢献<rt>こうけん</rt></ruby>は<ruby>戦争<rt>せんそう</rt></ruby>を<ruby>終<rt>お</rt></ruby>わらせることだ」と<ruby>指摘<rt>してき</rt></ruby>されています。",
+          "zh": "普丁總統企圖向外界展現重返國際社會的姿態，但這個企圖卻帶來了反效果。在G20等場合也相繼出現批判俄羅斯聲音，並被指出「最大的貢獻就是結束戰爭」調停。"
+        },
+        {
+          "jp": "また、イギリスの<ruby>首相<rt>しゅしょう</rt></ruby>がウクライナをめぐる<ruby>政策<rt>せいさく</rt></ruby>は<ruby>不変<rt>ふへん</rt></ruby>であると<ruby>主張<rt>しゅちょう</rt></ruby>するなど、<ruby>欧米<rt>おうべい</rt></ruby><ruby>各国<rt>かっこく</rt></ruby>もウクライナへの<ruby>支援<rt>しえん</rt></ruby>とロシアへの<ruby>圧力<rt>あつりょく</rt></ruby>を<ruby>継続<rt>けいぞく</rt></ruby>する<ruby>姿勢<rt>しせい</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>しています。",
+          "zh": "此外，英國首相主張關於烏克蘭的政策不變等，歐美各國也紛紛展現持續支援烏克蘭並對俄羅斯施壓的姿態。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "非難",
+          "reading": "ひなん",
+          "pos": "名詞・動詞",
+          "meaning": "責備、非難"
+        },
+        {
+          "word": "針のむしろ",
+          "reading": "はりのかしゅのむしろ",
+          "pos": "慣用語",
+          "meaning": "如坐針氈、處境艱難"
+        },
+        {
+          "word": "裏目に出る",
+          "reading": "うらめにでる",
+          "pos": "慣用語",
+          "meaning": "事與願違、帶來反效果"
+        },
+        {
+          "word": "不法侵攻",
+          "reading": "ふほうしんこう",
+          "pos": "名詞",
+          "meaning": "不法侵略"
+        },
+        {
+          "word": "貢献",
+          "reading": "こうけん",
+          "pos": "名詞・動詞",
+          "meaning": "貢獻"
+        },
+        {
+          "word": "不変",
+          "reading": "ふへん",
+          "pos": "名詞",
+          "meaning": "不變"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜をめぐる",
+          "connection": "名詞 + をめぐる + 名詞",
+          "meaning": "圍繞著……、關於……",
+          "explanation": "用於表示以某個問題或主題為中心，展開議論或爭端。",
+          "example": "ウクライナをめぐる政策について話し合われた。"
+        },
+        {
+          "pattern": "〜ようとする / 〜ようと試みる",
+          "connection": "動詞意志形 + と（する / 試みる）",
+          "meaning": "試圖……、想要……",
+          "explanation": "表示企圖或嘗試去做某個動作。",
+          "example": "国際社会への復帰をアピールしようと試みた。"
+        },
+        {
+          "pattern": "〜ざるを得ない",
+          "connection": "動詞未然形（ない形） + ざるを得ない（※する動詞はせざるを得ない）",
+          "meaning": "不得不……",
+          "explanation": "表示雖非本意，但受客觀環境逼迫而必須採取某個行動。",
+          "example": "厳しい批判に直面し、方針を変えざるを得ない。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章中提到プーチン大統領の「アピール」はどうなりましたか？",
+          "options": [
+            "大成功して国際社会に受け入れられた",
+            "狙いが裏目に出て、さらに批判された",
+            "計画通りにウクライナ問題が解決した",
+            "イギリスの首相から賞賛された"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段指出，普丁企圖重返國際社會的宣傳「狙いは裏目に出ました（帶來反效果）」，因此選項2正確。"
+        },
+        {
+          "question": "文章中提到G20等場合，對於戰爭有什麼樣的聲音？",
+          "options": [
+            "ロシアを支持する声が多数だった",
+            "最大の貢献は戦争を終わらせることだという声があった",
+            "戦争をすぐに拡大すべきだという意見が出た",
+            "誰もウクライナ問題について言及しなかった"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段明確提及「『最大の貢献は戦争を終わらせることだ』と指摘されています」，因此選項2正確。"
+        },
+        {
+          "question": "「針のむしろ」の意味として最も適切なものはどれですか？",
+          "options": [
+            "非常にリラックスしている状態",
+            "多くの人に尊敬されている状態",
+            "非常に居心地が悪く、落ち着かない状態",
+            "計画が順調に進んでいる状態"
+          ],
+          "correctIndex": 2,
+          "explanation": "「針のむしろ」是慣用語，意指「如坐針氈、處境非常艱難與尷尬」，對應選項3。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261216-piQT9vYz01",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yY05uMWVIOWhleWhaQldHZTl6cXBqcGlOQnVRN1hLRFphaF9fYVEyUFpvUzJZeGd4V2RDT1BIaEdmR3hLOVZrWlBNZXMzc1J1VzBUWTVxUTU2ZExhY1VYeEVCNkpaaUk1dFRjbA?oc=5",
@@ -4209,610 +4813,6 @@
           ],
           "correctIndex": 0,
           "explanation": "文章第一段提到「人気スポーツセダン『スカイライン』の新型車を初めて公開しました。」。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-VObj9vYz01",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyRkt1T0ZqaGlTSWdFWFBoRVlmZWlreFd5cVp1dU54d2NnWndUdURHWHdxVVU2RXhIVFRBWlhRZ1BoSXhxdEpLMV9KcElpMXY1UGNwNWg1YmtSZ1BwUENn?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "經濟",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>日本<rt>にほん</rt></ruby>とEU、<ruby>電気自動車<rt>でんきじどうしゃ</rt></ruby><ruby>優遇<rt>ゆうぐう</rt></ruby><ruby>措置<rt>そち</rt></ruby>を<ruby>巡<rt>めぐ</rt></ruby>り<ruby>協議<rt>きょうぎ</rt></ruby>を<ruby>開始<rt>かいし</rt></ruby>",
-      "titleZh": "日本與歐陽聯盟就電動車優惠措施展開協議",
-      "summaryZh": "日本與歐盟舉行首腦會談，針對歐洲電動車優惠措施可能將日本製產品排除在外表達強烈關切，雙方確認將展開正式協議。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>日本<rt>にほん</rt></ruby>とEU（<ruby>欧州連合<rt>おうしゅうれんごう</rt></ruby>）の<ruby>首脳<rt>しゅのう</rt></ruby><ruby>会談<rt>かいだん</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われ、<ruby>欧州<rt>おうしゅう</rt></ruby>のEV（<ruby>電気自動車<rt>でんきじどうしゃ</rt></ruby>）の<ruby>優遇<rt>ゆうぐう</rt></ruby><ruby>措置<rt>そち</rt></ruby>について<ruby>協議<rt>きょうぎ</rt></ruby>が<ruby>開始<rt>かいし</rt></ruby>されました。",
-          "zh": "日本與歐盟（EU）舉行了首腦會談，針對歐洲的電動車（EV）優惠措施，雙方確認開始進行協議。"
-        },
-        {
-          "jp": "<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は、<ruby>日本製<rt>にほんせい</rt></ruby>のEVが<ruby>優遇<rt>ゆうぐう</rt></ruby>の<ruby>対象外<rt>たいしょうがい</rt></ruby>とされることについて「<ruby>日本<rt>にほん</rt></ruby>が<ruby>除外<rt>じょがい</rt></ruby>されることに<ruby>懸念<rt>けねん</rt></ruby>がある」と<ruby>述<rt>の</rt></ruby>べ、<ruby>同等<rt>どうとう</rt></ruby>の<ruby>扱<rt>あつか</rt></ruby>いを<ruby>求<rt>もと</rt></ruby>めました。",
-          "zh": "高市首相針對日本製電動車可能被排除在優惠對象之外一事，表示「擔憂日本遭到排除」，並要求給予同等的對待。"
-        },
-        {
-          "jp": "<ruby>双方<rt>そうほう</rt></ruby>は、<ruby>自動車<rt>じどうしゃ</rt></ruby><ruby>産業<rt>さんぎょう</rt></ruby>の<ruby>公正<rt>こうせい</rt></ruby>な<ruby>競争<rt>きょうそう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るため、ひきつづき<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いを<ruby>進<rt>すす</rt></ruby>めることを確認しました。",
-          "zh": "雙方確認將為了維護汽車產業的公平競爭，繼續推進協商對話。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "首脳会談",
-          "reading": "しゅのうかいだん",
-          "pos": "名詞",
-          "meaning": "首腦會談"
-        },
-        {
-          "word": "優遇措置",
-          "reading": "ゆうぐうそち",
-          "pos": "名詞",
-          "meaning": "優惠措施"
-        },
-        {
-          "word": "除外",
-          "reading": "じょがい",
-          "pos": "名詞・動詞",
-          "meaning": "排除、除外"
-        },
-        {
-          "word": "懸念",
-          "reading": "けねん",
-          "pos": "名詞・動詞",
-          "meaning": "擔憂、掛念"
-        },
-        {
-          "word": "同等",
-          "reading": "どうとう",
-          "pos": "名詞",
-          "meaning": "同等、相等"
-        },
-        {
-          "word": "協議",
-          "reading": "きょうぎ",
-          "pos": "名詞・動詞",
-          "meaning": "協議、協商"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~を巡って / ~を巡る",
-          "connection": "名詞 + を巡って",
-          "meaning": "圍繞著……、針對……",
-          "explanation": "表示以某個問題或事件為中心展開討論、爭論或發生事情。",
-          "example": "EV優遇措置を巡って、協議が開始された。"
-        },
-        {
-          "pattern": "~について / についての",
-          "connection": "名詞 + について",
-          "meaning": "關於……",
-          "explanation": "用來提示說話的主題或對象，相當於中文的「關於」。",
-          "example": "EUの優遇措置について話し合います。"
-        },
-        {
-          "pattern": "~ように求める",
-          "connection": "動詞辭書形/名詞 + に + 求める",
-          "meaning": "要求……",
-          "explanation": "表示向對方提出某種要求或請求。",
-          "example": "日本側は同等の扱いを求めた。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "高市首相は日本製のEVについて、どのような懸念を示しましたか？",
-          "options": [
-            "日本車が優遇対象から除外されることに懸念を示した",
-            "日本車の価格が高すぎることに懸念を示した",
-            "ヨーロッパでの販売台数が少なすぎることに懸念を示した",
-            "生産が間に合わないことに懸念を示した"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章中提到高市首相表示日本製EV被排除在優惠對象之外「日本が除外されることに懸念がある」，因此選項1正確。"
-        },
-        {
-          "question": "日本とEUの首脳会談で何が確認されましたか？",
-          "options": [
-            "自動車の輸出を全面的に禁止すること",
-            "EV優遇措置を巡る協議を開始すること",
-            "新しい自動車工場を共同で建設すること",
-            "EUが日本の基準をそのまま採用すること"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第一段與第三段均指出，雙方確認針對EV優遇措置開始進行協議與談判，故選選項2。"
-        },
-        {
-          "question": "日本側はEUに対して何を求めましたか？",
-          "options": [
-            "追加の補助金支給",
-            "日本製品の輸入禁止",
-            "同等の扱い",
-            "欧州市場からの撤退"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章第二段提到「同等の扱いを求めました」（要求給予同等的對待），因此選項3正確。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-VXc_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9INlBSTVczTUZfczR1Q1ZCdFZVWGJMOUlCZlBWWXZJbkZjREYyemRRdXctS3dwdkxyLWM2bFgzdEhROG82UzFOWndqVkdoOVhRM3FyUw?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>週間<rt>しゅうかん</rt></ruby><ruby>天気<rt>てんき</rt></ruby><ruby>予報<rt>よほう</rt></ruby>：<ruby>晴<rt>は</rt></ruby>れと<ruby>雨<rt>あめ</rt></ruby>が<ruby>交互<rt>こうご</rt></ruby>に、<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>大雨<rt>おおあめ</rt></ruby>の<ruby>恐<rt>おそ</rt></ruby>れ",
-      "titleZh": "一週氣象預報：晴雨交替，週末恐有大雨",
-      "summaryZh": "最新一週的天氣預報顯示，全日本的天氣將會在晴天與雨天之間交替變化。特別是週末期間，太平洋側地區可能會有強烈降雨，請民眾多加留意天氣變化。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>は、<ruby>晴<rt>は</rt></ruby>れと<ruby>雨<rt>あめ</rt></ruby>が<ruby>交互<rt>こうご</rt></ruby>にやってくる<ruby>変<rt>か</rt></ruby>わりやすい<ruby>天気<rt>てんき</rt></ruby>となっています。<ruby>明日<rt>あした</rt></ruby>からも<ruby>低気圧<rt>ていきあつ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いて<ruby>日本<rt>にほん</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づくため、<ruby>全国的<rt>ぜんこくてき</rt></ruby>に<ruby>安心<rt>あんしん</rt></ruby>できない<ruby>状態<rt>じょうたい</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きます。",
-          "zh": "本週的天氣是晴天與雨天交替出現的多變天氣。從明天開始，低氣壓也將持續接近日本，因此全國各地將持續處於不穩定的狀態。"
-        },
-        {
-          "jp": "<ruby>特<rt>とく</rt></ruby>に<ruby>週末<rt>しゅうまつ</rt></ruby>の19<ruby>日<rt>にち</rt></ruby>から20<ruby>日<rt>にち</rt></ruby>にかけては、<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>南岸<rt>なんがん</rt></ruby>を<ruby>低気圧<rt>ていきあつ</rt></ruby>が<ruby>進<rt>すす</rt></ruby>むため、<ruby>太平洋<rt>たいへいよう</rt></ruby><ruby>側<rt>がわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
-          "zh": "特別是在週末的 19 日到 20 日期間，由於低氣壓將通過本州南岸，以太平洋側為中心，有可能會降下大雨。"
-        },
-        {
-          "jp": "<ruby>地域<rt>ちいき</rt></ruby>によってはお<ruby>天気<rt>てんき</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>変<rt>かわ</rt></ruby>わることがありますから、お<ruby>出<rt>で</rt></ruby>かけの<ruby>前<rt>まえ</rt></ruby>には<ruby>最新<rt>さいしん</rt></ruby>の<ruby>気象<rt>きしょう</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>するようにしてください。",
-          "zh": "根據地區不同，天氣可能會急遽變化，因此請在出門前確認最新的氣象資訊。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "交互",
-          "reading": "こうご",
-          "pos": "副詞",
-          "meaning": "交互、交替"
-        },
-        {
-          "word": "低気圧",
-          "reading": "ていきあつ",
-          "pos": "名詞",
-          "meaning": "低氣壓"
-        },
-        {
-          "word": "南岸",
-          "reading": "なんがん",
-          "pos": "名詞",
-          "meaning": "南岸"
-        },
-        {
-          "word": "可能性",
-          "reading": "かのうせい",
-          "pos": "名詞",
-          "meaning": "可能性"
-        },
-        {
-          "word": "確認",
-          "reading": "かくにん",
-          "pos": "名詞/動詞",
-          "meaning": "確認"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~を中心に",
-          "connection": "名詞 + を中心に",
-          "meaning": "以……為主、以……為中心",
-          "explanation": "表示在某個範圍或某個事物中，以某一部分最為顯著或重要。",
-          "example": "週末は太平洋側を中心に強雨のおそれがあります。"
-        },
-        {
-          "pattern": "~ていく / ~てくる",
-          "connection": "動詞て形 + いく / くる",
-          "meaning": "逐漸……、向……發展",
-          "explanation": "「いく」表示動作朝遠離說話者的方向或未來發展，「くる」表示朝接近說話者的方向或過去到現在的發展。",
-          "example": "低気圧が近づいてきます。"
-        },
-        {
-          "pattern": "~ようにする",
-          "connection": "動詞辭書形/ない形 + ようにする",
-          "meaning": "努力做到……、請試著……",
-          "explanation": "用於表達個人的意志或提醒他人養成某種習慣或行為。",
-          "example": "お出かけの前には最新の気象情報を確認するようにしてください。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "今週の天気はどのように変化しますか。",
-          "options": [
-            "ずっと雨が降り続く",
-            "晴れと雨が交互にやってくる",
-            "毎日晴天が続く",
-            "雪ばかり降る"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第一段提到「今週の天気は、晴れと雨が交互にやってくる変わりやすい天気となっています」，因此選第二個選項。"
-        },
-        {
-          "question": "週末（19日〜20日）はどこを中心に強い雨が降るおそれがありますか。",
-          "options": [
-            "日本海側",
-            "太平洋側",
-            "北海道",
-            "九州北部"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第二段指出「太平洋側を中心に強い雨が降る可能性があります」，因此選太平洋側。"
-        },
-        {
-          "question": "お出かけの前に何をすることがすすめられていますか。",
-          "options": [
-            "新しい服を買う",
-            "傘を捨てる",
-            "最新の気象情報を確認する",
-            "テレビを消す"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章第三段最後提到「お出かけの前には最新の気象情報を確認するようにしてください」，因此應確認最新氣象資訊。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-WR3P29jPTU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UOWpLb3RjeGx1eHBrcTVzdXFManBualRzbGF5eXBaLVZCVmxXYzY1YmRnY2E2anJTOWo2OFVUa2h4MGdBZkU3a3lYcHN6QkdRdTlfNmFKanhXT1g5QUVWb1RLRWlNZHhEaTQyOVl0a0xidw?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>陸上自衛隊員<rt>りくじょうじえいたいん</rt></ruby>の<ruby>私的訓練<rt>してきくんれん</rt></ruby><ruby>事件<rt>じけん</rt></ruby>、<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>報告<rt>ほうこく</rt></ruby>に<ruby>不備<rt>ふび</rt></ruby>",
-      "titleZh": "陸上自衛隊員私人訓練事件，最初報告被指存在疏漏",
-      "summaryZh": "報導指出，陸上自衛隊員參與私人格闘技活動不幸身亡事件中，防衛省最初收到的報告內容僅稱「在格闘技活動中死亡」，未詳述是私下訓練，引發防衛大臣表示若早知詳細情況可能會採取不同應對，並遭到各界批評。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>陸上自衛隊<rt>りくじょうじえいたいん</rt></ruby>の<ruby>隊員<rt>たいいん</rt></ruby>たちが<ruby>行<rt>おこな</rt></ruby>った<ruby>私的<rt>してき</rt></ruby>な<ruby>訓練<rt>くんれん</rt></ruby>で、<ruby>一人<rt>ひとり</rt></ruby>の<ruby>隊員<rt>たいいん</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>する<ruby>事件<rt>じけん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きました。この<ruby>事件<rt>じけん</rt></ruby>をめぐり、<ruby>防衛大臣<rt>ぼうえいだいじん</rt></ruby>への<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>報告<rt>ほうこく</rt></ruby>に<ruby>十分<rt>じゅうぶん</rt></ruby>な<ruby>詳細<rt>しょうさい</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれていなかったことがわかりました。",
-          "zh": "陸上自衛隊員們進行的私人訓練中，發生了一名隊員死亡的事件。圍繞這起事件，據悉給防衛大臣最初的報告中並未包含足夠的詳細內容。"
-        },
-        {
-          "jp": "<ruby>防衛大臣<rt>ぼうえいだいじん</rt></ruby>は、もし<ruby>最初<rt>さいしょ</rt></ruby>から<ruby>詳細<rt>しょうさい</rt></ruby>を<ruby>把握<rt>はあく</rt></ruby>していれば「<ruby>別<rt>べつ</rt></ruby>の<ruby>対応<rt>たいおう</rt></ruby>もありえた」と<ruby>述<rt>の</rt></ruby>べました。<ruby>報道<rt>ほうどう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>から<ruby>捜査<rt>そうさ</rt></ruby><ruby>対象<rt>たいしょう</rt></ruby>であったことも<ruby>判明<rt>はんめい</rt></ruby>しています。",
-          "zh": "防衛大臣表示，如果一開始就掌握了詳細情況，「可能會有不同的應對方式」。同時也查明在報導之前就已被列為搜查對象。"
-        },
-        {
-          "jp": "この<ruby>問題<rt>もんだい</rt></ruby>は「<ruby>防衛省<rt>ぼうえいしょう</rt></ruby>の<ruby>信頼<rt>しんらい</rt></ruby><ruby>失墜<rt>しっつい</rt></ruby>」だとして、<ruby>政治家<rt>せいじか</rt></ruby>からも<ruby>厳<rt>きび</rt></ruby>しい<ruby>批判<rt>ひはん</rt></ruby>が<ruby>相次<rt>あいつ</rt></ruby>いでおり、<ruby>特別<rt>とくべつ</rt></ruby><ruby>防衛<rt>ぼうえい</rt></ruby><ruby>監察<rt>かんさつ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
-          "zh": "此問題被認為是「防衛省信譽失落」，政治人物也接連提出嚴厲批評，目前已啟動特別防衛監察。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "私的",
-          "reading": "してき",
-          "pos": "形容動詞",
-          "meaning": "私人的、非官方的"
-        },
-        {
-          "word": "把握",
-          "reading": "はあく",
-          "pos": "名詞・他動詞",
-          "meaning": "掌握、理解"
-        },
-        {
-          "word": "対応",
-          "reading": "たいおう",
-          "pos": "名詞・自動詞",
-          "meaning": "應對、對策"
-        },
-        {
-          "word": "信頼",
-          "reading": "しんらい",
-          "pos": "名詞・他動詞",
-          "meaning": "信賴、信任"
-        },
-        {
-          "word": "失墜",
-          "reading": "しっつい",
-          "pos": "名詞・自動詞",
-          "meaning": "失落、墜落（信用、地位等）"
-        },
-        {
-          "word": "批判",
-          "reading": "ひはん",
-          "pos": "名詞・他動詞",
-          "meaning": "批評、批判"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜をめぐり / 〜をめぐる",
-          "connection": "名詞 ＋ をめぐり",
-          "meaning": "圍繞著……、關於……",
-          "explanation": "用於表示針對某個問題、話題或爭端，有多方討論或相關動作。",
-          "example": "この事件をめぐり、様々な意見が出ている。"
-        },
-        {
-          "pattern": "もし〜なら / もし〜ていれば",
-          "connection": "もし ＋ 假定形",
-          "meaning": "如果……的話",
-          "explanation": "用於假設某個情況發生時的推測或結果。",
-          "example": "もし最初から知っていれば、別の対応をした。"
-        },
-        {
-          "pattern": "相次ぐ（あいつぐ）",
-          "connection": "動詞連用形 ＋ 相次ぐ",
-          "meaning": "相繼發生、接連不斷",
-          "explanation": "表示同類的事情連續不斷地發生。",
-          "example": "台風による被害のニュースが相次いでいる。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "防衛大臣は最初の報告について何と述べましたか？",
-          "options": [
-            "完璧な報告だった",
-            "詳細を把握していれば別の対応もあり得た",
-            "これ以上調査する必要はない",
-            "すぐに辞任するべきだ"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章中提到，防衛大臣表示如果最初就能掌握詳細情況的話，「別的対応もあり得た」（可能會有不同的應對）。"
-        },
-        {
-          "question": "這次事件中，自衛隊員是在哪裡死亡的？",
-          "options": [
-            "公式の戦争演習中",
-            "海外への派兵任務中",
-            "私的な訓練・格闘技イベント",
-            "部隊の食堂"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章指出，事件起因於隊員參與了私人的訓練（格闘技イベント）。"
-        },
-        {
-          "question": "政治家たちのこの問題に対する反応はどのようなものでしたか？",
-          "options": [
-            "全員が防衛省を称賛した",
-            "特に何も言わなかった",
-            "厳しい批判が相次いだ",
-            "すぐに事件を隠蔽しようとした"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章最後指出「自民からも批判相次ぐ」，顯示政治家們接連提出嚴厲批評。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-VVE_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wOGZHNGtLak8wU1ZITDBKSjVmbVJLNURVV0o2VzdOZGQ4UG83Sms1b3lDcXNDX2EtMmR1OFNIeGxQa2lseU1vcTNrYVlBR0ktOWJmb2tmNWpoM1lfQVNfS2s1RmtlUQ?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>福岡県<rt>ふくおかけん</rt></ruby>の<ruby>不<rt>ふ</rt></ruby><ruby>正<rt>せい</rt></ruby><ruby>支<rt>し</rt></ruby><ruby>出<rt>しゅつ</rt></ruby>をめぐり、<ruby>隠<rt>いん</rt></ruby><ruby>蔽<rt>ぺい</rt></ruby>の<ruby>可能性<rt>かのうせい</rt></ruby>が<ruby>浮上<rt>ふじょう</rt></ruby>",
-      "titleZh": "福岡縣涉嫌違規支出，浮現掩蓋真相的可能性",
-      "summaryZh": "本文報導福岡縣政府的違規支出問題，スポーツ局（體育局）未對外公布亦未向第三方委員會申報，引發外界對隱瞞真相的質疑，同時議員的海外視察也遭到批評與進一步追查。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>福岡県<rt>ふくおかけん</rt></ruby>の<ruby>不<rt>ふ</rt></ruby><ruby>正<rt>せい</rt></ruby><ruby>支<rt>し</rt></ruby><ruby>出<rt>しゅつ</rt></ruby>をめぐり、<ruby>スポーツ<rt>すぽーつ</rt></ruby><ruby>局<rt>きょく</rt></ruby>が<ruby>事態<rt>じたい</rt></ruby>を<ruby>公表<rt>こうひょう</rt></ruby>せず、<ruby>第三者<rt>だいさんしゃ</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>にも<ruby>申告<rt>しんこく</rt></ruby>していなかったことが<ruby>分<rt>わ</rt></ruby>かった。<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>隠<rt>かく</rt></ruby>そうとした<ruby>可能性<rt>かのうせい</rt></ruby>があると<ruby>厳<rt>きび</rt></ruby>しく<ruby>指摘<rt>してき</rt></ruby>されている。",
-          "zh": "關於福岡縣的違規支出問題，據悉體育局並未公布事實，亦未向第三方委員會申報。外界嚴厲指出，這可能有企圖隱瞞資訊的嫌疑。"
-        },
-        {
-          "jp": "この<ruby>問題<rt>もんだい</rt></ruby>に<ruby>関<rt>かん</rt></ruby>して、<ruby>議会<rt>ぎかい</rt></ruby>では<ruby>知事<rt>ちじ</rt></ruby>への<ruby>忖度<rt>そんたく</rt></ruby>があったのではないかと<ruby>追及<rt>ついきゅう</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。<ruby>服部<rt>はっとり</rt></ruby>・<ruby>県知事<rt>けんちじ</rt></ruby>は「<ruby>忖度<rt>そんたく</rt></ruby>ではない」と<ruby>否定<rt>ひてい</rt></ruby>しているが、<ruby>県議<rt>けんぎ</rt></ruby>らが<ruby>自民党<rt>じみんとう</rt></ruby><ruby>県議団<rt>けんぎだん</rt></ruby>を<ruby>離脱<rt>りだつ</rt></ruby>するなど、<ruby>政治的<rt>せいじてき</rt></ruby>な<ruby>動揺<rt>どうよう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いている。",
-          "zh": "針對此問題，議會中有人追問是否在揣摩知事的心意。服部縣知事雖否認此事，但隨著縣議員紛紛退出自民黨縣議團等動作，政治動盪仍在持續。"
-        },
-        {
-          "jp": "さらに、<ruby>議員<rt>ぎいん</rt></ruby>たちの<ruby>海外<rt>かいがい</rt></ruby><ruby>視察<rt>しさつ</rt></ruby>にいても、「なぜ<ruby>観光地<rt>かんこうち</rt></ruby>なのか」と<ruby>批判<rt>ひはん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっている。<ruby>視察<rt>しさつ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>の「ピラミッド<ruby>観光<rt>かんこう</rt></ruby>」などの<ruby>新<rt>あたら</rt></ruby>しい<ruby>疑惑<rt>ぎわく</rt></ruby>も<ruby>浮上<rt>ふじょう</rt></ruby>し、<ruby>今後<rt>こんご</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>される。",
-          "zh": "此外，議員們的海外視察也引發了「為什麼是觀光地」的批評聲浪。視察期間涉及「金字塔觀光」等新疑惑也浮上檯面，今後的調查備受關注。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "不正支出",
-          "reading": "ふせいししゅつ",
-          "pos": "名詞",
-          "meaning": "違規支出、不當開支"
-        },
-        {
-          "word": "隠蔽",
-          "reading": "いんぺい",
-          "pos": "名詞・動詞",
-          "meaning": "掩蓋、隱瞞"
-        },
-        {
-          "word": "忖度",
-          "reading": "そんたく",
-          "pos": "名詞・動詞",
-          "meaning": "揣摩上意、顧忌"
-        },
-        {
-          "word": "離脱",
-          "reading": "りだつ",
-          "pos": "名詞・動詞",
-          "meaning": "脫離、退出"
-        },
-        {
-          "word": "疑惑",
-          "reading": "ぎわく",
-          "pos": "名詞",
-          "meaning": "疑惑、嫌疑"
-        },
-        {
-          "word": "追及",
-          "reading": "ついきゅう",
-          "pos": "名詞・動詞",
-          "meaning": "追究、嚴加拷問"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜をめぐり / 〜をめぐる",
-          "connection": "名詞 ＋ をめぐり / をめぐる",
-          "meaning": "圍繞著……、針對……",
-          "explanation": "表示以某個問題或事件為中心，周圍展開了議論、爭論或對立。",
-          "example": "その事件をめぐって、様々なうわさが流れている。"
-        },
-        {
-          "pattern": "〜ないし、〜",
-          "connection": "動詞否定形 ＋ し、〜 (或名詞/形容詞否定)",
-          "meaning": "既不……而且不…… / 不僅不……而且……",
-          "explanation": "用於列舉多個否定的事實或理由。",
-          "example": "彼は謝罪もしないし、説明責任も果たしていない。"
-        },
-        {
-          "pattern": "〜のではないか",
-          "connection": "動詞/形容詞普通形 ＋ のではないか (名詞/ナ形容詞通常加な)",
-          "meaning": "該不會是……吧？ / 我想大概是……吧？",
-          "explanation": "用於柔和地表達說話者的推測、懷疑或意見。",
-          "example": "このままだと、計画が失敗するのではないかと思う。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "文章指出福岡縣のスポーツ局（體育局）對不正支出做了什麼處理？",
-          "options": [
-            "すぐに全額を返金し、記者会見を開いた",
-            "公表せず、第三者委員会にも申告しなかった",
-            "知事に直接報告し、すベてを明らかにいた",
-            "自主的に警察へ通報し、調査を依頼した"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據第一段內容，體育局「事態を公表せず、第三者委員会にも申告していなかった」（未對外公布，也未向第三方委員會申報），因此選項 2 正確。"
-        },
-        {
-          "question": "文中所提到的「知事への忖度」是什麼意思？",
-          "options": [
-            "知事命令大家去海外觀光",
-            "知事主動公開了不正當支出",
-            "揣摩知事的心意（迎合上意）",
-            "知事向議會提出了辭職申請"
-          ],
-          "correctIndex": 2,
-          "explanation": "「忖度（そんたく）」意指不待上級明說，便揣摩上級的心意並做出符合其期望的行動。"
-        },
-        {
-          "question": "關於議員們的海外視察，發生了什麼事？",
-          "options": [
-            "因為成效顯著受到高度稱讚",
-            "因為去了觀光地並傳出ピラミッド観光的新疑惑而遭到批評",
-            "因為預算不足而在出發前取消了行程",
-            "因為當地發生地震而被迫提前回國"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據第三段內容，議員的海外視察被質疑「為什麼是觀光地」，並且浮現了視察中「金字塔觀光」等新疑惑，引發批評。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-RlI_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERHZRbVFETHpSTWtvSTdIc3NKZjRKd0phRUtQUXVOZTZlQ2VyNzFuemdjSFVyNzNhUnlhbzUwU2ZqVzVlSlZBcWpPTk5YSy1HYnFvR1hWc0t6aGFtdUt2LVFR?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "國際",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "G20<ruby>首脳会議<rt>しゅのうかいぎ</rt></ruby>で、<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>習近平<rt>しゅうきんぺい</rt></ruby>氏がアメリカのトランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>の<ruby>隣<rt>となり</rt></ruby>へ",
-      "titleZh": "G20高峰會上，中國習近平站在美國川普總統身旁",
-      "summaryZh": "在G20高峰會的合影與會議中，中國國家主席習近平與美國總統川普比鄰而坐，展現出緊密的互動。儘管雙方在關稅政策上仍有對立，但此次峰會中的座位安排與互動備受國際社會關注。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>世界<rt>せかい</rt></ruby>の<ruby>首脳<rt>しゅのう</rt></ruby>が集まるG20サミットが<ruby>開会<rt>かいかい</rt></ruby>しました。<ruby>記念<rt>きねん</rt></ruby><ruby>写真<rt>しゃしん</rt></ruby>の<ruby>撮影<rt>さつえい</rt></ruby>で、<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>習近平<rt>しゅうきんぺい</rt></ruby><ruby>国家<rt>こっか</rt></ruby><ruby>主席<rt>しゅせき</rt></ruby>がアメリカのトランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>の<ruby>隣<rt>となり</rt></ruby>に立ちました。",
-          "zh": "聚集世界領袖的G20高峰會開幕了。在拍攝紀念照片時，中國國家主席習近平站在美國總統川普的身旁。"
-        },
-        {
-          "jp": "<ruby>全体<rt>ぜんたい</rt></ruby><ruby>会合<rt>かいごう</rt></ruby>でも2<ruby>人<rt>にん</rt></ruby>は<ruby>近<rt>ちか</rt></ruby>くの<ruby>席<rt>せき</rt></ruby>に<ruby>座<rt>すわ</rt></ruby>り、<ruby>親密<rt>しんみつ</rt></ruby>な<ruby>雰囲気<rt>ふんいき</rt></ruby>をアピールしました。トランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>による「<ruby>手厚<rt>てあつ</rt></ruby>い<ruby>歓待<rt>かんたい</rt></ruby>」があった<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>習<rt>しゅう</rt></ruby><ruby>主席<rt>しゅせき</rt></ruby>が<ruby>持参<rt>じさん</rt></ruby>の<ruby>水筒<rt>すいとう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うなどの<ruby>場面<rt>ばめん</rt></ruby>もありました。",
-          "zh": "在全體會議上，兩人也坐在相鄰的座位，展現出親密的氣氛。一方面有川普總統的「熱情款待」，另一方面也有習主席使用自己攜帶的水壺等場面。"
-        },
-        {
-          "jp": "2<ruby>人<rt>にん</rt></ruby>は<ruby>蜜月<rt>みつげつ</rt></ruby>ぶりを<ruby>見<rt>み</rt></ruby>せる<ruby>反面<rt>はんめん</rt></ruby>、<ruby>関税<rt>かんぜい</rt></ruby><ruby>政策<rt>せいさく</rt></ruby>などでは<ruby>引<rt>ひ</rt></ruby>き続き<ruby>対立<rt>たいりつ</rt></ruby>も<ruby>存在<rt>そんざい</rt></ruby>しており、今後の<ruby>外交<rt>がいこう</rt></ruby>の<ruby>動向<rt>どうこう</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
-          "zh": "兩人雖然展現出蜜月期般的關係，但反過來說，在關稅政策等方面仍持續存在對立，今後的外交動向備受關注。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "首脳",
-          "reading": "しゅのう",
-          "pos": "名詞",
-          "meaning": "領袖、首腦"
-        },
-        {
-          "word": "隣",
-          "reading": "となり",
-          "pos": "名詞",
-          "meaning": "旁邊、隔壁"
-        },
-        {
-          "word": "親密",
-          "reading": "しんみつ",
-          "pos": "形容動詞",
-          "meaning": "親密"
-        },
-        {
-          "word": "歓待",
-          "reading": "かんたい",
-          "pos": "名詞/動詞",
-          "meaning": "熱情款待"
-        },
-        {
-          "word": "対立",
-          "reading": "たいりつ",
-          "pos": "名詞/動詞",
-          "meaning": "對立"
-        },
-        {
-          "word": "動向",
-          "reading": "どうこう",
-          "pos": "名詞",
-          "meaning": "動向、趨勢"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜の一方で",
-          "connection": "動詞/形容詞普通形 + 一一方で、名詞 + である一方で",
-          "meaning": "一方面……另一方面……",
-          "explanation": "用於同時敘述兩種不同的狀況或性質。",
-          "example": "トランプ大統領の「手厚い歓待」があった一方で、習主席が持参の水筒を使う場面もあった。"
-        },
-        {
-          "pattern": "〜ぶり",
-          "connection": "名詞/動詞連用形 + ぶり",
-          "meaning": "……的樣子、……的情形",
-          "explanation": "表示某種狀態或行為的作風、樣子。",
-          "example": "トランプ大統領と習主席が蜜月ぶりをアピールした。"
-        },
-        {
-          "pattern": "〜反面",
-          "connection": "名詞 + の反面、形容動詞 + な反面、動詞普通形 + 反面",
-          "meaning": "一面……一面……、反面……",
-          "explanation": "表示同一事物具有兩個相反的側面。",
-          "example": "2人は蜜月ぶりを見せる反面、関税政策では対立も存在している。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "記念写真の撮影で、中国の習近平氏はどこに立ちましたか？",
-          "options": [
-            "トランプ大統領の隣",
-            "最後列の端",
-            "議長の正面",
-            "トランプ大統領から離れた席"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據文章第一段所述，在記念写真の撮影で、中国の習近平国家主席がアメリカのトランプ大統領の隣に立ちました（中國的習近平國家主席站在美國總統川普的旁邊）。"
-        },
-        {
-          "question": "習近平氏の行動について、本文にはどのようなことが書かれていますか？",
-          "options": [
-            "すべての会議を欠席した",
-            "アメリカ側のコップを拒否して持参の水筒を使用した",
-            "トランプ大統領と大げんかした",
-            "関税政策で完全に合意した"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據第二段所述，文章提到「習主席が持参の水筒を使う場面もあった」（也有習主席使用自己攜帶的水壺的場面）。"
-        },
-        {
-          "question": "記事によると、2人の関係について正しいものはどれですか？",
-          "options": [
-            "すべての政策で意見が完全に一致している",
-            "親密な様子を見せる一方で、政策上の対立も存在する",
-            "完全に敵対しており、会話もしていない",
-            "外交関係を完全に断絶した"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第三段所述，兩人雖然展現出親密的蜜月期，但在關稅政策等方面仍存在對立。"
         }
       ]
     }
