@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-16T12:51:01.877Z",
+  "updatedAt": "2026-12-16T18:41:17.464Z",
   "articles": [
+    {
+      "id": "nhk-20261216-pNZz9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVSGhPWjF6Tm1pT2RWOVpqY1NST19ReVBWeXpKUGR5VzhFa2RFMkFudjZYYy0zUXIzTlRUNEc0S2p3UUdmUENxdDFlQWhrbjVqZDRIVEJQZnM4cnpoakJtVnliaGZMM2xhMm8zMg?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>兵庫県<rt>ひょうごけん</rt></ruby><ruby>明石市<rt>あかしし</rt></ruby>で<ruby>建物<rt>たてもの</rt></ruby>が<ruby>崩落<rt>ほうらく</rt></ruby>、<ruby>歩道<rt>ほどう</rt></ruby>の<ruby>高齢<rt>こうれい</rt></ruby><ruby>女性<rt>じょせい</rt></ruby>3<ruby>人<rt>にん</rt></ruby>が<ruby>負傷<rt>ふしょう</rt></ruby>",
+      "titleZh": "兵庫縣明石市發生建築物崩塌，步道上3名高齡女性受傷",
+      "summaryZh": "兵庫縣明石市發生了一起嚴重的事故。一棟建築物的3樓陽台突然崩塌，壓垮了1樓的屋頂與走廊拱廊，導致當時正走在下方步道的三名高齡女性受傷送醫，其中一人重傷骨折。",
+      "paragraphs": [
+        {
+          "jp": "16<ruby>日<rt>にち</rt></ruby><ruby>午後<rt>ごご</rt></ruby>、<ruby>兵庫県<rt>ひょうごけん</rt></ruby><ruby>明石市<rt>あかしし</rt></ruby>の<ruby>洋品店<rt>ようひんてん</rt></ruby>で、<ruby>建物<rt>たてもの</rt></ruby>の3<ruby>階<rt>かい</rt></ruby>にある<ruby>ベランダが<rt>ベランダが</rt></ruby><ruby>突然<rt>とつぜん</rt></ruby><ruby>崩落<rt>ほうらく</rt></ruby>しました。",
+          "zh": "16日下午，兵庫縣明石市的一間服飾店發生了建築物3樓陽台突然崩塌的事故。"
+        },
+        {
+          "jp": "その<ruby>影響<rt>えいきょう</rt></ruby>で1<ruby>階<rt>かい</rt></ruby>の<ruby>屋根<rt>やね</rt></ruby>やアーケードが<ruby>倒壊<rt>とうかい</rt></ruby>し、<ruby>下<rt>した</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いていた80代とみられる<ruby>高齢<rt>こうれい</rt></ruby><ruby>女性<rt>じょせい</rt></ruby>3<ruby>人<rt>にん</rt></ruby>が<ruby>下敷<rt>したじ</rt></ruby>きになりました。",
+          "zh": "受此影響，1樓的屋頂與拱廊倒塌，導致走在下方、大約80多歲的3名高齡女性被壓在底下。"
+        },
+        {
+          "jp": "3<ruby>人<rt>にん</rt></ruby>は<ruby>病院<rt>びょういん</rt></ruby>に<ruby>搬送<rt>はんそう</rt></ruby>されましたが、そのうち1<ruby>人<rt>in</rt></ruby>が<ruby>腰<rt>こし</rt></ruby>の<ruby>骨<rt>ほね</rt></ruby>を<ruby>折<rt>お</rt></ruby>るなどの<ruby>重傷<rt>じゅうしょう</rt></ruby>を<ruby>負<rt>お</rt></ruby>いました。<ruby>警察<rt>けいさつ</rt></ruby>と<ruby>消防<rt>しょうぼう</rt></ruby>が<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べています。",
+          "zh": "3人隨後被送往醫院，其中1人腰部骨折等受了重傷。警方與消防單位目前正在調查事故原因。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "崩落",
+          "reading": "ほうらく",
+          "pos": "名詞 / 動詞",
+          "meaning": "崩塌、坍塌"
+        },
+        {
+          "word": "倒壊",
+          "reading": "とうかい",
+          "pos": "名詞 / 動詞",
+          "meaning": "倒塌、毀壞"
+        },
+        {
+          "word": "歩道",
+          "reading": "ほどう",
+          "pos": "名詞",
+          "meaning": "人行道、步道"
+        },
+        {
+          "word": "下敷き",
+          "reading": "したじき",
+          "pos": "名詞",
+          "meaning": "被壓在底下"
+        },
+        {
+          "word": "搬送",
+          "reading": "はんそう",
+          "pos": "名詞 / 動詞",
+          "meaning": "搬運、送醫"
+        },
+        {
+          "word": "重傷",
+          "reading": "じゅうしょう",
+          "pos": "名詞",
+          "meaning": "重傷"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜とみられる",
+          "connection": "動詞普通形 / 名詞 + とみられる",
+          "meaning": "被認為是……、預計……",
+          "explanation": "用於客觀推測或報導，表示根據目前的狀況判斷，推測某事很有可能是真的。",
+          "example": "事故当時、現場には80代とみられる女性がいた。"
+        },
+        {
+          "pattern": "〜など",
+          "connection": "名詞 + など",
+          "meaning": "……等（舉例或列舉）",
+          "explanation": "用於列舉數個事物中的一部分，或者指出代表性的例子。",
+          "example": "腰の骨を折るなどの重傷を負いました。"
+        },
+        {
+          "pattern": "〜ている",
+          "connection": "動詞て形 + いる",
+          "meaning": "正在進行 / 狀態持續",
+          "explanation": "表示動作正在發生，或動作完成後的狀態持續中。",
+          "example": "警察と消防が原因を調べています。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "這次事故中，最初是什麼地方先發生崩塌的？",
+          "options": [
+            "1階の屋根",
+            "3階のベランダ",
+            "アーケードの柱",
+            "病院の入り口"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文「建物3階にあるベランダが突然崩落しました」，可知最初是3樓的陽台崩塌。"
+        },
+        {
+          "question": "事故造成了什麼樣的結果？",
+          "options": [
+            "沒有人受傷",
+            "3名高齡女性受傷，其中1人重傷",
+            "建築物完全沒有受損",
+            "只有店家老闆受傷"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文，步行中的3名高齡女性被壓在底下送醫，其中1人腰部骨折等受重傷。"
+        },
+        {
+          "question": "「下敷きになる」的意思是什麼？",
+          "options": [
+            "把墊子鋪在地上",
+            "購買新的文具",
+            "被壓在倒塌的物體下方",
+            "坐在椅子上休息"
+          ],
+          "correctIndex": 2,
+          "explanation": "「下敷きになる」意指被倒塌的建築物或重物壓在底下。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261216-TjI_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxaFNZOGxuNVFXVWdScFl3UEROME1oczFVd3pvN1ZDU2hBLWFtUEtuandIZERBSkI0NjJqZG5FcXhOcVFvLXdJdDV0aC1MeDN2?oc=5",
@@ -4697,122 +4819,6 @@
           ],
           "correctIndex": 1,
           "explanation": "在文脈中，「ハイテク関連の株が重荷となり」指的是科技股成為拖累市場的負擔或負面因素。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-kZrP29jPTU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXdi13b0E1SWpZZ2xsMnBxMUN3RXVrTmNjUHdsaTVvRkRXLUF1dzBaY1dRbDh1R1o0WnNpYTZwTTVSUFpyWlQ1NTZ5RFk?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "經濟",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "日産<ruby>自動車<rt>じどうしゃ</rt></ruby>、<ruby>新型<rt>しんがた</rt></ruby>「スカイライン」を<ruby>公開<rt>こうかい</rt></ruby>！13<ruby>年<rt>ねん</rt></ruby>ぶり<ruby>全面<rt>ぜんめん</rt></ruby><ruby>刷新<rt>さっしん</rt></ruby>",
-      "titleZh": "日產汽車公開新型「Skyline」！13年來首度全面改款",
-      "summaryZh": "日產汽車於2026年12月14日公開了備受矚目的新型「Skyline」跑房車。這是該車款睽違13年的全面大改款，並透過人工智慧（AI）技術將開發時間縮短了一半以上，展現出全新的開發體制與強烈的復古創新風格。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>日産<rt>にっさん</rt></ruby><ruby>自動車<rt>じどうしゃ</rt></ruby>は14<ruby>日<rt>にち</rt></ruby>、<ruby>人気<rt>にんき</rt></ruby>スポーツセダン「スカイライン」の<ruby>新型<rt>しんがた</rt></ruby><ruby>車<rt>しゃ</rt></ruby>を<ruby>初<rt>はつ</rt></ruby>めて<ruby>公開<rt>こうかい</rt></ruby>しました。<ruby>同車<rt>どうしゃ</rt></ruby>のフルモデルチェンジは13<ruby>年<rt>ねん</rt></ruby>ぶりとなります。",
-          "zh": "日產汽車於14日首次公開了人氣運動房車「Skyline」的新型車款。這是該車款睽違13年的全面大改款。"
-        },
-        {
-          "jp": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>新型<rt>しんがた</rt></ruby>では、<ruby>新<rt>しん</rt></ruby><ruby>体制<rt>たいせい</rt></ruby>の<ruby>導入<rt>どうにゅう</rt></ruby>やAI（<ruby>人工<rt>じんこう</rt></ruby><ruby>知能<rt>ちのう</rt></ruby>）の<ruby>活用<rt>かつよう</rt></ruby>により、<ruby>開発<rt>かいはつ</rt></ruby><ruby>期間<rt>きかん</rt></ruby>を<ruby>従来<rt>じゅうらい</rt></ruby>の<ruby>半分<rt>はんぶん</rt></ruby><ruby>以下<rt>いか</rt></ruby>に<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>短縮<rt>たんしゅく</rt></ruby>することに<ruby>成功<rt>せいこう</rt></ruby>しました。",
-          "zh": "在這次的新型車款中，透過導入新體制與運用AI（人工智慧），成功將開發期間大幅縮短至以往的一半以下。"
-        },
-        {
-          "jp": "<ruby>内装<rt>ないそう</rt></ruby>デザインには<ruby>歴代<rt>れきだい</rt></ruby>モデルをオマージュした<ruby>要素<rt>ようそ</rt></ruby>が<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>い</rt></ruby>れられており、ファンの<ruby>間<rt>あいだ</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>となっています。",
-          "zh": "內裝設計融入了向歷代車款致敬的元素，在車迷之間成為了熱門話題。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "公開",
-          "reading": "こうかい",
-          "pos": "名詞 / 動詞",
-          "meaning": "公開、展出"
-        },
-        {
-          "word": "刷新",
-          "reading": "さっしん",
-          "pos": "名詞 / 動詞",
-          "meaning": "革新、更新"
-        },
-        {
-          "word": "導入",
-          "reading": "どうにゅう",
-          "pos": "名詞 / 動詞",
-          "meaning": "引進、導入"
-        },
-        {
-          "word": "短縮",
-          "reading": "たんしゅく",
-          "pos": "名詞 / 動詞",
-          "meaning": "縮短"
-        },
-        {
-          "word": "要素",
-          "reading": "ようそ",
-          "pos": "名詞",
-          "meaning": "要素、成分"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜ぶり",
-          "connection": "名詞 ＋ ぶり",
-          "meaning": "隔了……時間、睽違……",
-          "explanation": "表示經過了一段時間之後，再次進行相同的動作或發生相同的情況。",
-          "example": "13年ぶり全面刷新。"
-        },
-        {
-          "pattern": "〜により",
-          "connection": "名詞 ＋ により",
-          "meaning": "由於、根據、透過……",
-          "explanation": "表示原因、手段或依據。",
-          "example": "AIの活用により、開発期間を短縮した。"
-        },
-        {
-          "pattern": "〜以下",
-          "connection": "名詞 / 數量詞 ＋ 以下",
-          "meaning": "以下、……以下（包含本數）",
-          "explanation": "表示未達某個標準或小於等於某個數值。",
-          "example": "開発期間を半分以下に短縮する。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "新型スカイラインのフルモデルチェンジは、何年ぶりですか。",
-          "options": [
-            "3年ぶり",
-            "10年ぶり",
-            "13年ぶり",
-            "30年ぶり"
-          ],
-          "correctIndex": 2,
-          "explanation": "文章中提到「同車のフルモデルチェンジは13年ぶりとなります。」，因此正確答案是 13 年ぶり。"
-        },
-        {
-          "question": "開発期間を大幅に短縮できた理由は何ですか。",
-          "options": [
-            "工場の数を減らしたから",
-            "新体制の導入やAIの活用により",
-            "海外の部品だけを使ったから",
-            "販売を中止したから"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章第二段指出「新体制の導入やAI（人工知能）の活用により、開発期間を...短縮することに成功しました。」。"
-        },
-        {
-          "question": "今回の新型スカイラインのジャンルは何ですか。",
-          "options": [
-            "スポーツセダン",
-            "大型トラック",
-            "電気バス",
-            "コンパクトカー"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章第一段提到「人気スポーツセダン『スカイライン』の新型車を初めて公開しました。」。"
         }
       ]
     }
