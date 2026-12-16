@@ -1,6 +1,366 @@
 {
-  "updatedAt": "2026-12-15T19:20:45.689Z",
+  "updatedAt": "2026-12-16T01:07:45.012Z",
   "articles": [
+    {
+      "id": "nhk-20261215-OXI_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNeFg4dV9md1NVWm4wNGxQZEtnNEZ0NGF2U0dMSjRWYU5feGItaWJWTE5heU1KWUJpQTBub2NJOFlOdXA0eDJNOVAzbUd3Rm9r?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "國際",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>日米<rt>にちべい</rt></ruby><ruby>首脳<rt>しゅのう</rt></ruby>が<ruby>会談<rt>かいだん</rt></ruby>、<ruby>安全保障<rt>あんぜんほしょう</rt></ruby>について<ruby>協議<rt>きょうぎ</rt></ruby>",
+      "titleZh": "日美領袖舉行會談，就國家安全保障進行協議",
+      "summaryZh": "高市早苗首相前往美國出席 G20 會議期間，與美國總統川普進行了約 35 分鐘的會談。雙方就修改安保相關文件以及重要礦物合作等議題交換了意見。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>高市<rt>たかいち</rt></ruby><ruby>早苗<rt>さなえ</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は、G20の<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>出席<rt>しゅっせき</rt></ruby>するためアメリカを<ruby>訪<rt>おとず</rt></ruby>れ、トランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>と<ruby>会談<rt>かいだん</rt></ruby>を行いました。",
+          "zh": "高市早苗首相為了出席 G20 會議而訪問美國，並與川普總統舉行了會談。"
+        },
+        {
+          "jp": "<ruby>会談<rt>かいだん</rt></ruby>では、<ruby>日本<rt>にほん</rt></rubyの<ruby>新<rt>しん</rt></ruby>しい「<ruby>国家<rt>こっか</rt></ruby><ruby>安全保障<rt>あんぜんほしょう</rt></ruby><ruby>戦略<rt>せんりゃく</rt></ruby>」の<ruby>改定<rt>かいてい</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>し、<ruby>近<rt>ちか</rt></ruby>日<ruby>中<rt>じゅう</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>だと<ruby>伝<rt>つた</rt></ruby>えました。",
+          "zh": "在會談中，她說明瞭日本修改新的「國家安全保障戰略」一事，並傳達了預計於近日內發布的消息。"
+        },
+        {
+          "jp": "また、<ruby>日本側<rt>にほんがわ</rt></ruby>の<ruby>提案<rt>ていあん</rt></ruby>により、<ruby>首脳<rt>しゅのう</rt></ruby><ruby>宣言<rt>せんげん</rt></ruby>に<ruby>重要<rt>じゅうよう</rt></ruby><ruby>鉱物<rt>こうぶつ</rt></ruby>の<ruby>記載<rt>きさい</rt></ruby>が<ruby>盛<rt>も</rt></ruby>り<ruby>込<rt>こ</rt></ruby>まれるなど、<ruby>両国<rt>りょうこく</rt></ruby>の<ruby>連携<rt>れんけい</rt></ruby>が<ruby>確認<rt>かくにん</rt></ruby>されました。",
+          "zh": "此外，根據日方提案，領袖宣言中也納入了重要礦物的記載，確認了兩國之間的合作關係。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "首脳",
+          "reading": "しゅのう",
+          "pos": "名詞",
+          "meaning": "領袖、元首"
+        },
+        {
+          "word": "会談",
+          "reading": "かいだん",
+          "pos": "名詞・動詞",
+          "meaning": "會談"
+        },
+        {
+          "word": "改定",
+          "reading": "かいてい",
+          "pos": "名詞・動詞",
+          "meaning": "修訂、改定"
+        },
+        {
+          "word": "発表",
+          "reading": "はっぴょう",
+          "pos": "名詞・動詞",
+          "meaning": "發表、公布"
+        },
+        {
+          "word": "提案",
+          "reading": "ていあん",
+          "pos": "名詞・動詞",
+          "meaning": "提案、建議"
+        },
+        {
+          "word": "連携",
+          "reading": "れんけい",
+          "pos": "名詞・動詞",
+          "meaning": "連繫、合作"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ため（に）",
+          "connection": "名詞＋の / 動詞辭書形 ＋ ために",
+          "meaning": "為了……、因為……",
+          "explanation": "表示目的或原因。在此用於表示「為了出席會議而訪問美國」。",
+          "example": "G20の会議に出席するためアメリカを訪れました。"
+        },
+        {
+          "pattern": "〜について",
+          "connection": "名詞 ＋ について",
+          "meaning": "關於……",
+          "explanation": "用於指出說話或思考的主題、對象。",
+          "example": "新しい国家安全保障戦略の改定について説明しました。"
+        },
+        {
+          "pattern": "〜により",
+          "connection": "名詞 ＋ により",
+          "meaning": "根據……、由於……",
+          "explanation": "表示依據、手段或原因。",
+          "example": "日本側の提案により、首脳宣言に重要鉱物が記載されました。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "高市首相此次訪美的目的是什麼？",
+          "options": [
+            "為了與川普總統度假",
+            "為了出席 G20 會議",
+            "為了購買重要礦物",
+            "為了舉行日本國內選舉"
+          ],
+          "correctIndex": 1,
+          "explanation": "第一段內文明確指出：「G20の会議に出席するためアメリカを訪れ」即是為了出席 G20 會議。"
+        },
+        {
+          "question": "高市首相在會談中向川普總統傳達了什麼訊息？",
+          "options": [
+            "即將辭去首相職務",
+            "近日內將發表新的國家安全保障戰略",
+            "希望美國停止進口礦物",
+            "將取消 G20 會議"
+          ],
+          "correctIndex": 1,
+          "explanation": "第二段提到，首相說明了安保戰略的改定，並傳達了「近日中に発表する予定だ」的訊息。"
+        },
+        {
+          "question": "首腦宣言中加入重要礦物記載的原因是什麼？",
+          "options": [
+            "美國單方面的決定",
+            "聯合國的命令",
+            "日本側的提案",
+            "G20 全體成員國的投票結果"
+          ],
+          "correctIndex": 2,
+          "explanation": "第三段開頭明確說明：「日本側の提案により、首脳宣言に重要鉱物の記載が盛り込まれるなど」，是由日方提案所致。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261215-Njdz9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wR0lyS2s4aFBMdHUtdkJHbzVTTVZDM3AyQnVjQlM3NjNJWGFINk5PVGk4dTRZMGdROGxnRlhXb2tKQjJ6eG8zdV9tckwtYTIyaGtDWVBPRXUwRkIyOXo3RTB3cw?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>防衛相<rt>ぼうえいしょう</rt></ruby>の<ruby>責任<rt>せきにん</rt></ruby><ruby>問題<rt>もんだい</rt></ruby>が<ruby>浮上<rt>ふじょう</rt></ruby>、<ruby>自衛隊員<rt>じえいたいん</rt></ruby><ruby>死亡<rt>しぼう</rt></ruby>で<ruby>野党<rt>やとう</rt></ruby>が<ruby>追及<rt>ついきゅう</rt></ruby>",
+      "titleZh": "防衛大臣責任問題浮現，因自衛隊員死亡遭野黨追究",
+      "summaryZh": "日本自衛隊發生隊員死亡事件，調查爆出隊員參與「私下訓練」的常態化問題。防衛大臣小泉的責任遭到野黨追究，高市首相也表示此事件絕不允許，防衛省需要深刻反省。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>陸上自衛隊<rt>りくじょうじえいたい</rt></ruby>の<ruby>3<rt>さん</rt></ruby><ruby>等<rt>とう</rt></ruby><ruby>陸尉<rt>りくい</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>した<ruby>事件<rt>じけん</rt></ruby>をめぐり、<ruby>防衛省<rt>ぼうえいしょう</rt></ruby>の<ruby>管理<rt>かんり</rt></ruby><ruby>体制<rt>たいせい</rt></ruby>が<ruby>厳<rt>き厳</rt></ruby>しく<ruby>問<rt>と</rt></ruby>われています。<ruby>所属<rt>しょぞく</rt></ruby><ruby>部隊<rt>ぶたい</rt></ruby>の<ruby>訓練<rt>くんれん</rt></ruby>に<ruby>満足<rt>まんぞく</rt></ruby>せず、<ruby>私的<rt>してき</rt></ruby>な<ruby>訓練<rt>くんれん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>して<ruby>暴行<rt>ぼうこう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた<ruby>疑<rt>うたが</rt></ruby>いがあります。",
+          "zh": "圍繞著陸上自衛隊三等陸尉死亡的事件，防衛省的管理體系正受到嚴格質疑。據疑隊員因對所屬部隊的訓練感到不滿，參加了私下訓練並遭受暴行。"
+        },
+        {
+          "jp": "この<ruby>問題<rt>もんだい</rt></ruby>で、<ruby>小泉<rt>こいずみ</rt></ruby><ruby>防衛大臣<rt>ぼうえいだいじん</rt></ruby>の<ruby>責任<rt>せきにん</rt></ruby>を<ruby>求<rt>もと</rt></ruby>める<ruby>声<rt>こえ</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まっています。<ruby>野党<rt>やとう</rt></ruby>は<ruby>政府<rt>せいふ</rt></ruby>の<ruby>対応<rt>たいおう</rt></ruby>や<ruby>虚偽<rt>きょぎ</rt></ruby><ruby>報告<rt>ほうこく</rt></ruby>の<ruby>可能性<rt>かのうせい</rt></ruby>について<ruby>厳<rt>きび</rt></ruby>しく<ruby>追及<rt>ついきゅう</rt></ruby>しています。",
+          "zh": "在此問題上，要求小泉防衛大臣承擔責任的呼聲日益高漲。野黨正針對政府的應對方式以及虛偽報告的可能性進行嚴厲追究。"
+        },
+        {
+          "jp": "<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は、こうした「<ruby>私的<rt>してき</rt></ruby><ruby>訓練<rt>くんれん</rt></ruby>」の<ruby>事件<rt>じけん</rt></ruby>は「あってはならない」と<ruby>述<rt>の</rt></ruby>べ、<ruby>防衛省<rt>ぼうえいしょう</rt></ruby>の<ruby>報告<rt>ほうこく</rt></ruby><ruby>体制<rt>たいせい</rt></ruby>についても「しっかり<ruby>反省<rt>はんせい</rt></ruby>すべきだ」と<ruby>指摘<rt>してき</rt></ruby>しました。",
+          "zh": "高市首相表示，這類「私下訓練」事件是「絕對不允許的」，並指出防衛省的報告體系也「應該要好好反省」。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "防衛相",
+          "reading": "ぼうえいしょう",
+          "pos": "名詞",
+          "meaning": "防衛大臣"
+        },
+        {
+          "word": "浮上",
+          "reading": "ふじょう",
+          "pos": "名詞/動詞",
+          "meaning": "浮現、顯露"
+        },
+        {
+          "word": "追及",
+          "reading": "ついきゅう",
+          "pos": "名詞/動詞",
+          "meaning": "追究、追問"
+        },
+        {
+          "word": "私的",
+          "reading": "してき",
+          "pos": "形容動詞",
+          "meaning": "私人的、非官方的"
+        },
+        {
+          "word": "常態化",
+          "reading": "じょうたいか",
+          "pos": "名詞/動詞",
+          "meaning": "常態化"
+        },
+        {
+          "word": "虚偽",
+          "reading": "きょぎ",
+          "pos": "名詞",
+          "meaning": "虛偽、假"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "をめぐり",
+          "connection": "名詞 + をめぐり",
+          "meaning": "圍繞著……、針對……",
+          "explanation": "表示以某個問題或事件為中心，周圍展開了議論、爭論或相關動作。",
+          "example": "その事件をめぐり、様々な噂が流れている。"
+        },
+        {
+          "pattern": "あってはならない",
+          "connection": "動詞て形 + はならない",
+          "meaning": "決不能……、不應該發生……",
+          "explanation": "表示從社會規範或道德角度來看，某事絕對不能發生或不能去做。",
+          "example": "このようなミスは二度とあってはならない。"
+        },
+        {
+          "pattern": "〜ざるを得ない",
+          "connection": "動詞未然形（ない形） + ざるを得ない（※「する」變成「せざるを得ない」）",
+          "meaning": "不得不……、只好……",
+          "explanation": "表示雖非本意，但受客觀形勢或情理所迫，必須採取某種行動。",
+          "example": "計画の変更をせざるを得ない状況になった。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章中提到這次事件是因為什麼原因引起的？",
+          "options": [
+            "防衛大臣主動辭職",
+            "自衛隊員參與私下訓練並死亡",
+            "官方預算分配不均",
+            "海外演習發生意外"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據第一段內容，事件起因於陸上自衛隊3等陸尉死亡，且生前曾參加「私下訓練」並遭受暴行疑雲。"
+        },
+        {
+          "question": "高市首相對於「私下訓練」事件的看法為何？",
+          "options": [
+            "認為這是正常的軍事訓練",
+            "覺得防衛省不需要反省",
+            "表示這絕對是不應該發生且防衛省要反省的事",
+            "認為野黨的追究沒有道理"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第三段，高市首相表示這類事件「あってはならない（絕不允許）」，並要求防衛省好好反省。"
+        },
+        {
+          "question": "文法「あってはならない」的正確含意是什麼？",
+          "options": [
+            "必須要發生的事",
+            "絕不能發生的事",
+            "可能可以發生的事",
+            "已經發生過的事"
+          ],
+          "correctIndex": 1,
+          "explanation": "「〜てはならない」表示禁止或不允許，故「あってはならない」意指「絕對不能發生的事」。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261215-azQ_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwZDBvM3R2NFdVUG9vRGlrYkxSZHpDcmszZmI4S1FEc0xiSnl6eU1hU3VJWC1hekFXUWQzM3IzQi1xNlNkSThhNVB4aEJEMTk4?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-15",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>2032年<rt>にせんさんじゅうにねん</rt></ruby>の<ruby>五輪<rt>ごりん</rt></ruby>で<ruby>野球<rt>やきゅう</rt></ruby>やソフトボールが<ruby>候補<rt>こうほ</rt></ruby>に、<ruby>一方<rt>いっぽう</rt></ruby>でゴルフや<ruby>馬術<rt>ばじゅつ</rt></ruby>に<ruby>除外<rt>じょがい</rt></ruby>の<ruby>可能性<rt>かのうせい</rt></ruby>",
+      "titleZh": "2032年奧運棒球與壘球成候選項目，另一方面高爾夫與馬術面臨被排除的可能性",
+      "summaryZh": "報導指出，2032年布里斯本奧運正在研討新增與調整比賽項目。棒球、壘球與五人制足球（フットサル）被列為候選項目，然而高爾夫球與馬術等項目則面臨可能被除外的危機。",
+      "paragraphs": [
+        {
+          "jp": "2032<ruby>年<rt>ねん</rt></ruby>のブリスベンオリンピックに向けて、<ruby>新<rt>しん</rt></ruby>しい<ruby>競技<rt>きょうぎ</rt></ruby>の<ruby>選定<rt>せんてい</rt></ruby>が<ruby>進<rt>すす</rt></ruby>められています。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>発表<rt>はっぴょう</rt></ruby>で、<ruby>野球<rt>やきゅう</rt></ruby>やソフトボールが<ruby>追加<rt>ついか</rt></ruby><ruby>競技<rt>きょうぎ</rt></ruby>の<ruby>候補<rt>こうほ</rt></ruby>として<ruby>名前<rt>なまえ</rt></ruby>が<ruby>挙<rt>あ</rt></ruby>がりました。",
+          "zh": "針對2032年布里斯本奧運，目前正推進新比賽項目的選定。在這次的發表中，棒球與壘球被點名為新增項目的候選。"
+        },
+        {
+          "jp": "また、<ruby>人気<rt>にんき</rt></ruby>の<ruby>高<rt>たか</rt></ruby>いフットサルも<ruby>新<rt>あたら</rt></ruby>しい<ruby>候補<rt>こうほ</rt></ruby>として<ruby>検討<rt>けんとう</rt></ruby>されています。<ruby>日本<rt>にほん</rt></ruby>のファンにとっても<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>されるニュースとなっています。",
+          "zh": "此外，人氣很高的五人制足球（フットサル）也作為新候選項目被納入討論。這對日本球迷來說也是一則備受關注的新聞。"
+        },
+        {
+          "jp": "<ruby>一方<rt>いっぽう</rt></ruby>で、これまで<ruby>実施<rt>じっし</rt></ruby>されてきたゴルフや<ruby>馬術<rt>ばじゅつ</rt></ruby>などは、オリンピックのプログラムから<ruby>除外<rt>じょがい</rt></ruby>される<ruby>危機<rt>きき</rt></ruby>に<ruby>直面<rt>ちょくめん</rt></ruby>しています。<ruby>今後<rt>こんご</rt></ruby>の<ruby>正式<rt>せいしき</rt></ruby>な<ruby>決定<rt>けってい</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>されます。",
+          "zh": "另一方面，過去一直舉辦的高爾夫球與馬術等項目，則正面臨被奧運賽程排除的危機。未來的正式決定備受矚目。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "候補",
+          "reading": "こうほ",
+          "pos": "名詞",
+          "meaning": "候選、人選"
+        },
+        {
+          "word": "除外",
+          "reading": "じょがい",
+          "pos": "名詞/動詞",
+          "meaning": "排除、除外"
+        },
+        {
+          "word": "危機",
+          "reading": "きき",
+          "pos": "名詞",
+          "meaning": "危機"
+        },
+        {
+          "word": "検討",
+          "reading": "けんとう",
+          "pos": "名詞/動詞",
+          "meaning": "研討、檢討"
+        },
+        {
+          "word": "直面",
+          "reading": "ちょくめん",
+          "pos": "名詞/動詞",
+          "meaning": "面臨、面對"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~に向けて",
+          "connection": "名詞 + に向けて",
+          "meaning": "朝向、為了……",
+          "explanation": "表示為了達成某個目標或針對某個未來時間點，正積極進行準備。",
+          "example": "2032年のオリンピックに向けて、準備が進められている。"
+        },
+        {
+          "pattern": "一方で",
+          "connection": "子句1 + 一方で + 子句2",
+          "meaning": "另一方面……",
+          "explanation": "用來連接兩個相對立的事實、情況或觀點。",
+          "example": "野球が候補になる一方で、ゴルフが除外される危機にある。"
+        },
+        {
+          "pattern": "~に直面する",
+          "connection": "名詞 + に直面する",
+          "meaning": "面臨……（危機、困難等）",
+          "explanation": "表示碰到了重大問題、困難或危機局面。",
+          "example": "そのチームは大きな危機に直面している。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "32年五輪の候補として新しく名前が挙がったものはどれですか。",
+          "options": [
+            "ゴルフと馬術",
+            "野球・ソフトボールとフットサル",
+            "レスリングとビーチスポーツ",
+            "サッカーとバスケットボール"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段與第二段，棒球、壘球以及五人制足球（フットサル）被列為新增項目的候選。"
+        },
+        {
+          "question": "文章中提到，高爾夫和馬術面臨什麼情況？",
+          "options": [
+            "確定會獲得金牌",
+            "將成為絕對的核心項目",
+            "面臨被奧運除外的危機",
+            "參賽選手將會增加"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第三段「これまで実施されてきたゴルフや馬術などは、オリンピックのプログラムから除外される危機に直面しています」，可知面臨被除外的危機。"
+        },
+        {
+          "question": "文中的「候補」是什麼意思？",
+          "options": [
+            "淘汰",
+            "候選",
+            "勝利",
+            "危機"
+          ],
+          "correctIndex": 1,
+          "explanation": "「候補（こうほ）」在中文裡即為「候選」的意思，指符合資格、被提名考慮的人選或項目。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261215-aG4_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTl8yNHJlREtBeXdTUzZqRTRYa09maXBmT0Z4THB3OFhfaHZRME8yMXQ3dTd3Y0RMQk9mb2ZYTWY5ZllZdzRtVkpVVnhNakwtS0JUVzl5dEpmU1FOaEtRSkVvc2ZkRnVpTk5DOFZIRWlHdWtEWTNLTy1kcXhfWEE0M1hSeWoydDk4UjE3dDN5czg3aUhsMVlzWXc4TTUyREhn?oc=5",
@@ -4441,372 +4801,6 @@
           ],
           "correctIndex": 2,
           "explanation": "根據文章第三段「ウクライナのゼレンスキー氏は今回招待されませんでした」，可知他這次沒有受邀。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-VVRT9vYz01",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BaFJlU1Njd092OC1lREhnOGZCbFF4czNQOWJ3VUJoZ0FPRlZxUFpTSTJtTE5QdTYtMXBxeXpvUjhXcEh3dFBuYWtjRTFZNmFSc3JJS09CTVR6dWFYTDM3SXZGVFpKLVk0UUE?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>女子<rt>じょし</rt></ruby>プロゴルフ<ruby>協会<rt>きょうかい</rt></ruby>の<ruby>小林<rt>こばやし</rt></ruby><ruby>浩美<rt>ひろみ</rt></ruby><ruby>会長<rt>かいちょう</rt></ruby>が<ruby>退任<rt>たいにん</rt></ruby>を<ruby>表明<rt>ひょうめい</rt></ruby>",
-      "titleZh": "女子職業高爾夫協會會長小林浩美表明將卸任",
-      "summaryZh": "日本女子職業高爾夫協會（JLPGA）會長小林浩美在日前含淚宣布卸任。她擔任了8期共16年的長期政權，表示改革已告一段落，完成了自身的歷史使命。",
-      "paragraphs": [
-        {
-          "jp": "日本<ruby>女子<rt>じょし</rt></ruby>プロゴルフ<ruby>協会<rt>きょうかい</rt></ruby>の<ruby>小林<rt>こばやし</rt></ruby><ruby>浩美<rt>ひろみ</rt></ruby><ruby>会長<rt>かいちょう</rt></ruby>が、<ruby>今期限<rt>こんきげん</rt></ruby>りでの<ruby>退任<rt>たいにん</rt></ruby>を<ruby>表明<rt>ひょうめい</rt></ruby>しました。8<ruby>期<rt>き</rt></ruby>16<ruby>年<rt>ねん</rt></ruby>の<ruby>長期<rt>ちょうき</rt></ruby><ruby>政権<rt>せいけん</rt></ruby>となります。",
-          "zh": "日本女子職業高爾夫協會會長小林浩美表明將在任期屆滿時卸任。這將是她長達8期共16年的長期政權。"
-        },
-        {
-          "jp": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>涙<rt>なみだ</rt></ruby>ながらに「ひと<ruby>区切<rt>くぎ</rt></ruby>りがつき、その<ruby>役割<rt>やくわり</rt></ruby>を<ruby>終<rt>お</rt></ruby>えたと<ruby>感<rt>かん</rt></ruby>じております」と<ruby>述<rt>の</rt></ruby>べ、<ruby>長年<rt>ながねん</rt></ruby>の<ruby>改革<rt>かいかく</rt></ruby>に<ruby>一区切<rt>ひとくぎ</rt></ruby>りついたことを<ruby>明<rt>あか</rt></ruby>しました。",
-          "zh": "她含淚表示：「告一段落了，我覺得已經完成了我的角色與任務」，透露出長年推動的改革已告一段落。"
-        },
-        {
-          "jp": "<ruby>協会<rt>きょうかい</rt></ruby>は<ruby>来季<rt>らいき</rt></ruby>からシード<ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>規定<rt>きてい</rt></ruby>を<ruby>一部<rt>いちぶ</rt></ruby><ruby>変更<rt>へんこう</rt></ruby>するなど、<ruby>新<rt>しん</rt></ruby>たな<ruby>体制<rt>たいせい</rt></ruby>に向けて<ruby>動<rt>うご</rt></ruby>き<ruby>出<rt>で</rt></ruby>しています。",
-          "zh": "協會從下個賽季開始將部分變更種子選手的規定等，正朝著新的體制邁進。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "会長",
-          "reading": "かいちょう",
-          "pos": "名詞",
-          "meaning": "會長"
-        },
-        {
-          "word": "退任",
-          "reading": "たいにん",
-          "pos": "名詞/動詞",
-          "meaning": "卸任、退職"
-        },
-        {
-          "word": "表明",
-          "reading": "ひょうめい",
-          "pos": "名詞/動詞",
-          "meaning": "表明、公開表示"
-        },
-        {
-          "word": "役割",
-          "reading": "やくわり",
-          "pos": "名詞",
-          "meaning": "角色、任務、職責"
-        },
-        {
-          "word": "改革",
-          "reading": "かいかく",
-          "pos": "名詞/動詞",
-          "meaning": "改革"
-        },
-        {
-          "word": "規定",
-          "reading": "きてい",
-          "pos": "名詞",
-          "meaning": "規定、規則"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "～ながら（に）",
-          "connection": "動詞ます形去除ます / 名詞 + ながら",
-          "meaning": "一邊……；一邊（表示同時進行，或用於「涙ながらに」等表示伴隨某種狀態）",
-          "explanation": "在此處表示伴隨著淚水（涙ながらに）說出這番話。",
-          "example": "彼女は<ruby>涙<rt>なみだ</rt></ruby>ながらに<ruby>話<rt>はな</rt></ruby>した。"
-        },
-        {
-          "pattern": "～を終える",
-          "connection": "名詞 + をおえる",
-          "meaning": "結束……、完成……",
-          "explanation": "表示某個動作或階段的結束。",
-          "example": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>を<ruby>終<rt>お</rt></ruby>えて<ruby>帰宅<rt>きたく</rt></ruby>した。"
-        },
-        {
-          "pattern": "～と感じる",
-          "connection": "普通形 + と感じる",
-          "meaning": "覺得……、感到……",
-          "explanation": "用於表達說話者的主觀感受或看法。",
-          "example": "これは<ruby>大切<rt>たいせつ</rt></ruby>なことだと<ruby>感<rt>かん</rt></ruby>じます。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "小林浩美會長擔任了幾期幾年的會長？",
-          "options": [
-            "4期8年",
-            "6期12年",
-            "8期16年",
-            "10期20年"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文「8期16年の長期政権となります」，可知她擔任了8期16年。"
-        },
-        {
-          "question": "小林會長退任時的表現為何？",
-          "options": [
-            "帶著微笑高興地宣佈",
-            "含著淚水宣佈卸任",
-            "非常生氣地指責協會",
-            "毫無表情地讀稿"
-          ],
-          "correctIndex": 1,
-          "explanation": "內文提到「彼女は涙ながらに…述べました」，即為含淚訴說之意。"
-        },
-        {
-          "question": "關於協會未來的動向，下列何者正確？",
-          "options": [
-            "將完全解散女子高爾夫協會",
-            "維持所有現狀不做任何改變",
-            "明年起將取消所有比賽",
-            "從下個賽季開始將部分變更種子選手的規定"
-          ],
-          "correctIndex": 3,
-          "explanation": "內文指出「協会は来季からシード選手の規定を一部変更するなど」，因此正確答案為部分變更種子選手規定。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-lZVP29jPTU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LWtQUF9RVTlsZXdBVHRlX0lRSFhJT1ptVjBnaDVzSkxWSE5vTzUxRFo3emx5SUg4OFlLQlpKM0loUk5QX29tTE5qZ1RIc0xVUmpqeENyczFvcUxUWDNtV3FKekM1MjTSAXtBVV95cUxNVzJ4Qml2ZEl4UHFYOVVHUEYtWUl3Q0RLb0ZYa1Q5cUFZanFzTVE4YWgwTEtEeEUxMDZfb3ZvX3JaRkE3MW1QellubmgtV3diNFdxNUFOcGlmRTd0cnpneXcwaGRTRVhaay02Z0ltaERENllUSE51STFsRVU?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>石川遼<rt>いしかわりょう</rt></ruby>、<ruby>米<rt>べい</rt></ruby><ruby>男子<rt>だんし</rt></ruby>ゴルフ<ruby>最終<rt>さいしゅう</rt></ruby><ruby>予選会<rt>よせんかい</rt></ruby>で<ruby>出場権<rt>しゅつじょうけん</rt></ruby>を<ruby>逃<rt>のが</rt></ruby>す",
-      "titleZh": "石川遼於美國男子高爾夫最終預選賽中未能取得出場權",
-      "summaryZh": "日本知名高爾夫球選手石川遼參加美國男子高爾夫PGA巡回賽最終預選賽，最終未能獲得PGA巡回賽的正式出場權，明年將繼續在美國次級巡回賽奮鬥。不過他表示這幾年的累積「很有意義」，也看到了好的材料與希望。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>男子<rt>だんし</rt></ruby>ゴルフの<ruby>選手<rt>せんしゅ</rt></ruby>たちが、アメリカのPGAツアーの<ruby>出場権<rt>しゅつじょうけん</rt></ruby>をかけて<ruby>最終<rt>さいしゅう</rt></ruby><ruby>予選会<rt>よせんかい</rt></ruby>に<ruby>挑<rt>い挑</rt></ruby>みました。<ruby>石川遼<rt>いしかわりょう</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>や<ruby>金谷拓実<rt>かなやたくみ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>ら<ruby>日本勢<rt>にほんぜい</rt></ruby>は、<ruby>残念<rt>ざんねん</rt></ruby>ながらPGAツアーの<ruby>出場権<rt>しゅつじょうけん</rt></ruby>を<ruby>獲得<rt>かくとく</rt></ruby>することができませんでした。",
-          "zh": "日本男子高爾夫選手們為了爭取美國PGA巡回賽的出場權，挑戰了最終預選賽。石川遼選手與金谷拓實選手等日本勢力，很可惜未能獲得PGA巡回賽的出場權。"
-        },
-        {
-          "jp": "これによって、<ruby>石川<rt>いしかわりょう</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>来季<rt>らいき</rt></ruby>もアメリカの<ruby>下部<rt>かぶ</rt></ruby>ツアー（<ruby>次級<rt>じきゅう</rt></ruby>ツアー）を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>戦<rt>たたか</rt></ruby>うことになりました。<ruby>目標<rt>もくひょう</rt></ruby>としていた<ruby>最高峰<rt>さいこうほう</rt></ruby>のツアーへの<ruby>切符<rt>きっぷ</rt></ruby>は<ruby>遠<rt>とお</rt></ruby>かったものの、<ruby>本人<rt>ほんにん</rt></ruby>は「<ruby>良<rt>よ</rt></ruby>い<ruby>材料<rt>ざいりょう</rt></ruby>もある」と<ruby>前<rt>まえ</rt></ruby>を<ruby>向<rt>む</rt></ruby>いています。",
-          "zh": "因此，石川選手明年將繼續以美國次級巡回賽為中心進行比賽。雖然距離目標的最高級別巡回賽門票還很遙遠，但他本人保持樂觀，表示「也有好的材料（收穫）」。"
-        },
-        {
-          "jp": "<ruby>石川<rt>いしかわりょう</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、これまでのアメリカでの<ruby>下積<rt>したづみ</rt></ruby>み<ruby>生活<rt>せいかつ</rt></ruby>について「<ruby>有意義<rt>ゆういぎ</rt></ruby>だった」と<ruby>振り返<rt>ふりかえ</rt></ruby>っています。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>経験<rt>けいけん</rt></ruby>を<ruby>力<rt>ちから</rt></ruby>に変えて、さらなる<ruby>飛躍<rt>ひやく</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>します。",
-          "zh": "石川選手對於至今為止在美國的磨練生活回顧道「非常有意義」。他將把這次的經驗轉化為力量，朝著更大的飛躍前進。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "出場権",
-          "reading": "しゅつじょうけん",
-          "pos": "名詞",
-          "meaning": "出場權、參賽權"
-        },
-        {
-          "word": "予選会",
-          "reading": "よせんかい",
-          "pos": "名詞",
-          "meaning": "預選賽"
-        },
-        {
-          "word": "逃す",
-          "reading": "のがす",
-          "pos": "動詞",
-          "meaning": "錯失、放過"
-        },
-        {
-          "word": "下部",
-          "reading": "かぶ",
-          "pos": "名詞",
-          "meaning": "下層、次級"
-        },
-        {
-          "word": "有意義",
-          "reading": "ゆういぎ",
-          "pos": "形容動詞",
-          "meaning": "有意義的"
-        },
-        {
-          "word": "振り返る",
-          "reading": "ふりかえる",
-          "pos": "動詞",
-          "meaning": "回顧、回想"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~をかけて",
-          "connection": "名詞 + をかけて",
-          "meaning": "以……為賭注、為了爭取……",
-          "explanation": "表示為了達成某個目標或爭取某個榮譽而付出努力。",
-          "example": "日本勢がPGAツアーの出場権をかけて予選会に挑んだ。"
-        },
-        {
-          "pattern": "~ことになった",
-          "connection": "動詞字典形/ない形 + ことになった",
-          "meaning": "決定……、變成……（客觀決定的結果）",
-          "explanation": "用於表達由於某種情況或決定，而使接下來的事情變成這樣。",
-          "example": "石川選手は来季も下部ツアーで戦うことになった。"
-        },
-        {
-          "pattern": "~にする / ~に変える",
-          "connection": "名詞 + に変えて",
-          "meaning": "把……變成……",
-          "explanation": "表示將某種狀態、經驗或東西轉換成另一種形式或力量。",
-          "example": "今回の経験を力に変えて、さらなる飛躍を目指す。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "石川遼選手今回の最終予選会でどうなりましたか？",
-          "options": [
-            "PGAツアーの出場権を獲得した",
-            "PGAツアーの出場権を逃した",
-            "ゴルフを引退することを発表した",
-            "優勝して賞金をたくさんもらった"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文「残念ながらPGAツアーの出場権を獲得することができませんでした」與標題，石川選手未能獲得出場權（出場権を逃した）。"
-        },
-        {
-          "question": "石川選手は来季どこで戦うことになりましたか？",
-          "options": [
-            "日本の国内ツアーのみ",
-            "アメリカの下部ツアー",
-            "ヨーロッパのツアー",
-            "ゴルフ以外のスポーツ"
-          ],
-          "correctIndex": 1,
-          "explanation": "內文中提到「石川選手は来季もアメリカの下部ツアーを中心に戦うことになった」，因此是美國的次級（下部）巡回賽。"
-        },
-        {
-          "question": "石川選手はこれまでのアメリカでの下積み生活をどう評価していますか？",
-          "options": [
-            "時間の無駄だった",
-            "非常に苦しくて後悔している",
-            "有意義だった",
-            "もう二度と行きたくない"
-          ],
-          "correctIndex": 2,
-          "explanation": "內文中石川選手回顧美國的下積み生活時表示「有意義だった」（非常有意義）。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-aFk_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FOFI1RDk1NkZmbDZSUXM5QWVUOEpRMkNFTFlfbkFFeE5Ic1VNbkkxNWFaSkl0LTUzQWo3QUVFVUxJNUFqUW1LczAweTAzT3hY?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "社會",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>陸上自衛隊員<rt>りくじょうじえいたいん</rt></ruby>の<ruby>私的訓練死亡<rt>してきくんれんしぼう</rt></ruby>、<ruby>防衛省<rt>ぼうえいしょう</rt></ruby>が<ruby>特別防衛監察<rt>とくべつぼうえいかんさつ</rt></ruby>を<ruby>実施<rt>じっし</rt></ruby>へ",
-      "titleZh": "陸上自衛隊員因私人訓練死亡，防衛省將實施特別防衛監察",
-      "summaryZh": "日本陸上自衛隊員因參與私人訓練不幸死亡，防衛大臣宣布實施「特別防衛監察」進行調查。遺屬預計於11日與防衛大臣會面，事件引發社會關注。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>小泉防衛大臣<rt>こいずみぼうえいだいじん</rt></ruby>は、<ruby>陸上自衛隊<rt>りくじょうじえいたいん</rt></ruby>の<ruby>隊員<rt>たいいん</rt></ruby>が「<ruby>私的訓練<rt>してきくんれん</rt></ruby>」によって<ruby>死亡<rt>しぼう</rt></ruby>した<ruby>事件<rt>じけん</rt></ruby>を<ruby>受<rt>う</rt></ruby>け、「<ruby>特別防衛監察<rt>とくべつぼうえいかんさつ</rt></ruby>」を<ruby>実施<rt>じっし</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
-          "zh": "小泉防衛大臣針對陸上自衛隊隊員因「私人訓練」而死亡的事件，宣布將實施「特別防衛監察」。"
-        },
-        {
-          "jp": "<ruby>報道<rt>ほうどう</rt></ruby>によると、<ruby>自衛隊<rt>じえいたい</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>で<ruby>私的訓練<rt>してきくんれん</rt></ruby>への<ruby>参加経験<rt>さんかけいけん</rt></ruby>などを<ruby>調<rt>しら</rt></ruby>べる<ruby>調査<rt>ちょうさ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われており、<ruby>訓練<rt>くんれん</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>や<ruby>主催者<rt>しゅさいしゃ</rt></ruby>などが<ruby>焦点<rt>しょうてん</rt></ruby>となっています。",
-          "zh": "根據報導，自衛隊內部正在調查參與私人訓練的經驗等，訓練的理由與主辦者等成為調查焦點。"
-        },
-        {
-          "jp": "<ruby>防衛大臣<rt>ぼうえいだいじん</rt></ruby>は11<ruby>日<rt>にち</rt></ruby>に<ruby>亡<rt>nakna</rt></ruby>くなった<ruby>隊員<rt>たいいん</rt></ruby>の<ruby>遺族<rt>いぞく</rt></ruby>と<ruby>面会<rt>めんかい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>で、<ruby>事件<rt>じけん</rt></ruby>の<ruby>真相究明<rt>しんそうきゅうめい</rt></ruby>が<ruby>求<rt>もと</rt></ruby>められています。",
-          "zh": "防衛大臣預定於11日與過世隊員的遺屬會面，各界正要求查明事件真相。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "防衛省",
-          "reading": "ぼうえいしょう",
-          "pos": "名詞",
-          "meaning": "防衛省"
-        },
-        {
-          "word": "私的訓練",
-          "reading": "してきくんれん",
-          "pos": "名詞",
-          "meaning": "私人訓練"
-        },
-        {
-          "word": "実施",
-          "reading": "じっし",
-          "pos": "名詞・動詞",
-          "meaning": "實施"
-        },
-        {
-          "word": "遺族",
-          "reading": "いぞく",
-          "pos": "名詞",
-          "meaning": "遺屬"
-        },
-        {
-          "word": "真相究明",
-          "reading": "しんそうきゅうめい",
-          "pos": "名詞",
-          "meaning": "查明真相"
-        },
-        {
-          "word": "焦点",
-          "reading": "しょうてん",
-          "pos": "名詞",
-          "meaning": "焦點"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜によって",
-          "connection": "名詞 ＋ によって",
-          "meaning": "因……而、透過……",
-          "explanation": "表示原因、理由或手段。",
-          "example": "「私的訓練」によって隊員が死亡した。"
-        },
-        {
-          "pattern": "〜を受ける",
-          "connection": "名詞 ＋ を受ける",
-          "meaning": "受到、接受",
-          "explanation": "表示承受某事或因某事而採取行動。",
-          "example": "事件を受けて、特別防衛監察が実施される。"
-        },
-        {
-          "pattern": "〜ている",
-          "connection": "動詞て形 ＋ いる",
-          "meaning": "正在……、狀態持續中",
-          "explanation": "表示動作正在進行，或狀態的持續。",
-          "example": "一部で私的訓練への参加経験などを調査している。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "防衛省は何を実施すると発表しましたか。",
-          "options": [
-            "特別防衛監察",
-            "新しい訓練計画",
-            "警察の捜査",
-            "遺族との面会"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章第一段提到，小泉防衛大臣宣布實施「特別防衛監察」。"
-        },
-        {
-          "question": "このニュースで問題となっている訓練は何と呼ばれていますか。",
-          "options": [
-            "公式訓練",
-            "私的訓練",
-            "特別訓練",
-            "自衛隊訓練"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章標題與內文皆指出，事件起因於「私的訓練（私人訓練）」。"
-        },
-        {
-          "question": "防衛大臣はいつ遺族と面会する予定ですか。",
-          "options": [
-            "10日",
-            "11日",
-            "12日",
-            "14日"
-          ],
-          "correctIndex": 1,
-          "explanation": "第三段明確指出「防衛大臣は11日に亡くなった隊員の遺族と面会する予定で...」。"
         }
       ]
     }
