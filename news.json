@@ -1,6 +1,244 @@
 {
-  "updatedAt": "2026-12-17T06:54:57.383Z",
+  "updatedAt": "2026-12-17T12:47:10.603Z",
   "articles": [
+    {
+      "id": "nhk-20261217-RVU_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByM1FYMXVBTkR6OGxudVlpMWRNaGF5LS1saFVjeWNXN0hiNFZKSnI0Y1Y4NHFGZExJYmxWQ2pDbm5FTVBIM2RMTlNXSXhpWS1nUU15bUJTdVF6ZXBJV05fRkhqN3RtbVJ5dnJzMWlwem44Zm5QX3BMSmZkeThHREU?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-17",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>人気<rt>にんき</rt></ruby><ruby>芸人<rt>げいにん</rt></ruby>コロチキの<ruby>西野<rt>にしの</rt></ruby>さん、<ruby>筋肉<rt>きんにく</rt></ruby>と<ruby>笑<rt>わら</rt></ruby>いの<ruby>二刀流<rt>にとうりゅう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>す",
+      "titleZh": "人氣藝人 Corochiki 的西野先生，以肌肉與搞笑的二刀流為目標",
+      "summaryZh": "搞笑組合 Corochiki 的西野創人近年積極鍛鍊肌肉，朝著獨一無二的「眼鏡肌肉男」路線邁進。搭檔ナダル（Nadal）爆料他過去的天然呆趣事，西野則發表了明年要同時打進健美比賽與 M-1 決賽的雄心壯志。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>人気<rt>にんき</rt></ruby><ruby>的<rt>てき</rt></ruby>な<ruby>搞笑<rt>お笑い</rt></ruby><ruby>組合<rt>コンビ</rt></ruby>「コロコロチキチキペッパーズ」（コロチキ）の<ruby>西野<rt>にしの</rt></ruby><ruby>創人<rt>そうと</rt></ruby>さんが、<ruby>独自<rt>どくじ</rt></ruby>の「メガネマッチョ」として<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
+          "zh": "人氣搞笑組合「Corochiki」的西野創人先生，作為獨特的「眼鏡肌肉男」正受到矚目。"
+        },
+        {
+          "jp": "<ruby>相方<rt>あいかた</rt></ruby>のナダルさんは、<ruby>昔<rt>むかし</rt></ruby>の<ruby>願書<rt>がんしょ</rt></ruby>にまつわる<ruby>天然<rt>てんねん</rt></ruby>なエピソードを<ruby>明<rt>あか</rt></ruby>し、<ruby>周<rt>まわ</rt></ruby>りを<ruby>笑<rt>わら</rt></ruby>わせました。",
+          "zh": "搭檔 Nadal 爆料了關於過去入學願書的天然呆趣事，逗笑了周圍的人。"
+        },
+        {
+          "jp": "<ruby>西野<rt>にしの</rt></ruby>さんは<ruby>初<rt>はつ</rt></ruby>の<ruby>筋肉本<rt>きんにくぼん</rt></ruby>を<ruby>出版<rt>しゅっぱん</rt></ruby>し、<ruby>来年<rt>らいねん</rt></ruby>はボディビル<ruby>大会<rt>たいかい</rt></ruby>と「M-1」の<ruby>両方<rt>りょうほう</rt></ruby>で<ruby>決勝<rt>けっしょう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>すという<ruby>野望<rt>やぼう</rt></ruby>を<ruby>語<rt>かた</rt></ruby>りました。",
+          "zh": "西野先生出版了第一本肌肉書，並暢談了明年要在健美比賽與「M-1」大賽雙雙闖入決賽的野望。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "相方",
+          "reading": "あいかた",
+          "pos": "名詞",
+          "meaning": "搭檔、對手"
+        },
+        {
+          "word": "注目",
+          "reading": "ちゅうもく",
+          "pos": "名詞・動詞",
+          "meaning": "注目、關注"
+        },
+        {
+          "word": "出版",
+          "reading": "しゅっぱん",
+          "pos": "名詞・動詞",
+          "meaning": "出版"
+        },
+        {
+          "word": "大会",
+          "reading": "たいかい",
+          "pos": "名詞",
+          "meaning": "大會、比賽"
+        },
+        {
+          "word": "野望",
+          "reading": "やぼう",
+          "pos": "名詞",
+          "meaning": "野望、野心"
+        },
+        {
+          "word": "目指す",
+          "reading": "めざす",
+          "pos": "動詞",
+          "meaning": "以...為目標"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜として",
+          "connection": "名詞 + として",
+          "meaning": "作為...",
+          "explanation": "表示身分、資格或立場。",
+          "example": "彼は<ruby>唯一無二<rt>ゆいいつむ二</rt></ruby>のメガネマッチョとして<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めている。"
+        },
+        {
+          "pattern": "〜という",
+          "connection": "普通形 + という",
+          "meaning": "所謂的、叫做...",
+          "explanation": "用於說明內容或定義。",
+          "example": "<ruby>来年<rt>らいねん</rt></ruby>は<ruby>決勝<rt>けっしょう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>すという<ruby>野望<rt>やぼう</rt></ruby>を<ruby>語<rt>かた</rt></ruby>った。"
+        },
+        {
+          "pattern": "〜をはじめ",
+          "connection": "名詞 + をはじめ",
+          "meaning": "以...為首、從...開始",
+          "explanation": "列舉具代表性的例子時使用。",
+          "example": "ボディビル<ruby>大会<rt>たいかい</rt></ruby>をはじめ、<ruby>様々<rt>さまざま</rt></ruby>な<ruby>活動<rt>かつどう</rt></ruby>に<ruby>挑戦<rt>ちょうせん</rt></ruby>する。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "西野さんの新しい目標や活動について、本文と合っているものはどれですか。",
+          "options": [
+            "お笑いをやめて、ボディビルに専念する",
+            "初の筋肉本を出版し、筋肉と笑いの二刀流を目指す",
+            "相方のナダルと一緒にコンビを解散する",
+            "俳優としてドラマの主役を目指す"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章中提到西野推出了第一本肌肉書，且目標是成為肌肉與搞笑的二刀流，故選第二個選項。"
+        },
+        {
+          "question": "文中の「相方」の意味として正しいものはどれですか。",
+          "options": [
+            "敵人",
+            "搭檔、夥伴",
+            "教練",
+            "經紀人"
+          ],
+          "correctIndex": 1,
+          "explanation": "「相方（あいかた）」在搞笑組合或搭檔中，指的是一起演出的搭檔。"
+        },
+        {
+          "question": "西野さんが来年目指していることとして、文章に書かれているものはどれですか。",
+          "options": [
+            "海外進出",
+            "結婚式を挙げること",
+            "ボディビル大会とM-1のW決勝進出",
+            "新しいメガネブランドの立ち上げ"
+          ],
+          "correctIndex": 2,
+          "explanation": "文中明確指出西野的野望是來年達成ボディビル大会と『M-1』のW決勝進出（健美比賽與 M-1 雙雙打進決賽）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261217-WN3P29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VV1kzVXFOallGamg5QzRvOWk4X3hsZFJDa1BPMlFKNEs4VlY3MUlBdkk3NF82ZkwxaDNNMlJVMFRFcFZqNW9rSV9BVHlkQklpWEdRQ3lHbHBsNm9CLWQ2SUlwSzBMQXpRajROemVteE5JVXJiQ05R0gF_QVVfeXFMT1pvNTN1ZmdUcUJsUjluQkItNVFxOHI5MzBSSG9JTndMWEd6UVc2cGJwdzFoV0F3cGNsX0xUalNsVEpNdE5zQ0UxOVdzSXBwak5HTER4N084TUZsd3FsUzhOZ0x1eHNzZ3hoT0t1RGg3dGg2MnplYzc1NHF0eDlucw?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-17",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>日本<rt>にほん</rt></ruby><ruby>素<rt>す</rt></ruby>ポーツ<ruby>大賞<rt>たいしょう</rt></ruby>：「りくりゅう」が<ruby>結婚<rt>けっこん</rt></ruby><ruby>後<rt>ご</rt></ruby><ruby>初<rt>はつ</rt></ruby>の<ruby>公<rt>おお</rt></ruby>の<ruby>場<rt>ば</rt></ruby>に<ruby>登場<rt>とうじょう</rt></ruby>",
+      "titleZh": "日本體育大賞：「Rikuryu」組合結婚後首次公開亮相",
+      "summaryZh": "フィギュアスケートのペア「りくりゅう」が日本プロスポーツ大賞の授賞式に出席しました。結婚発表後初めて公の場に姿を見せ、高市早苗首相から直接祝福を受けました。",
+      "paragraphs": [
+        {
+          "jp": "フィギュアスケートのペアとして<ruby>活躍<rt>かつやく</rt></ruby>する「りくりゅう」が、<ruby>日本<rt>にほん</rt></ruby>プロスポーツ<ruby>大賞<rt>たいしょう</rt></ruby>の<ruby>式典<rt>しきてん</rt></ruby>に出席しました。",
+          "zh": "作為花式滑冰雙人組活躍的「Rikuryu」出席了日本職業體育大賞的典禮。"
+        },
+        {
+          "jp": "これは<ruby>二人<rt>ふたり</rt></ruby>が<ruby>結婚<rt>けっこん</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>した<ruby>後<rt>ご</rt></ruby>、初めて<ruby>公<rt>おお</rt></ruby>の<ruby>場<rt>ば</rt></ruby>に<ruby>姿<rt>すがた</rt></ruby>を<ruby>見<rt>み</rt></ruby>せたものです。<ruby>薬指<rt>くすりゆび</rt></ruby>に<ruby>指輪<rt>ゆびわ</rt></ruby>をつけたまま<ruby>参加<rt>さんか</rt></ruby>しました。",
+          "zh": "這是兩人公布結婚喜訊後，首次公開露面。他們戴著結婚戒指參加了典禮。"
+        },
+        {
+          "jp": "<ruby>会場<rt>かいじょう</rt></ruby>には<ruby>高市早苗<rt>たかいちさなえ</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>も<ruby>訪<rt>おとず</rt></ruby>れ、「<ruby>母<rt>はは</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちで<ruby>泣<rt>な</rt></ruby>いた」と<ruby>二人<rt>ふたり</rt></ruby>の<ruby>結婚<rt>けっこん</rt></ruby>を<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>祝福<rt>しゅくふく</rt></ruby>しました。",
+          "zh": "高市早苗首相也造訪了會場，並表示「像是母親的心情一樣感動得哭了」，親自祝福兩人的婚姻。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "授賞式",
+          "reading": "じゅしょうしき",
+          "pos": "名詞",
+          "meaning": "頒獎典禮"
+        },
+        {
+          "word": "公の場",
+          "reading": "おおやけのば",
+          "pos": "名詞",
+          "meaning": "公開場合"
+        },
+        {
+          "word": "薬指",
+          "reading": "くすりゆび",
+          "pos": "名詞",
+          "meaning": "無名指"
+        },
+        {
+          "word": "指輪",
+          "reading": "ゆびわ",
+          "pos": "名詞",
+          "meaning": "戒指"
+        },
+        {
+          "word": "祝福",
+          "reading": "しゅくふく",
+          "pos": "名詞/動詞",
+          "meaning": "祝福"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "～後（ご）",
+          "connection": "名詞 + の + 後 / 動詞た形 + 後",
+          "meaning": "……之後",
+          "explanation": "表示某個動作或事情完成之後，再接著進行下一個動作。",
+          "example": "結婚発表後、初めて公の場に姿を見せました。"
+        },
+        {
+          "pattern": "～て（並列／順序）",
+          "connection": "動詞て形",
+          "meaning": "……，然後……",
+          "explanation": "用來連接兩個以上的動作，表示動作相繼發生或狀態的持續。",
+          "example": "薬指に指輪をつけて式典に出席しました。"
+        },
+        {
+          "pattern": "～という",
+          "connection": "普通形 + という",
+          "meaning": "聽說…… / 稱為……",
+          "explanation": "用於傳達聽到的消息，或對前面的名詞進行命名或內容解釋。",
+          "example": "二人結婚というニュースが話題になっています。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「りくりゅう」の二人が公の場でつけていたものは何ですか？",
+          "options": [
+            "ネックレス",
+            "時計",
+            "指輪",
+            "ブレスレット"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文「薬指に指輪をつけて式典に参加しました」，他們在無名指上戴著戒指出席典禮。"
+        },
+        {
+          "question": "高市首相は二人の結婚について何と言いましたか？",
+          "options": [
+            "母の気持ちで泣いた",
+            "とても驚いた",
+            "うらやましい",
+            "よく頑張った"
+          ],
+          "correctIndex": 0,
+          "explanation": "內文中提到高市早苗首相表示「母の気持ちで泣いた」（像是母親的心情一樣哭了）。"
+        },
+        {
+          "question": "このニュースで二人が出席したイベントは何ですか？",
+          "options": [
+            "日本映画賞",
+            "日本プロスポーツ大賞",
+            "国民栄誉賞の授与式",
+            "オリンピック壮行会"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據標題與第一段內文，他們出席的是「日本プロスポーツ大賞」（日本職業體育大賞）的式典。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261217-V2M_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KUXZzZ0ZIRTBwOGZjNnE0VEhkT1NHTk0tTi1WV0g0cVdIOENQcTJBWG1lVmdoOUZPTGljOHNJQnk1OGR3NTY2N2Q2MVZtWnprbWhucXoycklsbnB1THk4WGpxSHQ5dGxVa3NoUmtjN2JOQlJpNFV0ZHBET2FmaWc?oc=5",
@@ -4586,233 +4824,6 @@
           ],
           "correctIndex": 2,
           "explanation": "「倒壊（とうかい）」指的是建築物倒塌、崩塌，「一瞬で」是瞬間的意思，因此「一瞬で崩れ落ちた」最符合其意。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261215-ZqST9vYz01",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02SWxmemNQRXoxVVQ1TnpfZEtMSENpTlhlbTExTEJ2em9wQl9Db3o3RFNSaGw3dUtURDhqS2c4Z3RuZnA4RDhEQzlPTFNqWUM2WWNnUEtlOUptcTFnZ2tzYXZwbGtOeG1fcW05VVFfYU55Vks1Y0RaVHZyVjI?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "國際",
-      "date": "2026-12-15",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>主要<rt>しゅよう</rt></ruby>な<ruby>国<rt>くに</rt></ruby>の<ruby>首脳<rt>しゅのう</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まる「<ruby>G20<rt>ジートゥエンティ</rt></ruby>」で、<ruby>写真<rt>しゃしん</rt></ruby>の<ruby>並<rt>なら</rt></ruby>び<ruby>方<rt>かた</rt></ruby>が<ruby>話題<rt>わだい</rt></ruby>に",
-      "titleZh": "G20領袖峰會合照排列引發話題：川普與習近平相鄰，高市總理站在最後一排",
-      "summaryZh": "在G20高峰會的合照中，美國總統川普與中國國家主席習近平相鄰而站引發關注。日本則表示排列是按照國際禮儀，而高市早苗總理則站在最後一排，各界紛紛解讀背後的政治外交動向。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>世界<rt>せかい</rt></ruby>の<ruby>主要<rt>しゅよう</rt></ruby>な<ruby>国<rt>くに</rt></ruby>のトップが<ruby>参加<rt>さんか</rt></ruby>するG20サミットで、<ruby>記念<rt>きねん</rt></ruby><ruby>写真<rt>しゃしん</rt></ruby>の<ruby>並<rt>なら</rt></ruby>び<ruby>方<rt>かた</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。<ruby>写真<rt>しゃしん</rt></ruby>では、アメリカのトランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>のすぐ<ruby>隣<rt>となり</rt></ruby>に、インドネシアや<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>習<rt>しゅう</rt></ruby><ruby>主席<rt>しゅせき</rt></ruby>が<ruby>配置<rt>はいち</rt></ruby>されました。",
-          "zh": "在世界主要國家領導人參加的G20峰會上，紀念合照的排列方式備受矚目。照片中，在美國總統川普的身旁，配置了中國的習近平主席等人。"
-        },
-        {
-          "jp": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>高市<rt>たかいち</rt></ruby><ruby>総理<rt>そうり</rt></ruby>は<ruby>最後列<rt>さいこうれつ</rt></ruby>の<ruby>端<rt>はし</rt></ruby>に<ruby>立<rt>た</rt></ruby>ちました。<ruby>政府<rt>せいふ</rt></ruby>は「<ruby>国際<rt>こくさい</rt></ruby><ruby>儀礼<rt>ぎれい</rt></ruby>に<ruby>沿<rt>そ</rt></ruby>ったものだ」と<ruby>説明<rt>せつめい</rt></ruby>していますが、メディアや<ruby>専門家<rt>せんもんか</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>では、<><ruby>首脳<rt>しゅのう</rt></ruby>たちの<ruby>関係<rt>かんけい</rt></ruby>や<ruby>外交<rt>がいこう</rt></ruby>の<ruby>力学<rt>りきがく</rt></ruby>が<ruby>表<rt>あらわ</rt></ruby>れていると<ruby>議論<rt>ぎろん</rt></ruby>されています。",
-          "zh": "日本的高市總理站在最後一排的邊緣。政府雖解釋這是「符合國際禮儀的安排」，但在媒體和專家之間，正討論著這是否反映出各國領袖的關係與外交動態。"
-        },
-        {
-          "jp": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>貿易<rt>ぼうえき</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>などをめぐって<ruby>各国<rt>かっこく</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>が<ruby>交<rt>かわ</rt></ruby>さ<ruby>合<rt>あ</rt></ruby>われました。<ruby>経済<rt>けいざい</rt></ruby>の<ruby>不均衡<rt>ふきんこう</rt></ruby>にどう<ruby>対処<rt>たいしょ</rt></ruby>するのか、これからの<ruby>国際<rt>こくさい</rt></ruby><ruby>社会<rt>しゃかい</rt></ruby>の<ruby>動向<rt>どうこう</rt></ruby>から<ruby>目<rt>め</rt></ruby>が<ruby>離<rt>はな</rt></ruby>せません。",
-          "zh": "會議中，各國針對貿易等問題交換了意見。面對經濟不均衡該如何應對，接下來國際社會的動向令人無法移開目光。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "首脳",
-          "reading": "しゅのう",
-          "pos": "名詞",
-          "meaning": "領袖、元首"
-        },
-        {
-          "word": "配置",
-          "reading": "はいち",
-          "pos": "名詞・動詞",
-          "meaning": "配置、佈署"
-        },
-        {
-          "word": "国際儀礼",
-          "reading": "こくさいぎれい",
-          "pos": "名詞",
-          "meaning": "國際禮儀"
-        },
-        {
-          "word": "力学",
-          "reading": "りきがく",
-          "pos": "名詞",
-          "meaning": "力學、（比喻）權力動態、影響力關係"
-        },
-        {
-          "word": "不均衡",
-          "reading": "ふきんこう",
-          "pos": "名詞・形容動詞",
-          "meaning": "不均衡、不平衡"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜に沿って / 〜に沿った",
-          "connection": "名詞 + に沿って / に沿った",
-          "meaning": "順應、按照、遵循",
-          "explanation": "表示按照既定的規則、方針、標準或地形等進行。",
-          "example": "ルールに沿って行動する。(按照規則行動。)"
-        },
-        {
-          "pattern": "〜をめぐって",
-          "connection": "名詞 + をめぐって / をめぐる",
-          "meaning": "圍繞著……、針對……",
-          "explanation": "表示以某個問題、話題為中心，各方展開爭論或關注。",
-          "example": "その事件をめぐって、様々な噂が流れている。(圍繞著那起事件，流傳著各種謠言。)"
-        },
-        {
-          "pattern": "〜から目が離せない",
-          "connection": "名詞 + から目が離せない",
-          "meaning": "令人目不轉睛、無法將視線移開（形容非常關注某事）",
-          "explanation": "用來表達某事物非常有吸引力或局勢發展變化快速，讓人無法轉移注意力。",
-          "example": "試合の展開が気になって、テレビから目が離せない。(我很在意比賽的發展，盯著電視目不轉睛。)"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "文章中提到，關於紀念寫真的站位，日本政府做了什麼解釋？",
-          "options": [
-            "是按照抽籤的結果來決定的",
-            "是按照國際禮儀來安排的",
-            "是為了讓高市總理站在最顯眼的地方",
-            "是各國隨意站立的"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據第二段內容，日本政府解釋合照的排列是「國際儀禮に沿ったものだ」（符合國際禮儀的）。因此選項2正確。"
-        },
-        {
-          "question": "美國總統川普在合照中的位置有什麼特點？",
-          "options": [
-            "他站在最後一排的邊緣",
-            "他沒有參加這次的合照",
-            "他的鄰居有中國的習主席等人",
-            "他被安排在最角落"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據第一段，「アメリカのトランプ大統領のすぐ隣に、インドネシアや中国の習主席が配置されました」，可知川普的旁邊有習主席等人。因此選項3正確。"
-        },
-        {
-          "question": "文中的「最後列」是什麼意思？",
-          "options": [
-            "最前排",
-            "中間排",
-            "最後一排",
-            "右側第一位"
-          ],
-          "correctIndex": 2,
-          "explanation": "「最後列（さいこうれつ）」漢字對應中文為「最後列」，即最後一排的意思。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261215-WxuP29jPTU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UdHdXS2YwZEllTHNicmFhdXBuNGhJeW40cE5TZ2VOWWJReGo1ZGdxVERkWlk2ZEUtbHo5dnVJc3F1aFB3UlFqOEFmYUhYbkQxMUln?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-15",
-      "readTime": "約 3 分鐘",
-      "titleJp": "中日<ruby>日支<rt>にちし</rt></ruby>ドラゴンズのマスコット「ドアラ」が<ruby>契約<rt>けいやく</rt></ruby><ruby>更改<rt>こうかい</rt></ruby>、<ruby>現状維持<rt>げんじょういじ</rt></ruby>でサイン",
-      "titleZh": "中日龍隊吉祥物「Doala」完成契約更改，維持現狀簽約",
-      "summaryZh": "中日龍隊的人氣吉祥物 Doala 於日前進行了契約更改（談薪）。在獲得球團考量其貢獻後，最終以維持現狀（食糧食パン 620 克）順利完成簽約，並幽默地談到了對未來的期望。",
-      "paragraphs": [
-        {
-          "jp": "プロ野球<ruby>中日<rt>ちゅうにち</rt></ruby>ドラゴンズの<ruby>人気<rt>にんき</rt></ruby>マスコットキャラクター「ドアラ」が<ruby>契約<rt>けいやく</rt></ruby><ruby>更改<rt>こうかい</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>い、<ruby>現状維持<rt>げんじょういじ</rt></ruby>の<ruby>年俸<rt>ねんぽう</rt></ruby>でサインしました。<ruby>今年<rt>ことし</rt></ruby>もチームへの<ruby>貢献度<rt>こうけんど</rt></ruby>がしっかりと<ruby>考慮<rt>こうりょ</rt></ruby>されました。",
-          "zh": "日本職棒中日龍隊的人氣吉祥物角色「Doala」進行了契約更改，並以維持現狀的年薪簽約。今年對球隊的貢獻度也確實受到了球團的考量。"
-        },
-        {
-          "jp": "ドアラの<ruby>大好物<rt>だいこうぶつ</rt></ruby>である<ruby>食<rt>しょく</rt></ruby>パンは、これまでと<ruby>同<rt>おな</rt></ruby>じく620グラムに<ruby>決<rt>きま</rt></ruby>まりました。インタビューでは、もらったパンの<ruby>使<rt>つか</rt></ruby>い<ruby>道<rt>みち</rt></ruby>について「<ruby>宝<rt>たから</rt></ruby>くじで10<ruby>億円<rt>おくえん</rt></ruby>を<ruby>狙<rt>ねら</rt></ruby>いたい」と<ruby>笑<rt>わら</rt></ruby>いを<ruby>誘<rt>さそ</rt></ruby>いました。",
-          "zh": "Doala最愛的吐司維持與以往相同的620公克。在訪談中，被問到獲得的吐司要怎麼使用時，他笑著說「想靠彩券贏得10億日圓」，引人發笑。"
-        },
-        {
-          "jp": "また、<ruby>巨人<rt>きょじん</rt></ruby>の<ruby>松井<rt>まつい</rt></ruby><ruby>秀喜<rt>ひでき</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>に<ruby>対<rt>たい</rt></ruby>するライバル<ruby>心<rt>こころ</rt></ruby>を<ruby>見<rt>み</rt></ruby>せるなど、<ruby>来季<rt>らいき</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>にむけても<ruby>意欲<rt>いよく</rt></ruby>を<ruby>満<rt>み</rt></ruby>たしていました。",
-          "zh": "此外，他還展現出對巨人隊松井秀喜監督的競爭意識等，為明年的活動充滿了企圖心與活力。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "契約更改",
-          "reading": "けいやくこうかい",
-          "meaning": "（職業運動員的）談薪、調整合約"
-        },
-        {
-          "word": "現状維持",
-          "reading": "げんじょういじ",
-          "meaning": "維持現狀"
-        },
-        {
-          "word": "貢献度",
-          "reading": "こうけんど",
-          "meaning": "貢獻度"
-        },
-        {
-          "word": "大好物",
-          "reading": "だいこうぶつ",
-          "meaning": "最喜歡的食物"
-        },
-        {
-          "word": "宝くじ",
-          "reading": "たからくじ",
-          "meaning": "彩券、樂透"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~に 対（たい）する",
-          "connection": "名詞 + に対する",
-          "meaning": "對於～、對～",
-          "explanation": "表示動作或情感的對象。",
-          "example": "彼（かれ）の<ruby>意見<rt>いけん</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して<ruby>質問<rt>しつもん</rt></ruby>がある。"
-        },
-        {
-          "pattern": "~ように 見（み）せる / 見（み）せる",
-          "connection": "動詞連用形 + よう / 表現意圖",
-          "meaning": "表現出～、展示出～",
-          "explanation": "表示向外界展現某種姿態或情緒。",
-          "example": "彼（かれ）は<ruby>強<rt>つよ</rt></ruby>い<ruby>姿勢<rt>しせい</rt></ruby>を<ruby>見<rt>み</rt></ruby>せた。"
-        },
-        {
-          "pattern": "~ていく / ~てくる",
-          "connection": "動詞て形 + いく / くる",
-          "meaning": "漸漸、接下來...",
-          "explanation": "表示隨著時間發展或向未來發展的趨勢。",
-          "example": "これからもっと<ruby>暖<rt>あたた</rt></ruby>かくなっていきます。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "ドアラの<ruby>今年<rt>ことし</rt></ruby>の<ruby>契約<rt>けいやく</rt></ruby>はどうなりましたか？",
-          "options": [
-            "給料（きゅうりょう）が大幅（おおはば）に減（へ）った",
-            "現状維持（げんじょういじ）でサインした",
-            "引退（いんたい）することになった",
-            "巨人（きょじん）に移籍（いせき）した"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文「現状維持の年俸でサインしました」，可知是維持現狀簽約。"
-        },
-        {
-          "question": "ドアラの<ruby>大好物<rt>だいこうぶつ</rt></ruby>は何（なに）ですか？",
-          "options": [
-            "ごはん",
-            "ラーメン",
-            "食（しょく）パン",
-            "ピザ"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文「ドアラの大好物である食パンは…」，可知最喜歡的食物是吐司。"
-        },
-        {
-          "question": "ドアラがもらったパンの<ruby>使<rt>つか</rt></ruby>い<ruby>道<rt>みち</rt></ruby>として、どんなことを<ruby>夢<rt>ゆめ</rt></ruby>みていますか？",
-          "options": [
-            "パン屋（や）を開（ひら）く",
-            "宝（たから）くじで10億円（おくえん）を当（あ）てる",
-            "みんなに配（配）る",
-            "全部（ぜんぶ）を寄付（きふ）する"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文「宝くじで10億円を狙いたい」，可知他夢想著靠彩券贏得10億日圓。"
         }
       ]
     }
