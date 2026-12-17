@@ -1,6 +1,488 @@
 {
-  "updatedAt": "2026-12-16T18:41:17.464Z",
+  "updatedAt": "2026-12-17T00:54:58.735Z",
   "articles": [
+    {
+      "id": "nhk-20261216-Mjg_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTXUyRmtsM0hjeWxlQ1U1eFFhNUdYdVc0dDF5YzZtUmVCdnBCSEhvWVppbFNHTy1HUXdGMmo1SnhSR2ZfZDE0MGE3SnAyeGI2MXhfb3VJS2V6b2swUDhPNldaNjhUemx6YS1KelVXZ2hTM0ZCSDAyOThBcHBhY28?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>事務所<rt>じむしょ</rt></ruby>、タレントの<ruby>河合郁人<rt>かわいふみと</rt></ruby>さんとの<ruby>契約<rt>けいやく</rt></ruby>を<ruby>解除<rt>かいじょ</rt></ruby>",
+      "titleZh": "經紀公司宣布解除藝人河合郁人的合約",
+      "summaryZh": "日本藝人河合郁人因發生重大違規行為，遭到所屬經紀公司 STARTO 娛樂解除專屬契約。由於事發突然，不僅其原本預計播出的節目與演出受到影響，SNS與YouTube帳號也已無法瀏覽，各界高度關注電視台後續的應對方式。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>芸能事務所<rt>げいのうじむしょ</rt></ruby>のSTARTO<ruby>社<rt>しゃ</rt></ruby>は16<ruby>日<rt>にち</rt></ruby>、<ruby>所属<rt>しょぞく</rt></ruby>タレントの<ruby>河合郁人<rt>かわいふみと</rt></ruby>さんとのかけ<ruby>契約<rt>けいやく</rt></ruby>を<ruby>解除<rt>かいじょ</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。<ruby>理由<rt>りゆう</rt></ruby>は<ruby>重大<rt>じゅうだい</rt></ruby>なコンプライアンス<ruby>違反<rt>いはん</rt></ruby>が<ruby>確認<rt>かくにん</rt></ruby>されたためです。",
+          "zh": "經紀公司 STARTO 於 16 日宣布，已解除所屬藝人河合郁人的合約。原因是確認有違反重大法規與企業倫理的行為。"
+        },
+        {
+          "jp": "<ruby>現在<rt>げんざい</rt></ruby>、<ruby>彼<rt>かれ</rt></ruby>のSNSやYouTubeのチャンネルは<ruby>閲覧<rt>えつらん</rt></ruby>できない<ruby>状態<rt>じょうたい</rt></ruby>になっています。<ruby>直近<rt>ちょっきん</rt></ruby>まで<ruby>多数<rt>たすう</rt></ruby>のテレビ<ruby>番組<rt>ばんぐみ</rt></ruby>への<ruby>出演<rt>しゅつえん</rt></ruby><ruby>予定<rt>よてい</rt></ruby>があったため、<ruby>関係<rt>かんけい</rt></ruby><ruby>各局<rt>各局</rt></ruby>が<ruby>対応<rt>たいおう</rt></ruby>に<ruby>追<rt>お</rt></ruby>われています。",
+          "zh": "目前他的 SNS 和 YouTube 頻道已處於無法瀏覽的狀態。由於直到最近都有許多電視節目預定演出，相關各電視台正忙於應對處理。"
+        },
+        {
+          "jp": "39<ruby>歳<rt>さい</rt></ruby>の<ruby>河合<rt>かわい</rt></ruby>さんは、「40<ruby>歳<rt>さい</rt></ruby>までに<ruby>冠番組<rt>かんむりばんぐみ</rt></ruby>を<ruby>持<rt>も</rt></ruby>つ」という<ruby>目標<rt>もくひょう</rt></ruby>の<ruby>直前<rt>ちょくぜん</rt></ruby>でした。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>不祥事<rt>ふしょうじ</rt></ruby>により、大きな<ruby>影響<rt>えいきょう</rt></ruby>が出ることが<ruby>予想<rt>よそう</rt></ruby>されています。",
+          "zh": "39 歲的河合先生原本正處於實現「在 40 歲前擁有以自己名字命名的節目」目標的邊緣。由於這次的醜聞，預計會帶來巨大的影響。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "契約解除",
+          "reading": "けいやくかいじょ",
+          "pos": "名詞",
+          "meaning": "解除合約"
+        },
+        {
+          "word": "違反",
+          "reading": "いはん",
+          "pos": "名詞・動詞",
+          "meaning": "違背、違反"
+        },
+        {
+          "word": "確認",
+          "reading": "かくにん",
+          "pos": "名詞・動詞",
+          "meaning": "確認"
+        },
+        {
+          "word": "閲覧",
+          "reading": "えつらん",
+          "pos": "名詞・動詞",
+          "meaning": "瀏覽、查閱"
+        },
+        {
+          "word": "対応",
+          "reading": "たいおう",
+          "pos": "名詞・動詞",
+          "meaning": "對應、處理"
+        },
+        {
+          "word": "不祥事",
+          "reading": "ふしょうじ",
+          "pos": "名詞",
+          "meaning": "醜聞、不名譽的事情"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "～ため",
+          "connection": "名詞＋の / 形容詞 / 動詞普通形 ＋ ため",
+          "meaning": "因為～（表原因、理由）",
+          "explanation": "用於客觀地敘述造成某個結果的原因。",
+          "example": "重大なコンプライアンス違反が確認されたため、契約を解除した。"
+        },
+        {
+          "pattern": "～ている / ～てある",
+          "connection": "動詞て形 ＋ いる",
+          "meaning": "正在進行 / 狀態持續",
+          "explanation": "表示動作正在發生，或者動作完成後的狀態持續中。",
+          "example": "SNSやYouTubeのチャンネルは閲覧できない状態になっています。"
+        },
+        {
+          "pattern": "～直前",
+          "connection": "動詞辭書形 / 名詞＋の ＋ 直前",
+          "meaning": "即將～之前",
+          "explanation": "表示某個動作或事情即將發生的前一刻。",
+          "example": "「40歳までに冠番組を持つ」という目標の直前でした。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "河合郁人さんがSTARTO社との契約を解除された理由はなんですか？",
+          "options": [
+            "本人希望引退",
+            "重大なコンプライアンス違反があったため",
+            "YouTubeのチャンネルを閉鎖したため",
+            "年齢が40歳になったため"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文第一段所述，契約解除的原因是因為確認有「重大なコンプライアンス違反（重大違規行為）」。"
+        },
+        {
+          "question": "文章中提到河合郁人目前的SNS和YouTube狀態如何？",
+          "options": [
+            "粉絲人數增加了",
+            "完全交給別人管理",
+            "無法瀏覽",
+            "每天都在更新"
+          ],
+          "correctIndex": 2,
+          "explanation": "第二段指出「現在、彼のSNSやYouTubeのチャンネルは閲覧できない状態になっています」，即目前處於無法瀏覽的狀態。"
+        },
+        {
+          "question": "關於河合郁人的現狀，下列何者正確？",
+          "options": [
+            "已經成功實現了40歲前擁有冠番組的目標",
+            "沒有任何電視節目預定出演",
+            "正處於「40歳までに冠番組を持つ」目標的直前",
+            "已經轉行當YouTuber"
+          ],
+          "correctIndex": 2,
+          "explanation": "第三段提到他原本正處於「40歳までに冠番組を持つ」という目標的直前（即將達成目標前夕）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261216-R2M_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCeWVGT0FueWdyVkJyQXpHUVZVVFR5ZE15ZjgwblVZdW5FVFFGX2drS05EVUppa3pSTWFrYTVnNnY5WFlYV28wYk84c0UtdFhIbk1KYlRnNGNCa25aLVd3cGYwc1ZyUGNVcXdvUE9CdTA2Y0JBSGQwSVhSWVUzTGc?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>人気<rt>にんき</rt></ruby><ruby>俳優<rt>はいゆう</rt></ruby>の<ruby>出演<rt>しゅつえん</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>！ドラマ『<ruby>波<rt>なみ</rt></ruby>うららかに、めおと<ruby>日和<rt>びより</rt></ruby>』<ruby>続編<rt>ぞくへん</rt></ruby>とNetflix<ruby>世界<rt>せかい</rt></ruby><ruby>配信<rt>はいしん</rt></ruby>が<ruby>決定<rt>けってい</rt></ruby>",
+      "titleZh": "人氣演員陣容發表！日劇《波浪晴朗夫婦日和》續篇與 Netflix 全球播出決定",
+      "summaryZh": "人氣日劇《波浪晴朗夫婦日和》續篇第10話即將展開主角的新生活，官方同時公布了新演員陣容，並宣布將於 2027 年元旦起在 Netflix 進行全球獨家播出。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>芳根<rt>よしね</rt></ruby><ruby>京子<rt>きょうこ</rt></ruby>さんと<ruby>本田<rt>ほんだ</rt></ruby><ruby>響矢<rt>きょうや</rt></ruby>さんが<ruby>出演<rt>しゅつえん</rt></ruby>する<ruby>人気<rt>にんき</rt></ruby>ドラマ『<ruby>波<rt>なみ</rt></ruby>うららかに、めおと<ruby>日和<rt>びより</rt></ruby>』の<ruby>続編<rt>ぞくへん</rt></ruby>・<ruby>第<rt>だい</rt></ruby>10<ruby>話<rt>わ</rt></ruby>では、<ruby>広島<rt>ひろしま</rt></ruby>・<ruby>呉<rt>くれ</rt></ruby>での<ruby>新生活<rt>しんせいかつ</rt></ruby>がいよいよスタートします。",
+          "zh": "由芳根京子與本田響矢演出的熱門日劇《波浪晴朗夫婦日和》續篇第10話中，兩人在廣島吳市的新生活終於要開始了。"
+        },
+        {
+          "jp": "さらに、<ruby>新<rt>しん</rt></ruby>しい<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>として<ruby>瀧本<rt>たきもと</rt></ruby><ruby>美織<rt>みおり</rt></ruby>さん、<ruby>山下<rt>やました</rt></ruby><ruby>容莉枝<rt>よりえ</rt></ruby>さん、<ruby>野村<rt>のむら</rt></ruby><ruby>康太<rt>こうた</rt></ruby>さんの3<ruby>人<rt>にん</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>され、<ruby>物語<rt>ものがたり</rt></ruby>はさらに<ruby>盛<rt>も</rt></ruby>り<ruby>上<rt>あ</rt></ruby>がることことなしです。",
+          "zh": "此外，官方也公布了瀧本美織、山下容莉枝與野村康太等 3 位新演員陣容，讓故事更加引人入勝。"
+        },
+        {
+          "jp": "また、2027<ruby>年<rt>ねん</rt></ruby>の<ruby>元日<rt>がんじつ</rt></ruby>からNetflixで<ruby>前作<rt>ぜんさく</rt></ruby>と<ruby>続編<rt>ぞくへん</rt></ruby>が<ruby>世界<rt>せかい</rt></ruby><ruby>配信<rt>はいしん</rt></ruby>されることも<ruby>決定<rt>けってい</rt></ruby>し、<ruby>世界中<rt>せかいじゅう</rt></ruby>のファンから<ruby>期待<rt>きたい</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+          "zh": "同時也決定從 2027 年元旦開始，在前作與續篇將於 Netflix 進行全球播出，吸引了全世界粉絲的期待。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "続編",
+          "reading": "ぞくへん",
+          "pos": "名詞",
+          "meaning": "續篇、續集"
+        },
+        {
+          "word": "新生活",
+          "reading": "しんせいかつ",
+          "pos": "名詞",
+          "meaning": "新生活"
+        },
+        {
+          "word": "出演者",
+          "reading": "しゅつえんしゃ",
+          "pos": "名詞",
+          "meaning": "演出人員、演員"
+        },
+        {
+          "word": "配信",
+          "reading": "はいしん",
+          "pos": "名詞/動詞",
+          "meaning": "發布、播送、串流"
+        },
+        {
+          "word": "元日",
+          "reading": "がんじつ",
+          "pos": "名詞",
+          "meaning": "元旦、大年初一"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~がスタートする",
+          "connection": "名詞 + がスタートする",
+          "meaning": "開始、啟動",
+          "explanation": "表示某個活動、計畫或新階段的開始（源自英文 start）。",
+          "example": "いよいよ<ruby>新<rt>しん</rt></ruby>しいプロジェクトがスタートします。"
+        },
+        {
+          "pattern": "~が決定する",
+          "connection": "名詞 + が決定する",
+          "meaning": "決定、敲定",
+          "explanation": "表示某件事情經過商討或安排後正式拍板定案。",
+          "example": "来週の<ruby>旅行<rt>りょこう</rt></ruby>のスケジュールが<ruby>決定<rt>けってい</rt></ruby>した。"
+        },
+        {
+          "pattern": "~から ... にかけて",
+          "connection": "名詞 + から + 名詞 + にかけて",
+          "meaning": "從……到……（範圍）",
+          "explanation": "用來表示時間或空間的持續範圍。",
+          "example": "2027<ruby>年<rt>ねん</rt></ruby>の<ruby>元日<rt>がんじつ</rt></ruby>からNetflixで<ruby>配信<rt>はいしん</rt></ruby>される。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ドラマ『波うららかに、めおと日和』の第10話では、どこでの新生活が始まりますか？",
+          "options": [
+            "東京・渋谷",
+            "広島・呉",
+            "大阪・梅田",
+            "京都・嵐山"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據內文第一段所述，主角在第10話中是在「広島・呉」開始新生活。"
+        },
+        {
+          "question": "Netflixでの世界配信はいつから始まりますか？",
+          "options": [
+            "2026年クリスマス",
+            "2026年大晦日",
+            "2027年元日",
+            "2028年元日"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文第三段所述，Netflix 的世界配信決定於「2027年元日」開始。"
+        },
+        {
+          "question": "文中提到的新演員不包含下列哪一位？",
+          "options": [
+            "芳根京子",
+            "瀧本美織",
+            "山下容莉枝",
+            "野村康太"
+          ],
+          "correctIndex": 0,
+          "explanation": "芳根京子是原本就主演的女主角，而瀧本美織、山下容莉枝與野村康太則是本次新發布的新演員。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261216-YkE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BeVlaUVhkcXUzR3BHYnExMC1ObkNRZmlJbVQwdVZzamlWTkM4Vkg2bTR3TEt3cGpfektzdC00TzRtTWxxelRMbGtkWFAzcldWTzgwbA?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "生活",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>：<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>雨<rt>あめ</rt></ruby>、<ruby>週末<rt>しゅうまつ</rt></ruby>には<ruby>都心<rt>としん</rt></ruby>でも<ruby>雪<rt>ゆき</rt></ruby>の<ruby>可能性<rt>かのうせい</rt></ruby>",
+      "titleZh": "今日天氣：全國降雨，週末市中心也有可能降雪",
+      "summaryZh": "受氣象變化影響，日本全國各地近期天氣不穩定。除了今天有強雨之外，週末過後平地與東京市中心也可能迎來降雪，氣象單位呼籲民眾注意保暖與交通安全。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>今日<rt>きょう</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>17<ruby>日<rt>にち</rt></ruby>は、<ruby>日本<rt>にっぽん</rt></ruby><ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>天気<rt>てんき</rt></ruby>が<ruby>崩<rt>くず</rt></ruby>れています。<ruby>九州<rt>きゅうしゅう</rt></ruby>から<ruby>関東<rt>かんとう</rt></ruby>にかけて、<ruby>朝<rt>あさ</rt></ruby>の<ruby>通勤<rt>つうきん</rt></ruby>や<ruby>通学<rt>つうがく</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りました。",
+          "zh": "今天12月17日，日本全國的天氣都在惡化。從九州到關東一帶，在早晨通勤與通學時段降下了大雨。"
+        },
+        {
+          "jp": "18<ruby>日<rt>にち</rt></ruby>は<ruby>一時期<rt>いちじき</rt></ruby><ruby>天気<rt>てんき</rt></ruby>が<ruby>回復<rt>かいふく</rt></ruby>して<ruby>暖<rt>あたた</rt></ruby>かくなりますが、<ruby>週末<rt>しゅうまつ</rt></ruby>の20<ruby>日<rt>にち</rt></ruby>からは<ruby>寒<rt>さむ</rt></ruby>い<ruby>空気<rt>くうき</rt></ruby>が<ruby>入<rt>はい</rt></ruby>り、<ruby>平地<rt>へいち</rt></ruby>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+          "zh": "18日天氣會暫時恢復並變暖，但從週末的20日開始，冷空氣將會南下，平地也有可能降雪。"
+        },
+        {
+          "jp": "<ruby>東京<rt>とうきょう</rt></ruby><ruby>都心<rt>としん</rt></ruby>でも、12<ruby>月<rt>がつ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つも</rt></ruby>もれば、22<ruby>年<rt>ねん</rt></ruby>ぶりとなります。<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>さへの<ruby>備<rt>そな</rt></ruby>えと<ruby>交通<rt>こうつう</rt></ruby>の<ruby>乱<rt>みだ</rt></ruby>れに<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>求<rt>もと</rt></ruby>めています。",
+          "zh": "如果東京市中心在12月積雪，將是22年以來的首次。氣象廳呼籲民眾做好防寒準備，並注意交通混亂的情況。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "天気崩れる",
+          "reading": "てんきくずれる",
+          "pos": "動詞片語",
+          "meaning": "天氣變壞、轉陰雨"
+        },
+        {
+          "word": "可能性",
+          "reading": "かのうせい",
+          "pos": "名詞",
+          "meaning": "可能性"
+        },
+        {
+          "word": "通勤",
+          "reading": "つうきん",
+          "pos": "名詞/動詞",
+          "meaning": "通勤"
+        },
+        {
+          "word": "平地",
+          "reading": "へいち",
+          "pos": "名詞",
+          "meaning": "平地"
+        },
+        {
+          "word": "積もる",
+          "reading": "つもる",
+          "pos": "動詞",
+          "meaning": "積聚、積雪"
+        },
+        {
+          "word": "注意",
+          "reading": "ちゅうい",
+          "pos": "名詞/動詞",
+          "meaning": "注意"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜にかけて",
+          "connection": "名詞 + にかけて",
+          "meaning": "從……到……（範圍、時間或空間的持續）",
+          "explanation": "表示從某個時間/地點開始，一直持續到另一個時間/地點。",
+          "example": "九州から関東にかけて、強い雨が降りました。"
+        },
+        {
+          "pattern": "〜の可能性",
+          "connection": "名詞 / 動詞連体形 + の可能性",
+          "meaning": "有……的可能性",
+          "explanation": "表示某事發生的機率或可能情況。",
+          "example": "平地でも雪が降る可能性があります。"
+        },
+        {
+          "pattern": "〜ぶり",
+          "connection": "時間單位（年、月、天） + ぶり",
+          "meaning": "睽違……、時隔……",
+          "explanation": "表示距離上一次發生同一件事情經過了多久的時間。",
+          "example": "12月に雪が積もれば、22年ぶりとなります。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "日本的九州到關東地區，在17日早晨發生了什麼事？",
+          "options": [
+            "天氣放晴且非常炎熱",
+            "降下了強烈的雨",
+            "觀測到了今年第一場雪",
+            "交通完全陷入癱瘓"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段，九州から関東にかけて、朝の通勤や通学の時間帯に強い雨が降りました（九州到關東一帶，在早晨通勤與通學時段降下了大雨）。"
+        },
+        {
+          "question": "關於週末20日之後的天氣預報，下列何者正確？",
+          "options": [
+            "氣溫會變得非常溫暖",
+            "全國各地都會放晴",
+            "平地也有可能下雪",
+            "不會有任何冷空氣影響"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第二段，週末の20日からは寒い気が入り、平地でも雪が降る可能性があります（週末20日起冷空氣南下，平地也有可能下雪）。"
+        },
+        {
+          "question": "如果東京市中心在12月積雪，將會是幾年來第一次？",
+          "options": [
+            "12年ぶり",
+            "20年ぶり",
+            "22年ぶり",
+            "30年ぶり"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章第三段，東京都心でも、12月に雪が積もれば、22年ぶりとなります（東京市中心如果在12月積雪，將是睽違22年）。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261216-Mjg_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1Wk1zY1YxRVhWWWNrcWFDbjQ2ZTN3UmJ6TDRsU3JUY2huVS05WTJ6enBocjNORUt1bC1iUWJwVXpkN213djBrU3RmVkdzdlhQTTVXOHJlM2JKeHRvQ2VmeDJRemMtZjVraDlzZ1lvVkh4NHVrS29yZVBUYzVab28?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-16",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>陸上自衛隊<rt>りくじょうじえいたい</rt></ruby>の<ruby>私的<rt>してき</rt></ruby>な「<ruby>訓練<rt>くんれん</rt></ruby>」で<ruby>隊員<rt>たいいん</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>、<ruby>元<rt>もと</rt></ruby><ruby>隊員<rt>たいいん</rt></ruby>や<ruby>現役<rt>げんえき</rt></ruby>ら5<ruby>人<rt>にん</rt></ruby>が<ruby>逮捕<rt>たいほ</rt></ruby>",
+      "titleZh": "陸上自衛隊私下「訓練」致隊員死亡，前隊員與現役等5人遭逮捕",
+      "summaryZh": "長野縣警方於16日宣布，針對陸上自衛隊成員參與私下「訓練」導致隊員死亡的事件，已依傷害嫌疑逮捕了5名涉案的前自衛隊員與現役軍人。此事件引發國會關注與防衛大臣的說明。",
+      "paragraphs": [
+        {
+          "jp": "長野<ruby>県警<rt>けんけい</rt></ruby>は16<ruby>日<rt>にち</rt></ruby>、<ruby>陸上<rt>りくじょう</rt></ruby><ruby>自衛隊<rt>じえいたい</rt></ruby>の<ruby>私的<rt>してき</rt></ruby>な「<ruby>訓練<rt>くんれん</rt></ruby>」に<ruby>参加<rt>さんか</rt></ruby>した<ruby>元<rt>もと</rt></ruby><ruby>隊員<rt>たいいん</rt></ruby>や<ruby>現役<rt>げんえき</rt></ruby><ruby>隊員<rt>たいいん</rt></ruby>ら5<ruby>人<rt>にん</rt></ruby>を<ruby>傷害<rt>しょうがい</rt></ruby><ruby>容疑<rt>ようぎ</rt></ruby>で<ruby>逮捕<rt>たいほ</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+          "zh": "長野縣警方於16日宣布，已依傷害嫌疑逮捕了5名參與陸上自衛隊私下「訓練」的前隊員與現役隊員等人。"
+        },
+        {
+          "jp": "この<ruby>事件<rt>じけん</rt></ruby>では、<ruby>駐屯地<rt>ちゅうとんち</rt></ruby>での「<ruby>指導役<rt>しどうやく</rt></ruby>」が<ruby>関係<rt>かんけい</rt></ruby>していたとされ、<ruby>松本市<rt>まつもとし</rt></ruby>での<ruby>訓練<rt>くんれん</rt></ruby>の<ruby>際<rt>さい</rt></ruby>に<ruby>自衛官<rt>じえいかん</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>しました。",
+          "zh": "據傳此事件與駐屯地內的「指導人員」有關，該自衛官是在松本市進行訓練時不幸死亡。"
+        },
+        {
+          "jp": "<ruby>国会<rt>こっかい</rt></ruby>でも<ruby>問題視<rt>もんだいし</rt></ruby>され、<ruby>防衛相<rt>ぼうえいしょう</rt></ruby>などが<ruby>対応<rt>たいおう</rt></ruby>に<ruby>追<rt>お</rt></ruby>われており、<ruby>組織<rt>そしき</rt></ruby>の<ruby>管理<rt>かんり</rt></ruby><ruby>体制<rt>たいせい</rt></ruby>が<ruby>厳<rt>きび</rt></ruby>しく<ruby>問<rt>と</rt></ruby>われています。",
+          "zh": "此事件也在國會中遭到質疑，防衛大臣等人疲於應付，組織的管理體制正遭受嚴厲的審視。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "逮捕",
+          "reading": "たいほ",
+          "pos": "名詞・サ行動詞",
+          "meaning": "逮捕"
+        },
+        {
+          "word": "容疑",
+          "reading": "ようぎ",
+          "pos": "名詞",
+          "meaning": "嫌疑、涉嫌"
+        },
+        {
+          "word": "傷害",
+          "reading": "しょうがい",
+          "pos": "名詞",
+          "meaning": "傷害"
+        },
+        {
+          "word": "現役",
+          "reading": "げんえき",
+          "pos": "名詞",
+          "meaning": "現役"
+        },
+        {
+          "word": "死亡",
+          "reading": "しぼう",
+          "pos": "名詞・サ行動詞",
+          "meaning": "死亡"
+        },
+        {
+          "word": "隠ぺい",
+          "reading": "いんぺい",
+          "pos": "名詞・サ行動詞",
+          "meaning": "隱瞞、掩蓋"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜ら",
+          "connection": "名詞（人） + ら",
+          "meaning": "表示複數（……等、……們）",
+          "explanation": "接在名詞後面，表示複數的人，帶有「等」或「們」的意思。",
+          "example": "元隊員や現役隊員ら5人が逮捕された。"
+        },
+        {
+          "pattern": "〜の際（に）",
+          "connection": "名詞の + 際（に） / 動詞辞書形 + 際（に）",
+          "meaning": "在……的時候",
+          "explanation": "表示在進行某個動作或某個情況發生的時候，比「とき」更正式、書面化。",
+          "example": "松本市での訓練の際に、自衛官が死亡した。"
+        },
+        {
+          "pattern": "〜とされる",
+          "connection": "名詞 / 動詞普通形 + とされる",
+          "meaning": "被認為是……、據說……",
+          "explanation": "用於客觀地表達社會上的看法、傳聞或一般認知。",
+          "example": "駐屯地での「指導役」が関係していたとされる。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "文章中提到這次事件中被逮捕的人數是多少？",
+          "options": [
+            "3人",
+            "4人",
+            "5人",
+            "6人"
+          ],
+          "correctIndex": 2,
+          "explanation": "第一段明確指出：「元隊員や現役隊員ら5人を傷害容疑で逮捕した」，因此是5人。"
+        },
+        {
+          "question": "這次事件發生在哪一個地區？",
+          "options": [
+            "東京都",
+            "長野縣松本市",
+            "大阪府",
+            "北海道"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文提及「長野県警」以及在「松本市での訓練」，因此發生在長野縣松本市。"
+        },
+        {
+          "question": "文中的「現役隊員」是什麼意思？",
+          "options": [
+            "已經退伍的前軍人",
+            "正在服役中的軍人",
+            "準備入伍的市民",
+            "警察機關的搜查員"
+          ],
+          "correctIndex": 1,
+          "explanation": "「現役」指目前正在該職位上服務的人，「現役隊員」即指目前仍在職服役的自衛隊員。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261216-pNZz9vYz01",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVSGhPWjF6Tm1pT2RWOVpqY1NST19ReVBWeXpKUGR5VzhFa2RFMkFudjZYYy0zUXIzTlRUNEc0S2p3UUdmUENxdDFlQWhrbjVqZDRIVEJQZnM4cnpoakJtVnliaGZMM2xhMm8zMg?oc=5",
@@ -4331,494 +4813,6 @@
           ],
           "correctIndex": 1,
           "explanation": "文章第三段明確指出「早急な制度の改革を進めています」，即加急推動制度改革。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261215-pSUT9vYz01",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzRnFOeWktR0loX0hSR1BDeGFmZzBQc1g1dllwZEh1aGw2TXA5cmhOQjI2anZJZkJSNFdtdVlBT3Z2OVdDSVhNcjNxblFOSmhwOVl2eWVYbk9lbHYzeW9UTXYzRQ?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "國際",
-      "date": "2026-12-15",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>欧州<rt>おうしゅう</rt></ruby>から<ruby>露<rt>ろ</rt></ruby><ruby>西<rt>せい</rt></ruby><ruby>批判<rt>ひはん</rt></ruby><ruby>相次<rt>あいつ</rt></ruby>ぐ、G20サミットで<ruby>ウクライナ<rt>ウクライナ</rt></ruby><ruby>情勢<rt>じょうせい</rt></ruby>が<ruby>中心<rt>ちゅうしん</rt></ruby><ruby>議題<rt>ぎだい</rt></ruby>に",
-      "titleZh": "歐洲紛紛批評俄羅斯，烏克蘭局勢成為G20峰會中心議題",
-      "summaryZh": "本文報導了G20峰會的首日討議情況。歐洲各國對俄羅斯展開批評，烏克蘭情勢成為主要討論焦點。此外，會議中也關注了人工智慧（AI）帶來的風險以及中東局勢等國際議題。",
-      "paragraphs": [
-        {
-          "jp": "15<ruby>日<rt>にち</rt></ruby>、G20サミット（<ruby>主要<rt>しゅよう</rt></ruby>20カ<ruby>国<rt>こく</rt></ruby>・<ruby>地域<rt>ちいき</rt></ruby><ruby>首脳<rt>しゅのう</rt></ruby><ruby>会議<rt>かいぎ</rt></ruby>）が<ruby>初日<rt>しょにち</rt></ruby>の<ruby>討議<rt>とうぎ</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>え、<ruby>欧州<rt>おうしゅう</rt></ruby>の<ruby>国<rt>くに</rt></ruby>々からロシアを<ruby>批判<rt>ひはん</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>が<ruby>相次<rt>あいつ</rt></ruby>ぎました。",
-          "zh": "15日，G20峰會（二十國集團領導人會議）迎來首日討論，歐洲各國紛紛傳出批評俄羅斯的聲音。"
-        },
-        {
-          "jp": "<ruby>中<rt>なか</rt></ruby>でもウクライナ<ruby>情勢<rt>じょうせい</rt></ruby>が<ruby>中心<rt>ちゅうしん</rt></ruby>の<ruby>議題<rt>ぎだい</rt></ruby>となり、<ruby>各国<rt>かっこく</rt></ruby>の<ruby>首脳<rt>しゅのう</rt></ruby>の間でさまざまな<ruby>議論<rt>ぎろん</rt></ruby>がなされました。<ruby>特<rt>とく</rt></ruby>にAI（<ruby>人工<rt>じんこう</rt></ruby><ruby>知能<rt>ちのう</rt></ruby>）の<ruby>リスク<rt>リスク</rt></ruby>についても<ruby>警鐘<rt>けいしょう</rt></ruby>がならされました。",
-          "zh": "其中，烏克蘭局勢成為核心議題，各國領袖之間進行了各種討論。特別是針對AI（人工智慧）的風險，各方也紛紛敲響警鐘。"
-        },
-        {
-          "jp": "<ruby>会議<rt>かいぎ</rt></ruby>ではロシアの<ruby>姿勢<rt>しせい</rt></ruby>や、イラン<ruby>情勢<rt>じょうせい</rt></ruby>などについても<ruby>懸念<rt>けねん</rt></ruby>が<ruby>示<rt>しめ</rt></ruby>され、<ruby>国際<rt>こくさい</rt></ruby><ruby>社会<rt>しゃかい</rt></ruby>の<ruby>課題<rt>かだい</rt></ruby>が浮き<ruby>彫<rt>ぼ</rt></ruby>りになりました。",
-          "zh": "在會議中，對於俄羅斯的態度以及伊朗局勢等也表達了擔憂，國際社會面臨的課題浮現出來。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "相次ぐ",
-          "reading": "あいつぐ",
-          "pos": "動詞",
-          "meaning": "相繼發生、接連不斷"
-        },
-        {
-          "word": "首脳",
-          "reading": "しゅのう",
-          "pos": "名詞",
-          "meaning": "（國家）元首、領導人"
-        },
-        {
-          "word": "議題",
-          "reading": "ぎだい",
-          "pos": "名詞",
-          "meaning": "討論議題"
-        },
-        {
-          "word": "情勢",
-          "reading": "じょうせい",
-          "pos": "名詞",
-          "meaning": "情勢、局勢"
-        },
-        {
-          "word": "懸念",
-          "reading": "けねん",
-          "pos": "名詞・動詞",
-          "meaning": "擔心、憂慮"
-        },
-        {
-          "word": "警鐘を鳴らす",
-          "reading": "けいしょうをならす",
-          "pos": "慣用語",
-          "meaning": "敲響警鐘、提出警告"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜から〜相次ぐ",
-          "connection": "名詞 ＋ から ＋ 動詞「相次ぐ」",
-          "meaning": "從...接連不斷地...",
-          "explanation": "表示某種意見或現象從多個來源或方向接連不斷地出現。",
-          "example": "欧州からロシア批判が相次いだ。"
-        },
-        {
-          "pattern": "〜を中心に / 中心に",
-          "connection": "名詞 ＋ を中心に",
-          "meaning": "以...為主、以...為中心",
-          "explanation": "表示以某人或某事物為核心進行某項活動或成為主要部分。",
-          "example": "ウクライナ情勢が中心に議論された。"
-        },
-        {
-          "pattern": "〜について",
-          "connection": "名詞 ＋ について",
-          "meaning": "關於...",
-          "explanation": "用來提示說話或討論的對象、主題。",
-          "example": "AIのリスクについて警鐘がならされた。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "今回のG20サミットの初日討議で、中心の議題となったのは何ですか。",
-          "options": [
-            "AIの技術革新のみ",
-            "ウクライナ情勢",
-            "各国の宿泊費の問題",
-            "新しい経済政策"
-          ],
-          "correctIndex": 1,
-          "explanation": "內文提到「ウクライナ情勢が中心の議題となり」，因此正確答案是烏克蘭情勢。"
-        },
-        {
-          "question": "記事の中で、欧州の国々からどのような声が相次ぎましたか。",
-          "options": [
-            "ロシアを批判する声",
-            "トランプ氏を称賛する声",
-            "AI開発を全面禁止する声",
-            "経済支援を停止する声"
-          ],
-          "correctIndex": 0,
-          "explanation": "內文第一段指出「欧州の国々からロシアを批判する声が相次ぎました」，即批評俄羅斯的聲音接連不斷。"
-        },
-        {
-          "question": "会議でリスクについて警鐘がならされたものはどれですか。",
-          "options": [
-            "気候変動",
-            "AI（人工知能）",
-            "宇宙開発",
-            "観光業の衰退"
-          ],
-          "correctIndex": 1,
-          "explanation": "內文第二段提及「特にAI（人工知能）のリスクについても警鐘がならされました」，故選AI。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-bFU_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqa0pycmlRZmtHdXpxaC1xZnJ3MllPY3VpYjlGZHI3MjFrZWwwV0V4emxZZ2J6cGtDNWtTZEN0Vm93YmtpenFYSlQxcVJTSXhXd0p1dlVRRlVFNVZoYUFhOWxIaWFicmZhNXAyWi1UNXVSRTh2QmRBX1RJWmNLVlU?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>巨人<rt>きょじん</rt></ruby>の<ruby>松井<rt>まつい</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>がドラフト1<ruby>位<rt>い</rt></ruby>の<ruby>織田<rt>おだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>に<ruby>背番号<rt>せばんごう</rt></ruby>「55」を<ruby>提示<rt>ていじ</rt></ruby>し、<ruby>米國<rt>べいこく</rt></ruby>でも<ruby>話題<rt>話題</rt></ruby>に",
-      "titleZh": "巨人隊松井監督向選秀第一指名織田選手提出背號「55」，在美國也引發話題",
-      "summaryZh": "日本職棒巨人隊的松井秀喜監督與選秀第一指名的横浜高校投手織田翔希進行了首次會談。松井監督特別授予象徵自己過去背號的「55」號，並期許他未來能拿下澤村賞，這個消息甚至受到美國媒體的關注與報導。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>巨人<rt>きょじん</rt></ruby>の<ruby>松井<rt>まつい</rt></ruby><ruby>秀喜<rt>ひでき</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>が、<ruby>横浜<rt>よこはま</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>の<ruby>織田<rt>おだ</rt></ruby><ruby>翔希<rt>しょうき</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>と<ruby>初<rt>はつ</rt></ruby><ruby>面談<rt>めんだん</rt></ruby>を行いました。ドラフト1<ruby>位<rt>い</rt></ruby>で<ruby>入団<rt>にゅうだん</rt></ruby>が<ruby>決<rt>きま</rt></ruby>まった織田<ruby>選手<rt>せんしゅ</rt></ruby>に対して、松井<ruby>監督<rt>かんとく</rt></ruby>は<ruby>自身<rt>じしん</rt></ruby>の<ruby>現役<rt>げんえき</rt></ruby><ruby>時代<rt>じだい</rt></ruby>の<ruby>背番号<rt>せばんごう</rt></ruby>である「55」を<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>提示<rt>ていじ</rt></ruby>しました。",
-          "zh": "巨人隊的松井秀喜監督與橫濱高中的織田翔希投手進行了首次會談。對於決定以第一指名入團的織田選手，松井監督親自提出了自己現役時代的背號「55」。"
-        },
-        {
-          "jp": "松井<ruby>監督<rt>かんとく</rt></ruby>は、「55＝松井というイメージを<ruby>変<rt>か</rt></ruby>えてほしい」と<ruby>熱弁<rt>ねつべん</rt></ruby>し、<ruby>将来<rt>しょうらい</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>の<ruby>最高<rt>さいこう</rt></ruby>の<ruby>投手<rt>とうしゅ</rt></ruby>に<ruby>贈<rt>おく</rt></ruby>られる「<ruby>沢村賞<rt>さわむらしょう</rt></ruby>」を<ruby>取<rt>と</rt></ruby>ってほしいと<ruby>期待<rt>きたい</rt></ruby>を<ruby>寄<rt>よ</rt></ruby>せました。",
-          "zh": "松井監督熱情地表示「希望你能改變『55＝松井』的既定印象」，並期許他將來能拿下頒給日本最優秀投手的「澤村賞」，寄予厚望。"
-        },
-        {
-          "jp": "この<ruby>異例<rt>いれい</rt></ruby>の<ruby>背番号<rt>せばんごう</rt></ruby>の<ruby>提示<rt>ていじ</rt></ruby>は、<ruby>米國<rt>べいこく</rt></ruby>のロサンゼルスの<ruby>新聞<rt>しんぶん</rt></ruby>でも<ruby>報道<rt>ほうどう</rt></ruby>されました。「ドジャースの<ruby>遺産<rt>いさん</rt></ruby>が<ruby>脅威<rt>きょうい</rt></ruby>になる」などと<ruby>報<rt>ほう</rt></ruby>じられ、<ruby>日米<rt>にちべい</rt></ruby>の<ruby>野球<rt>やきゅう</rt></ruby>ファンの<ruby>間<rt>あいだ</rt></ruby>で大きな<ruby>話題<rt>わだい</rt></ruby>となっています。",
-          "zh": "這項非比尋常的背號安排，也登上了美國洛杉磯的報紙報導。報導指出「道奇隊的遺產將成為威脅」等內容，在日美棒球球迷之間引發了巨大的話題。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "監督",
-          "reading": "かんとく",
-          "pos": "名詞",
-          "meaning": "總教練、監督"
-        },
-        {
-          "word": "背番号",
-          "reading": "せばんごう",
-          "pos": "名詞",
-          "meaning": "球衣背號"
-        },
-        {
-          "word": "提示",
-          "reading": "ていじ",
-          "pos": "名詞・サ行動詞",
-          "meaning": "出示、提出"
-        },
-        {
-          "word": "期待を寄せる",
-          "reading": "きたいをよせる",
-          "pos": "慣用語",
-          "meaning": "寄予厚望"
-        },
-        {
-          "word": "異例",
-          "reading": "いれい",
-          "pos": "名詞",
-          "meaning": "破例、罕見"
-        },
-        {
-          "word": "脅威",
-          "reading": "きょうい",
-          "pos": "名詞",
-          "meaning": "威脅"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜に対して",
-          "connection": "名詞 ＋ に対して",
-          "meaning": "對於、向著",
-          "explanation": "表示動作的對象或針對某人、某事物採取某種態度。",
-          "example": "織田選手<ruby>丁寧<rt>ていねい</rt></ruby>な<ruby>態度<rt>たいど</rt></ruby>でファンに対して接した。"
-        },
-        {
-          "pattern": "〜てほしい",
-          "connection": "動詞て形 ＋ ほしい",
-          "meaning": "希望（別人）做……",
-          "explanation": "用於表達說話者希望他人能夠進行某種動作或實現某個願望。",
-          "example": "監督は彼に試合で勝ってほしいと思っている。"
-        },
-        {
-          "pattern": "〜という",
-          "connection": "名詞 / 句子 ＋ という",
-          "meaning": "稱為……、所謂的……",
-          "explanation": "用於定義、解釋名詞，或引用傳聞、內容。",
-          "example": "「55＝松井」というイメージを変えたい。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "松井監督は織田選手にどの背番号を提示しましたか？",
-          "options": [
-            "1",
-            "18",
-            "55",
-            "99"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文，松井監督向織田選手提出了自己現役時代的背號「55」。"
-        },
-        {
-          "question": "松井監督が織田選手に取ってほしいと言っている賞は何ですか？",
-          "options": [
-            "澤村賞",
-            "MVP",
-            "新人王",
-            "本壘打王"
-          ],
-          "correctIndex": 0,
-          "explanation": "內文中提到，松井監督期許他將來能拿下象徵日本最高投手榮譽的「沢村賞」。"
-        },
-        {
-          "question": "這則新聞除了日本之外，還引起哪裡的媒體關注？",
-          "options": [
-            "英國倫敦",
-            "美國洛杉磯",
-            "韓國首爾",
-            "法國巴黎"
-          ],
-          "correctIndex": 1,
-          "explanation": "內文指出，這個消息連美國洛杉磯的報紙也有進行報導。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-ZEI_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fMFJZZlI3Slo2YUhBR3BXQTQ0cVBhcVBUSmxOSTN4ckVNS1A4TnE0aWVaWnEta3RDWUw5UVluVndZRF9nM3N0Rlg2ZXE1TVdB?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "娛樂",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>映画<rt>えいが</rt></ruby>「1リットルの<ruby>涙<rt>なみだ</rt></ruby>」の<ruby>新<rt>しん</rt></ruby>しいキャスト5<ruby>人<rt>にん</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>",
-      "titleZh": "電影《一公升的眼淚》公布5位新演員陣容",
-      "summaryZh": "經典作品《一公升的眼淚》將推出電影版，官方近日公布了主視覺海報與預告片，並追加發表了藤岡靛等5位新演員陣容，引起影迷關注。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>名作<rt>めいさく</rt></ruby><ruby>映画<rt>えいが</rt></ruby>「1リットルの<ruby>涙<rt>なみだ</rt></ruby>」の<ruby>新<rt>しん</rt></ruby>しいキャスト5<ruby>人<rt>にん</rt></ruby>が<ruby>解禁<rt>かいきん</rt></ruby>され、<ruby>大勢<rt>おおぜい</rt></ruby>のファンから<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
-          "zh": "名作電影《一公升的眼淚》解禁了5位新演員陣容，受到了廣大粉絲的關注。"
-        },
-        {
-          "jp": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>発表<rt>はっぴょう</rt></ruby>では、<ruby>主人公<rt>しゅじんこう</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える<ruby>主治医<rt>しゅじい</rt></ruby>としてディーン・フジオカ（<ruby>藤岡<rt>ふじおか</rt></ruby>でぃーん）さんが出演することが<rtl>わかったほか</rtl>、<ruby>追加<rt>ついか</rt></ruby>の<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>も<ruby>明<rt>あき</rt></ruby>らかになりました。",
-          "zh": "在這次的發表中，除了得知藤岡靛將飾演支援主角的主治醫生之外，也公布了其他追加的出演人員。"
-        },
-        {
-          "jp": "<ruby>公式<rt>こうしき</rt></ruby>はメインビジュアルと<ruby>予告編<rt>よこへん</rt></ruby>も<ruby>公開<rt>こうかい</rt></ruby>し、<ruby>公開<rt>こうかい</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>期待<rt>きたい</rt></ruby>がさらに<ruby>高<rt>たか</rt></ruby>まっています。",
-          "zh": "官方也公開了主視覺海報與預告片，隨著上映日期的接近，期待感也跟著升高。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "映画",
-          "reading": "えいが",
-          "pos": "名詞",
-          "meaning": "電影"
-        },
-        {
-          "word": "涙",
-          "reading": "なみだ",
-          "pos": "名詞",
-          "meaning": "眼淚"
-        },
-        {
-          "word": "発表",
-          "reading": "はっぴょう",
-          "pos": "名詞・動詞",
-          "meaning": "發表、公布"
-        },
-        {
-          "word": "主治医",
-          "reading": "しゅじい",
-          "pos": "名詞",
-          "meaning": "主治醫生"
-        },
-        {
-          "word": "公開",
-          "reading": "こうかい",
-          "pos": "名詞・動詞",
-          "meaning": "公開、上映"
-        },
-        {
-          "word": "期待",
-          "reading": "きたい",
-          "pos": "名詞・動詞",
-          "meaning": "期待"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜として",
-          "connection": "名詞 ＋ として",
-          "meaning": "作為……、以……身分",
-          "explanation": "用來表示身分、資格或職務。",
-          "example": "主治医として映画に出演する。"
-        },
-        {
-          "pattern": "〜ほか（に）",
-          "connection": "動詞普通形 / 名詞 ＋ のほか（に）",
-          "meaning": "除了……之外",
-          "explanation": "表示除了某事之外，還有其他事項（相當於中文的「除了……還有」）。",
-          "example": "新しいキャストが発表されたほか、予告編も公開された。"
-        },
-        {
-          "pattern": "〜に向けて",
-          "connection": "名詞 ＋ に向けて",
-          "meaning": "朝向……、為了……準備",
-          "explanation": "表示朝著某個目標或時間點前進、進行準備。",
-          "example": "映画の公開に向けて、準備が進められている。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "このニュースで発表された新しいキャストは何人ですか？",
-          "options": [
-            "3人",
-            "4人",
-            "5人",
-            "6人"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據文章標題與內容「新キャスト5人」，可知新公布的演員有5人。"
-        },
-        {
-          "question": "ディーン・フジオカさんは映画の中でどのような役を演じますか？",
-          "options": [
-            "主人公",
-            "主治医",
-            "主人公の父親",
-            "監督"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文「主治医役にディーン・フジオカ」，可知他飾演主治醫生。"
-        },
-        {
-          "question": "記事によると、映画について何が同時に公開されましたか？",
-          "options": [
-            "主題歌のCD",
-            "台本の一部",
-            "メインビジュアルと予告編",
-            "原作者のインタビュー"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文提及「メインビジュアル＆予告編公開」，可知官方公開了主視覺海報與預告片。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261214-WXc_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3VWc0VHFQZnVEODF1VjNSUFN1Mi1vRlVPVjdzVnhVOGUwS2swVVNvVDhqXzZJcGZ2b0hMRHRBQnl0TUIyU25QWjV2QXRPS05OM2lJTdIBV0FVX3lxTE1nRGdLQTBzZXRWZEs5MFB2M3pBQzI5SkxldzlKMElndThvTHZpWTgtU2xUUTc4Z0pUeEwteFhEOGZJUlJNUVlGTWQyZGN4WHR2ZFpUeDdOYw?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "經濟",
-      "date": "2026-12-14",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>米国<rt>べいこく</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>は<ruby>下落<rt>げらく</rt></ruby>、AI<ruby>規制<rt>きせい</rt></ruby>の<ruby>懸念<rt>けねん</rt></ruby>でハイテク<ruby>株<rt>かぶ</rt></ruby>が<ruby>売<rt>う</rt></ruby>られる",
-      "titleZh": "美國市場下跌，因AI監管擔憂導致科技股遭到拋售",
-      "summaryZh": "美國股市三大指數全面下跌。由於在G20峰會上多國領袖提及AI監管問題，加上市場對AI投資前景的擔憂根深蒂固，導致以半導體為首的科技股及整體市場呈現賣方佔優勢的下跌走勢。",
-      "paragraphs": [
-        {
-          "jp": "14<ruby>日<rt>にち</rt></ruby>の<ruby>米国<rt>べいこく</rt></ruby><ruby>株式<rt>かぶしき</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>では、<ruby>主要<rt>しゅよう</rt></ruby>な3つの<ruby>指数<rt>しすう</rt></ruby>がすべて<ruby>下落<rt>げらく</rt></ruby>しました。<ruby>前週末<rt>ぜんしゅうまつ</rt></ruby>に<ruby>比<rt>くら</rt></ruby>べて、<ruby>NYダウ<rt>えぬわいだう</rt></ruby>はおよそ494ドル<ruby>安<rt>やす</rt></ruby>の4<ruby>万<rt>まん</rt></ruby>8499ドルで<ruby>取引<rt>とりひき</rt></ruby>を<ruby>終<rt>お</rt></ruby>えました。",
-          "zh": "14日的美國股市中，主要的三大指數全面下跌。與前週末相比，紐約道瓊指數下跌約494美元，以4萬8499美元作收。"
-        },
-        {
-          "jp": "G20（<ruby>主要<rt>しゅよう</rt></ruby>20カ<ruby>国<rt>こく</rt></ruby>・<ruby>地域<rt>ちいき</rt></ruby>）の<ruby>会議<rt>かいぎ</rt></ruby>で、<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>首脳<rt>しゅのう</rt></ruby>がAIに<ruby>対<rt>たい</rt></ruby>する<ruby>規制<rt>きせい</rt></ruby>に<ruby>言及<rt>げんきゅう</rt></ruby>しました。これがきっかけとなり、AI<ruby>投資<rt>とうし</rt></ruby>の<ruby>先行き<rt>さきゆき</rt></ruby>に<ruby>対<rt>たい</rt></ruby>する<ruby>不安<rt>ふあん</rt></ruby>がさらに<ruby>強<rt>つよ</rt></ruby>まりました。",
-          "zh": "在G20（二十國集團）會議上，多國領袖提及了對AI的監管。這成為導火線，使市場對AI投資前景的不安感更加強烈。"
-        },
-        {
-          "jp": "この<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>半導体<rt>はんどうたい</rt></ruby><ruby>株<rt>かぶ</rt></ruby>をはじめとするハイテク<ruby>関連<rt>かんれん</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>が<ruby>重荷<rt>おもに</rt></ruby>となり、<ruby>市場<rt>しじょう</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>で<ruby>売<rt>う</rt></ruby>りが<ruby>優勢<rt>ゆうせい</rt></ruby>の<ruby>展開<rt>てんかい</rt></ruby>となっています。",
-          "zh": "受此影響，以半導體股為首的科技相關股票成為市場負擔，整體市場呈現賣壓沉重的走勢。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "下落",
-          "reading": "げらく",
-          "pos": "名詞・動詞",
-          "meaning": "下跌、下降"
-        },
-        {
-          "word": "懸念",
-          "reading": "けねん",
-          "pos": "名詞・動詞",
-          "meaning": "擔憂、掛念"
-        },
-        {
-          "word": "言及",
-          "reading": "げんきゅう",
-          "pos": "名詞・動詞",
-          "meaning": "提及、說到"
-        },
-        {
-          "word": "先行き",
-          "reading": "さきゆき",
-          "pos": "名詞",
-          "meaning": "前途、未來發展"
-        },
-        {
-          "word": "優勢",
-          "reading": "ゆうせい",
-          "pos": "名詞",
-          "meaning": "優勢"
-        },
-        {
-          "word": "重荷",
-          "reading": "おもに",
-          "pos": "名詞",
-          "meaning": "重擔、累贅"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜をはじめ（とする）",
-          "connection": "名詞 ＋ をはじめ",
-          "meaning": "以……為首、包含……等（舉出代表性的例子）",
-          "explanation": "用於列舉多個事物時，挑出其中最具代表性的一個作為開頭。",
-          "example": "半導体株をはじめ、多くのハイテク株が下落した。"
-        },
-        {
-          "pattern": "〜に対して / 〜に対する",
-          "connection": "名詞 ＋ に対して",
-          "meaning": "對於、針對",
-          "explanation": "表示動作或情感的對象。",
-          "example": "AIの規制に対する懸念が広がっている。"
-        },
-        {
-          "pattern": "〜につれて / 〜に伴って",
-          "connection": "動詞辭書形 / 名詞 ＋ につれて",
-          "meaning": "隨著……",
-          "explanation": "表示伴隨著前項的變化，後項也跟著發生變化。",
-          "example": "株価の下落につれて、投資家の不安も大きくなった。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "なぜ米国市場でハイテク株が売られたのですか。",
-          "options": [
-            "アメリカの金利が急激に下がったから",
-            "G20でAI規制への言及があり、投資の先行きに懸念が強まったから",
-            "半導体の生産が完全に停止したから",
-            "主要な企業の業績が予想外に悪かったから"
-          ],
-          "correctIndex": 1,
-          "explanation": "文章中提到「G20の会議で、複数の首脳がAIに対する規制に言及しました。これがきっかけとなり、AI投資の先行きに対する不安がさらに強まりました」因此正確答案為第2個選項。"
-        },
-        {
-          "question": "NYダウ終値の状況はどうでしたか。",
-          "options": [
-            "前週末比で494ドル安となった",
-            "前週末比で494ドル高となった",
-            "4万8499ドル上がった",
-            "まったく変動がなかった"
-          ],
-          "correctIndex": 0,
-          "explanation": "文章第一段指出「NYダウはおよそ494ドル安の4万8499ドルで取引を終えました」，即比前週末下跌494美元。"
-        },
-        {
-          "question": "本文における「重荷」の意味に最も近いものはどれですか。",
-          "options": [
-            "大きな利益をもたらすもの",
-            "市場の負担やマイナス要因になるもの",
-            "最も安全な投資先",
-            "新しく登場した技術"
-          ],
-          "correctIndex": 1,
-          "explanation": "在文脈中，「ハイテク関連の株が重荷となり」指的是科技股成為拖累市場的負擔或負面因素。"
         }
       ]
     }
