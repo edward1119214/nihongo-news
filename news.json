@@ -1,6 +1,482 @@
 {
-  "updatedAt": "2026-12-19T06:47:08.276Z",
+  "updatedAt": "2026-12-19T12:41:47.708Z",
   "articles": [
+    {
+      "id": "nhk-20261219-QwWT9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vdUMyYzdFM21FQU54WUs0X2xCaHBUS01nWEw0SmhfMW1Jb2w3MmRQSEkydnh1RHRUTnA2cl9MWjA3UVNwS1BZc210VU9PcTFlbHZvcFZ6Qll5SlhpUXYtVkhhYjdQYUtzY3I1Zlh4TXFuNzdwanZDRlJuT0Y?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-19",
+      "readTime": "約 3 分鐘",
+      "titleJp": "2027<ruby>年<rt>ねん</rt></ruby><ruby>秋<rt>あき</rt></ruby>に「<ruby>乃木坂<rt>のぎざか</rt></ruby>46<ruby>歴代<rt>れきだい</rt></ruby><ruby>衣装<rt>いしょう</rt></ruby>ほんとにぜんぶ<ruby>展<rt>てん</rt></ruby>」<ruby>開催決定<rt>かいさいけってい</rt></ruby>！",
+      "titleZh": "宣布於2027年秋季舉辦「乃木坂46歷代服裝真的全部展」！",
+      "summaryZh": "日本知名偶像團體乃木坂46迎來出道15週年，官方宣布將於2027年秋季舉辦歷代服裝大型展覽。此外，也一口氣公布了包括有明Arena與東京巨蛋的史上最大規模週年演唱會、單曲發行以及成員主演電影等15項重大活動內容。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>人気<rt>にんき</rt></ruby>アイドルグループの<ruby>乃木坂<rt>のぎざか</rt></ruby>46は、2027<ruby>年<rt>ねん</rt></ruby>のデビュー15<ruby>周年<rt>しゅうねん</rt></ruby>を<ruby>記念<rt>きねん</rt></ruby>して、さまざまな<ruby>活動<rt>かつどう</rt></ruby><ruby>内容<rt>ないよう</rt></ruby>を<ruby>一挙<rt>いっきょ</rt></ruby>に<ruby>公開<rt>こうかい</rt></ruby>しました。",
+          "zh": "人氣偶像團體乃木坂46為了紀念2027年的出道15週年，一口氣公開了各式各樣的活動內容。"
+        },
+        {
+          "jp": "その<ruby>中<rt>なか</rt></ruby>でも、2027<ruby>年<rt>ねん</rt></ruby><ruby>秋<rt>あき</rt></ruby>に<ruby>開催<rt>かいさい</rt></ruby>される「<ruby>乃木坂<rt>のぎざか</rt></ruby>46<ruby>歴代<rt>れきだい</rt></ruby><ruby>衣装<rt>いしょう</rt></ruby>ほんとにぜんぶ<ruby>展<rt>てん</rt></ruby>」は、ファンにとって<ruby>大<rt>だい</rt></ruby>きな<ruby>注目<rt>ちゅうもく</rt></ruby><ruby>集<rt>あつ</rt></ruby>めています。",
+          "zh": "其中，預定於2027年秋季舉辦的「乃木坂46歷代服裝真的全部展」受到了粉絲們的巨大關注。"
+        },
+        {
+          "jp": "<ruby>他<rt>ほか</rt></ruby>にも、<ruby>過去<rt>かこ</rt></ruby><ruby>最大<rt>さいだい</rt></ruby><ruby>規模<rt>きぼ</rt></ruby>のバースデーライブや<ruby>新<rt>しん</rt></ruby>シングルリリースなど、15<ruby>個<rt>こ</rt></ruby>の<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>企画<rt>きかく</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>され、ファンの<ruby>期待<rt>きたい</rt></ruby>を高めています。",
+          "zh": "此外，還發表了過去最大規模的週年演唱會及新單曲發行等15項特別企劃，提高了粉絲的期待感。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "歴代",
+          "reading": "れきだい",
+          "pos": "名詞",
+          "meaning": "歷代"
+        },
+        {
+          "word": "衣装",
+          "reading": "いしょう",
+          "pos": "名詞",
+          "meaning": "服裝、戲服"
+        },
+        {
+          "word": "開催",
+          "reading": "かいさい",
+          "pos": "動詞 / 名詞",
+          "meaning": "舉辦、開辦"
+        },
+        {
+          "word": "一挙",
+          "reading": "いっきょ",
+          "pos": "副詞",
+          "meaning": "一舉、一下子"
+        },
+        {
+          "word": "規模",
+          "reading": "きぼ",
+          "pos": "名詞",
+          "meaning": "規模"
+        },
+        {
+          "word": "期待",
+          "reading": "きたい",
+          "pos": "動詞 / 名詞",
+          "meaning": "期待"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~を記念して",
+          "connection": "名詞 + を記念して",
+          "meaning": "為了紀念……",
+          "explanation": "表示為了慶祝或紀念某個特定的人事物而舉辦相關活動。",
+          "example": "デビュー15周年を記念して、イベントが開催されます。"
+        },
+        {
+          "pattern": "~をはじめ",
+          "connection": "名詞 + をはじめ",
+          "meaning": "以……為首、包括……在內",
+          "explanation": "用於列舉同類事物中最具代表性的例子。",
+          "example": "東京ドームをはじめ、全国でライブを行います。"
+        },
+        {
+          "pattern": "~ていきます / ~てきます",
+          "connection": "動詞て形 + きます",
+          "meaning": "逐漸……起來、接下來要……",
+          "explanation": "在此處表示情況的發展或期待感的提升。",
+          "example": "ファンの期待を高めています。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "乃木坂46在2027年將迎接幾週年？",
+          "options": [
+            "10週年",
+            "15週年",
+            "20週年",
+            "25週年"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章內容，乃木坂46在2027年將迎來「デビュー15周年（出道15週年）」。"
+        },
+        {
+          "question": "2027年秋季預定舉辦的展覽名稱是什麼？",
+          "options": [
+            "乃木坂46歷代服裝真的全部展",
+            "乃木坂46出道15週年回顧展",
+            "乃木坂46服裝博物館常設展",
+            "乃木坂46演唱會服裝特展"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章中明確提到將舉辦「乃木坂46歴代衣装ほんとにぜんぶ展」。"
+        },
+        {
+          "question": "下列關於本次發布內容的敘述，何者正確？",
+          "options": [
+            "只發表了一個新單曲發行消息",
+            "將舉辦過去最小規模的演唱會",
+            "一口氣公布了15個活動內容",
+            "活動將於2026年秋季全部結束"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章指出乃木坂46「デビュー15周年の活動内容を15個発表！（發表了15個出道15週年的活動內容）」，因此選項3正確。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261219-2N3P29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XZDhodF9sUGFBZXl5MFNWMXVMRURiZThHcUZWcThHcHg5LXlLcWFod052ZWtfVV8xQnR0QXZvdEE2amI0aDlEYjRoT2hKaXh0aExNNzlGcw?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "娛樂",
+      "date": "2026-12-19",
+      "readTime": "約 3 分鐘",
+      "titleJp": "『<ruby>人気<rt>にんき</rt></ruby>マンガ』<ruby>岸本斉史<rt>きしもとまさし</rt></ruby>による『<ruby>NARUTO<rt>ナルト</rt></ruby>』の<ruby>新作<rt>しんさく</rt></ruby>エピソードが<ruby>週刊<rt>しゅかん</rt></ruby><ruby>連載<rt>れんさい</rt></ruby><ruby>決定<rt>けってい</rt></ruby>",
+      "titleZh": "「人氣漫畫」岸本齊史老師的《NARUTO火影忍者》新篇章決定進行週刊連載",
+      "summaryZh": "超人氣漫畫《NARUTO火影忍者》宣布將推出全新短篇漫畫連載！由作者岸本齊史親自完全原創繪製，故事背景設定在主角ナルト（鳴人）成為火影之前，預計於2027年在《週刊少年JUMP》展開大約半年的短期連載，引發粉絲高度期待。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>大人気<rt>だいにんき</rt></ruby>マンガ『NARUTO-<ruby>ナルト<rt>ナルト</rt></ruby>-』の<ruby>完全<rt>かんぜん</rt></ruby><ruby>新作<rt>しんさく</rt></ruby>エピソードが、来年<ruby>2027年<rt>にせんにじゅうななねん</rt></ruby>から「<ruby>週刊少年<rt>しゅかんしょうねん</rt></ruby>ジャンプ」で<ruby>週刊連載<rt>しゅかんれんさい</rt></ruby>されることが<ruby>決定<rt>けってい</rt></ruby>しました。",
+          "zh": "超人氣漫畫《NARUTO火影忍者》的完全新作篇章，決定從明年2027年開始在《週刊少年JUMP》進行週刊連載。"
+        },
+        {
+          "jp": "<ruby>作者<rt>さくしゃ</rt></ruby>の<ruby>岸本斉史<rt>きしもとまさし</rt></ruby><ruby>先生<rt>せんせい</rt></ruby>が<ruby>描<rt>か</rt></ruby>くこの<ruby>新作<rt>しんさく</rt></ruby>は、<ruby>半年程度<rt>はんトていど</rt></ruby>の<ruby>短期連載<rt>たんきれんさい</rt></ruby>となります。「ナルトが<ruby>火影<rt>ほかげ</rt></ruby>になる<ruby>前<rt>まえ</rt></ruby>の<ruby>覚悟<rt>かくご</rt></ruby>」を<ruby>描<rt>か</rt></ruby>いたストーリーになるということです。",
+          "zh": "由作者岸本齊史老師繪製的這個新作將是為期約半年的短期連載。內容將描繪「鳴人成為火影之前的覺悟」的故事。"
+        },
+        {
+          "jp": "<ruby>12年<rt>じゅうにねん</rt></ruby>ぶりとなる<ruby>新作<rt>しんさく</rt></ruby>の<ruby>発表<rt>はっぴょう</rt></ruby>に、<ruby>世界中<rt>せかいじゅう</rt></ruby>のファンから<ruby>喜<rt>よろこ</rt></ruby>びの<ruby>声<rt>こえ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっています。さらに、<ruby>新<rt>しん</rt></ruby>しいスマホゲームの<ruby>配信<rt>はいしん</rt></ruby>も<ruby>予定<rt>よてい</rt></ruby>されており、これからも『ナルト』から目が離せません。",
+          "zh": "睽違12年的新作發表，讓全世界的粉絲興奮不已。此外，也預計推出全新的手機遊戲，今後對《火影忍者》的關注依然不能鬆懈。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "連載",
+          "reading": "れんさい",
+          "pos": "名詞",
+          "meaning": "連載"
+        },
+        {
+          "word": "新作",
+          "reading": "しんさく",
+          "pos": "名詞",
+          "meaning": "新作"
+        },
+        {
+          "word": "火影",
+          "reading": "ほかげ",
+          "pos": "名詞",
+          "meaning": "火影（作品中的職稱）"
+        },
+        {
+          "word": "覚悟",
+          "reading": "かくご",
+          "pos": "名詞・動詞",
+          "meaning": "覺悟、心理準備"
+        },
+        {
+          "word": "配信",
+          "reading": "はいしん",
+          "pos": "名詞・動詞",
+          "meaning": "發布、串流、播送"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜による",
+          "connection": "名詞 + による",
+          "meaning": "由〜、根據〜（表示主動者或依據）",
+          "explanation": "表示動作的主體、原因或手段。在此句中用來指出作品是由哪位作者所創作。",
+          "example": "この絵は有名な画家によるものです。"
+        },
+        {
+          "pattern": "〜前（に）",
+          "connection": "動詞辭書形 / 名詞の + 前に",
+          "meaning": "在……之前",
+          "explanation": "表示某個動作或事情發生之前所處的時間點。",
+          "example": "寝る前に、本を読みます。"
+        },
+        {
+          "pattern": "〜てくる / 〜ていく",
+          "connection": "動詞て形 + くる",
+          "meaning": "逐漸、開始（表示狀態的變化或發展）",
+          "explanation": "表示動作朝向現在發展，或者某種情況逐漸開始產生。",
+          "example": "だんだん暖かくなってきました。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "這次發表的『NARUTO』新作漫畫預計何時開始連載？",
+          "options": [
+            "今年",
+            "明年 2027年",
+            "12年後",
+            "沒有公佈時間"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章中提到「来年2027年から『週刊少年ジャンプ』で週刊連載されることが決定しました」，因此正確答案是 2027年。"
+        },
+        {
+          "question": "這次的新作漫畫內容主要關於什麼？",
+          "options": [
+            "ナルトが火影になった後の話",
+            "ナルトが火影になる前の覚悟の話",
+            "ナルトの子供たちの話",
+            "全く新しいキャラクターの冒険"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第二段明確指出：「ナルトが火影になる前の覚悟の話です」，即鳴人成為火影之前的覺悟。"
+        },
+        {
+          "question": "這次的漫畫連載預計會持續多久？",
+          "options": [
+            "大約半年的短期連載",
+            "長達12年的長期連載",
+            "只有一話的短篇",
+            "沒有提到時間長度"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章中提到「半年程度の短期連載となります」，所以是大約半年的短期連載。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261219-RUU_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1dWJLalhLcG5WVE1ud3U5ZXhwYndTbTlEWGlrQTRHVjdkTWtNc1FxeG0xT3dzSk1mcmVoczFqOFI4Q21fMFZzWEpjNUdDXzRSc09KeU9HSDhhcDJTalVEY3NjUE9ad1JkNm9jRlRMa1dTdXFHM0dMNGJYMTdHVEE?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "社會",
+      "date": "2026-12-19",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>公園<rt>こうえん</rt></ruby>で<ruby>車<rt>くるま</rt></ruby>が<ruby>突<rt>つ</rt></ruby>き<ruby>込<rt>こ</rt></ruby>み、<ruby>女性<rt>じょせい</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>、<ruby>女児<rt>じょじ</rt></ruby>が<ruby>意識不明<rt>いしきふめい</rt></ruby>に",
+      "titleZh": "大阪公園發生汽車衝撞事故：造成女性死亡、女童意識不明",
+      "summaryZh": "大阪府岸和田市的一處公園發生嚴重事故，一輛汽車衝進園內，導致一名30多歲女性被壓在車底身亡，同時有一名女童跌落マンホール（人孔蓋/地下管道孔）中意識不明。警方已將涉案的30多歲男駕駛以現行犯逮捕。",
+      "paragraphs": [
+        {
+          "jp": "19<ruby>日<rt>にち</rt></ruby>、<ruby>大阪府<rt>おおさかふ</rt></ruby><ruby>岸和田市<rt>きしわだし</rt></ruby>の<ruby>公園<rt>こうえん</rt></ruby>で、<ruby>1台<rt>いちだい</rt></rubyの<ruby>車<rt>くるま</rt></ruby>が<ruby>複数<rt>ふくすう</rt></ruby>のポールをなぎ<ruby>倒<rt>たお</rt></ruby>して<ruby>園内<rt>えんない</rt></ruby>に<ruby>突<rt>つ</rt></ruby>き<ruby>込<rt>こ</rt></ruby>む<ruby>事故<rt>じこ</rt></ruby>がありました。<ruby>車<rt>くるま</rt></ruby>の<ruby>下<rt>した</rt></ruby>から<ruby>見<rt>み</rt></ruby>つかった<ruby>女性<rt>じょせい</rt></ruby>は<ruby>死亡<rt>しぼう</rt></ruby>が<ruby>確認<rt>かくにん</rt></ruby>され、<ruby>衝撃<rt>しょうげき</rt></ruby>で<ruby>穴<rt>あな</rt></ruby>に<ruby>落<rt>お</rt></ruby>ちたとみられる<ruby>女児<rt>じょじ</rt></ruby>が<ruby>意識不明<rt>いしきふめい</rt></ruby>の<ruby>重体<rt>じゅうたい</rt></ruby>となっています。",
+          "zh": "19日，在大阪府岸和田市的一處公園，有一輛汽車撞倒多根柱子後衝進園內。被發現在車底下的女性經確認已死亡疑因撞擊力道而掉落洞中的女童則呈現意識不明的重傷狀態。"
+        },
+        {
+          "jp": "<ruby>警察<rt>けいさつ</rt></ruby>は、<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>していた30<ruby>代<rt>だい</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>を<ruby>過失運転致死傷<rt>かしつうんてんちししょう</rt></ruby>などの<ruby>疑<rt>うたが</rt></ruby>いで<ruby>現行犯<rt>げんこうはん</rt></ruby>として<ruby>逮捕<rt>たいほ</rt></ruby>しました。<ruby>男<rt>おとこ</rt></ruby>は「<ruby>何<rt>なに</rt></ruby>が<ruby>起<rt>お</rt></ruby>きたかわからない」と<ruby>話<rt>はな</rt></ruby>しているということです。",
+          "zh": "警方依過失駕駛致死傷等嫌疑，將駕駛汽車的30多歲男子以現行犯逮捕。據悉該名男子供稱「不知道發生了什麼事」。"
+        },
+        {
+          "jp": "<ruby>現場<rt>げんば</rt></ruby>は<ruby>地域<rt>ちいき</rt></ruby>の<ruby>住民<rt>じゅうみん</rt></ruby>や<ruby>子供<rt>こども</rt></ruby>たちがよく<ruby>利用<rt>りよう</rt></ruby>する<ruby>公園<rt>こうえん</rt></ruby>で、<ruby>警察<rt>けいさつ</rt></ruby>は<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>や<ruby>当時<rt>とうじ</rt></ruby>の<ruby>状況<rt>じょうきょう</rt></ruby>をくわしく<ruby>調査<rt>ちょうさ</rt></ruby>しています。",
+          "zh": "事發現場是當地居民和兒童經常使用的公園，警方目前正詳細調查事故原因與當時的狀況。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "下敷き",
+          "reading": "したじき",
+          "pos": "名詞",
+          "meaning": "被壓在底下"
+        },
+        {
+          "word": "意識不明",
+          "reading": "いしきふめい",
+          "pos": "名詞",
+          "meaning": "意識不明、昏迷"
+        },
+        {
+          "word": "現行犯逮捕",
+          "reading": "げんこうはんたいほ",
+          "pos": "名詞",
+          "meaning": "現行犯逮捕"
+        },
+        {
+          "word": "突っ込む",
+          "reading": "つっこむ",
+          "pos": "動詞",
+          "meaning": "衝進、闖入"
+        },
+        {
+          "word": "転落",
+          "reading": "てんらく",
+          "pos": "名詞・動詞",
+          "meaning": "跌落、墜落"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜てみせる / 〜てみる",
+          "connection": "動詞て形 ＋ みる",
+          "meaning": "試著做某事",
+          "explanation": "表示嘗試進行某種動作或行為。",
+          "example": "おいしそうだから、このパンを食べてみます。"
+        },
+        {
+          "pattern": "〜とみられる",
+          "connection": "普通形 ＋ とみられる",
+          "meaning": "被認為是、據推測",
+          "explanation": "新聞報導中常見的表達，表示根據目前狀況推測出的可能性很高。",
+          "example": "事故はスピード違反が原因とみられています。"
+        },
+        {
+          "pattern": "〜という",
+          "connection": "普通形 ＋ という",
+          "meaning": "據說、聽說",
+          "explanation": "用於傳達從他人或報導那裡聽來的消息。",
+          "example": "明日は雨が降るということです。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このニュースの事故現場はどこですか。",
+          "options": [
+            "デパートの駐車場",
+            "一般道の交差点",
+            "大阪・岸和田市の公園",
+            "駅のホーム"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據內文開頭所述，事故發生在「大阪府岸和田市の公園（大阪府岸和田市的公園）」。"
+        },
+        {
+          "question": "事故について、正しいものはどれですか。",
+          "options": [
+            "運転していた男は逃走した。",
+            "女性が車の下敷きになり死亡した。",
+            "女児は無事でけがもなかった。",
+            "車は建物の中に突っ込んだ。"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文指出「車の下敷きになった女性死亡（被壓在車底下的女性死亡）」，駕駛被現行犯逮捕而非逃走，女童意識不明，車子是衝進公園而非建築物。"
+        },
+        {
+          "question": "警察は運転していた男をどうしましたか。",
+          "options": [
+            "厳重注意した",
+            "その場で現行犯逮捕した",
+            "事情を聞いてそのまま帰した",
+            "まだ捕まっていない"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文提到警方以過失駕駛致死傷等嫌疑「現行犯として逮捕しました（作為現行犯逮捕了）」。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261219-RsMz9vYz01",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlNTJycEpwNGIzSXVTZ0JBN1dJZlNyYXQ2T1o3ZFVJTkJmSFp4NU82bEs5YTNpamRuVlVSdzhoQzFEck5MeUxPTU1jX2ZtWkVqYnE2R2s0dWxiSnZ6VDl3?oc=5",
+      "level": "N3",
+      "levelLabel": "JLPT N3・中級",
+      "category": "體育",
+      "date": "2026-12-19",
+      "readTime": "約 3 分鐘",
+      "titleJp": "サッカーJ1<ruby>長崎<rt>ながさき</rt></ruby> 元<ruby>日本<rt>にほん</rt></ruby><ruby>代表<rt>だいひょう</rt></ruby><ruby>吉田<rt>よしだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>加入<rt>かにゅう</rt></ruby>",
+      "titleZh": "足球J1長崎隊：前日本代表隊長吉田麻也選手加盟",
+      "summaryZh": "前日本足球代表隊長吉田麻也選手驚喜加盟J1長崎隊。他在出生地重新挑戰，展現出強烈的成長意願與不屈不撓的精神，引起了球迷與媒體的高度關注。",
+      "paragraphs": [
+        {
+          "jp": "サッカーのJ1リーグの<ruby>長崎<rt>ながさき</rt></ruby>に、<ruby>元<rt>もと</rt></ruby><ruby>日本<rt>にほん</rt></ruby><ruby>代表<rt>だいひょう</rt></ruby>の<ruby>キャプテン<rt>きゃぷてん</rt></ruby>である<ruby>吉田<rt>よしだ</rt></ruby><ruby>麻也<rt>まや</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>加入<rt>かにゅう</rt></ruby>することになりました。<ruby>驚<rt>おどろ</rt></ruby>きの<ruby>電撃<rt>でんげき</rt></ruby><ruby>加入<rt>かにゅう</rt></ruby>として、<ruby>多<rt>おお</rt></ruby>くのサッカーファンから<ruby>注目<rt>ちゅうもく</rt></ruby>を集めています。",
+          "zh": "前日本代表隊長吉田麻也選手確定加盟足球J1聯盟的長崎隊。這項令人驚喜的閃電加盟，吸引了許多足球球迷的關注。"
+        },
+        {
+          "jp": "<ruby>吉田<rt>よしだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>生<rt>う</rt></ruby>まれ<ruby>故郷<rt>こきょう</rt></ruby>で<ruby>再<rt>さい</rt></ruby>び<ruby>挑戦<rt>ちょうせん</rt></ruby>することを<ruby>決<rt>き</rt></ruby>めました。<ruby>会見<rt>かいけん</rt></ruby>では、「<ruby>負<rt>ま</rt></ruby>けたくない、<ruby>成長<rt>せいちょう</rt></ruby>したいという<ruby>欲<rt>よく</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>い」と<ruby>語<rt>かた</rt></ruby>り、<ruby>年齢<rt>ねんれい</rt></ruby>を<ruby>重ね<rt>かさね</rt></ruby>ても<ruby>変<rt>か</rt></ruby>わらない<ruby>情熱<rt>じょうねつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>せました。",
+          "zh": "吉田選手決定在自己的出生地重新挑戰。他在記者會上表示：「我不想輸、想要成長的慾望很強烈」，展現出隨著年齡增長卻始終如一的熱情。"
+        },
+        {
+          "jp": "この<ruby>移籍<rt>いせき</rt></ruby>には<ruby>様々<rt>さまざま</rt></ruby>な<ruby>意見<rt>いけん</rt></ruby>や<ruby>反応<rt>はんのう</rt></ruby>がありましたが、<ruby>日本<rt>にほん</rt></ruby>サッカーを<ruby>支<rt>ささ</rt></ruby>えてきた<ruby>大<rt>おお</rt></ruby>きな<ruby>存在<rt>そんざい</rt></ruby>である<ruby>彼<rt>かれ</rt></ruby>のこれからの<ruby>活躍<rt>かつやく</rt></ruby>に、<ruby>大<rt>おお</rt></ruby>きな<ruby>期待<rt>きたい</rt></ruby>が<ruby>寄<rt>よ</rt></ruby>せられています。",
+          "zh": "這次轉會雖然引發了各種意見與反應，但各界對這位長期支撐日本足球的重量級人物未來的表現，仍寄予厚望。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "加入",
+          "reading": "かにゅう",
+          "pos": "名詞・サ行動詞",
+          "meaning": "加入、加盟"
+        },
+        {
+          "word": "代表",
+          "reading": "だいひょう",
+          "pos": "名詞",
+          "meaning": "代表"
+        },
+        {
+          "word": "電撃",
+          "reading": "でんげき",
+          "pos": "名詞",
+          "meaning": "閃電式、突如其來"
+        },
+        {
+          "word": "故郷",
+          "reading": "こきょう",
+          "pos": "名詞",
+          "meaning": "故鄉、老家"
+        },
+        {
+          "word": "挑戦",
+          "reading": "ちょうせん",
+          "pos": "名詞・サ行動詞",
+          "meaning": "挑戰"
+        },
+        {
+          "word": "期待",
+          "reading": "きたい",
+          "pos": "名詞・サ行動詞",
+          "meaning": "期待、期望"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜として",
+          "connection": "名詞 ＋ として",
+          "meaning": "作為……、以……身分",
+          "explanation": "表示人的身分、地位、資格或事物的名義、性質。",
+          "example": "元日本代表のキャプテンとして、チームを引っ張る。"
+        },
+        {
+          "pattern": "〜という",
+          "connection": "普通形 ＋ という",
+          "meaning": "所謂的、……這個",
+          "explanation": "用於定義、說明內容，或引用傳聞與事實。",
+          "example": "「成長したい」という強い欲が情熱の源です。"
+        },
+        {
+          "pattern": "〜ても / 〜でも",
+          "connection": "動詞・形容詞て形 ＋ も / 名詞・形容動詞語幹 ＋ でも",
+          "meaning": "即使……也……",
+          "explanation": "表示逆接條件，縱使前項條件成立，後項的結果依然不變。",
+          "example": "年齢を重ねても、彼のサッカーへの情熱は変わらない。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "吉田麻也選手は今回、どのチームに加入しましたか。",
+          "options": [
+            "J1の浦和",
+            "J1の長崎",
+            "日本代表チーム",
+            "海外のチーム"
+          ],
+          "correctIndex": 1,
+          "explanation": "根據文章第一段開頭「サッカーのJ1リーグの長崎に…吉田麻也選手が加入することになりました」，可知他加入了J1的長崎隊。"
+        },
+        {
+          "question": "吉田選手が記者會見で語った「強い欲」とは何ですか。",
+          "options": [
+            "試合に勝って有名になりたい欲",
+            "たくさんのお金を稼ぎたい欲",
+            "負けたくない、成長したい欲",
+            "海外で長く暮らしたい欲"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據第二段內容「負けたくない、成長したいという欲が強いと語り」，可知是指不想輸、想要成長的強烈慾望。"
+        },
+        {
+          "question": "文中に登場する「電撃加入」の意味に最も近いものはどれですか。",
+          "options": [
+            "雷に打たれるような事故",
+            "突然の驚くような加入",
+            "時間をかけた事前の準備",
+            "電気を使ったトレーニング"
+          ],
+          "correctIndex": 1,
+          "explanation": "在新聞用語中，「電撃」常用來形容事情發生得非常突然且讓人感到意外、驚喜，此處指「突然的驚喜加盟」。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261219-M00_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JOGlIV3hJYVBzX19Bc2xiQUNBQnN1S1dDazFRUlJKZWNCTkI4dTh0VDFhLUtaZGl4VEtKeUsycHc2ZTZ5aG0yVlN2X0VOc3pWaUZWRTdoMVVvRnJvOXJtNlhwbTVseHBYZTJEbXdUcTVDaV9sQmlDaTdha1lyM3M?oc=5",
@@ -4357,482 +4833,6 @@
           ],
           "correctIndex": 2,
           "explanation": "文中提到「毎年買っているというファンも多く……大きな反響を呼んでいます」，顯示許多鐵粉和消費者都給予高度好評。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261218-MFU_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90Y2RuX25QOEtwX2x6dEpKTmF0U2tvalBacEZXZXVjS1UwRk9GdlNQS051V1dLeGtnclFxcUNZSHlndV9GRGJGS1QwRTdobUZ0MHpjSFVCU3l5QTVTR1REN04xUWhxYlEtWnVqM1ZiQ2dXcjd4Q3daa01IaWhIS0U?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-18",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>巨人<rt>きょじん</rt></ruby>の<ruby>新人<rt>しんじん</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>・<ruby>織田<rt>おだ</rt></ruby><ruby>翔希<rt>しょうき</rt></ruby>の<ruby>入団<rt>にゅうだん</rt></ruby>に<ruby>対<rt>たい</rt></ruby>し、<ruby>専門家<rt>せんもんか</rt></ruby>から<ruby>支持<rt>しじ</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>",
-      "titleZh": "對於巨人隊新秀織田翔希的加入，專家紛紛表示支持",
-      "summaryZh": "横浜高中的天才投手織田翔希決定加入讀賣巨人隊，引起了棒球界的廣泛討論。雖然先前有挑戰美國大聯盟的志向，但在各方支持與教練的直接交涉下，最終選擇了日本職棒（NPB），引發了正反兩面的評價與關注。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>横浜<rt>よこはま</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>の<ruby>織田<rt>おだ</rt></ruby><ruby>翔希<rt>しょうき</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>が、<ruby>巨人<rt>きょじん</rt></ruby>へ<ruby>入団<rt>にゅうだん</rt></ruby>することを<ruby>表<rt>あらわ</rt></ruby>した。",
-          "zh": "橫濱高中的投手織田翔希表達了加入讀賣巨人隊的意願。"
-        },
-        {
-          "jp": "<ruby>以前<rt>いぜん</rt></ruby>はメジャー<ruby>志望<rt>しぼう</rt></ruby>を<ruby>明<rt>あか</rt></ruby>らかにしていたため、NPB<ruby>入団<rt>にゅうだん</rt></ruby>にはさまざまな<ruby>意見<rt>いけん</rt></ruby>や<ruby>賛否<rt>さんひ</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ている。",
-          "zh": "由於先前曾表明希望挑戰美國大聯盟，因此對於加入日本職棒（NPB）一事，出現了各種不同的意見與正反兩面的聲音。"
-        },
-        {
-          "jp": "しかし、MLBの<ruby>解説者<rt>かいせつしゃ</rt></ruby>などは、<ruby>本人<rt>ほんにん</rt></ruby>の<ruby>決断<rt>けつだん</rt></ruby>を<ruby>支持<rt>しじ</rt></ruby>し、今後の<ruby>活躍<rt>かつやく</rt></ruby>に<ruby>期待<rt>きたい</rt></ruby>を<ruby>寄<rt>よ</rt></ruby>せている。",
-          "zh": "不過，MLB的球評等人則支持本人的決定，並對其未來的表現寄予厚望。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "入団",
-          "reading": "にゅうだん",
-          "pos": "名詞",
-          "meaning": "加入體育團體、球隊"
-        },
-        {
-          "word": "投手",
-          "reading": "とうしゅ",
-          "pos": "名詞",
-          "meaning": "棒球投手"
-        },
-        {
-          "word": "志望",
-          "reading": "しぼう",
-          "pos": "名詞",
-          "meaning": "志願、心願"
-        },
-        {
-          "word": "賛否",
-          "reading": "さんぴ",
-          "pos": "名詞",
-          "meaning": "贊成與反對"
-        },
-        {
-          "word": "決断",
-          "reading": "けつだん",
-          "pos": "名詞",
-          "meaning": "決斷、決定"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜に対して",
-          "connection": "名詞 ＋ に対して",
-          "meaning": "對於……、向著……",
-          "explanation": "表示動作或態度的對象，相當於「對於」。",
-          "example": "巨人への入団に対して、様々な意見が出ている。"
-        },
-        {
-          "pattern": "〜ため",
-          "connection": "動詞普通形 / 名詞の ＋ ため",
-          "meaning": "因為……、由於……",
-          "explanation": "用於表示原因或理由。",
-          "example": "以前はメジャー志望を明らかにしていたため、注目を集めている。"
-        },
-        {
-          "pattern": "〜ている",
-          "connection": "動詞て形 ＋ いる",
-          "meaning": "正在……、狀態持續中",
-          "explanation": "表示動作正在進行，或是狀態的持續。",
-          "example": "専門家から支持の声が上がっている。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "織田翔希選手はどのチームに入団することになりましたか。",
-          "options": [
-            "横浜高校",
-            "巨人",
-            "MLB",
-            "メジャーリーグ"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段「巨人へ入団することを表した」，可知織田選手將加入巨人隊。"
-        },
-        {
-          "question": "文章中提到織田選手的決定引起了什麼樣的反應？",
-          "options": [
-            "大家完全一致贊同",
-            "沒有人關注這件事",
-            "有贊成也有反對的聲音（賛否の声）",
-            "大家都反對他加入"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據第二段「様々な意見や賛否の声が出ている」，可知有贊成也有反對的聲音。"
-        },
-        {
-          "question": "MLBの解説者などの専門家は、彼の決断についてどう思っていますか。",
-          "options": [
-            "支持している",
-            "反対している",
-            "批判している",
-            "無視している"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據第三段「MLBの解説者などは、本人の決断を支持し」，可知專家們是支持他的決定的。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261217-HBQP29jPTU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOE9FX3hmQUs1ODV0SWdLdnpzaVNwV01YSHJjY3BnNHc1R2c4by0xOWhkSFhtNlpKTXFoSUJJMElQWjFOSzlpYTZJaDAzWm15amtUcU5TZWZGdnBJclRBRE5haDYtMUctbnMzVTBfelRtX3Zva0h0RzRqcFd3bGNDb3N3d1k4ZlpP?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "娛樂",
-      "date": "2026-12-17",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>河合<rt>かわい</rt></ruby><ruby>郁人<rt>ふみと</rt></ruby>さんの<ruby>契約<rt>けいやく</rt></ruby><ruby>解除<rt>かいじょ</rt></ruby>、<ruby>事務所<rt>じむしょ</rt></ruby>が<ruby>理由<rt>りゆう</rt></ruby>を<ruby>詳細<rt>しょうさい</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>しないワケとは",
-      "titleZh": "河合郁人遭解除合約，事務所為何不詳細說明理由？",
-      "summaryZh": "日本藝人河合郁人突然遭到經紀公司解除合約，引發各界關注。事務所僅表示是「重大違規」，引來外界批評，但背後可能牽涉到嚴格的合規政策以及電視台的應對影響。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>芸能人<rt>げいのうじん</rt></ruby>の<ruby>河合<rt>かわい</rt></ruby><ruby>郁人<rt>ふみと</rt></ruby>さんが<ruby>突然<rt>とつぜん</rt></ruby>、<ruby>所属<rt>しょぞく</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby>から<ruby>契約<rt>けいやく</rt></ruby>を<ruby>解除<rt>かいじょ</rt></ruby>されました。<ruby>事務所<rt>じむしょ</rt></ruby>は<ruby>詳細<rt>しょうさい</rt></ruby>な<ruby>内容<rt>ないよう</rt></ruby>を<ruby>明<rt>あ</rt></ruby>かさず、「<ruby>重大<rt>じゅうだい</rt></ruby>なコンプライアンス<ruby>違反<rt>いはん</rt></ruby>があった」とだけ<ruby>発表<rt>はっぴょう</rt></ruby>しています。",
-          "zh": "藝人河合郁人突然遭到所屬經紀公司解除合約。事務所未透露詳細內容，僅發表了「有重大違規」的聲明。"
-        },
-        {
-          "jp": "この<ruby>対応<rt>たいおう</rt></ruby>に対して、ネット<ruby>上<rt>じょう</rt></ruby>では<ruby>批判<rt>ひはん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>も<ruby>出<rt>で</rt></ruby>ています。<ruby>しかし<rt>しかし</rt></ruby>、<ruby>企業<rt>きぎょう</rt></ruby>としてはプライバシーや<ruby>法的<rt>ほうてき</rt></ruby>な<ruby>問題<rt>もんだい</rt></ruby>を<ruby>考慮<rt>こうりょ</rt></ruby>し、あえて<ruby>詳<rt>くわ</rt></ruby>しく<ruby>言<rt>い</rt></ruby>えない<ruby>事情<rt>じじょう</rt></ruby>があるのではないかと<ruby>指摘<rt>してき</rt></ruby>されています。",
-          "zh": "對於這種應對方式，網路上也出現了批評的聲音。然而，有專家指出，企業可能是基於隱私和法律問題的考量，才有意不便詳細說明。"
-        },
-        {
-          "jp": "この<ruby>問題<rt>もんだい</rt></ruby>により、テレビやラジオの<ruby>各局<rt>各局</rt></ruby>も<ruby>対応<rt>たいおう</rt></ruby>に<ruby>追<rt>お</rt></ruby>われています。バラエティ<ruby>番組<rt>ばんぐみ</rt></ruby>でのテロップ<ruby>表示<rt>ひょうじ</rt></ruby>や、<ruby>地方局<rt>ちほうきょく</rt></ruby>での<ruby>番組<rt>ばんぐみ</rt></ruby><ruby>放送<rt>ほうそう</rt></ruby><ruby>中止<rt>ちゅうし</rt></ruby>など、<ruby>多方面<rt>たほうめん</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。",
-          "zh": "受此問題影響，各大電視台與廣播電台也忙於應對。包括綜藝節目的字幕顯示、地方電視台取消節目播出等，影響已經擴及多個方面。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "契約解除",
-          "reading": "けいやくかいじょ",
-          "pos": "名詞",
-          "meaning": "解除合約、解約"
-        },
-        {
-          "word": "違反",
-          "reading": "いはん",
-          "pos": "名詞/動詞",
-          "meaning": "違規、違反"
-        },
-        {
-          "word": "詳細",
-          "reading": "しょうさい",
-          "pos": "名詞/形容動詞",
-          "meaning": "詳細"
-        },
-        {
-          "word": "考慮",
-          "reading": "こうりょ",
-          "pos": "名詞/動詞",
-          "meaning": "考量、考慮"
-        },
-        {
-          "word": "影響",
-          "reading": "えいきょう",
-          "pos": "名詞/動詞",
-          "meaning": "影響"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~とだけ",
-          "connection": "動詞/形容詞普通形 + とだけ / 名詞 + とだけ",
-          "meaning": "僅僅～、只～",
-          "explanation": "表示限定在某個範圍內，沒有其他多餘的內容。",
-          "example": "事務所は「重大な違反があった」とだけ発表した。"
-        },
-        {
-          "pattern": "~に対して",
-          "connection": "名詞 + に対して",
-          "meaning": "對於～、相對於～",
-          "explanation": "表示對某個對象或情況採取某種態度或反應。",
-          "example": "この対応に対して、批判の声が出ている。"
-        },
-        {
-          "pattern": "~のではないか",
-          "connection": "動詞/形容詞普通形 + のではないか",
-          "meaning": "該不會是～吧？、或許是～吧？",
-          "explanation": "用於委婉地表達說話者的推測或意見。",
-          "example": "詳しく言えない事情があるのではないかと指摘されている。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "事務所は河合郁人さんの契約解除について、どのように発表しましたか？",
-          "options": [
-            "詳細な理由をすべて公開した",
-            "重大なコンプライアンス違反があったとだけ発表した",
-            "何も発表しなかった",
-            "本人が直接理由を説明した"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文第一段所述，事務所並未公開詳細內容，僅發表了「有重大違規」的聲明。"
-        },
-        {
-          "question": "為什麼事務所不詳細說明理由？",
-          "options": [
-            "因為事務所也不知道原因",
-            "因為河合本人要求保密",
-            "可能是基於隱私和法律問題的考量",
-            "因為電視台禁止報導"
-          ],
-          "correctIndex": 2,
-          "explanation": "內文第二段提到，企業可能是考慮到プライバシー（隱私）與法的問題，因此無法詳細說明。"
-        },
-        {
-          "question": "這起事件對各家媒體造成了什麼影響？",
-          "options": [
-            "完全沒有影響",
-            "電視台紛紛邀請他主持新節目",
-            "出現了節目字幕處理或地方局取消播出的影響",
-            "所有電視台宣佈倒閉"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文第三段，各局出現了綜藝節目顯示字幕、地方局取消播出等各方面的影響。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261217-elE_b2M9NQ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tUldYWWo1UmNTTXlzaFdfbkdqLTBYTi0za1FySi1LeVFXVFdaVVM5WVFqQVdhSlFqT29wZG5SZ0FiQU1HMnRxX1M2UXFJOFM2bktrdDlNallHQUxVSVJlMXhCQ0g0Y1A5cnp5TWdvZDh5ODhjWlVuSmdObHNCZzQ?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "體育",
-      "date": "2026-12-17",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>欧州<rt>おうしゅう</rt></ruby>ECLの<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントに<ruby>進<rt>すす</rt></ruby>む24クラブが<ruby>出<rt>で</rt></ruby>そろう",
-      "titleZh": "歐洲ECL晉級決賽圈的24支俱樂部全數出爐",
-      "summaryZh": "歐洲足球聯賽（ECL）分組階段結束，晉級淘汰賽的24支球隊已經全數出爐。其中有日本球員效力的4支球隊成功闖入16強，效力於摩納哥的南野拓實更是以不敗戰績以首位晉級。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>欧州<rt>おうしゅう</rt></ruby>サッカーのECLリーグフェーズが<ruby>終<rt>お</rt></ruby>わり、<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントに<ruby>進<rt>すす</rt></ruby>む24クラブがすべて<ruby>決<rt>き</rt></ruby>まりました。",
-          "zh": "歐洲足球ECL聯賽階段結束，晉級決賽圈的24支俱樂部已經全數決定。"
-        },
-        {
-          "jp": "その<ruby>中<rt>なか</rt></ruby>で、<ruby>日本人<rt>にほんじん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>所属<rt>しょぞく</rt></ruby>する4つのクラブが16<ruby>強<rt>きょう</rt></ruby>（ベスト16）に<ruby>入<rt>はい</rt></ruby>りました。",
-          "zh": "其中，有日本球員效力的4支俱樂部成功進入前16強（最後16強）。"
-        },
-        {
-          "jp": "<ruby>特<rt>とく</rt></ruby>に<ruby>南野拓実<rt>みなみのたくみ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>所属<rt>しょぞく</rt></ruby>するモナコは、1<ruby>度<rt>ど</rt></ruby>も<ruby>負<rt>ま</rt></ruby>けずにグループの<ruby>首位<rt>しゅい</rt></ruby>で<ruby>突破<rt>とっぱ</rt></ruby>しました。",
-          "zh": "特別是由南野拓實選手所效力的摩納哥隊，以不敗戰績獲得小組第一名晉級。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "所属",
-          "reading": "しょぞく",
-          "pos": "名詞・サ変動詞",
-          "meaning": "隸屬、所屬"
-        },
-        {
-          "word": "決勝",
-          "reading": "けっしょう",
-          "pos": "名詞",
-          "meaning": "決賽"
-        },
-        {
-          "word": "進む",
-          "reading": "すすむ",
-          "pos": "動詞",
-          "meaning": "前進、晉級"
-        },
-        {
-          "word": "無敗",
-          "reading": "むはい",
-          "pos": "名詞",
-          "meaning": "不敗"
-        },
-        {
-          "word": "首位",
-          "reading": "しゅい",
-          "pos": "名詞",
-          "meaning": "首位、第一位"
-        },
-        {
-          "word": "突破",
-          "reading": "とっぱ",
-          "pos": "名詞・サ変動詞",
-          "meaning": "突破"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜が、〜",
-          "connection": "名詞 ＋ が",
-          "meaning": "主格助詞，用於標示主語",
-          "explanation": "在此句型中用於提示句子的主題或主語，例如「24クラブが決まりました」。",
-          "example": "新しい<ruby>選手<rt>せんしゅ</rt></ruby>がチームに<ruby>入<rt>はい</rt></ruby>りました。"
-        },
-        {
-          "pattern": "〜の中で",
-          "connection": "名詞 ＋ の中で",
-          "meaning": "在……之中",
-          "explanation": "用於範圍或群體中，指出特定的人事物。",
-          "example": "たくさんのチームの<ruby>中<rt>なか</rt></ruby>で、モナコが<ruby>一番<rt>いちばん</rt></ruby>よかったです。"
-        },
-        {
-          "pattern": "〜ずに",
-          "connection": "動詞未然形（ない形去掉ない） ＋ ずに",
-          "meaning": "不做……而……、沒有……就……",
-          "explanation": "表示伴隨某個動作的否定狀態。例如「負けずに」表示「沒有輸（不敗）的情況下」。",
-          "example": "ごはんを<ruby>食<rt>た</rt></ruby>べずに<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "モナコはどのような成績でリーグフェーズを突破しましたか？",
-          "options": [
-            "1度だけ負けて首位通過した",
-            "無敗で首位通過した",
-            "24位でギリギリ通過した",
-            "勝利なしで通過した"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文「南野拓実選手が所属するモナコは、1度も負けずにグループの首位で突破しました」可知，摩納哥是以無敗（不敗）的成績以首位晉級的。"
-        },
-        {
-          "question": "日本人選手が所属するいくつのクラブが16強入りしましたか？",
-          "options": [
-            "2つのクラブ",
-            "3つのクラブ",
-            "4つのクラブ",
-            "24のクラブ"
-          ],
-          "correctIndex": 2,
-          "explanation": "根據內文「日本人手が所属する4つのクラブが16強（ベスト16）に入りました」可知，共有4支俱樂部。"
-        },
-        {
-          "question": "文章中提到南野拓實選手效力於哪一支球隊？",
-          "options": [
-            "歐州クラブ",
-            "モナコ",
-            "トーナメント",
-            "フェーズ"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據內文「南野拓実選手が所属するモナコ」可知，南野拓實效力的球隊是摩納哥（モナコ）。"
-        }
-      ]
-    },
-    {
-      "id": "nhk-20261217-MxTj9vYz01",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wQ3RNV2hhVy03VkpPZGZDT0RMX3M4cGxaUW11ZEZRVmR0dUpiU3lQM2EwSHdMcmdYYkQyT0NmaVdXUWg2MHVkc1d2enl6Y21XMVZobFlHbFdBbFktRC1N?oc=5",
-      "level": "N3",
-      "levelLabel": "JLPT N3・中級",
-      "category": "經濟",
-      "date": "2026-12-17",
-      "readTime": "約 3 分鐘",
-      "titleJp": "<ruby>米国<rt>べいこく</rt></ruby>のダウ<ruby>平均<rt>へいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>が<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>上昇<rt>じょうしょう</rt></ruby>、<ruby>半導体<rt>はんどうたい</rt></ruby><ruby>関連<rt>かんれん</rt></ruby>に<ruby>買<rt>か</rt></ruby>い",
-      "titleZh": "美國道瓊工業平均指數大幅上揚，半導體相關股票獲買盤青睞",
-      "summaryZh": "美國股市受AI疑慮緩解影響，道瓊平均股價大幅上漲超過1000美元，半導體等高科技股全面走高。",
-      "paragraphs": [
-        {
-          "jp": "<ruby>米国<rt>べいこく</rt></ruby>のニューヨーク<ruby>市場<rt>しじょう</rt></ruby>で、ダウ<ruby>平均<rt>へいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>が<ruby>一時<rt>いちじ</rt></ruby><ruby>千<rt>せん</rt></ruby>ドルを<5><ruby>超<rt>こ</rt></ruby></5>えて<ruby>上昇<rt>じょうしょう</rt></ruby>しました。AIに<ruby>対<rt>たい</rt></ruby>する<ruby>不安<rt>ふあん</rt></ruby>が<ruby>和<rt>なご</rt></ruby>らいだことが、<ruby>株価<rt>かぶか</rt></ruby>を<ruby>押<rt>お</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げる<ruby>要因<rt>よういん</rt></ruby>となりました。",
-          "zh": "在美國紐約市場中，道瓊平均股價一度大漲超過千美元。市場對AI的擔憂情緒緩解，成為推升股價的主要原因。"
-        },
-        {
-          "jp": "<ruby>特<rt>とく</rt></ruby>に<ruby>半導体<rt>はんどうたい</rt></ruby>などのハイテク<ruby>株<rt>かぶ</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>い<ruby>買<rt>か</rt></ruby>いのが<ruby>集<rt>あつ</rt></ruby>まりました。エヌビディアなどの<ruby>主要<rt>しゅよう</rt></ruby>な<ruby>銘柄<rt>めいがら</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>値<rt>ね</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げ、<ruby>市場<rt>しじょう</rt></ruby>に<ruby>安心感<rt>あんしんかん</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がりました。",
-          "zh": "特別是半導體等高科技股湧現強勁買盤。輝達等主要股票大幅上漲，市場安心感隨之擴大。"
-        },
-        {
-          "jp": "この<ruby>動<rt>うご</rt></ruby>きに<ruby>勇気<rt>ゆうき</rt></ruby>づけられて、<ruby>先物市場<rt>さきものしじょう</rt></ruby>でも<ruby>株価<rt>かぶか</rt></ruby>の<ruby>続伸<rt>ぞくしん</rt></ruby>が<ruby>期待<rt>きたい</rt></ruby>されています。<ruby>投資家<rt>とうしか</rt></ruby>たちの<ruby>間<rt>あいだ</rt></ruby>で<ruby>楽観的<rt>らっかんてき</rt></ruby>な<ruby>見方<rt>みかた</rt></ruby>が<ruby>戻<rt>もど</rt></ruby>りつつあります。",
-          "zh": "受到這波走勢鼓舞，期貨市場也期待股價能持續攀升。投資人之間的樂觀看法正逐漸回溫。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "株価",
-          "reading": "かぶか",
-          "pos": "名詞",
-          "meaning": "股價"
-        },
-        {
-          "word": "上昇",
-          "reading": "じょうしょう",
-          "pos": "名詞・動詞",
-          "meaning": "上升、上漲"
-        },
-        {
-          "word": "半導体",
-          "reading": "はんどうたい",
-          "pos": "名詞",
-          "meaning": "半導體"
-        },
-        {
-          "word": "不安",
-          "reading": "ふあん",
-          "pos": "名詞・形容動詞",
-          "meaning": "不安、擔憂"
-        },
-        {
-          "word": "投資家",
-          "reading": "とうしか",
-          "pos": "名詞",
-          "meaning": "投資人"
-        },
-        {
-          "word": "続伸",
-          "reading": "ぞくしん",
-          "pos": "名詞・動詞",
-          "meaning": "（股價等）連續上漲"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~に 対(たい)して / ~に 対(たい)する",
-          "connection": "名詞 + に対して / 名詞 + に対する + 名詞",
-          "meaning": "對於……、針對……",
-          "explanation": "表示動作或情感的對象，或是針對某事物的態度。",
-          "example": "AIに対(たい)する不安(ふあん)が和(なご)らいだ。"
-        },
-        {
-          "pattern": "~を 通(つう)じて / ~を 通(とお)して",
-          "connection": "名詞 + を通して",
-          "meaning": "透過……、經由……",
-          "explanation": "表示透過某個媒介、手段或期間來達成某事。",
-          "example": "ニュースを通(とお)して状況(じょうきょう)を把握(はあく)する。"
-        },
-        {
-          "pattern": "~つつある",
-          "connection": "動詞連用形（ます形） + つつある",
-          "meaning": "正在……、逐漸……",
-          "explanation": "表示某種狀態或變化正在持續進行中，多用於書面語。",
-          "example": "投資家(とうしか)たちの間(あいだ)で楽観的(らっかんてき)な見方(みかた)が戻(もど)りつつある。"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "ニューヨーク市場で、ダウ平均株価はどうなりましたか。",
-          "options": [
-            "大幅に下がった",
-            "一時千ドルを超えて上昇した",
-            "全く動かなかった",
-            "取引が停止された"
-          ],
-          "correctIndex": 1,
-          "explanation": "根據文章第一段「ダウ平均株価が一時千ドルを超えて上昇しました」，可知道瓊平均股價一度大漲超過千美元。"
-        },
-        {
-          "question": "株価が上昇した主な理由は何ですか。",
-          "options": [
-            "AIに対する不安が和らいだこと",
-            "新しい法律ができたこと",
-            "金利が急激に引き下げられたこと",
-            "円高が急に進んだこと"
-          ],
-          "correctIndex": 0,
-          "explanation": "根據文章第一段「AIに対する不安が和らいだことが、株価を押上げる要因となりました」，可知主因是AI擔憂情緒緩解。"
-        },
-        {
-          "question": "文中の「投資家たちの間で楽観的な見方が戻りつつある」の意味に最も近いものはどれですか。",
-          "options": [
-            "投資家は全員投資を止めた",
-            "投資家の間で悲しみが増えている",
-            "投資家の間に前向きな見方が戻ってきた",
-            "投資家は市場から逃げ出した"
-          ],
-          "correctIndex": 2,
-          "explanation": "「楽観的」意指樂觀，「戻りつつある」意指逐漸恢復，因此是指投資人之間抱持正向、樂觀的看法正在回溫。"
         }
       ]
     }
