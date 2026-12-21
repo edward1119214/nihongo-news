@@ -147,15 +147,26 @@ function filterAndBindGrammarToArticle(grammarList = [], paragraphs = []) {
   return kept.length > 0 ? kept : grammarList;
 }
 
+function countUnannotatedKanji(html = '') {
+  const withoutRuby = String(html || '').replace(/<ruby>[\s\S]*?<\/ruby>/gi, '');
+  const matches = withoutRuby.match(/[\u4E00-\u9FFF々]/g);
+  return matches ? matches.length : 0;
+}
+
+function articleNeedsFuriganaRepair(art) {
+  if (!art || !Array.isArray(art.paragraphs) || art.paragraphs.length === 0) return false;
+  if (countUnannotatedKanji(art.titleJp) > 0) return true;
+  return art.paragraphs.some(p => countUnannotatedKanji(p?.jp) > 0);
+}
+
 function articleNeedsQualityUpgrade(art) {
   if (!art || !Array.isArray(art.paragraphs) || art.paragraphs.length === 0) return false;
-  const hasUnannotatedKanji = (s) => /[\u4E00-\u9FFF]/.test(String(s || '').replace(/<ruby>[\s\S]*?<\/ruby>/gi, ''));
   const quizBad = !Array.isArray(art.quiz) || art.quiz.length === 0 || art.quiz.some(q =>
     !hasJapaneseKana(q?.question) ||
-    hasUnannotatedKanji(q?.question) ||
+    countUnannotatedKanji(q?.question) > 0 ||
     !Array.isArray(q?.options) ||
     q.options.length !== 4 ||
-    q.options.some(opt => !hasJapaneseKana(opt) || hasUnannotatedKanji(opt))
+    q.options.some(opt => !hasJapaneseKana(opt) || countUnannotatedKanji(opt) > 0)
   );
   const sentences = extractPlainSentences(art.paragraphs).map(normalizeForMatch);
   const grammarBad = !Array.isArray(art.grammar) || art.grammar.some(g => {
@@ -165,7 +176,7 @@ function articleNeedsQualityUpgrade(art) {
   });
   const missingItemLevels = !Array.isArray(art.vocab) || art.vocab.some(v => !v?.level) || !Array.isArray(art.grammar) || art.grammar.some(g => !g?.level);
   const vocabSparse = missingItemLevels || art.vocab.length <= 6;
-  return quizBad || grammarBad || vocabSparse;
+  return articleNeedsFuriganaRepair(art) || quizBad || grammarBad || vocabSparse;
 }
 
 
@@ -215,6 +226,52 @@ async function callGeminiJson(prompt) {
   const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
   if (!rawText) throw new Error('Empty Gemini response');
   return JSON.parse(rawText);
+}
+
+async function repairFuriganaForArticle(art) {
+  const plainTitle = stripRubyToPlainJp(art.titleJp || '');
+  const plainParagraphs = (art.paragraphs || []).map(p => stripRubyToPlainJp(p?.jp || ''));
+  const prompt = `你是一位日語振假名專家。請將以下日文新聞標題與每一段內文中的「每一個漢字」都完整標註成對閉合的 HTML <ruby>漢字<rt>かんじ</rt></ruby>，**不可修改或刪除任何原文文字、標點符號與假名**，**嚴禁漏標任何一個漢字**。
+
+特別規則：
+- 多字熟語請整組標註（例如 <ruby>連載<rt>れんさい</rt></ruby>、<ruby>周年<rt>しゅうねん</rt></ruby>、<ruby>完結<rt>かんけつ</rt></ruby>、<ruby>突入<rt>とつにゅう</rt></ruby>、<ruby>宣言<rt>せんげん</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>、<ruby>本編<rt>ほんぺん</rt></ruby>、<ruby>重要<rt>じゅうよう</rt></ruby>、<ruby>一年<rt>いちねん</rt></ruby>）。
+- 送り仮名放在 </ruby> 外面（例如 <ruby>迎<rt>むか</rt></ruby>える、<ruby>描<rt>えが</rt></ruby>く、<ruby>動<rt>うご</rt></ruby>き<ruby>出<rt>だ</rt></ruby>す、<ruby>見<rt>み</rt></ruby>せる、<ruby>見逃<rt>みのが</rt></ruby>せない）。
+- 不要在漢字與助詞之間插入半形空白，每個 <ruby> 都必須有完整的 <rt>...</rt></ruby>。
+
+【標題】
+${plainTitle}
+
+【段落（共 ${plainParagraphs.length} 段）】
+${plainParagraphs.map((t, idx) => `${idx + 1}. ${t}`).join('\n')}
+
+請嚴格回傳 JSON：
+{
+  "titleJp": "<ruby>...</ruby>",
+  "paragraphs": ["<ruby>...</ruby>"]
+}`;
+
+  const fixed = await callGeminiJson(prompt);
+  let nextTitle = art.titleJp;
+  if (fixed?.titleJp) {
+    const cleaned = cleanJapaneseRubySpacing(fixCommonRubyMistakes(fixed.titleJp));
+    if (countUnannotatedKanji(cleaned) < countUnannotatedKanji(art.titleJp)) {
+      nextTitle = cleaned;
+    }
+  }
+  const nextParagraphs = (art.paragraphs || []).map((p, idx) => {
+    const cand = Array.isArray(fixed?.paragraphs) ? fixed.paragraphs[idx] : '';
+    if (!cand) return p;
+    const cleaned = cleanJapaneseRubySpacing(fixCommonRubyMistakes(cand));
+    if (countUnannotatedKanji(cleaned) < countUnannotatedKanji(p?.jp)) {
+      return { ...p, jp: cleaned };
+    }
+    return p;
+  });
+  return {
+    ...art,
+    titleJp: nextTitle,
+    paragraphs: nextParagraphs
+  };
 }
 
 async function repairStudySectionsForArticle(art) {
@@ -469,6 +526,11 @@ async function generateLessonFromNews(item, targetLevel = null) {
     date: isoDate
   };
 
+  if (articleNeedsFuriganaRepair(lesson)) {
+    try {
+      lesson = await repairFuriganaForArticle(lesson);
+    } catch { /* keep initial lesson if furigana repair fails */ }
+  }
   if (articleNeedsQualityUpgrade(lesson)) {
     try {
       lesson = await repairStudySectionsForArticle(lesson);
@@ -494,6 +556,11 @@ async function main() {
   for (let i = 0; i < existingArticles.length && repairedCount < 25; i++) {
     if (articleNeedsQualityUpgrade(existingArticles[i])) {
       try {
+        if (articleNeedsFuriganaRepair(existingArticles[i])) {
+          console.log(`Repairing missing furigana for existing article: ${existingArticles[i].titleZh || existingArticles[i].id}`);
+          existingArticles[i] = await repairFuriganaForArticle(existingArticles[i]);
+          await sleep(2000);
+        }
         console.log(`Upgrading quiz/grammar/vocab for existing article: ${existingArticles[i].titleZh || existingArticles[i].id}`);
         existingArticles[i] = await repairStudySectionsForArticle(existingArticles[i]);
         repairedCount++;
