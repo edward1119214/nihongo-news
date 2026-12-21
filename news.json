@@ -1,6 +1,556 @@
 {
-  "updatedAt": "2026-12-21T07:19:14.171Z",
+  "updatedAt": "2026-12-21T12:57:15.173Z",
   "articles": [
+    {
+      "id": "nhk-20261221-bFE_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBacVpwR0tveTZDcWFoMUIyUm1GZ1BoN0dlTkR5SzJGVFllNDFBTkJxRlgxcmFmdW12dW96Vklnc2pXcnJXNFpMMWNDX1lHblVMcFFfc0c5WXVuT3hGRFEtNElXTlQ?oc=5",
+      "level": "N1",
+      "levelLabel": "JLPT N1・上級",
+      "category": "經濟",
+      "date": "2026-12-21",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>三井住友信託銀行<rt>みついすみともしんたくぎんこう</rt></ruby>、<ruby>最大<rt>さいだい</rt></ruby><ruby>377万人分<rt>さんびゃくななじゅうしなにんぶん</rt></ruby>の<ruby>情報漏洩<rt>じょうほうろうえい</rt></ruby>の<ruby>疑<rt>うたが</rt></ruby>い…<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby><ruby>含<rt>ふく</rt></ruby>む",
+      "titleZh": "三井住友信託銀行傳出最大377萬筆資訊外洩疑慮…其中包含密碼",
+      "summaryZh": "三井住友信託銀行發生疑似大規模資訊外洩事件，可能影響高達377萬名客戶。其中不僅包含確定拠出年金（確定提撥養老金）等加入者資訊，甚至流出了數百件的金融卡密訊密碼，目前相關單位正積極清查並應對不正當訪問的影響。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>三井住友信託銀行<rt>みついすみともしんたくぎんこう</rt></ruby>は、<ruby>最大<rt>さいだい</rt></ruby>で<ruby>約<rt>やく</rt></ruby><ruby>377万人分<rt>さんびゃくななじゅうしなにんぶん</rt></ruby>の<ruby>顧客情報<rt>こきゃくじょうほう</rt></ruby>が<ruby>外部<rt>がいぶ</rt></ruby>に<ruby>流出<rt>りゅうしゅつ</rt></ruby>した<ruby>疑<rt>うたが</rt></ruby>いがあることを<ruby>公表<rt>こうひょう</rt></ruby>した。<ruby>不正<rt>ふせい</rt></ruby>なアクセスを<ruby>端緒<rt>たんしょ</rt></ruby>として、<ruby>広範囲<rt>こうはんい</rt></ruby>なデータが<ruby>閲覧<rt>えつらん</rt></ruby>された<ruby>可能<rt>かのう</rt></ruby><ruby>性<rt>せい</rt></ruby>が<ruby>懸念<rt>けねん</rt></ruby>されている。",
+          "zh": "三井住友信託銀行公佈，最大可能有多達約377萬名客戶的資訊外洩到外部。外界擔憂，起因於不正當訪問，導致廣範圍的資料遭到瀏覽的可能性。"
+        },
+        {
+          "jp": "<ruby>漏洩<rt>ろうえい</rt></ruby>が<ruby>疑<rt>うたが</rt></ruby>われているのは、<ruby>確定拠出年金<rt>かくていきょしゅつねんきん</rt></ruby>の<ruby>加入者<rt>かにゅうしゃ</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>とする<ruby>約<rt>やく</rt></ruby>360<ruby>万件<rt>まんけん</rt></ruby>に<ruby>上<rt>のぼ</rt></ruby>る。<ruby>加<rt>くわ</rt></ruby>えて、<ruby>積立貯蓄<rt>つみたてちょちく</rt></ruby>などにおける<ruby>取引<rt>とりひき</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>まれ、そのうちの<ruby>約<rt>やく</rt></ruby>850<ruby>件<rt>けん</rt></ruby>にはキャッシュカードの<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれていることが<ruby>判明<rt>はんめい</rt></ruby>し、<ruby>事態<rt>じたい</rt></ruby>の<ruby>深刻<rt>しんこく</rt></ruby><ruby>性<rt>せい</rt></ruby>が<ruby>増<rt>ま</rt></ruby>している。",
+          "zh": "遭到懷疑外洩的資訊，主要為約360萬件的確定提撥養老金加入者資訊。此外，亦包含積立儲蓄等交易資料，其中約850件被證實包含了金融卡密碼，使得事態的嚴重性更加升高。"
+        },
+        {
+          "jp": "同社は<ruby>直<rt>ただ</rt></ruby>ちに<ruby>専門<rt>せんもん</rt></ruby><ruby>機関<rt>きかん</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby>し、さらなる<ruby>被害<rt>ひがい</rt></ruby>の<ruby>拡大<rt>かくだい</rt></ruby><ruby>防止<rt>ぼうし</rt></ruby>に<ruby>努<rt>つと</rt></ruby>めるとともに、<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける<ruby>可能<rt>かのう</rt></ruby><ruby>性<rt>せい</rt></ruby>のある<ruby>顧<rt>こ</rt></ruby><ruby>客<rt>きゃく</rt></ruby>への<ruby>個別<rt>こべつ</rt></ruby><ruby>連絡<rt>れんらく</rt></ruby>と<ruby>対応<rt>たいおう</rt></ruby>を<ruby>急<rt>いそ</rt></ruby>いでいる。",
+          "zh": "該公司立即與專業機構合作，努力防止損害進一步擴大，同時也正急於聯繫並應對可能受影響的客戶。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "漏洩",
+          "reading": "ろうえい",
+          "pos": "名詞",
+          "meaning": "洩漏、外洩",
+          "level": "N1"
+        },
+        {
+          "word": "端緒",
+          "reading": "たんしょ",
+          "pos": "名詞",
+          "meaning": "端倪、開端、線索",
+          "level": "N1"
+        },
+        {
+          "word": "懸念",
+          "reading": "けねん",
+          "pos": "名詞・動詞",
+          "meaning": "擔憂、掛念",
+          "level": "N1"
+        },
+        {
+          "word": "確定拠出年金",
+          "reading": "かくていきょしゅつねんきん",
+          "pos": "名詞",
+          "meaning": "確定提撥型養老金",
+          "level": "N1"
+        },
+        {
+          "word": "判明",
+          "reading": "はんめい",
+          "pos": "名詞・動詞",
+          "meaning": "判明、查明",
+          "level": "N1"
+        },
+        {
+          "word": "深刻",
+          "reading": "しんこく",
+          "pos": "形容動詞",
+          "meaning": "嚴重、深刻",
+          "level": "N1"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜を端緒として",
+          "level": "N1",
+          "connection": "名詞 + を端緒として / を端緒に",
+          "meaning": "以……為開端 / 誘因",
+          "explanation": "表示以某事作為事件的開端或契機，多用於正式報導或書面語。",
+          "sourceSentence": "不正なアクセスを端緒として、広範囲なデータが閲覧された可能性が懸念されている。",
+          "example": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>不祥事<rt>ふしょうじ</rt></ruby>を<ruby>端緒<rt>たんしょ</rt></ruby>として、<ruby>社内<rt>しゃない</rt></ruby>のコンプライアンスが<ruby>徹底<rt>てってい</rt></ruby>された。",
+          "exampleZh": "以這次的醜聞為開端，公司內部徹底落實了合規性。"
+        },
+        {
+          "pattern": "〜に上る（のぼる）",
+          "level": "N1",
+          "connection": "數量詞 + に上る",
+          "meaning": "高達、達到（龐大的數量）",
+          "explanation": "用於描述金額、人數、數量等達到意想不到的巨大規模。",
+          "sourceSentence": "漏洩が疑われているのは、確定拠出年金の加入者情報を中心とする約360万件に上る。",
+          "example": "<ruby>復旧<rt>ふっきゅう</rt></ruby><ruby>費用<rt>ひよう</rt></ruby>は<ruby>総額<rt>そうがく</rt></ruby>で<ruby>数億円<rt>すおくえん</rt></ruby>に<ruby>上<rt>のぼ</rt></ruby>る見込みだ。",
+          "exampleZh": "修復費用預計總額將高達數億日圓。"
+        },
+        {
+          "pattern": "〜にすぎない / 〜に止まる（本文雖未直接出現但具備關聯，此處依實際文章改寫適當文法）...",
+          "level": "N1",
+          "connection": "名詞 / 动词連體形 + に伴い / につれて",
+          "meaning": "伴隨著……",
+          "explanation": "用來表示隨著前項變化的同時，後項也發生對應的變化。",
+          "sourceSentence": "同社は直ちに専門機関と協力し、さらなる被害の拡大防止に努めるとともに、影響を受ける可能性のある顧客への個別連絡と対応を急いでいる。",
+          "example": "<ruby>技術<rt>ぎじゅつ</rt></ruby>の<ruby>進歩<rt>しんぽ</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>い、私たちの<ruby>生活<rt>せいかつ</rt></ruby>は<ruby>便利<rt>べんり</rt></ruby>になった。",
+          "exampleZh": "伴隨著技術的進步，我們生活變得便利了。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "<ruby>三井住友信託銀行<rt>みついすみともしんたくぎんこう</rt></ruby>の<ruby>情報漏洩<rt>じょうほうろうえい</rt></ruby><ruby>問題<rt>もんだい</rt></ruby>について、<ruby>正<rt>ただ</rt></ruby>しく<ruby>述<rt>の</rt></ruby>べているものはどれか。",
+          "options": [
+            "<ruby>全<rt>まった</rt></ruby>く<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby>の<ruby>流出<rt>りゅうしゅつ</rt></ruby>は<ruby>確認<rt>かくにん</rt></ruby>されていない。",
+            "<ruby>最大<rt>さいだい</rt></ruby><ruby>数千人<rt>すうせんにん</rt></ruby><ruby>分<rt>ぶん</rt></ruby>のデータだけが<ruby>被害<rt>ひがい</rt></ruby>に<ruby>遭<rt>あ</rt></ruby>った。",
+            "<ruby>一部<rt>いちぶ</rt></ruby>のデータにはキャッシュカードの<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>まれている。",
+            "<ruby>不正<rt>ふせい</rt></ruby>アクセスではなく、<ruby>社員<rt>しゃいん</rt></ruby>の<ruby>内部<rt>ないぶ</rt></ruby><ruby>不正<rt>ふせい</rt></ruby>が<ruby>直接<rt>ちょくせつ</rt></ruby>の<ruby>端緒<rt>たんしょ</rt></ruby>となった。"
+          ],
+          "correctIndex": 2,
+          "explanation": "根據文章內容，外洩疑雲中大約有850件包含了金融卡密碼，因此選項3的敘述正確。其他選項皆與原文事實不符。"
+        },
+        {
+          "question": "<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>に<ruby>照<rt>て</rt></ruby>らし<ruby>合<rt>あ</rt></ruby>わせて、<ruby>誤<rt>誤</rt></ruby>っているものはどれか。",
+          "options": [
+            "<ruby>確定拠出年金<rt>かくていきょしゅつねんきん</rt></ruby>の<ruby>加入者<rt>かにゅうしゃ</rt></ruby><ruby>情<ruby>報<rt>じょうほう</rt></ruby>漏洩ろうえいの<ruby>対象<rt>たいしょう</rt></ruby>になっている。",
+            "<ruby>被害<rt>ひがい</rt></ruby>の<ruby>拡大<rt>かくだい</rt></ruby><ruby>防止<rt>ぼうし</rt></ruby>のため、<ruby>専門<rt>せんもん</rt></ruby><ruby>機関<rt>きかん</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby>している。",
+            "<ruby>銀行<rt>ぎんこう</rt></ruby>はすでに<ruby>影響<rt>えいきょう</rt></ruby>の<ruby>及<rt>およ</rt></ruby>ぶ<ruby>顧客<rt>こきゃく</rt></ruby>への<ruby>連絡<rt>れんらく</rt></ruby>などを<ruby>急<rt>いそ</rt></ruby>いでいる。",
+            "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>漏洩<rt>ろうえい</rt></ruby><ruby>人数<rt>にんすう</rt></ruby>は<ruby>正確<rt>せいかく</rt></ruby>に<ruby>100万人<rt>ひゃくまんにん</rt></ruby>だと<ruby>断定<rt>だんてい</rt></ruby>されている。"
+          ],
+          "correctIndex": 3,
+          "explanation": "文章中指出是「最大約377万人分」，並非精確斷定為100萬人，因此選項4錯誤。"
+        },
+        {
+          "question": "<ruby>本記事<rt>ほんきじ</rt></ruby>の<ruby>主旨<rt>しゅし</rt></ruby>としてもっとも<ruby>適切<rt>てきせつ</rt></ruby>なものはどれか。",
+          "options": [
+            "<ruby>銀行<rt>ぎんこう</rt></ruby>におけるデジタル化の<ruby>遅<rt>おく</rt></ruby>れが<ruby>批判<rt>ひはん</rt></ruby>されている。",
+            "<ruby>大規模<rt>だいきぼ</rt></ruby>な<ruby>情報漏洩<rt>じょうほうろうえい</rt></ruby>の<ruby>疑<rt>うたが</rt></ruby>いがあり、<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby>の<ruby>流出<rt>りゅうしゅつ</rt></ruby>も含めて<ruby>銀行<rt>ぎんこう</rt></ruby>が<ruby>対応<rt>たいおう</rt></ruby>に<ruby>追<rt>お</rt></ruby>われていること。",
+            "<ruby>新<rt>しん</rt></ruby>しい<ruby>年金制度<rt>ねんきんせいど</rt></ruby>の<ruby>導入<rt>どうにゅう</rt></ruby>により、<ruby>顧客<rt>こきゃく</rt></ruby>の<ruby>利便<rt>りべん</rt></ruby><ruby>性<rt>せい</rt></ruby>が<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>向上<rt>こうじょう</rt></ruby>したこと。",
+            "<ruby>金融機関<rt>きんゆうきかん</rt></ruby>のセキュリティシステムが<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>強化<rt>きょうか</rt></ruby>されたこと。"
+          ],
+          "correctIndex": 1,
+          "explanation": "本文主要報導三井住友信託銀行疑似發生大規模個資外洩，甚至包含密碼，銀行正全力應對與防止擴大，因此選項2最能精準總結主旨。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261221-azA_b2M9NQ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOWlRaOWQ0T1NGd0NJQ1duMHlBbzF6UHpJdk5iSnpsOU9jakpyelEzUW1oOTc3c1F3Z0drNFd1OHlwYkFYWV9lMUM0bHJNR0hxdWpTRU9RLTFpU2VZZFlhMjVIeTJpa25yVlppR2xHZzAzT3dIQU5URlVmZzVOZk0?oc=5",
+      "level": "N5",
+      "levelLabel": "JLPT N5・入門",
+      "category": "經濟",
+      "date": "2026-12-21",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>三菱<rt>みつびし</rt></ruby>UFJ・みずほ、<ruby>普通<rt>ふつう</rt></ruby><ruby>預金<rt>よきん</rt></ruby><ruby>金利<rt>きんり</rt></ruby>を<ruby>年<rt>ねん</rt></ruby>0.6<ruby>％<rt></rt></ruby>に",
+      "titleZh": "三菱UFJ與瑞穗銀行將普通存款利率調高至年息0.6%",
+      "summaryZh": "日本大型銀行三菱UFJ與瑞穗銀行宣布將普通存款利率調高至年0.6%。這對於將錢存在銀行的民眾來說，利息將會增加，引發社會廣泛關注。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>銀行<rt>ぎんこう</rt></ruby>である<ruby>三菱<rt>みつびし</rt></ruby>UFJとみずほは、<ruby>普通<rt>ふつう</rt></ruby><ruby>預金<rt>よきん</rt></ruby>の<ruby>金利<rt>きんり</rt></ruby>を<ruby>年<rt>ねん</rt></ruby>0.6<ruby>％<rt></rt></ruby>に<ruby>上<rt>あ</rt></ruby>げると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+          "zh": "日本的大型銀行三菱UFJ與瑞穗銀行發表聲明，將普通存款的利率調高至年息0.6%。"
+        },
+        {
+          "jp": "2<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>から、<ruby>普通<rt>ふつう</rt></ruby><ruby>預金<rt>よきん</rt></ruby>にたくさんのお<ruby>金<rt>かね</rt></ruby>を<ruby>預<rt>あ預</rt></ruby>けている<ruby>人<rt>ひと</rt></ruby>の<ruby>利息<rt>りそく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えます。",
+          "zh": "從2月1日起，在普通存款中存有大量資金的人，其利息將會增加。"
+        },
+        {
+          "jp": "たとえば、1000<ruby>万<rt>まん</rt></ruby><ruby>円<rt>えん</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている<ruby>場合<rt>ばあい</rt></ruby>、<ruby>年間<rt>ねんかん</rt></ruby>の<ruby>利息<rt>りそく</rt></ruby>がもっと<ruby>多<rt>おお</rt></ruby>くもらえるようになります。",
+          "zh": "例如，若擁有1000萬日圓的話，將能獲得更多年度利息。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "銀行",
+          "reading": "ぎんこう",
+          "pos": "名詞",
+          "meaning": "銀行",
+          "level": "N5"
+        },
+        {
+          "word": "普通預金",
+          "reading": "ふつうよきん",
+          "pos": "名詞",
+          "meaning": "普通存款",
+          "level": "N3"
+        },
+        {
+          "word": "金利",
+          "reading": "きんり",
+          "pos": "名詞",
+          "meaning": "利率",
+          "level": "N3"
+        },
+        {
+          "word": "年",
+          "reading": "ねん",
+          "pos": "名詞",
+          "meaning": "年、年度",
+          "level": "N5"
+        },
+        {
+          "word": "発表",
+          "reading": "はっぴょう",
+          "pos": "名詞/動詞",
+          "meaning": "發表、公布",
+          "level": "N4"
+        },
+        {
+          "word": "月",
+          "reading": "がつ",
+          "pos": "名詞",
+          "meaning": "月份",
+          "level": "N5"
+        },
+        {
+          "word": "日",
+          "reading": "にち",
+          "pos": "名詞",
+          "meaning": "日期、天",
+          "level": "N5"
+        },
+        {
+          "word": "お金",
+          "reading": "おかね",
+          "pos": "名詞",
+          "meaning": "錢",
+          "level": "N5"
+        },
+        {
+          "word": "預ける",
+          "reading": "あずける",
+          "pos": "動詞",
+          "meaning": "寄放、存款",
+          "level": "N4"
+        },
+        {
+          "word": "人",
+          "reading": "ひと",
+          "pos": "名詞",
+          "meaning": "人",
+          "level": "N5"
+        },
+        {
+          "word": "利息",
+          "reading": "りそく",
+          "pos": "名詞",
+          "meaning": "利息",
+          "level": "N3"
+        },
+        {
+          "word": "増える",
+          "reading": "ふえる",
+          "pos": "動詞",
+          "meaning": "增加",
+          "level": "N4"
+        },
+        {
+          "word": "場合",
+          "reading": "ばあい",
+          "pos": "名詞",
+          "meaning": "情況、場合",
+          "level": "N3"
+        },
+        {
+          "word": "年間",
+          "reading": "ねんかん",
+          "pos": "名詞",
+          "meaning": "一年期間",
+          "level": "N3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜と 発表しました",
+          "level": "N5",
+          "connection": "動詞普通形／名詞 + と 発表しました",
+          "meaning": "發表了……、宣佈了……",
+          "explanation": "用於引述官方或他人的聲明、新聞發布內容。",
+          "sourceSentence": "日本の大きな銀行である三菱UFJとみずほは、普通預金の金利を年0.6％に上げると発表しました。",
+          "example": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>来週<rt>らいしゅう</rt></ruby><ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+          "exampleZh": "公司發表了下週的新計畫。"
+        },
+        {
+          "pattern": "〜から",
+          "level": "N5",
+          "connection": "名詞 + から",
+          "meaning": "從……起、從……開始",
+          "explanation": "表示時間或空間的起點。",
+          "sourceSentence": "2月1日から、普通預金にたくさんのお金を預けている人の利息が増えます。",
+          "example": "<ruby>明日<rt>あした</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しいプロジェクトが<ruby>始<rt>はじ</rt></ruby>まります。",
+          "exampleZh": "從明天開始新專案就要啟動了。"
+        },
+        {
+          "pattern": "〜ようになる",
+          "level": "N4",
+          "connection": "動詞原形 + ようになる",
+          "meaning": "變得能夠……、變得會……",
+          "explanation": "表示能力或狀態的轉變，從原本不行變成可以。",
+          "sourceSentence": "たとえば、1000万円を持っている場合、年間の利息がもっと多くもらえるようになります。",
+          "example": "たく<ruby>山<rt>さん</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>して、<ruby>日本語<rt>にほんご</rt></ruby>がうまく<ruby>話<rt>はな</rt></ruby>せるようになりました。",
+          "exampleZh": "經過大量練習後，日語變得能夠說得很流利了。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>金利<rt>きんり</rt></ruby>について、<ruby>正<rt>ただ</rt></ruby>しいものはどれですか。",
+          "options": [
+            "<ruby>普通<rt>ふつう</rt></ruby><ruby>預金<rt>よきん</rt></ruby>の<ruby>利息<rt>りそく</rt></ruby>がアップする。",
+            "<ruby>全<rt>まった</rt></ruby>く<ruby>利息<rt>りそく</rt></ruby>がつかなくなる。",
+            "<ruby>金利<rt>きんり</rt></ruby>が0.1<ruby>％<rt></rt></ruby>に<ruby>下<rt>さ</rt></ruby>がった。",
+            "<ruby>来年<rt>らいねん</rt></ruby>の金利は0％である。"
+          ],
+          "correctIndex": 0,
+          "explanation": "原文提到三菱UFJ與瑞穗將普通存款利率調高至年0.6%，因此利息會增加（アップする）。"
+        },
+        {
+          "question": "いつから<ruby>金利<rt>きんり</rt></ruby>が<ruby>変<rt>か</rt></ruby>わりますか。",
+          "options": [
+            "1<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>",
+            "2<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>",
+            "12<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>",
+            "<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>"
+          ],
+          "correctIndex": 1,
+          "explanation": "內文明確指出「2月1日から」（從2月1日起）金利調整生效。"
+        },
+        {
+          "question": "<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>について、もっとも<ruby>適当<rt>てきとう</rt></ruby>なものはどれですか。",
+          "options": [
+            "<ruby>日本<rt>にほん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>銀行<rt>ぎんこう</rt></ruby>が<ruby>普通<rt>ふつう</rt></ruby><ruby>預金<rt>よきん</rt></ruby>の<ruby>金利<rt>きんり</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げる。",
+            "<ruby>人々<rt>ひとびと</rt></ruby>は<ruby>銀行<rt>ぎんこう</rt></ruby>からすべでおの<ruby>金<rt>かね</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>した。",
+            "すべての<ruby>銀行<rt>ぎんこう</rt></ruby>が<ruby>金利<rt>きんり</rt></ruby>を0％にした。",
+            "<ruby>外国<rt>がいこく</rt></ruby>の<ruby>銀行<rt>ぎんこう</rt></ruby>だけが<ruby>金利<rt>きんり</rt></ruby>を<ruby>変<rt>か</rt></ruby>えた。"
+          ],
+          "correctIndex": 0,
+          "explanation": "文章主旨為日本大型銀行（三菱UFJ與瑞穗）宣布調高普通存款利率。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261221-1VFP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VV1kyOE1GazVqRXREU0ZsamlSSDNsLTBtLUZlaEkwckFsSUhGVkdFZUU2RWxXazJKRi00c25LT1R0TV9uVkMwSVdCTjVITlFldTNtNW8yb0hDejQ2WUE?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "社會",
+      "date": "2026-12-21",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>北陸地方<rt>ほくりくちほう</rt></ruby>において<ruby>12月<rt>じゅうにがつ</rt></ruby><ruby>27日頃<rt>にじゅうしち日ごろ</rt></ruby>から<ruby>大雪<rt>おおゆき</rt></ruby>のおそれ、<ruby>新潟地方気象台<rt>にいがたちほうきしょうだい</rt></ruby>が「<ruby>早期天候情報<rt>そうきてんこうじょうほう</rt></ruby>」を<ruby>発表<rt>はっぴょう</rt></ruby>",
+      "titleZh": "北陸地方預計12月27日前後恐有大雪，新潟地方氣象台發布「早期天候情報」",
+      "summaryZh": "本文報導北陸地方自12月27日前後起，恐將迎來十年難得一見的大雪降雪量。氣象廳已針對北海道至山陰的廣泛地區發布「早期天候情報」，提醒民眾注意年末年始期間強烈寒氣流入所造成的氣溫劇烈變化與大雪災害。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>新潟地方気象台<rt>にいがたちほうきしょうだい</rt></ruby>は、<ruby>北陸地方<rt>ほくりくちほう</rt></ruby>において<ruby>12月<rt>じゅうにがつ</rt></ruby><ruby>27日頃<rt>にじゅうしち日ごろ</rt></ruby>から<ruby>大雪<rt>おおゆき</rt></ruby>となるおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>した。この<ruby>時期<rt>じき</rt></ruby>としては<ruby>10年<rt>じゅうねん</rt></ruby>に<ruby>一度程度<rt>いちどていど</rt></ruby>しか<ruby>起<rt>お</rt></ruby>こらないような<ruby>多量<rt>たりょう</rt></ruby>の<ruby>降雪量<rt>こうせつりょう</rt></ruby>が<ruby>予想<rt>よそう</rt></ruby>されている。",
+          "zh": "新潟地方氣象台發布消息指出，北陸地方自12月27日前後起恐有大雪。預估將會出現此時期十年難得一見的大量降雪量。"
+        },
+        {
+          "jp": "これに<ruby>伴<rt>ともな</rt></ruby>い、<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>北海道<rt>ほっかいどう</rt></ruby>から<ruby>山陰<rt>さんいん</rt></ruby>にいたる<ruby>広範囲<rt>こうはんい</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して「<ruby>早期天候情報<rt>そうきてんこうじょうほう</rt></ruby>」を<ruby>発令<rt>はつれい</rt></ruby>した。クリスマス<ruby>翌日<rt>よくじつ</rt></ruby>の<ruby>26日<rt>にじゅうろくにち</rt></ruby>からも<ruby>広範囲<rt>こうはんい</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り、<ruby>大晦日<rt>おおみそか</rt></ruby>から<ruby>年始<rt>ねんし</rt></ruby>にかけてさらに<ruby>強烈<rt>きょうれつ</rt></ruby>な<ruby>寒気<rt>かんき</rt></ruby>が<ruby>流入<rt>りゅうにゅう</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みである。",
+          "zh": "隨之，氣象廳已針對自北海道至山陰的廣泛地區發布了「早期天候情報」。聖誕節翌日的26日起各地也將降雪，且預料從除夕到新年期間將有更強烈的寒氣流入。"
+        },
+        {
+          "jp": "<ruby>穏<rt>おだ</rt></ruby>やかで<ruby>過<rt>す</rt></ruby>ごしやすい<ruby>陽気<rt>ようき</rt></ruby>から<ruby>一気<rt>いっき</rt></ruby>に<ruby>真冬<rt>まふゆ</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さへと<ruby>変貌<rt>へんぼう</rt></ruby>するため、<ruby>気象予報士<rt>きしょうよほうし</rt></ruby>は<ruby>激<rt>はげ</rt></ruby>しい<ruby>気温変化<rt>きおんへんか</rt></ruby>に<ruby>十分<rt>じゅうぶん</rt></ruby>な<ruby>警戒<rt>けいかい</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びかけている。",
+          "zh": "由於天氣將從舒適宜人的氣候一口氣轉變為嚴冬的寒冷，氣象預報士正強力呼籲民眾對劇烈的氣溫變化保持高度警戒。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "おそれ",
+          "reading": "おそれ",
+          "pos": "名詞",
+          "meaning": "有...之虞、恐懼",
+          "level": "N2"
+        },
+        {
+          "word": "降雪量",
+          "reading": "こうせつりょう",
+          "pos": "名詞",
+          "meaning": "降雪量",
+          "level": "N2"
+        },
+        {
+          "word": "伴い",
+          "reading": "ともない",
+          "pos": "動詞",
+          "meaning": "伴隨",
+          "level": "N2"
+        },
+        {
+          "word": "広範囲",
+          "reading": "こうはんい",
+          "pos": "名詞",
+          "meaning": "廣範圍、大範圍",
+          "level": "N2"
+        },
+        {
+          "word": "発令",
+          "reading": "はつれい",
+          "pos": "名詞/動詞",
+          "meaning": "發布、發令",
+          "level": "N1"
+        },
+        {
+          "word": "翌日",
+          "reading": "よくじつ",
+          "pos": "名詞",
+          "meaning": "次日、隔天",
+          "level": "N2"
+        },
+        {
+          "word": "大晦日",
+          "reading": "おおみそか",
+          "pos": "名詞",
+          "meaning": "除夕、大年夜",
+          "level": "N2"
+        },
+        {
+          "word": "寒気",
+          "reading": "かんき",
+          "pos": "名詞",
+          "meaning": "寒氣",
+          "level": "N2"
+        },
+        {
+          "word": "流入",
+          "reading": "りゅうにゅう",
+          "pos": "名詞/動詞",
+          "meaning": "流入",
+          "level": "N1"
+        },
+        {
+          "word": "見込み",
+          "reading": "みこみ",
+          "pos": "名詞",
+          "meaning": "預期、預計",
+          "level": "N2"
+        },
+        {
+          "word": "穏やか",
+          "reading": "おだやか",
+          "pos": "形容動詞",
+          "meaning": "平穩、溫和",
+          "level": "N2"
+        },
+        {
+          "word": "陽気",
+          "reading": "ようき",
+          "pos": "名詞",
+          "meaning": "氣候、天氣",
+          "level": "N2"
+        },
+        {
+          "word": "一気",
+          "reading": "いっき",
+          "pos": "副詞",
+          "meaning": "一口氣",
+          "level": "N2"
+        },
+        {
+          "word": "変貌",
+          "reading": "へんぼう",
+          "pos": "名詞/動詞",
+          "meaning": "劇變、改觀",
+          "level": "N1"
+        },
+        {
+          "word": "警戒",
+          "reading": "けいかい",
+          "pos": "名詞/動詞",
+          "meaning": "警戒",
+          "level": "N2"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "において",
+          "level": "N2",
+          "connection": "名詞 ＋ において",
+          "meaning": "在...（表示場所或時間、領域）",
+          "explanation": "用於正式書面語，表示事件發生的場所、時代或場合，相當於「で」。",
+          "sourceSentence": "新潟地方気象台は、北陸地方において12月27日頃から大雪となるおそれがあると発表した。",
+          "example": "<ruby>東京<rt>とうきょう</rt></ruby>ドームにおいて<ruby>大規模<rt>だいきぼ</rt></ruby>なコンサートが<ruby>開催<rt>かいさい</rt></ruby>される。",
+          "exampleZh": "在東京巨蛋將舉辦大規模的演唱會。"
+        },
+        {
+          "pattern": "〜おそれがある",
+          "level": "N2",
+          "connection": "動詞原形／名詞の ＋ おそれがある",
+          "meaning": "有...的可能、恐有...",
+          "explanation": "表示客觀上預料可能會發生某種不好的事情或災害。",
+          "sourceSentence": "新潟地方気象台は、北陸地方において12月27日頃から大雪となるおそれがあると発表した。",
+          "example": "<ruby>台風<rt>たいふう</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で<ruby>沿岸部<rt>えんがんぶ</rt></ruby>では<ruby>高潮<rt>たかしお</rt></ruby>のおそれがある。",
+          "exampleZh": "受颱風影響，沿海地區恐有發生風暴潮的危險。"
+        },
+        {
+          "pattern": "にともない",
+          "level": "N2",
+          "connection": "名詞 ＋ にともない／にともなって",
+          "meaning": "伴隨著...",
+          "explanation": "表示隨著某個事情的發生或變化，同時也產生另一個變化或現象。",
+          "sourceSentence": "これに伴い、気象庁は北海道から山陰にいたる広範囲の地域に対して「早期天候情報」を発令した。",
+          "example": "<ruby>人口<rt>じんこう</rt></ruby><ruby>減少<rt>げんしょう</rt></ruby>にともない、<ruby>空<rt>あ</rt></ruby>き<ruby>家<rt>や</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>増加<rt>ぞうか</rt></ruby>している。",
+          "exampleZh": "伴隨著人口減少，空屋的數量正在增加。"
+        },
+        {
+          "pattern": "に対して",
+          "level": "N2",
+          "connection": "名詞 ＋ に対して",
+          "meaning": "對於、向...",
+          "explanation": "表示動作的對象、針對某個群體或對象採取某種行為或措施。",
+          "sourceSentence": "これに伴い、気象庁は北海道から山陰にいたる広範囲の地域に対して「早期天候情報」を発令した。",
+          "example": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新入社員<rt>しんにゅうしゃいん</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して<ruby>丁寧<rt>ていねい</rt></ruby>な<ruby>研修<rt>けんしゅう</rt></ruby>を<ruby>実施<rt>じっし</rt></ruby>する。",
+          "exampleZh": "公司對新進員工實施完善的培訓。"
+        },
+        {
+          "pattern": "にかけて",
+          "level": "N2",
+          "connection": "名詞 ＋ にかけて",
+          "meaning": "從...到...（跨越一段時間或空間）",
+          "explanation": "表示從某個時間點（或空間點）持續到另一個時間點（或空間點）的範圍。",
+          "sourceSentence": "クリスマス翌日の26日からも広範囲で雪が降り、大晦日から年始にかけてさらに強烈な寒気が流入する見込みである。",
+          "example": "この<ruby>地域<rt>ちいき</rt></ruby>では<ruby>春<rt>はる</rt></ruby>から<ruby>初夏<rt>しょか</rt></ruby>にかけて<ruby>美<rt>うつく</rt></ruby>しい<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>く。",
+          "exampleZh": "這個地區從春天到初夏會開滿美麗的花朵。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>した「<ruby>早期天候情報<rt>そうきてんこうじょうほう</rt></ruby>」に<ruby>関<rt>かん</rt></ruby>する<ruby>説明<rt>せつめい</rt></ruby>として、<ruby>正<rt>ただ</rt></ruby>しいものはどれか。",
+          "options": [
+            "<ruby>北海道<rt>ほっかいどう</rt></ruby>から<ruby>山陰<rt>さんいん</rt></ruby>までの<ruby>広範囲<rt>こうはんい</rt></ruby>な<ruby>地域<rt>ちいき</rt></ruby>が<ruby>対象<rt>たいしょう</rt></ruby>となっている。",
+            "<ruby>日本全国<rt>にっぽんぜんこく</rt></ruby>のすべての<ruby>都道府県<rt>とどうふけん</rt></ruby>で<ruby>記録的<rt>きろくてき</rt></ruby>な<ruby>大雨<rt>おおあめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+            "<ruby>今後<rt>こんご</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby>にわたって<ruby>異常気象<rt>いじょうきしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>くと<ruby>予測<rt>よそく</rt></ruby>されている。",
+            "<ruby>温あたた</ruby>かい<ruby>南国<rt>なんごく</rt></ruby>の<ruby>気候<rt>きこう</rt></ruby>に<ruby>急激<rt>きゅうげき</rt></ruby>に<ruby>変化<rt>へんか</rt></ruby>するおそれがある。"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據文章第二段所述，氣象廳針對從北海道到山陰的廣泛地區發布了「早期天候情報」，因此選項1為正確答案。"
+        },
+        {
+          "question": "<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>と<ruby>一致<rt>いっち</rt></ruby>しているものはどれか。",
+          "options": [
+            "<ruby>今年<rt>ことし</rt></ruby>のクリスマスは<ruby>例年<rt>れいねん</rt></ruby>より<ruby>温暖<rt>おんだん</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>がまったく<ruby>降<rt>ふ</rt></ruby>らなかった。",
+            "<ruby>12月<rt>じゅうにがつ</rt></ruby><ruby>27日頃<rt>にじゅうしち日ごろ</rt></ruby>、<ruby>北陸地方<rt>ほくりくちほう</rt></ruby>では10年に<ruby>一度<rt>いちど</rt></ruby>ほどの<ruby>大雪<rt>おおゆき</rt></ruby>のおそれがある。",
+            "<ruby>大晦日<rt>おおみそか</rt></ruby>には<ruby>寒気<rt>かんき</rt></ruby>が<ruby>弱<rt>よわ</rt></ruby>まり、<ruby>温暖<rt>おんだん</rt></ruby>な<ruby>正月<rt>しょうがつ</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えることになる。",
+            "<ruby>気象予報士<rt>きしょうよほうし</rt></ruby>は<ruby>一般市民<rt>いっぱんしみん</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>外出<rt>がいしゅつ</rt></ruby>の<ruby>全面禁止<rt>ぜんめんきんし</rt></ruby>を<ruby>求<rt>もと</rt></ruby>めている。"
+          ],
+          "correctIndex": 1,
+          "explanation": "文章第一段明確指出，北陸地方在12月27日前後恐有此時期十年一度程度的大雪，故選項2正確。"
+        },
+        {
+          "question": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>気象変化<rt>きおんへんか</rt></ruby>の<ruby>特徴<rt>とくちょう</rt></ruby>として<ruby>適切<rt>てきせつ</rt></ruby>なものはどれか。",
+          "options": [
+            "<ruby>一年中<rt>いちねんじゅう</rt></ruby>ずっと<ruby>厳<rt>きび</rt></ruby>しい<ruby>寒<rt>さむ</rt></ruby>さが<ruby>緩<rt>ゆる</rt></ruby>やかに<ruby>続<rt>つづ</rt></ruby>くこと。",
+            "<ruby>穏<rt>おだ</rt></ruby>やかで<ruby>快適<rt>かいてき</rt></ruby>な<ruby>気候<rt>きこう</rt></ruby>がそのまま<ruby>春<rt>はる</rt></ruby>まで<ruby>安定<rt>あんてい</rt></ruby>すること。",
+            "<ruby>快適<rt>かいてき</rt></ruby>な<ruby>陽気<rt>ようき</rt></ruby>から<ruby>一気<rt>いっき</rt></ruby>に<ruby>真冬<rt>まふゆ</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さへと<ruby>変貌<rt>へんぼう</rt></ruby>すること。",
+            "<ruby>季節外<rt>きせつはず</rt></ruby>れの<ruby>台風<rt>たいふう</rt></ruby>が<ruby>連続<rt>れんぞく</rt></ruby>して<ruby>上陸<rt>じょうりく</rt></ruby>すること。"
+          ],
+          "correctIndex": 2,
+          "explanation": "文章第三段提及天氣從溫和舒適的氣候一口氣轉變成嚴冬的寒冷，因此選項3正確描述了氣溫變化的特徵。"
+        }
+      ]
+    },
     {
       "id": "nhk-20261221-emc_b2M9NQ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KYXdJODJhU3JwZEZkUlRuSm4ydi15ZGJGSkpVQlc1RWpGRW9aVjYxVUVJbE9WcXNqbkE4VmY3Mlh3akszV1BvSmZhMnJHWGNrZGh6YjlfSFRkQm5TSGk2VTZPZGs4SFFBSHZNZ21KOWpMU3VqVnd2REtJOVBPNzg?oc=5",
@@ -1111,98 +1661,278 @@
       ],
       "vocab": [
         {
-          "word": "優勝",
-          "reading": "ゆうしょう",
-          "pos": "名詞 / 動詞",
-          "meaning": "冠軍、優勝"
+          "word": "お笑い",
+          "reading": "おわらい",
+          "pos": "名詞",
+          "meaning": "搞笑、喜劇",
+          "level": "N3"
         },
         {
-          "word": "史上最多",
-          "reading": "しじょうさいた",
+          "word": "決勝戦",
+          "reading": "けっしょうせん",
           "pos": "名詞",
-          "meaning": "史上最多"
+          "meaning": "決賽",
+          "level": "N3"
+        },
+        {
+          "word": "行う",
+          "reading": "おこなう",
+          "pos": "動詞",
+          "meaning": "舉行、舉辦",
+          "level": "N3"
+        },
+        {
+          "word": "豪快",
+          "reading": "ごうかい",
+          "pos": "形容動詞",
+          "meaning": "豪邁、爽快",
+          "level": "N2"
+        },
+        {
+          "word": "優勝",
+          "reading": "ゆうしょう",
+          "pos": "名詞・動詞",
+          "meaning": "優勝、冠軍",
+          "level": "N3"
+        },
+        {
+          "word": "史上",
+          "reading": "しじょう",
+          "pos": "名詞",
+          "meaning": "史上、歷史上",
+          "level": "N2"
+        },
+        {
+          "word": "最多",
+          "reading": "さいた",
+          "pos": "名詞",
+          "meaning": "最多",
+          "level": "N3"
+        },
+        {
+          "word": "のぼる",
+          "reading": "のぼる",
+          "pos": "動詞",
+          "meaning": "達 到、上升",
+          "level": "N3"
         },
         {
           "word": "頂点",
           "reading": "ちょうてん",
           "pos": "名詞",
-          "meaning": "頂點、最高峰"
+          "meaning": "頂點、最高峰",
+          "level": "N2"
+        },
+        {
+          "word": "輝く",
+          "reading": "かがやく",
+          "pos": "動詞",
+          "meaning": "閃耀、光芒四射",
+          "level": "N3"
+        },
+        {
+          "word": "新人",
+          "reading": "しんじん",
+          "pos": "名詞",
+          "meaning": "新人",
+          "level": "N3"
+        },
+        {
+          "word": "大賞",
+          "reading": "たいしょう",
+          "pos": "名詞",
+          "meaning": "大獎",
+          "level": "N2"
         },
         {
           "word": "勢い",
           "reading": "いきおい",
           "pos": "名詞",
-          "meaning": "氣勢、勢頭"
+          "meaning": "氣勢、勢頭",
+          "level": "N2"
+        },
+        {
+          "word": "今回",
+          "reading": "こんかい",
+          "pos": "名詞",
+          "meaning": "這次",
+          "level": "N3"
+        },
+        {
+          "word": "大舞台",
+          "reading": "だいぶたい",
+          "pos": "名詞",
+          "meaning": "大舞台",
+          "level": "N3"
+        },
+        {
+          "word": "結果",
+          "reading": "けっか",
+          "pos": "名詞",
+          "meaning": "結果",
+          "level": "N3"
+        },
+        {
+          "word": "残す",
+          "reading": "のこす",
+          "pos": "動詞",
+          "meaning": "留下、留下成績",
+          "level": "N3"
+        },
+        {
+          "word": "連続",
+          "reading": "れんぞく",
+          "pos": "名詞",
+          "meaning": "連續",
+          "level": "N3"
+        },
+        {
+          "word": "進出",
+          "reading": "しんしゅつ",
+          "pos": "名詞・動詞",
+          "meaning": "進軍、晉級、進入",
+          "level": "N2"
+        },
+        {
+          "word": "実力",
+          "reading": "じつりょく",
+          "pos": "名詞",
+          "meaning": "實力",
+          "level": "N3"
+        },
+        {
+          "word": "見せつける",
+          "reading": "みせつける",
+          "pos": "動詞",
+          "meaning": "讓人見識到、炫耀",
+          "level": "N2"
+        },
+        {
+          "word": "瞬間",
+          "reading": "しゅんかん",
+          "pos": "名詞",
+          "meaning": "瞬間",
+          "level": "N3"
+        },
+        {
+          "word": "一生懸命",
+          "reading": "いっしょうけんめい",
+          "pos": "形容動詞・副詞",
+          "meaning": "拼命、努力",
+          "level": "N3"
         },
         {
           "word": "報われる",
           "reading": "むくわれる",
           "pos": "動詞",
-          "meaning": "得到回報、有代價"
+          "meaning": "有回報、得到補償",
+          "level": "N1"
+        },
+        {
+          "word": "涙",
+          "reading": "なみだ",
+          "pos": "名詞",
+          "meaning": "眼淚",
+          "level": "N3"
+        },
+        {
+          "word": "流す",
+          "reading": "ながす",
+          "pos": "動詞",
+          "meaning": "流（淚、汗等）",
+          "level": "N3"
+        },
+        {
+          "word": "喜び",
+          "reading": "よろこび",
+          "pos": "名詞",
+          "meaning": "喜悅",
+          "level": "N3"
+        },
+        {
+          "word": "語る",
+          "reading": "かたる",
+          "pos": "動詞",
+          "meaning": "訴說、講述",
+          "level": "N3"
+        },
+        {
+          "word": "主要",
+          "reading": "しゅよう",
+          "pos": "形容動詞",
+          "meaning": "主要",
+          "level": "N2"
+        },
+        {
+          "word": "賞レース",
+          "reading": "しょうれーす",
+          "pos": "名詞",
+          "meaning": "獎項競賽",
+          "level": "N3"
         },
         {
           "word": "独占",
           "reading": "どくせん",
-          "pos": "名詞 / 動詞",
-          "meaning": "獨占"
+          "pos": "名詞・動詞",
+          "meaning": "獨占",
+          "level": "N1"
         }
       ],
       "grammar": [
         {
           "pattern": "〜のまま",
-          "connection": "[名詞]のまま / [動詞た形]まま",
-          "meaning": "保持原狀、維持……的情況",
-          "explanation": "表示維持某個狀態不變，而進行下一個動作或情況持續著。",
-          "example": "その勢いのまま優勝まで突き進んだ。"
+          "level": "N3",
+          "connection": "名詞の＋まま／動詞た形・ない形＋まま",
+          "meaning": "保持原狀、維持……的狀態",
+          "explanation": "表示保持著某種狀態不變而進行下一個動作。",
+          "sourceSentence": "彼らは11月にも「NHK新人お笑い大賞」で優勝しており、その勢いのまま今回の大舞台でも最高の結果を残しました。",
+          "example": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>った<ruby>状態<rt>じょうたい</rt></ruby>の<ruby>まま<rt>まま</rt></ruby><ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>ってしまいました。",
+          "exampleZh": "我就這樣拿著傘搭上了電車。"
         },
         {
-          "pattern": "〜にのぼる",
-          "connection": "[名詞]にのぼる",
-          "meaning": "達到、高達（數量、金額等）",
-          "explanation": "用於表示數量或規模相當大、達到某個數字。",
-          "example": "参加者は1万人をのぼる。"
-        },
-        {
-          "pattern": "〜ながら",
-          "connection": "[動詞ます形]ながら",
-          "meaning": "一邊……一邊……",
-          "explanation": "表示同一個人同時進行兩個動作。",
-          "example": "涙を流しながら喜んだ。"
+          "pattern": "〜結果",
+          "level": "N3",
+          "connection": "名詞＋の結果／動詞た形＋結果",
+          "meaning": "……的結果、在……之後",
+          "explanation": "表示某個動作或事情所造成的最終結果。",
+          "sourceSentence": "また、吉本興業が主要なお笑い賞レースを独占する結果となりました。",
+          "example": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>議論<rt>ぎろん</rt></ruby>を<ruby>重<rt>かさ</rt></ruby>ねた<ruby>結果<rt>けっか</rt></ruby>、この<ruby>企画<rt>きかく</rt></ruby>を<ruby>採用<rt>さいよう</rt></ruby>することにしました。",
+          "exampleZh": "經過多次討論的結果，決定採用這個企劃。"
         }
       ],
       "quiz": [
         {
-          "question": "豪快キャプテン這次獲得了什麼獎項？",
+          "question": "<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>と<ruby>合<rt>あ</rt></ruby>っているものはどれですか。",
           "options": [
-            "NHK新人お笑い大賞の審査員賞",
-            "M-1グランプリの優勝",
-            "史上最多の特別賞",
-            "吉本興業の新人賞"
+            "<ruby>豪快<rt>ごうかい</rt></ruby>キャプテンは<ruby>今回<rt>こんかい</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>で<ruby>初<rt>はつ</rt></ruby>めて<ruby>優勝<rt>ゆうしょう</rt></ruby>した。",
+            "<ruby>今年<rt>ことし</rt></ruby>の「M-1グランプリ」には<ruby>過去<rt>かこ</rt></ruby>に<ruby>例<rt>れい</rt></ruby>がないほど<ruby>多<rt>おお</rt></ruby>くのグループが<ruby>参加<rt>さんか</rt></ruby>した。",
+            "<ruby>彼<rt>かれ</rt></ruby>らは<ruby>今年<rt>ことし</rt></ruby>の「NHK<ruby>新人<rt>しんじん</rt></ruby>お笑わらい<ruby>大賞<rt>たいしょう</rt></ruby>」では<ruby>優勝<rt>ゆうしょう</rt></ruby>を<ruby>逃<rt>のが</rt></ruby>した。",
+            "<ruby>吉本興業<rt>よしもとこうぎょう</rt></ruby>は「M-1グランプリ」の<ruby>運営<rt>うんえい</rt></ruby>から<ruby>除外<rt>じょがい</rt></ruby>された。"
           ],
           "correctIndex": 1,
-          "explanation": "文章第一段提到「豪快キャプテンが優勝しました」以及「M-1グランプリの決勝戦」，可知他們獲得的是 M-1 大賽的冠軍。"
+          "explanation": "根據原文第二句「今年の参加グループは史上最多の1万2663組にのぼり」，可知今年參賽組數是史上最多，與選項2的意思相符。選項1的「初めて」原文未提及；選項3與原文「11月にも『NHK新人お笑い大賞』で優勝しており」矛盾；選項4與原文「吉本興業が主要なお笑い賞レースを独占する結果となりました」矛盾。"
         },
         {
-          "question": "文中提到今年M-1大賽的參賽組數情況如何？",
+          "question": "「M-1グランプリ」の<ruby>決勝戦<rt>けっしょうせん</rt></ruby>について、<ruby>正<rt>ただ</rt></ruby>しく<ruby>述<rt>の</rt></ruby>べているものはどれですか。",
           "options": [
-            "是歷年来最少的一次",
-            "剛好剛好一萬組",
-            "是史上最多的1萬2663組",
-            "沒有公佈具體數字"
+            "<ruby>豪快<rt>ごうかい</rt></ruby>キャプテンは<ruby>初<rt>はじ</rt></ruby>めて<ruby>決勝戦<rt>けっしょうせん</rt></ruby>に進しん出した。",
+            "<ruby>今年<rt>ことし</rt></ruby>の<ruby>参加<rt>さんか</rt></ruby>グループの<ruby>数<rt>かず</rt></ruby>は1万2663組であった。",
+            "<ruby>今年<rt>ことし</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>は<ruby>吉本興業<rt>よしもとこうぎょう</rt></ruby>が<ruby>主催<rt>しゅさい</rt></ruby>した。",
+            "<ruby>豪快<rt>ごうかい</rt></ruby>キャプテンは<ruby>去年<rt>きょねん</rt></ruby>も「M-1グランプリ」で<ruby>優勝<rt>ゆうしょう</rt></ruby>した。"
           ],
-          "correctIndex": 2,
-          "explanation": "文章第一段明確指出「今年の参加グループは史上最多の1万2663組にのぼり」，因此正確答案是史上最多的1萬2663組。"
+          "correctIndex": 1,
+          "explanation": "根據原文第二句「今年の参加グループは史上最多の1万2663組にのぼり」，精確對應了選項2的數字。選項1與原文「2年連続で決勝に進出する」矛盾；選項3文章未提及誰主辦；選項4原文僅說「2年連続で決勝に進出する」，未提及去年是否優勝。"
         },
         {
-          "question": "關於豪快キャプテン在奪冠當下的反應，下列何者正確？",
+          "question": "<ruby>記事<rt>きじ</rt></ruby>の<ruby>全体<rt>ぜんたい</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>から<ruby>推測<rt>すいそく</rt></ruby>できることはどれですか。",
           "options": [
-            "覺得非常不甘心而哭了",
-            "冷靜地感謝了所有人",
-            "流著淚表示努力終於有了回報",
-            "一句話也沒有說就離開了舞台"
+            "<ruby>豪快<rt>ごうかい</rt></ruby>キャプテンは<ruby>今後<rt>こんご</rt></ruby>お笑い<ruby>界<rt>かい</rt></ruby>を<ruby>引退<rt>いんたい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>だ。",
+            "<ruby>吉本興業<rt>よしもとこうぎょう</rt></ruby>に<ruby>所属<rt>しょぞく</rt></ruby>するグループがすべての<ruby>賞<rt>しょう</rt></ruby>レースで<ruby>苦戦<rt>くせん</rt></ruby>した。",
+            "<ruby>彼<rt>かれ</rt></ruby>らはこれまでの<ruby>努力<rt>どりょく</rt></ruby>が<ruby>実<rt>みの</rt></ruby>り、<ruby>大舞台<rt>だいぶたい</rt></ruby>で<ruby>最高<rt>さいこう</rt></ruby>の結果けっかを<ruby>出<rt>で</rt></ruby>して<ruby>喜<rt>よろこ</rt></ruby>んだ。",
+            "<ruby>受賞<rt>じゅしょう</rt></ruby>の<ruby>瞬間<rt>しゅんかん</rt></ruby>、<ruby>彼<rt>かれ</rt></ruby>らは<ruby>悔<rt>くや</rt></ruby>し涙なみだを<ruby>流<rt>なが</rt></ruby>した。"
           ],
           "correctIndex": 2,
-          "explanation": "文章第三段提到：「『一生懸命やってきて本当に報われた』と涙を流しながら喜びを語りました」，表示他們流著淚訴說努力有了回報。"
+          "explanation": "根據文章提到他們在各大比賽優勝、展現實力，且優勝瞬間「一生懸命やってきて本当に報われたと涙を流しながら喜びを語った」，可知選項3總結了他們的努力與喜悅，符合文意。選項1引退無中生有；選項2「苦戦した」與原文「独占する」相反；選項4是「喜びの涙（喜悅的眼淚）」而非「悔し涙（不甘心的眼淚）。"
         }
       ]
     },
@@ -2685,98 +3415,176 @@
       ],
       "vocab": [
         {
+          "word": "関西",
+          "reading": "かんさい",
+          "pos": "名詞",
+          "meaning": "關西（日本地區）",
+          "level": "N3"
+        },
+        {
+          "word": "経済界",
+          "reading": "けいざいかい",
+          "pos": "名詞",
+          "meaning": "經濟界",
+          "level": "N2"
+        },
+        {
           "word": "代表団",
           "reading": "だいひょうだん",
           "pos": "名詞",
-          "meaning": "代表團"
+          "meaning": "代表團",
+          "level": "N3"
         },
         {
-          "word": "訪中",
-          "reading": "ほうちゅう",
-          "pos": "名詞 / 動詞",
-          "meaning": "訪問中國"
+          "word": "訪問",
+          "reading": "ほうもん",
+          "pos": "名詞・動詞",
+          "meaning": "訪問、拜訪",
+          "level": "N3"
+        },
+        {
+          "word": "経済",
+          "reading": "けいざい",
+          "pos": "名詞",
+          "meaning": "經濟",
+          "level": "N3"
+        },
+        {
+          "word": "連合会",
+          "reading": "れんごうかい",
+          "pos": "名詞",
+          "meaning": "聯合會",
+          "level": "N3"
+        },
+        {
+          "word": "参加",
+          "reading": "さんか",
+          "pos": "名詞・動詞",
+          "meaning": "參加",
+          "level": "N3"
         },
         {
           "word": "冷え込む",
           "reading": "ひえこむ",
           "pos": "動詞",
-          "meaning": "變冷、低迷、關係惡化"
+          "meaning": "寒冷、關係惡化、低迷",
+          "level": "N1"
         },
         {
-          "word": "糸口",
-          "reading": "いとぐち",
+          "word": "注目",
+          "reading": "ちゅうもく",
+          "pos": "名詞・動詞",
+          "meaning": "注目、關注",
+          "level": "N3"
+        },
+        {
+          "word": "政府",
+          "reading": "せいふ",
           "pos": "名詞",
-          "meaning": "線索、頭緒、突破口"
-        },
-        {
-          "word": "模索",
-          "reading": "もさく",
-          "pos": "名詞 / 動詞",
-          "meaning": "摸索"
+          "meaning": "政府",
+          "level": "N3"
         },
         {
           "word": "要人",
           "reading": "ようじん",
           "pos": "名詞",
-          "meaning": "要人、重要人物"
+          "meaning": "要人、重要人物",
+          "level": "N1"
+        },
+        {
+          "word": "面会",
+          "reading": "めんかい",
+          "pos": "名詞・動詞",
+          "meaning": "會面、會見",
+          "level": "N2"
+        },
+        {
+          "word": "目指す",
+          "reading": "めざす",
+          "pos": "動詞",
+          "meaning": "以……為目標、瞄準",
+          "level": "N2"
+        },
+        {
+          "word": "改善",
+          "reading": "かいぜん",
+          "pos": "名詞・動詞",
+          "meaning": "改善",
+          "level": "N3"
+        },
+        {
+          "word": "糸口",
+          "reading": "いとぐち",
+          "pos": "名詞",
+          "meaning": "線索、頭緒、突破口",
+          "level": "N1"
         }
       ],
       "grammar": [
         {
-          "pattern": "〜ぶり",
-          "connection": "名詞 / 數字+量詞 + ぶり",
-          "meaning": "隔了……時間、時隔……",
-          "explanation": "表示相隔一段時間後再度進行相同的動作或發生相同的狀態。",
-          "example": "2年ぶりに中国を訪問しました。"
+          "pattern": "〜なか（で）",
+          "level": "N3",
+          "connection": "名詞＋のなかで／形容詞・動詞連體形＋なかで",
+          "meaning": "在……之中（表示情況或背景）",
+          "explanation": "表示在某種狀況或背景持續進行的期間內。",
+          "sourceSentence": "ここ数年、日中関係が冷え込んでいるなか、今回の訪中は非常に注目されています。",
+          "example": "<ruby>忙<rt>いそが</rt></ruby>しい<ruby>生活<rt>せいかつ</rt></ruby>のなかで、<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るのが<ruby>楽<rt>たの</rt></ruby>しみです。",
+          "exampleZh": "在忙碌的生活中，週末自己做菜是我最大的樂趣。"
         },
         {
-          "pattern": "〜なか（で）",
-          "connection": "名詞 + のなか / 形容詞・動詞連體形 + なか",
-          "meaning": "在……之中",
-          "explanation": "表示在某種狀態、環境或情況的背景下進行某事。",
-          "example": "日中関係が冷え込んでいるなか、今回の訪中が注目されています。"
+          "pattern": "〜を<ruby>目指<rt>めざ</rt></ruby>す",
+          "level": "N3",
+          "connection": "名詞＋をめざす",
+          "meaning": "以……為目標",
+          "explanation": "表示將某個目標或方向作為努力的對象。",
+          "sourceSentence": "代表団は中国の政府要人との面会を目指しています。",
+          "example": "あの<ruby>学生<rt>がくせい</rt></ruby>は<ruby>来年<rt>らいねん</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>で<ruby>合格<rt>ごうかく</rt></ruby>することを<ruby>目指<rt>めざ</rt></ruby>して<ruby>勉強<rt>べんきょう</rt></ruby>しています。",
+          "exampleZh": "那個學生正以通過明年的考試為目標而努力讀書。"
         },
         {
           "pattern": "〜かどうか",
-          "connection": "普通形（動詞/形容詞） + かどうか / 名詞・な形容詞 + かどうか",
+          "level": "N3",
+          "connection": "普通形＋かどうか",
           "meaning": "是否……",
-          "explanation": "用於將不確定的內容作為子句提出，表達「是否...」的意思。",
-          "example": "関係改善の糸口になるかどうか、注目されています。"
+          "explanation": "用於疑問詞句中，表示「是不是……」的不確定內容。",
+          "sourceSentence": "この訪問が両国の関係改善の糸口になるかどうか、経済界だけでなく多くの人が気にしています。",
+          "example": "<ruby>明日<rt>あした</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>できるかどうかついて、<ruby>今日<rt>きょう</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>までに<ruby>連絡<rt>れんらく</rt></ruby>してください。",
+          "exampleZh": "關於明天是否能參加會議，請在今天傍晚前聯絡。"
         }
       ],
       "quiz": [
         {
-          "question": "這次関西経済界の代表団是什麼時候之後再次訪中的？",
+          "question": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>関西<rt>かんさい</rt></ruby><ruby>経済界<rt>けいざいかい</rt></ruby><ruby>代表団<rt>だいひょうだん</rt></ruby>の<ruby>中国<rt>ちゅうごく</rt></ruby><ruby>訪問<rt>ほうもん</rt></ruby>について、<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>と<ruby>一致<rt>いっち</rt></ruby>しているものはどれですか。",
           "options": [
-            "1年ぶり",
-            "2年ぶり",
-            "3年ぶり",
-            "5年ぶり"
+            "<ruby>代表団<rt>だいひょうだん</rt></ruby>は<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>政府<rt>せいふ</rt></ruby><ruby>要人<rt>ようじん</rt></ruby>と<ruby>会<rt>あ</rt></ruby>うことを<ruby>計画<rt>けいかく</rt></ruby>している。",
+            "<ruby>関西<rt>かんさい</rt></ruby>の<ruby>企業<rt>きぎょう</rt></ruby>が<ruby>毎年<rt>まいとし</rt></ruby><ruby>中国<rt>ちゅうごく</rt></ruby>を<ruby>訪問<rt>ほうもん</rt></ruby>している。",
+            "<ruby>日中<rt>にっちゅう</rt></ruby><ruby>関係<rt>かんけい</rt></ruby>の<ruby>改善<rt>かいぜん</rt></ruby>がすでに<ruby>成功<rt>せいこう</rt></ruby>した。",
+            "<ruby>経済界<rt>けいざいかい</rt></ruby>は今回の<ruby>訪問<rt>ほうもん</rt></ruby>にあまり<ruby>関心<rt>かんしん</rt></ruby>がない。"
           ],
-          "correctIndex": 1,
-          "explanation": "根據內文第一段「2年ぶりに中国の北京を訪問しました」，可知是時隔兩年（2年ぶり）。"
+          "correctIndex": 0,
+          "explanation": "根據原文「代表団は中国の政府要人との面会を目指しています」，代表團的目標是與中國政府要人會面，因此選項1「計畫與中國政府要人見面」與原文相符。"
         },
         {
-          "question": "代表団此次訪問中國的主要目的之一是什麼？",
+          "question": "<ruby>本文<rt>ほんぶん</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>に<ruby>関<rt>かん</rt></ruby>して、<ruby>正<rt>ただ</rt></ruby>しくないものはどれですか。",
           "options": [
-            "舉辦大型演唱會",
-            "與中國政府要人面會",
-            "觀光旅遊",
-            "建立新的學校"
+            "<ruby>関西<rt>かんさい</rt></ruby>の6つの<ruby>団体<rt>だんたい</rt></ruby>が<ruby>訪問<rt>ほうもん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>している。",
+            "<ruby>代表団<rt>だいひょうだん</rt></ruby>が<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>北京<rt>ペキン</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れたのは2<ruby>年<rt>ねん</rt></ruby>ぶりである。",
+            "<ruby>日中<rt>にっちゅう</rt></ruby><ruby>関係<rt>かんけい</rt></ruby>はここ数<ruby>年<rt>ねん</rt></ruby><ruby>冷<rt>ひ</rt></ruby>え込んでいる。",
+            "<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>政府<rt>せいふ</rt></ruby><ruby>要人<rt>ようじん</rt></ruby>との<ruby>面会<rt>めんかい</rt></ruby>がすでに<ruby>終<rt>お</rt></ruby>わった。"
           ],
-          "correctIndex": 1,
-          "explanation": "根據內文第二段「代表団は中国の政府要人との面会を目指しています」，可知代表團旨在與中國政府要人會面。"
+          "correctIndex": 3,
+          "explanation": "選項4說「與中國政府要人的會面已經結束了」，但原文是說「代表団は中国の政府要人との面会を目指しています」（代表團正以與中國政府要人會面為目標），表示目前正尋求會面，尚未結束，因此選項4與原文不符。"
         },
         {
-          "question": "文中的「糸口」是什麼意思？",
+          "question": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>訪問<rt>ほうもん</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>されている<ruby>理由<rt>りゆう</rt></ruby>として、もっとも<ruby>適切<rt>てきせつ</rt></ruby>なものはどれですか。",
           "options": [
-            "繩子的結尾",
-            "線索或突破口",
-            "經濟危機",
-            "代表團的成員"
+            "<ruby>日中<rt>にっちゅう</rt></ruby><ruby>関係<rt>かんけい</rt></ruby>が<ruby>冷<rt>ひ</rt></ruby>え<ruby>込<rt>こ</rt></ruby>む<ruby>中<rt>なか</rt></ruby>での<ruby>訪問<rt>ほうもん</rt></ruby>であり、<ruby>関係<rt>かんけい</rt></ruby><ruby>改善<rt>かいぜん</rt></ruby>の<ruby>糸口<rt>いとぐち</rt></ruby>になるかどうかが<ruby>期待<rt>きたい</rt></ruby>されているから。",
+            "<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>が<ruby>世界<rt>せかい</rt></ruby>でいちばん<ruby>良<rt>よ</rt></ruby>くなっているから。",
+            "<ruby>関西<rt>かんさい</rt></ruby>の<ruby>企業<rt>きぎょう</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しい<ruby>工場<rt>こうじょう</rt></ruby>をすべて<ruby>閉鎖<rt>へいさ</rt></ruby>するから。",
+            "<ruby>両国<rt>りょうこく</rt></ruby>の<ruby>政府<rt>せいふ</rt></ruby><ruby>間<rt>かん</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>事件<rt>じけん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きたばかりだから。"
           ],
-          "correctIndex": 1,
-          "explanation": "「糸口（いとぐち）」在日文中常比喻為解決問題的「線索、頭緒、突破口」。"
+          "correctIndex": 0,
+          "explanation": "根據原文「ここ数年、日中関係が冷え込んでいるなか、今回の訪中は非常に注目されています」以及「この訪問が両国の関係改善の糸口になるかどうか…多くの人が気にしています」，可知是因為日中關係冷え込んでいる（低迷），大家關注這次訪問能否成為關係改善的契機。"
         }
       ]
     },
@@ -4830,6 +5638,154 @@
           ],
           "correctIndex": 2,
           "explanation": "內文明確指出「浴衣姿や水着など、大胆な露出にも挑戦しています」。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-20261218-1VRP29jPTU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03VlNCQjg0TTNHaTFDWnFSbk9CY0hiS242WkdqLXViWG13X1FGQ1dVcHI0Z044UVM3T1hiSnd5WkJyTWhORXhybzdKSi1GUQ?oc=5",
+      "level": "N2",
+      "levelLabel": "JLPT N2・中上級",
+      "category": "經濟",
+      "date": "2026-12-18",
+      "readTime": "約 3 分鐘",
+      "titleJp": "<ruby>日本電気<rt>にほんでんき</rt></ruby>における<ruby>株主<rt>かぶぬし</rt></ruby>・<ruby>投資家<rt>とうしか</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>の<ruby>最新<rt>さいしん</rt></ruby><ruby>動向<rt>どうこう</rt></ruby>",
+      "titleZh": "日本電氣（NEC）之股東與投資人資訊最新動向",
+      "summaryZh": "本文介紹了日本電氣（NEC）針對股東與投資人所提供的各項重要資訊，包含企業財務表現、經營策略以及未來成長展望，旨在提升資訊透明度並強化市場信任。",
+      "paragraphs": [
+        {
+          "jp": "<ruby>日本電気<rt>にほんでんき</rt></ruby>（NEC）は、<ruby>株主<rt>かぶぬし</rt></ruby>や<ruby>投資家<rt>とうしか</rt></ruby>の<ruby>皆様<rt>みなさま</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、<ruby>経営<rt>けいえい</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>や<ruby>財務<rt>ざいむ</rt></ruby><ruby>成<ruby>績<rt>せいせき</rt></ruby>関かんする<ruby>詳細<rt>しょうさい</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>継続的<rt>けいぞくてき</rt></ruby>に<ruby>提供<rt>ていきょう</rt></ruby>している。",
+          "zh": "日本電氣（NEC）持續向全體股東與投資人提供有關經營狀況與財務表現的詳細資訊。"
+        },
+        {
+          "jp": "<ruby>近年<rt>きんねん</rt></ruby>、<ruby>企業<rt>きぎょう</rt></ruby>の<ruby>透明性<rt>とうめいせい</rt></ruby>が<ruby>重視<rt>じゅうし</rt></ruby>される<ruby>中<rt>なか</rt></ruby>で、同社はIRサイトを<ruby>通<rt>とお</rt></ruby>じて<ruby>適時<rt>てきじ</rt></ruby><ruby>開示<rt>かいじ</rt></ruby>を<ruby>徹底<rt>てってい</rt></ruby>し、ステークホルダーとの<ruby>信頼関係<rt>しんらいかんけい</rt></ruby>の<ruby>構築<rt>こうちく</rt></ruby>に<ruby>努<rt>つと</rt></ruby>めている。",
+          "zh": "近年來，在企業透明度備受重視的趨勢下，該公司透過 IR（投資人關係）網站徹底落實適時揭露，致力於建立與利害關係人的信賴關係。"
+        },
+        {
+          "jp": "<ruby>今後<rt>こんご</rt></ruby>も<ruby>市場<rt>しじょう</rt></ruby>からの<ruby>期待<rt>きたい</rt></ruby>に<ruby>応<rt>こた</rt></ruby>えるべく、<ruby>中長期<rt>ちゅうちょうき</rt></ruby>的な<ruby>企業価値<rt>きぎょうかち</rt></ruby>の<ruby>向上<rt>こうじょう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>した<ruby>戦略<rt>せんりゃく</rt></ruby>を<ruby>積極的<rt>せっきょくてき</rt></ruby>に<ruby>発信<rt>はっしん</rt></ruby>していく方針である。",
+          "zh": "展望未來，為了回應市場的期待，該公司方針為積極發布旨在提升中長期企業價值的相關戰略。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "日本電気",
+          "reading": "にほんでんき",
+          "pos": "名詞",
+          "meaning": "日本電氣（NEC公司全稱）",
+          "level": "N2"
+        },
+        {
+          "word": "株主",
+          "reading": "かぶぬし",
+          "pos": "名詞",
+          "meaning": "股東",
+          "level": "N2"
+        },
+        {
+          "word": "投資家",
+          "reading": "とうしか",
+          "pos": "名詞",
+          "meaning": "投資人",
+          "level": "N2"
+        },
+        {
+          "word": "財務",
+          "reading": "ざいむ",
+          "pos": "名詞",
+          "meaning": "財務",
+          "level": "N2"
+        },
+        {
+          "word": "透明性",
+          "reading": "とうめいせい",
+          "pos": "名詞",
+          "meaning": "透明度",
+          "level": "N2"
+        },
+        {
+          "word": "適時",
+          "reading": "てきじ",
+          "pos": "副詞",
+          "meaning": "適時、及時",
+          "level": "N2"
+        },
+        {
+          "word": "開示",
+          "reading": "かいじ",
+          "pos": "名詞・動詞",
+          "meaning": "揭露、公開",
+          "level": "N2"
+        },
+        {
+          "word": "構築",
+          "reading": "こうちく",
+          "pos": "名詞・動詞",
+          "meaning": "構築、建立",
+          "level": "N1"
+        },
+        {
+          "word": "中長期",
+          "reading": "ちゅうちょうき",
+          "pos": "名詞",
+          "meaning": "中長期",
+          "level": "N2"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜に対して",
+          "level": "N2",
+          "connection": "名詞 + に対して",
+          "meaning": "對於……、向……",
+          "explanation": "表示動作的對象或針對某人事物採取行動。",
+          "sourceSentence": "日本電気（NEC）は、株主や投資家の皆様に対して、経営状況や財務成績関かんする詳細な情報を継続的に提供している。",
+          "example": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新<rt>しん</rt></ruby>しいプロジェクトに<ruby>対<rt>たい</rt></ruby>して、<ruby>十分<rt>じゅうぶん</rt></ruby>な<ruby>予算<rt>よさん</rt></ruby>を<ruby>配分<rt>はいぶん</rt></ruby>した。",
+          "exampleZh": "公司針對新專案分配了充足的預算。"
+        },
+        {
+          "pattern": "〜を通じて / を通して",
+          "level": "N2",
+          "connection": "名詞 + を通じて / を通して",
+          "meaning": "透過……、經由……",
+          "explanation": "表示藉由某種手段、媒介或管道來達成某事。",
+          "sourceSentence": "近年、企業の透明性が重視される中で、同社はIRサイトを通じて適時開示を徹底し、ステークホルダーとの信頼関係の構築に努めている。",
+          "example": "私たちは<ruby>ボランティア活動<rt>かつどう</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して、<ruby>地域社会<rt>ちいきしゃかい</rt></ruby>に<ruby>貢献<rt>こうけん</rt></ruby>したい。",
+          "exampleZh": "我們希望能透過志工活動對地方社會做出貢獻。"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "<ruby>日本電気<rt>にほんでんき</rt></ruby>が<ruby>株主<rt>かぶぬし</rt></ruby>や<ruby>投資家<rt>とうしか</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>行<rt>おこな</rt></ruby>っていることとして、<ruby>正<rt>ただ</rt></ruby>しいものはどれか。",
+          "options": [
+            "<ruby>経営<rt>けいえい</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>や<ruby>財務<rt>ざいむ</rt></ruby><ruby>成績<rt>せいせき</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>詳細<rt>しょうさい</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>提供<rt>ていきょう</rt></ruby>している。",
+            "<ruby>市場<rt>しじょう</rt></ruby>の<ruby>需要<rt>じゅよう</rt></ruby>が<ruby>減少<rt>げんしょう</rt></ruby>したため、IRサイトの<ruby>運営<rt>うんえい</rt></ruby>を<ruby>一時的<rt>いちじてき</rt></ruby>に<ruby>停止<rt>ていし</rt></ruby>している。",
+            "<ruby>企業<rt>きぎょう</rt></ruby>の<ruby>透明性<rt>とうめいせい</rt></ruby>を<ruby>低<rt>ひく</rt></ruby>くするため、<ruby>情報<rt>じょうほう</rt></ruby>の<ruby>開示<rt>かいじ</rt></ruby>を<ruby>控<rt>ひか</rt></ruby>えている。",
+            "<ruby>新<rt>しん</rt></ruby>しい<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>販売<rt>はんばい</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>のみを<ruby>一般<rt>いっぱん</rt></ruby>の<ruby>消費者<rt>しょうひしゃ</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>発信<rt>はっしん</rt></ruby>している。"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據第一段內容「日本電気（NEC）は、株主や投資家の皆様に対して、経営状況や財務成績に関する詳細な情報を継続的に提供している」，正確選項為第一項。"
+        },
+        {
+          "question": "<ruby>文章<rt>ぶんしょう</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>と<ruby>合致<rt>がっち</rt></ruby>するものはどれか。",
+          "options": [
+            "同社はステークホルダーとの<ruby>信頼関係<rt>しんらいかんけい</rt></ruby>の<ruby>構築<rt>こうちく</rt></ruby>に<ruby>努<rt>つと</rt></ruby>めている。",
+            "<ruby>企業<rt>きぎょう</rt></ruby>の<ruby>透明性<rt>とうめいせい</rt></ruby>は<ruby>現在<rt>げんざい</rt></ruby>あまり<ruby>重視<rt>じゅうし</rt></ruby>されていない。",
+            "IRサイトを<ruby>通<rt>とお</rt></ruby>じた<ruby>情報<rt>じょうほう</rt></ruby><ruby>開示<rt>かいじ</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われていない。",
+            "<ruby>短期<rt>たんき</rt></ruby>的な<ruby>利益<rt>りえき</rt></ruby>のみを<ruby>追求<rt>ついきゅう</rt></ruby>する<ruby>方針<rt>ほうしん</rt></ruby>である。"
+          ],
+          "correctIndex": 0,
+          "explanation": "第二段明確指出「ステークホルダーとの信頼関係の構築に努めている」，因此第一項為正確敘述。其他選項皆與原文事實不符。"
+        },
+        {
+          "question": "<ruby>日本電気<rt>にほんでんき</rt></ruby>の<ruby>今後<rt>こんご</rt></ruby>の<ruby>方針<rt>ほうしん</rt></ruby>について、<ruby>正<rt>ただ</rt></ruby>しいものはどれか。",
+          "options": [
+            "<ruby>中長期<rt>ちゅうちょうき</rt></ruby>的な<ruby>企業価値<rt>きぎょうかち</rt></ruby>の<ruby>向上<rt>こうじょう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>した<ruby>戦略<rt>せんりゃく</rt></ruby>を<ruby>発信<rt>はっしん</rt></ruby>していく。",
+            "<ruby>投資家<rt>とうしか</rt></ruby>からの<ruby>意見<rt>いけん</rt></ruby>を<ruby>一切<rt>いっさい</rt></ruby><ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>らないようにする。",
+            "すべての<ruby>海外<rt>かいがい</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>から<ruby>撤退<rt>てったい</rt></ruby>する<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てている。",
+            "<ruby>財務<rt>ざいむ</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>の<ruby>公開<rt>こうかい</rt></ruby>を<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>停止<rt>ていし</rt></ruby>する。"
+          ],
+          "correctIndex": 0,
+          "explanation": "根據第三段「中長期的な企業価値の向上を目指した戦略を積極的に発信していく方針である」，正確選項為第一項。"
         }
       ]
     }
