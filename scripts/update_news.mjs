@@ -209,32 +209,52 @@ function fixCommonRubyMistakes(html) {
   return out;
 }
 
-async function callGeminiJson(prompt, retries = 2) {
+function parseJsonSafely(rawText) {
+  const cleaned = String(rawText || '')
+    .trim()
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
+  return JSON.parse(cleaned);
+}
+
+async function callGeminiJson(prompt, retries = 1) {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`;
   let lastErr;
   for (let attempt = 0; attempt <= retries; attempt++) {
-    const resp = await fetch(endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          temperature: 0.15
-        }
-      })
-    });
+    let resp;
+    try {
+      resp = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: AbortSignal.timeout(30000),
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            responseMimeType: 'application/json',
+            temperature: 0.15
+          }
+        })
+      });
+    } catch (fetchErr) {
+      lastErr = fetchErr;
+      if (attempt < retries) {
+        console.warn(`Gemini request timeout/network error, retrying in 3s... (${fetchErr.message})`);
+        await new Promise(r => setTimeout(r, 3000));
+        continue;
+      }
+      throw fetchErr;
+    }
     if (resp.status === 429 && attempt < retries) {
-      const waitMs = 10000 * (attempt + 1);
-      console.warn(`Gemini 429 rate limit, retrying in ${waitMs / 1000}s...`);
-      await new Promise(r => setTimeout(r, waitMs));
+      console.warn('Gemini 429 rate limit, retrying in 8s...');
+      await new Promise(r => setTimeout(r, 8000));
       continue;
     }
     if (!resp.ok) {
       const errText = await resp.text();
       lastErr = new Error(`Gemini API error ${resp.status}: ${errText}`);
       if (resp.status >= 500 && attempt < retries) {
-        await new Promise(r => setTimeout(r, 4000));
+        await new Promise(r => setTimeout(r, 3000));
         continue;
       }
       throw lastErr;
@@ -242,7 +262,7 @@ async function callGeminiJson(prompt, retries = 2) {
     const data = await resp.json();
     const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
     if (!rawText) throw new Error('Empty Gemini response');
-    return JSON.parse(rawText);
+    return parseJsonSafely(rawText);
   }
   throw lastErr || new Error('Gemini request failed');
 }
@@ -412,7 +432,7 @@ async function fetchLatestRssItems() {
   const all = [];
   for (const feed of FEEDS) {
     try {
-      const resp = await fetch(feed.url, { headers: { 'User-Agent': 'NihongoNewsLab/1.0' } });
+      const resp = await fetch(feed.url, { headers: { 'User-Agent': 'NihongoNewsLab/1.0' }, signal: AbortSignal.timeout(15000) });
       if (!resp.ok) continue;
       const xml = await resp.text();
       const parsed = parseRssItems(xml, feed.defaultCategory);
@@ -448,7 +468,7 @@ async function fetchBackfillItemsForMissingDates(existingArticles) {
     const query = encodeURIComponent(`日本 ニュース after:${afterDate} before:${beforeDate}`);
     const url = `https://news.google.com/rss/search?q=${query}&hl=ja&gl=JP&ceid=JP:ja`;
     try {
-      const resp = await fetch(url, { headers: { 'User-Agent': 'NihongoNewsLab/1.0' } });
+      const resp = await fetch(url, { headers: { 'User-Agent': 'NihongoNewsLab/1.0' }, signal: AbortSignal.timeout(15000) });
       if (!resp.ok) continue;
       const xml = await resp.text();
       const items = parseRssItems(xml, '社會', targetDate).slice(0, 2);
@@ -606,37 +626,49 @@ async function main() {
 
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
-  // Pass 1: Dedicated furigana repair for ALL articles missing <ruby> (up to 40 newest per run)
+  const saveCheckpoint = (articles) => {
+    const sorted = [...articles]
+      .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
+      .slice(0, 80);
+    fs.writeFileSync(newsJsonPath, JSON.stringify({ updatedAt: new Date().toISOString(), articles: sorted }, null, 2), 'utf-8');
+  };
+  const deadlineMs = Date.now() + 3.5 * 60 * 1000; // 3.5 min soft budget for repair passes
+
+  // Pass 1: Dedicated furigana repair (up to 12 newest missing-<ruby> articles per run)
   let furiganaFixedCount = 0;
-  for (let i = 0; i < existingArticles.length && furiganaFixedCount < 40; i++) {
+  for (let i = 0; i < existingArticles.length && furiganaFixedCount < 12 && Date.now() < deadlineMs; i++) {
     if (articleNeedsFuriganaRepair(existingArticles[i])) {
       try {
         console.log(`[Furigana Pass] Checking: ${existingArticles[i].titleZh || existingArticles[i].id}`);
         const repaired = await repairFuriganaForArticle(existingArticles[i]);
         existingArticles[i] = repaired;
         furiganaFixedCount++;
-        await sleep(2500);
+        await sleep(1800);
       } catch (err) {
         console.warn(`[Furigana Pass] skipped ${existingArticles[i].id}:`, err.message);
+        if (String(err.message || '').includes('429')) break; // stop pass on hard rate limit
       }
     }
   }
+  if (furiganaFixedCount > 0) saveCheckpoint(existingArticles);
 
-  // Pass 2: Upgrade quiz/grammar/vocab for up to 12 existing articles per run
+  // Pass 2: Upgrade quiz/grammar/vocab (up to 6 articles per run, only if budget remains)
   let repairedCount = 0;
-  for (let i = 0; i < existingArticles.length && repairedCount < 12; i++) {
+  for (let i = 0; i < existingArticles.length && repairedCount < 6 && Date.now() < deadlineMs; i++) {
     const a = existingArticles[i];
     if (articleNeedsStudyUpgrade(a)) {
       try {
         console.log(`[Study Pass] Upgrading quiz/grammar/vocab for: ${a.titleZh || a.id}`);
         existingArticles[i] = await repairStudySectionsForArticle(a);
         repairedCount++;
-        await sleep(3000);
+        await sleep(2200);
       } catch (err) {
         console.warn(`[Study Pass] skipped ${a.id}:`, err.message);
+        if (String(err.message || '').includes('429')) break;
       }
     }
   }
+  if (repairedCount > 0) saveCheckpoint(existingArticles);
 
   const existingIds = new Set(existingArticles.map(a => a.id));
   const existingUrls = new Set(existingArticles.map(a => a.sourceUrl).filter(Boolean));
@@ -668,7 +700,7 @@ async function main() {
         break;
       } catch (err) {
         console.error(`Error generating lesson for "${item.title}":`, err.message);
-        if (attempt === 1 && err.message.includes('429')) {
+        if (attempt === 1 && String(err.message || '').includes('429')) {
           console.log('Rate limited, waiting 15s before retry...');
           await sleep(15000);
         } else {
