@@ -159,7 +159,7 @@ function articleNeedsFuriganaRepair(art) {
   return art.paragraphs.some(p => countUnannotatedKanji(p?.jp) > 0);
 }
 
-function articleNeedsQualityUpgrade(art) {
+function articleNeedsStudyUpgrade(art) {
   if (!art || !Array.isArray(art.paragraphs) || art.paragraphs.length === 0) return false;
   const quizBad = !Array.isArray(art.quiz) || art.quiz.length === 0 || art.quiz.some(q =>
     !hasJapaneseKana(q?.question) ||
@@ -176,7 +176,11 @@ function articleNeedsQualityUpgrade(art) {
   });
   const missingItemLevels = !Array.isArray(art.vocab) || art.vocab.some(v => !v?.level) || !Array.isArray(art.grammar) || art.grammar.some(g => !g?.level);
   const vocabSparse = missingItemLevels || art.vocab.length <= 6;
-  return articleNeedsFuriganaRepair(art) || quizBad || grammarBad || vocabSparse;
+  return quizBad || grammarBad || vocabSparse;
+}
+
+function articleNeedsQualityUpgrade(art) {
+  return articleNeedsFuriganaRepair(art) || articleNeedsStudyUpgrade(art);
 }
 
 
@@ -205,68 +209,117 @@ function fixCommonRubyMistakes(html) {
   return out;
 }
 
-async function callGeminiJson(prompt) {
+async function callGeminiJson(prompt, retries = 2) {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`;
-  const resp = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        responseMimeType: 'application/json',
-        temperature: 0.25
+  let lastErr;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    const resp = await fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          responseMimeType: 'application/json',
+          temperature: 0.15
+        }
+      })
+    });
+    if (resp.status === 429 && attempt < retries) {
+      const waitMs = 10000 * (attempt + 1);
+      console.warn(`Gemini 429 rate limit, retrying in ${waitMs / 1000}s...`);
+      await new Promise(r => setTimeout(r, waitMs));
+      continue;
+    }
+    if (!resp.ok) {
+      const errText = await resp.text();
+      lastErr = new Error(`Gemini API error ${resp.status}: ${errText}`);
+      if (resp.status >= 500 && attempt < retries) {
+        await new Promise(r => setTimeout(r, 4000));
+        continue;
       }
-    })
-  });
-  if (!resp.ok) {
-    const errText = await resp.text();
-    throw new Error(`Gemini API error ${resp.status}: ${errText}`);
+      throw lastErr;
+    }
+    const data = await resp.json();
+    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (!rawText) throw new Error('Empty Gemini response');
+    return JSON.parse(rawText);
   }
-  const data = await resp.json();
-  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!rawText) throw new Error('Empty Gemini response');
-  return JSON.parse(rawText);
+  throw lastErr || new Error('Gemini request failed');
+}
+
+function listUnannotatedKanji(html = '') {
+  const withoutRuby = String(html || '').replace(/<ruby>[\s\S]*?<\/ruby>/gi, '');
+  return [...new Set(withoutRuby.match(/[\u4E00-\u9FFF々]/g) || [])];
 }
 
 async function repairFuriganaForArticle(art) {
-  const plainTitle = stripRubyToPlainJp(art.titleJp || '');
-  const plainParagraphs = (art.paragraphs || []).map(p => stripRubyToPlainJp(p?.jp || ''));
-  const prompt = `你是一位日語振假名專家。請將以下日文新聞標題與每一段內文中的「每一個漢字」都完整標註成對閉合的 HTML <ruby>漢字<rt>かんじ</rt></ruby>，**不可修改或刪除任何原文文字、標點符號與假名**，**嚴禁漏標任何一個漢字**。
+  let nextTitle = art.titleJp || '';
+  let nextParagraphs = (art.paragraphs || []).map(p => ({ ...p }));
 
-特別規則：
-- 多字熟語請整組標註（例如 <ruby>連載<rt>れんさい</rt></ruby>、<ruby>周年<rt>しゅうねん</rt></ruby>、<ruby>完結<rt>かんけつ</rt></ruby>、<ruby>突入<rt>とつにゅう</rt></ruby>、<ruby>宣言<rt>せんげん</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>、<ruby>本編<rt>ほんぺん</rt></ruby>、<ruby>重要<rt>じゅうよう</rt></ruby>、<ruby>一年<rt>いちねん</rt></ruby>）。
-- 送り仮名放在 </ruby> 外面（例如 <ruby>迎<rt>むか</rt></ruby>える、<ruby>描<rt>えが</rt></ruby>く、<ruby>動<rt>うご</rt></ruby>き<ruby>出<rt>だ</rt></ruby>す、<ruby>見<rt>み</rt></ruby>せる、<ruby>見逃<rt>みのが</rt></ruby>せない）。
-- 不要在漢字與助詞之間插入半形空白，每個 <ruby> 都必須有完整的 <rt>...</rt></ruby>。
+  const beforeTotal = countUnannotatedKanji(nextTitle) +
+    nextParagraphs.reduce((sum, p) => sum + countUnannotatedKanji(p?.jp), 0);
+  if (beforeTotal === 0) return art;
 
-【標題】
-${plainTitle}
+  // Up to 2 focused passes: only send fields that STILL have unannotated kanji
+  for (let pass = 1; pass <= 2; pass++) {
+    const needTitle = countUnannotatedKanji(nextTitle) > 0;
+    const needParas = nextParagraphs
+      .map((p, idx) => ({ idx, jp: p?.jp || '', missing: listUnannotatedKanji(p?.jp) }))
+      .filter(item => item.missing.length > 0);
+    if (!needTitle && needParas.length === 0) break;
 
-【段落（共 ${plainParagraphs.length} 段）】
-${plainParagraphs.map((t, idx) => `${idx + 1}. ${t}`).join('\n')}
+    const payload = {
+      ...(needTitle ? { titleJp: stripRubyToPlainJp(nextTitle), titleMissingKanji: listUnannotatedKanji(nextTitle).join('、') } : {}),
+      items: needParas.map(item => ({
+        idx: item.idx,
+        text: stripRubyToPlainJp(item.jp),
+        missingKanji: item.missing.join('、')
+      }))
+    };
+
+    const prompt = `你是一位嚴格的日語振假名校正專家。請將輸入的每一段日文中的「每一個漢字（包括 missingKanji 列出的所有字）」都加上成對閉合的 HTML <ruby>漢字<rt>かんじ</rt></ruby>。
+
+嚴格規定：
+1. 絕對不可修改、刪除或省略任何原文文字、標點符號與假名。
+2. 絕對不可漏標任何一個漢字，尤其是 missingKanji 列出的字。
+3. 送り仮名放在 </ruby> 外面（例如 <ruby>迎<rt>むか</rt></ruby>える、<ruby>描<rt>えが</rt></ruby>く、<ruby>動<rt>うご</rt></ruby>き<ruby>出<rt>だ</rt></ruby>す、<ruby>見<rt>み</rt></ruby>せる、<ruby>見逃<rt>みのが</rt></ruby>せない）。
+4. 多字熟語整組標註（例如 <ruby>連載<rt>れんさい</rt></ruby>、<ruby>周年<rt>しゅうねん</rt></ruby>、<ruby>完結<rt>かんけつ</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>、<ruby>本編<rt>ほんぺん</rt></ruby>、<ruby>重要<rt>じゅうよう</rt></ruby>、<ruby>一年<rt>いちねん</rt></ruby>）。
+5. 每個 <ruby> 都必須完整閉合為 <ruby>漢字<rt>よみ</rt></ruby>，禁止在漢字與助詞之間插入半形空白。
+
+輸入資料：
+${JSON.stringify(payload, null, 2)}
 
 請嚴格回傳 JSON：
 {
-  "titleJp": "<ruby>...</ruby>",
-  "paragraphs": ["<ruby>...</ruby>"]
+  ${needTitle ? '"titleJp": "<ruby>...</ruby>",' : ''}
+  "items": [
+    { "idx": 0, "jp": "<ruby>...</ruby>" }
+  ]
 }`;
 
-  const fixed = await callGeminiJson(prompt);
-  let nextTitle = art.titleJp;
-  if (fixed?.titleJp) {
-    const cleaned = cleanJapaneseRubySpacing(fixCommonRubyMistakes(fixed.titleJp));
-    if (countUnannotatedKanji(cleaned) < countUnannotatedKanji(art.titleJp)) {
-      nextTitle = cleaned;
+    const fixed = await callGeminiJson(prompt);
+    if (needTitle && fixed?.titleJp) {
+      const cleaned = cleanJapaneseRubySpacing(fixCommonRubyMistakes(fixed.titleJp));
+      if (countUnannotatedKanji(cleaned) < countUnannotatedKanji(nextTitle)) {
+        nextTitle = cleaned;
+      }
+    }
+    if (Array.isArray(fixed?.items)) {
+      for (const item of fixed.items) {
+        const idx = Number(item?.idx);
+        if (!Number.isInteger(idx) || idx < 0 || idx >= nextParagraphs.length || !item?.jp) continue;
+        const cleaned = cleanJapaneseRubySpacing(fixCommonRubyMistakes(item.jp));
+        if (countUnannotatedKanji(cleaned) < countUnannotatedKanji(nextParagraphs[idx]?.jp)) {
+          nextParagraphs[idx] = { ...nextParagraphs[idx], jp: cleaned };
+        }
+      }
     }
   }
-  const nextParagraphs = (art.paragraphs || []).map((p, idx) => {
-    const cand = Array.isArray(fixed?.paragraphs) ? fixed.paragraphs[idx] : '';
-    if (!cand) return p;
-    const cleaned = cleanJapaneseRubySpacing(fixCommonRubyMistakes(cand));
-    if (countUnannotatedKanji(cleaned) < countUnannotatedKanji(p?.jp)) {
-      return { ...p, jp: cleaned };
-    }
-    return p;
-  });
+
+  const afterTotal = countUnannotatedKanji(nextTitle) +
+    nextParagraphs.reduce((sum, p) => sum + countUnannotatedKanji(p?.jp), 0);
+  console.log(`[Furigana] ${art.id || art.titleZh}: unannotated kanji ${beforeTotal} -> ${afterTotal}`);
+
   return {
     ...art,
     titleJp: nextTitle,
@@ -529,7 +582,9 @@ async function generateLessonFromNews(item, targetLevel = null) {
   if (articleNeedsFuriganaRepair(lesson)) {
     try {
       lesson = await repairFuriganaForArticle(lesson);
-    } catch { /* keep initial lesson if furigana repair fails */ }
+    } catch (err) {
+      console.warn(`[Furigana] repair failed for new lesson ${lesson.id}:`, err.message);
+    }
   }
   if (articleNeedsQualityUpgrade(lesson)) {
     try {
@@ -551,22 +606,34 @@ async function main() {
 
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
-  // Auto-upgrade up to 4 existing articles per run that have Chinese quiz items, off-article grammar examples, or capped <=6 vocab
-  let repairedCount = 0;
-  for (let i = 0; i < existingArticles.length && repairedCount < 25; i++) {
-    if (articleNeedsQualityUpgrade(existingArticles[i])) {
+  // Pass 1: Dedicated furigana repair for ALL articles missing <ruby> (up to 40 newest per run)
+  let furiganaFixedCount = 0;
+  for (let i = 0; i < existingArticles.length && furiganaFixedCount < 40; i++) {
+    if (articleNeedsFuriganaRepair(existingArticles[i])) {
       try {
-        if (articleNeedsFuriganaRepair(existingArticles[i])) {
-          console.log(`Repairing missing furigana for existing article: ${existingArticles[i].titleZh || existingArticles[i].id}`);
-          existingArticles[i] = await repairFuriganaForArticle(existingArticles[i]);
-          await sleep(2000);
-        }
-        console.log(`Upgrading quiz/grammar/vocab for existing article: ${existingArticles[i].titleZh || existingArticles[i].id}`);
-        existingArticles[i] = await repairStudySectionsForArticle(existingArticles[i]);
+        console.log(`[Furigana Pass] Checking: ${existingArticles[i].titleZh || existingArticles[i].id}`);
+        const repaired = await repairFuriganaForArticle(existingArticles[i]);
+        existingArticles[i] = repaired;
+        furiganaFixedCount++;
+        await sleep(2500);
+      } catch (err) {
+        console.warn(`[Furigana Pass] skipped ${existingArticles[i].id}:`, err.message);
+      }
+    }
+  }
+
+  // Pass 2: Upgrade quiz/grammar/vocab for up to 12 existing articles per run
+  let repairedCount = 0;
+  for (let i = 0; i < existingArticles.length && repairedCount < 12; i++) {
+    const a = existingArticles[i];
+    if (articleNeedsStudyUpgrade(a)) {
+      try {
+        console.log(`[Study Pass] Upgrading quiz/grammar/vocab for: ${a.titleZh || a.id}`);
+        existingArticles[i] = await repairStudySectionsForArticle(a);
         repairedCount++;
         await sleep(3000);
       } catch (err) {
-        console.warn(`Repair skipped for ${existingArticles[i].id}:`, err.message);
+        console.warn(`[Study Pass] skipped ${a.id}:`, err.message);
       }
     }
   }
@@ -621,7 +688,7 @@ async function main() {
   };
 
   fs.writeFileSync(newsJsonPath, JSON.stringify(output, null, 2), 'utf-8');
-  console.log(`Saved ${merged.length} articles to news.json (${newLessons.length} newly added, ${repairedCount} upgraded).`);
+  console.log(`Saved ${merged.length} articles to news.json (${newLessons.length} newly added, ${furiganaFixedCount} furigana-repaired, ${repairedCount} study-upgraded).`);
 }
 
 main().catch(err => {
