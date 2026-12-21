@@ -108,6 +108,8 @@
     ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
     html.dark ::-webkit-scrollbar-thumb { background: #334155; }
     ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+      ruby { ruby-position: over; ruby-align: center; }
+    rt { font-size: 0.56em; line-height: 1.1; text-align: center; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-indigo-100 selection:text-indigo-900 dark:selection:bg-indigo-900 dark:selection:text-indigo-100">
@@ -2758,7 +2760,17 @@
         ['世界中', 'せかいじゅう'],
         ['日本中', 'にほんじゅう'],
         ['市場', 'しじょう'],
-        ['十分', 'じゅうぶん']
+        ['十分', 'じゅうぶん'],
+        ['最下位', 'さいかい'],
+        ['主将', 'しゅしょう'],
+        ['今季', 'こんき'],
+        ['転落', 'てんらく'],
+        ['残留', 'ざんりゅう'],
+        ['最悪', 'さいあく'],
+        ['史上', 'しじょう'],
+        ['衝撃', 'しょうげき'],
+        ['監督', 'かんとく'],
+        ['失点', 'しってん']
       ];
       for (const [kanji, reading] of fixes) {
         // 1. Single <ruby>建物<rt>...</rt></ruby> (with optional <rb>, <rp>, whitespace)
@@ -2955,10 +2967,47 @@
       document.querySelectorAll('.tts-speaking-block').forEach(el => el.classList.remove('tts-speaking-block'));
     }
 
+    function escapeHtmlAttr(val) {
+      return String(val || '')
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    let wordTtsTimer = null;
+    function speakJapaneseText(rawText, rateMult = 1.0) {
+      const cleaned = normalizeJapaneseForSpeech(fixCommonRubyMistakes(String(rawText || '')));
+      if (!cleaned) return;
+      if (!('speechSynthesis' in window)) {
+        showToast('此瀏覽器不支援語音朗讀');
+        return;
+      }
+      stopSpeech();
+      clearTimeout(wordTtsTimer);
+      const utter = new SpeechSynthesisUtterance(cleaned);
+      utter.lang = 'ja-JP';
+      const baseRate = Number(state.ttsRate) || 1.0;
+      utter.rate = Math.min(1.5, Math.max(0.65, baseRate * rateMult));
+      utter.pitch = 1.0;
+      if (state.ttsVoiceURI) {
+        const matched = (window.speechSynthesis.getVoices() || []).find(v => v.voiceURI === state.ttsVoiceURI);
+        if (matched) utter.voice = matched;
+      }
+      wordTtsTimer = setTimeout(() => {
+        try { window.speechSynthesis.speak(utter); } catch {}
+      }, 140);
+    }
+
     function stopSpeech() {
       if (ttsPauseTimer) {
         clearTimeout(ttsPauseTimer);
         ttsPauseTimer = null;
+      }
+      if (wordTtsTimer) {
+        clearTimeout(wordTtsTimer);
+        wordTtsTimer = null;
       }
       if ('speechSynthesis' in window) {
         window.speechSynthesis.cancel();
@@ -3381,9 +3430,23 @@
       lucide.createIcons();
     }
 
+    function repairMalformedRuby(rawHtml) {
+      let s = String(rawHtml || '');
+      // Strip tags other than ruby/rt/rp
+      s = s.replace(/<(?!\/?(?:ruby|rt|rp)\b)[^>]*>/gi, '');
+      // Repair <ruby>BASE</ruby><rt>READ</rt> -> <ruby>BASE<rt>READ</rt></ruby>
+      s = s.replace(/<ruby>([^<]+)<\/ruby>\s*(?:<rp>[^<]*<\/rp>\s*)?<rt>([^<]+)<\/rt>(?:\s*<rp>[^<]*<\/rp>)?/gi, '<ruby>$1<rt>$2</rt></ruby>');
+      // Repair <ruby>BASE<rt>READ</ruby> (missing </rt>) -> <ruby>BASE<rt>READ</rt></ruby>
+      s = s.replace(/<ruby>([^<]+)<rt>([^<]+)<\/ruby>/gi, '<ruby>$1<rt>$2</rt></ruby>');
+      // Repair bare KANJI<rt>READ</rt> outside <ruby> (e.g. 多<rt>おお</rt>く)
+      s = s.replace(/(?<!<ruby>)([\u4E00-\u9FFF々]+)<rt>([^<]+)<\/rt>(?!<\/ruby>)/gi, '<ruby>$1<rt>$2</rt></ruby>');
+      // Unwrap malformed nested or unclosed stray <rt> that would render inline next to kanji
+      s = s.replace(/<ruby>([\s\S]*?)<\/ruby>|(<\/?(?:ruby|rt|rp)\b[^>]*>)/gi, (m, inner, stray) => stray ? '' : m);
+      return s;
+    }
+
     function cleanJapaneseDisplayHtml(rawHtml) {
-      return String(rawHtml || '')
-        .replace(/<(?!\/?(?:ruby|rt|rp)\b)[^>]*>/gi, '')
+      return repairMalformedRuby(rawHtml)
         .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF>])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF<])/g, '$1$2')
         .replace(/([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF>])[ \t\u3000]+([\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF<])/g, '$1$2')
         .trim();
@@ -3478,11 +3541,15 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
           ${enrichedVocab.map(v => {
             const isSaved = state.savedVocab.some(sv => sv.word === v.word);
+            const speakTarget = escapeHtmlAttr(v.reading || v.word);
             return `
               <div class="p-4 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/50 dark:bg-slate-800/50 flex items-start justify-between gap-3">
                 <div class="space-y-1">
-                  <div class="flex flex-wrap items-baseline gap-2">
+                  <div class="flex flex-wrap items-center gap-2">
                     <span class="text-base font-bold text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${v.word}</span>
+                    <button type="button" data-speak="${speakTarget}" class="speak-item-btn inline-flex items-center justify-center p-1 rounded-md border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-pink-500 hover:text-pink-600 hover:border-pink-300 dark:hover:border-pink-500 transition-colors" title="朗讀單字發音">
+                      <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                    </button>
                     <span class="text-xs text-indigo-700 dark:text-indigo-400 font-medium">(${v.reading})</span>
                     <span class="text-[11px] px-1.5 py-0.5 rounded bg-stone-200/80 dark:bg-slate-700 text-slate-600 dark:text-slate-300">${v.pos}</span>
                     <span class="text-[10px] px-1.5 py-0.5 rounded border font-bold ${jlptBadgeClass(v.level)}">${v.level}</span>
@@ -3501,6 +3568,10 @@
           }).join('')}
         </div>
       `;
+
+      panel.querySelectorAll('.speak-item-btn').forEach(btn => {
+        btn.addEventListener('click', () => speakJapaneseText(btn.dataset.speak, 0.95));
+      });
 
       panel.querySelectorAll('.save-vocab-btn').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -3711,11 +3782,22 @@
     function getEnrichedGrammarList(art) {
       const artLv = normalizeJlptLevel(art.level, 'N3');
       const floorRank = JLPT_RANK[artLv] || 3;
+      const normPlain = (s) => stripHtml(s || '').replace(/[\s「」『』、。！？!?（）()・]/g, '');
       const base = (Array.isArray(art.grammar) ? art.grammar : []).map(g => {
-        const res = resolveVerbatimGrammarExample(art, g);
+        const srcRes = g.sourceSentence
+          ? resolveVerbatimGrammarExample(art, { ...g, example: g.sourceSentence })
+          : resolveVerbatimGrammarExample(art, g);
+        const hasDistinctExample = Boolean(g.example && normPlain(g.example) && normPlain(g.example) !== normPlain(srcRes.text));
         const matchedExtra = EXTRA_GRAMMAR_PATTERNS.find(e => String(g.pattern || '').includes(e.stem));
         const lv = normalizeJlptLevel(g.level || (matchedExtra ? matchedExtra.level : artLv), artLv);
-        return { ...g, level: lv, example: res.text, _inArticle: res.inArticle };
+        return {
+          ...g,
+          level: lv,
+          sourceSentence: srcRes.inArticle ? srcRes.text : (g.sourceSentence || ''),
+          example: hasDistinctExample ? g.example : (srcRes.text || g.example || ''),
+          _inArticle: srcRes.inArticle,
+          _hasFreshExample: hasDistinctExample
+        };
       });
       const existingPatterns = new Set(base.map(g => String(g.pattern || '').replace(/（[^）]*）|\([^)]*\)/g, '').trim()));
       const sentences = extractArticlePlainSentences(art);
@@ -3784,55 +3866,32 @@
     }
 
     function ensureJapaneseQuizList(art) {
-      const hasKana = (s) => /[\u3040-\u30FF]/.test(String(s || ''));
       const rawQuiz = Array.isArray(art.quiz) ? art.quiz : [];
-      const allJapanese = rawQuiz.length > 0 && rawQuiz.every(q =>
-        hasKana(q?.question) &&
-        Array.isArray(q?.options) &&
-        q.options.length === 4 &&
-        q.options.every(opt => hasKana(opt))
+      const validRaw = rawQuiz.filter(q =>
+        q && q.question && Array.isArray(q.options) && q.options.length === 4
       );
-      if (allJapanese) return rawQuiz;
+      if (validRaw.length > 0) return validRaw;
+      return rawQuiz;
+    }
 
-      const sentences = extractArticlePlainSentences(art);
-      const s0 = sentences[0] || stripHtml(fixCommonRubyMistakes(art.titleJp) || '');
-      const s1 = sentences[1] || s0;
-      const s2 = sentences[2] || s1;
-      const distractors = [
-        'この記事の内容は来年の宇宙旅行計画についてだけ述べています。',
-        '関係者はすべての行事を中止し、今後一切行わないと発表しました。',
-        '調査の結果、日本国内での利用者はゼロになったと報告されています。',
-        '海外のスポーツ大会の試合結果だけを紹介した記事です。',
-        'この出来事は50年前の架空の小説のあらすじです。',
-        '政府が新しい祝日の廃止を正式に決定したと書かれています。'
-      ];
-      return [
-        {
-          question: '第1段落の内容に合っているものはどれですか。',
-          options: [s0, distractors[0], distractors[1], distractors[2]],
-          correctIndex: 0,
-          explanation: `原文明確記載：「${s0}」`
-        },
-        {
-          question: '本文で述べられている事実として正しいものはどれですか。',
-          options: [distractors[3], s1, distractors[4], distractors[0]],
-          correctIndex: 1,
-          explanation: `原文明確記載：「${s1}」`
-        },
-        {
-          question: '記事の後半（まとめ）の内容と一致するものはどれですか。',
-          options: [distractors[1], distractors[5], s2, distractors[2]],
-          correctIndex: 2,
-          explanation: `原文明確記載：「${s2}」`
-        }
-      ];
+    function isLegacyNonJapaneseQuiz(quizList) {
+      const hasKana = (s) => /[\u3040-\u30FF]/.test(String(s || ''));
+      return Array.isArray(quizList) && quizList.length > 0 && quizList.some(q =>
+        !hasKana(q?.question) ||
+        !Array.isArray(q?.options) ||
+        q.options.some(opt => !hasKana(opt))
+      );
     }
 
     function renderGrammarPanel(art) {
       const panel = document.getElementById('panelGrammar');
       const enrichedGrammar = getEnrichedGrammarList(art);
-      panel.innerHTML = `<div class="text-xs text-slate-500 dark:text-slate-400 pb-1">共收錄 <strong class="text-slate-800 dark:text-slate-100">${enrichedGrammar.length}</strong> 個難度 <strong>≥ ${art.level}</strong> 的重點文法（附 JLPT 等級與本文原句）</div>` + enrichedGrammar.map(g => {
+      panel.innerHTML = `<div class="text-xs text-slate-500 dark:text-slate-400 pb-1">共收錄 <strong class="text-slate-800 dark:text-slate-100">${enrichedGrammar.length}</strong> 個難度 <strong>≥ ${art.level}</strong> 的重點文法（附 JLPT 等級與實用例句）</div>` + enrichedGrammar.map(g => {
         const isSaved = state.savedGrammar.some(sg => sg.pattern === g.pattern);
+        const exampleHtml = cleanJapaneseDisplayHtml(fixCommonRubyMistakes(g.example || ''));
+        const speakEx = escapeHtmlAttr(stripHtml(fixCommonRubyMistakes(g.example || '')));
+        const showSourceToggle = Boolean(g.sourceSentence && g._hasFreshExample);
+        const sourceHtml = g.sourceSentence ? cleanJapaneseDisplayHtml(fixCommonRubyMistakes(g.sourceSentence)) : '';
         return `
           <div class="p-4 sm:p-5 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/40 dark:bg-slate-800/40 space-y-2.5">
             <div class="flex items-start justify-between gap-3">
@@ -3851,17 +3910,38 @@
             </div>
             <p class="text-xs text-slate-500 dark:text-slate-400"><strong class="text-slate-700 dark:text-slate-200">接續方式：</strong>${g.connection}</p>
             <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${g.explanation}</p>
-            <div class="pt-2 border-t border-stone-200/70 dark:border-slate-700">
-              <p class="text-xs text-slate-500 dark:text-slate-400 mb-0.5 flex flex-wrap items-center gap-1.5"><span>文中例句：</span>${
-                resolveVerbatimGrammarExample(art, g).inArticle
-                  ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 text-[10px] font-semibold">原文例句 ✓</span>'
-                  : '<span class="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-600 dark:text-amber-300 text-[10px] font-semibold">補充例句（舊稿非原文，排程將自動替換）</span>'
-              }</p>
-              <p class="text-sm font-medium text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${resolveVerbatimGrammarExample(art, g).text}</p>
+            <div class="pt-2 border-t border-stone-200/70 dark:border-slate-700 space-y-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <p class="text-xs text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-1.5">
+                  <span>${g._hasFreshExample ? '延伸例句：' : '文中例句：'}</span>
+                  ${g._hasFreshExample
+                    ? '<span class="px-1.5 py-0.5 rounded bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 text-[10px] font-semibold">生活／職場新句</span>'
+                    : (g._inArticle
+                        ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 text-[10px] font-semibold">原文例句 ✓</span>'
+                        : '<span class="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-600 dark:text-amber-300 text-[10px] font-semibold">舊稿例句</span>')}
+                </p>
+                ${speakEx ? `
+                  <button type="button" data-speak="${speakEx}" class="speak-grammar-btn inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-[11px] font-medium text-pink-500 hover:text-pink-600 hover:border-pink-300 dark:hover:border-pink-500 transition-colors" title="朗讀例句">
+                    <i data-lucide="volume-2" class="w-3 h-3"></i> 朗讀
+                  </button>
+                ` : ''}
+              </div>
+              <p class="text-sm sm:text-[15px] font-medium text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP'] leading-loose">${exampleHtml}</p>
+              ${g.exampleZh ? `<p class="text-xs text-slate-600 dark:text-slate-400">${g.exampleZh}</p>` : ''}
+              ${showSourceToggle ? `
+                <details class="pt-1">
+                  <summary class="text-[11px] text-slate-500 dark:text-slate-400 cursor-pointer hover:text-pink-500 select-none">查看原文出處句</summary>
+                  <p class="mt-1 pl-2.5 border-l-2 border-emerald-400/60 text-xs text-slate-700 dark:text-slate-300 font-['Noto_Sans_JP'] leading-relaxed">${sourceHtml}</p>
+                </details>
+              ` : ''}
             </div>
           </div>
         `;
       }).join('');
+
+      panel.querySelectorAll('.speak-grammar-btn').forEach(btn => {
+        btn.addEventListener('click', () => speakJapaneseText(btn.dataset.speak, 0.95));
+      });
 
       panel.querySelectorAll('.save-grammar-btn').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -3913,8 +3993,13 @@
         `;
       }
 
+      const legacyNotice = isLegacyNonJapaneseQuiz(quizList)
+        ? `<div class="mb-4 px-3.5 py-2.5 rounded-xl border border-amber-200 dark:border-amber-800/70 bg-amber-50/70 dark:bg-amber-950/30 text-xs text-amber-800 dark:text-amber-200">此篇為舊版題庫，已保留原始題目；排程更新後將自動升級為擬真全日文 JLPT 題型。</div>`
+        : '';
+
       panel.innerHTML = `
         ${scoreBanner}
+        ${legacyNotice}
         <div class="space-y-6">
           ${quizList.map((q, qIdx) => {
             const selected = res.answers[qIdx];
@@ -4040,9 +4125,12 @@
       container.innerHTML = state.savedVocab.map(v => `
         <div class="p-3.5 rounded-xl border border-stone-200 dark:border-slate-700 bg-stone-50/50 dark:bg-slate-800/50 flex items-center justify-between gap-3">
           <div class="space-y-0.5">
-            <div class="flex flex-wrap items-baseline gap-2">
+            <div class="flex flex-wrap items-center gap-2">
               <span class="px-1.5 py-0.5 rounded text-[10px] font-bold border ${LEVEL_BADGE_STYLES[v.articleLevel] || 'bg-stone-100'}">${v.articleLevel}</span>
               <span class="text-base font-bold text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP']">${v.word}</span>
+              <button type="button" data-speak="${escapeHtmlAttr(v.reading || v.word)}" class="speak-saved-vocab-btn inline-flex items-center justify-center p-1 rounded-md border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-pink-500 hover:text-pink-600 hover:border-pink-300 dark:hover:border-pink-500 transition-colors" title="朗讀單字發音">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+              </button>
               <span class="text-xs text-indigo-700 dark:text-indigo-400">${v.reading}</span>
             </div>
             <p class="text-sm text-slate-700 dark:text-slate-300 transition-all ${state.maskVocabMeaning ? 'blur-xs select-none' : ''}">${v.meaning}</p>
@@ -4052,6 +4140,10 @@
           </button>
         </div>
       `).join('');
+
+      container.querySelectorAll('.speak-saved-vocab-btn').forEach(btn => {
+        btn.addEventListener('click', () => speakJapaneseText(btn.dataset.speak, 0.95));
+      });
 
       container.querySelectorAll('.remove-saved-vocab').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -4098,10 +4190,22 @@
             <p class="text-xs font-semibold text-amber-700 dark:text-amber-300">${g.meaning}</p>
             <p class="text-xs text-slate-500 dark:text-slate-400">接續：${g.connection}</p>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300">${g.explanation}</p>
-            <p class="text-xs text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP'] pt-1 border-t border-stone-200/60 dark:border-slate-700/60">例：${g.example}</p>
+            <div class="pt-1 border-t border-stone-200/60 dark:border-slate-700/60 flex items-start justify-between gap-2">
+              <div class="space-y-0.5">
+                <p class="text-xs text-slate-900 dark:text-slate-100 font-['Noto_Sans_JP'] leading-relaxed">例：${cleanJapaneseDisplayHtml(fixCommonRubyMistakes(g.example || ''))}</p>
+                ${g.exampleZh ? `<p class="text-[11px] text-slate-500 dark:text-slate-400">${g.exampleZh}</p>` : ''}
+              </div>
+              <button type="button" data-speak="${escapeHtmlAttr(stripHtml(fixCommonRubyMistakes(g.example || '')))}" class="speak-saved-grammar-btn shrink-0 inline-flex items-center justify-center p-1 rounded-md border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-pink-500 hover:text-pink-600 transition-colors" title="朗讀例句">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
           </div>
         </div>
       `).join('');
+
+      container.querySelectorAll('.speak-saved-grammar-btn').forEach(btn => {
+        btn.addEventListener('click', () => speakJapaneseText(btn.dataset.speak, 0.95));
+      });
 
       container.querySelectorAll('.remove-saved-grammar').forEach(btn => {
         btn.addEventListener('click', () => {

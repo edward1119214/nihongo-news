@@ -8,12 +8,10 @@ if (!GEMINI_API_KEY) {
 }
 
 const FEEDS = [
-  { url: 'https://news.google.com/rss/headlines/section/topic/NATION?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '社會' },
-  { url: 'https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '科技' },
-  { url: 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '經濟' },
-  { url: 'https://news.google.com/rss/headlines/section/topic/WORLD?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '國際' },
-  { url: 'https://news.google.com/rss/headlines/section/topic/SPORTS?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '體育' },
-  { url: 'https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=ja&gl=JP&ceid=JP:ja', defaultCategory: '娛樂' }
+  { url: 'https://www3.nhk.or.jp/rss/news/cat0.xml', defaultCategory: '社會' },
+  { url: 'https://www3.nhk.or.jp/rss/news/cat1.xml', defaultCategory: '社會' },
+  { url: 'https://www3.nhk.or.jp/rss/news/cat3.xml', defaultCategory: '科技' },
+  { url: 'https://www3.nhk.or.jp/rss/news/cat5.xml', defaultCategory: '經濟' }
 ];
 
 function decodeXmlEntities(str = '') {
@@ -37,11 +35,8 @@ function parseRssItems(xml, defaultCategory) {
     const link = decodeXmlEntities((block.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '');
     const pubDate = decodeXmlEntities((block.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || '');
     const description = decodeXmlEntities((block.match(/<description>([\s\S]*?)<\/description>/) || [])[1] || '');
-    const cleanDesc = description.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-    const pubMs = new Date(pubDate || 0).getTime();
-    const isFresh = !isNaN(pubMs) && (Date.now() - pubMs) <= 7 * 24 * 60 * 60 * 1000;
-    if (title && link && isFresh) {
-      items.push({ title, link, pubDate, description: cleanDesc, defaultCategory });
+    if (title && link) {
+      items.push({ title, link, pubDate, description, defaultCategory });
     }
   }
   return items;
@@ -60,6 +55,7 @@ async function fetchLatestRssItems() {
       console.warn(`Failed to fetch ${feed.url}:`, err.message);
     }
   }
+  // Deduplicate by link and sort newest-first
   const seen = new Set();
   return all
     .filter(item => {
@@ -68,7 +64,7 @@ async function fetchLatestRssItems() {
       return true;
     })
     .sort((a, b) => new Date(b.pubDate || 0) - new Date(a.pubDate || 0))
-    .slice(0, 12);
+    .slice(0, 6);
 }
 
 async function generateLessonFromNews(item) {
@@ -76,7 +72,7 @@ async function generateLessonFromNews(item) {
     ? new Date(item.pubDate).toISOString().slice(0, 10)
     : new Date().toISOString().slice(0, 10);
 
-  const prompt = `你是一位專業的日語教師，請根據以下最新的日本新聞標題與摘要，改寫成適合日語學習者的分級新聞研習教材，並以嚴格的 JSON 格式輸出。
+  const prompt = `你是一位專業的日語教師，請根據以下最新的 NHK 日本新聞標題與摘要，改寫成適合日語學習者的分級新聞研習教材，並以嚴格的 JSON 格式輸出。
 
 新聞標題：${item.title}
 新聞摘要：${item.description || item.title}
@@ -89,7 +85,7 @@ async function generateLessonFromNews(item) {
 3. 提供流暢的台灣繁體中文對照翻譯 (titleZh, summaryZh, paragraphs[].zh)。
 4. 挑選 5-6 個重點單字 (vocab: word, reading, pos, meaning) 與 3 個重點文法 (grammar: pattern, connection, meaning, explanation, example)。
 5. 設計 3 題 JLPT 風格的日文閱讀理解單選題 (quiz: question, options[4個], correctIndex[0-3], explanation[繁體中文解析])。
-6. category 請從以下擇一："社會"、"科技"、"文化"、"經濟"、"生活"、"國際"、"體育"、"娛樂"。
+6. category 請從以下擇一："社會"、"科技"、"文化"、"經濟"、"生活"。
 7. levelLabel 格式範例："JLPT N3・中級"。
 
 請回傳符合以下結構的單一 JSON 物件：
@@ -116,7 +112,7 @@ async function generateLessonFromNews(item) {
   ]
 }`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`;
   const resp = await fetch(endpoint, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -161,39 +157,28 @@ async function main() {
   const existingUrls = new Set(existingArticles.map(a => a.sourceUrl).filter(Boolean));
 
   const rssItems = await fetchLatestRssItems();
-  console.log(`Fetched ${rssItems.length} latest RSS items.`);
+  console.log(`Fetched ${rssItems.length} latest NHK RSS items.`);
 
-  const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   const newLessons = [];
   for (const item of rssItems) {
     if (existingUrls.has(item.link)) {
       console.log(`Skipping already processed: ${item.title}`);
       continue;
     }
-    for (let attempt = 1; attempt <= 2; attempt++) {
-      try {
-        console.log(`Generating lesson (attempt ${attempt}) for: ${item.title}`);
-        const lesson = await generateLessonFromNews(item);
-        if (!existingIds.has(lesson.id)) {
-          newLessons.push(lesson);
-        }
-        await sleep(4500);
-        break;
-      } catch (err) {
-        console.error(`Error generating lesson for "${item.title}":`, err.message);
-        if (attempt === 1 && err.message.includes('429')) {
-          console.log('Rate limited, waiting 15s before retry...');
-          await sleep(15000);
-        } else {
-          break;
-        }
+    try {
+      console.log(`Generating lesson for: ${item.title}`);
+      const lesson = await generateLessonFromNews(item);
+      if (!existingIds.has(lesson.id)) {
+        newLessons.push(lesson);
       }
+    } catch (err) {
+      console.error(`Error generating lesson for "${item.title}":`, err.message);
     }
   }
 
   const merged = [...newLessons, ...existingArticles]
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
-    .slice(0, 40);
+    .slice(0, 18);
 
   const output = {
     updatedAt: new Date().toISOString(),
