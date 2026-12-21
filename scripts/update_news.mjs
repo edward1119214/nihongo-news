@@ -149,11 +149,13 @@ function filterAndBindGrammarToArticle(grammarList = [], paragraphs = []) {
 
 function articleNeedsQualityUpgrade(art) {
   if (!art || !Array.isArray(art.paragraphs) || art.paragraphs.length === 0) return false;
-  const quizBad = !Array.isArray(art.quiz) || art.quiz.some(q =>
+  const hasUnannotatedKanji = (s) => /[\u4E00-\u9FFF]/.test(String(s || '').replace(/<ruby>[\s\S]*?<\/ruby>/gi, ''));
+  const quizBad = !Array.isArray(art.quiz) || art.quiz.length === 0 || art.quiz.some(q =>
     !hasJapaneseKana(q?.question) ||
+    hasUnannotatedKanji(q?.question) ||
     !Array.isArray(q?.options) ||
     q.options.length !== 4 ||
-    q.options.some(opt => !hasJapaneseKana(opt))
+    q.options.some(opt => !hasJapaneseKana(opt) || hasUnannotatedKanji(opt))
   );
   const sentences = extractPlainSentences(art.paragraphs).map(normalizeForMatch);
   const grammarBad = !Array.isArray(art.grammar) || art.grammar.some(g => {
@@ -228,7 +230,7 @@ ${plainBody}
    - sourceSentence 欄位：**必須一字不差直接複製上方【新聞本文】裡包含該文法的完整日文原句**。
    - example 欄位：**請另寫一個與新聞原文完全不同的全新生活或職場實用例句**，且每個漢字都要加上完整成對的 <ruby>漢字<rt>よみ</rt></ruby> 標註！
    - exampleZh 欄位：該全新例句的台灣繁體中文翻譯。
-3. quiz（JLPT 擬真閱讀理解測驗，共 3 題）：**question 與全部 4 個 options 必須 100% 使用自然日文撰寫（嚴禁中文題目或選項）**，符合 ${art.level || 'N3'} 程度；只有 explanation 欄位使用台灣繁體中文解析。
+3. quiz（JLPT 擬真閱讀理解測驗，共 3 題）：**question 與全部 4 個 options 必須 100% 使用自然日文撰寫（嚴禁中文題目或選項），且題目與選項中的「每一個漢字」都必須使用完整成對閉合的 <ruby>漢字<rt>かんじ</rt></ruby> 標註假名**，符合 ${art.level || 'N3'} 程度；只有 explanation 欄位使用台灣繁體中文解析。
    - 第 1 題考「換句話說（言い換え）」：正確選項用不同措辭重述原文重點，不可直接照抄整句。
    - 第 2 題考「細節陷阱」：干擾選項故意微調原文的數字、時間、主詞、因果或肯定／否定。
    - 第 3 題考「主旨或原因推論」：所有 4 個選項的長度、語氣與合理性必須相近，嚴禁出現一看就與文章無關的荒謬選項！
@@ -248,11 +250,16 @@ ${plainBody}
 
   const fixed = await callGeminiJson(prompt);
   const validGrammar = filterAndBindGrammarToArticle(fixed.grammar || art.grammar, art.paragraphs);
+  const cleanQuizList = (list) => (Array.isArray(list) ? list : []).map(q => ({
+    ...q,
+    question: cleanJapaneseRubySpacing(fixCommonRubyMistakes(q?.question || '')),
+    options: Array.isArray(q?.options) ? q.options.map(opt => cleanJapaneseRubySpacing(fixCommonRubyMistakes(opt || ''))) : []
+  }));
   return {
     ...art,
     vocab: filterItemsByMinLevel(Array.isArray(fixed.vocab) && fixed.vocab.length > 0 ? fixed.vocab : art.vocab, art.level || 'N3'),
     grammar: filterItemsByMinLevel(validGrammar, art.level || 'N3'),
-    quiz: Array.isArray(fixed.quiz) && fixed.quiz.length > 0 ? fixed.quiz : art.quiz
+    quiz: Array.isArray(fixed.quiz) && fixed.quiz.length > 0 ? cleanQuizList(fixed.quiz) : art.quiz
   };
 }
 
@@ -380,7 +387,7 @@ async function generateLessonFromNews(item, targetLevel = null) {
    - sourceSentence 欄位：**必須一字不差直接複製上方 paragraphs[].jp 中包含該文法的完整日文原句（去除 HTML 標籤即可）**。
    - example 欄位：**請另寫一個與新聞原文完全不同的全新生活或職場實用例句**，且每個漢字都要使用完整的 <ruby>漢字<rt>よみ</rt></ruby> 標註！
    - exampleZh 欄位：該全新例句的台灣繁體中文翻譯。
-6. quiz（JLPT 擬真閱讀理解測驗，共 3 題）：**question 與全部 4 個 options 必須 100% 使用自然日文撰寫（嚴禁使用中文出題或中文選項！）**，符合「${assignedLevel}」難度；僅 explanation 欄位使用台灣繁體中文解析。
+6. quiz（JLPT 擬真閱讀理解測驗，共 3 題）：**question 與全部 4 個 options 必須 100% 使用自然日文撰寫（嚴禁使用中文出題或中文選項！），且題目與選項中的「每一個漢字」都必須使用完整成對閉合的 <ruby>漢字<rt>かんじ</rt></ruby> 標註假名**，符合「${assignedLevel}」難度；僅 explanation 欄位使用台灣繁體中文解析。
    - 第 1 題考「換句話說（言い換え）」：正確選項用不同措辭重述原文重點，不可直接照抄整句。
    - 第 2 題考「細節陷阱」：干擾選項故意微調原文的數字、時間、主詞、因果或肯定／否定。
    - 第 3 題考「主旨或原因推論」：4 個選項的長度、語氣與合理性必須相近，嚴禁出現明顯無關的荒謬選項！
@@ -424,6 +431,13 @@ async function generateLessonFromNews(item, targetLevel = null) {
   parsed.levelLabel = LEVEL_LABELS[artLv] || parsed.levelLabel || `JLPT ${artLv}`;
   parsed.vocab = filterItemsByMinLevel(parsed.vocab || [], artLv);
   parsed.grammar = filterItemsByMinLevel(filterAndBindGrammarToArticle(parsed.grammar || [], parsed.paragraphs || []), artLv);
+  if (Array.isArray(parsed.quiz)) {
+    parsed.quiz = parsed.quiz.map(q => ({
+      ...q,
+      question: cleanJapaneseRubySpacing(fixCommonRubyMistakes(q?.question || '')),
+      options: Array.isArray(q?.options) ? q.options.map(opt => cleanJapaneseRubySpacing(fixCommonRubyMistakes(opt || ''))) : []
+    }));
+  }
 
   let imageUrl = item.imageUrl || '';
   if (!imageUrl && item.link) {
